@@ -1,0 +1,38 @@
+name: Abstract backfill
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: ir-writer
+  cancel-in-progress: false
+jobs:
+  backfill:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name "IR Weekly"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m pip install cryptography
+      - name: Reserve up to 10 CNY
+        id: reserve
+        env:
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: |
+          python scripts/qwen.py reserve 10000000
+          git add usage.json
+          git commit -m 'Hold backfill budget'
+          git push
+      - name: Translate source abstracts
+        env:
+          IR_ARCHIVE_KEY: ${{ secrets.IR_ARCHIVE_KEY }}
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: python scripts/backfill.py
+      - if: always() && steps.reserve.outcome == 'success'
+        run: |
+          git add usage.json
+          git diff --cached --quiet || (git commit -m 'Settle metered usage' && git push)
