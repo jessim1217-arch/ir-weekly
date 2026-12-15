@@ -43,7 +43,7 @@ function buttons(arr,k,fn){return arr.map((s,i)=>'<button class="'+(i===k?'on':'
 function choose(i){tab=i;limit=36;render()}
 function render(){
  const q=$('input').value.trim().toLowerCase()
- const rows=sorted.filter(r=>(r.kind!=='news'||q||page==='saved'||scope===r.source)&&(page!=='saved'||saved.has(r.url))&&(!scope||(scope==="近七天"&&r.when>=week)||[r.month,r.source,...r.labels].includes(scope))&&(!filter||r.labels.includes(filter))&&(!q||[r.title,r.ai.title,r.author,r.source,...r.labels].join(' ').toLowerCase().includes(q))&&(!tab||tab===(r.kind?3:r.cn?1:2)&&r.kind!=='news'))
+ const rows=sorted.filter(r=>(r.kind!=='news'||q||page==='saved'||scope===r.source)&&(page!=='saved'||saved.has(r.url))&&(!scope||(scope==="近七天"&&r.when>=week)||[r.month,r.source,...r.labels].includes(scope))&&(!filter||(filter==='已译摘要'&&r.ai.zh)||r.labels.includes(filter))&&(!q||[r.title,r.ai.title,r.author,r.source,...r.labels].join(' ').toLowerCase().includes(q))&&(!tab||tab===(r.kind?3:r.cn?1:2)&&r.kind!=='news'))
  $('.hero h1').textContent=q?'搜索结果':scope||(page==='saved'?'我的收藏':'国际关系研究周报')
  $('.hero .row').textContent=rows.length+' 条　·　'+health.day+' 核查'
  $('#week').textContent=scope==='近七天'?'查看全部收录':'近七天'
@@ -110,11 +110,12 @@ $('section').insertAdjacentHTML('afterend','<button id="more" style="margin:24px
 $('.hero .kicker').insertAdjacentHTML('beforeend','　<button id="week" style="color:var(--link)"></button>')
 $('#week').onclick=()=>go('weekly',scope==='近七天'?'':'近七天')
 const chooser=$('.tools select');chooser.options[0].value=''
+chooser.add(new Option('已译摘要','已译摘要'))
 for(const t of new Set(records.flatMap(r=>r.labels)))chooser.add(new Option(t,t))
 chooser.onchange=()=>{filter=chooser.value;limit=36;render()}
 all('#mode button').forEach((b,i)=>b.onclick=()=>{mode=i;localStorage.setItem('ir-mode',i);render()})
 all('#lang button').forEach((b,i)=>b.onclick=()=>{lang=i;render()})
 $('input').oninput=()=>go('weekly','',true)
 document.onkeydown=e=>{if(e.key==='/'&&e.target!==$('input')){e.preventDefault();$('input').focus()}}
-function route(){const p=location.hash.slice(1);period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','sources','archive','saved'].includes(p)?p:'weekly','',true)}
+function route(){const p=location.hash.slice(1);if(p==='translated'){go('weekly','',true);chooser.value='已译摘要';chooser.onchange();return}period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','sources','archive','saved'].includes(p)?p:'weekly','',true)}
 window.onhashchange=route;route()
