@@ -1,0 +1,36 @@
+name: Validate Qwen
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: ir-writer
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Hold a maximum of 0.15 CNY
+        env:
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: |
+          git config user.name "IR Weekly"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python scripts/qwen.py reserve 150000
+          git add usage.json
+          git commit -m "Reserve translation check"
+          git push
+      - name: Check translation and classification
+        env:
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: python scripts/qwen.py test
+      - name: Update usage estimate
+        if: always()
+        run: |
+          git add usage.json
+          git diff --cached --quiet || (git commit -m "Record translation check" && git push)
+
