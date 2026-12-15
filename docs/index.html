@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IR Weekly · 2026 学术热点</title>
+<link rel="stylesheet" href="mac.css"><style>main{max-width:1040px;margin:auto}header{height:52px}header strong{font-size:18px}summary{cursor:pointer}.intro a{color:var(--dim);font-size:13px}.intro .kicker{color:var(--link)}@media(max-width:640px){.intro h1{font-size:23px}}</style>
+<header><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div><strong>IR Weekly</strong></header>
+<main><div class="intro"><div class="kicker">RESEARCH REVIEW　 /　2026</div><h1>国际关系学术热点</h1><p class="method">2026 年 1 月 1 日至 12 月 16 日　·　题录预览，部分期次待补</p></div><div id="dashboard"></div>
+<p class="method">来源包括国家哲学社会科学文献中心、期刊官网、中国知网、Crossref 和 Sign@l。外文名单以 OOIR 前 50 名可见 49 刊加 International Relations 补位。各刊发文量差异会影响结果。未逐篇核定文献类型。公开预览仅展示题录与来源链接。</p></main>
+<dialog><button onclick="this.parentNode.close()">关闭 ×</button><div id="detail"></div></dialog>
+<script src="year-data.js"></script><script>
+const publicEdition=true;window.publicEdition=true
+let dimension=0
+const $=s=>document.querySelector(s)
+function safe(t){const a=document.createElement('span');a.textContent=t;return a.innerHTML.replaceAll('"','&quot;')}
+function modal(t){$('#detail').innerHTML=t;$('dialog').showModal()}
+function hotPage(){$('#dashboard').innerHTML=compare()}
+</script><script src="annual.js"></script><script>period=Number(location.hash.match(/Q([1-4])/)?.[1]||0);hotPage()</script></html>

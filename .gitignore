@@ -1,0 +1,5 @@
+docs/noto*
+__pycache__/
+.env*
+*.log
+.cache/
