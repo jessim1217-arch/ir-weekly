@@ -1,0 +1,55 @@
+name: IR Update
+on:
+  schedule:
+    - cron: '17 0 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [pilot, daily, weekly]
+        default: pilot
+permissions:
+  contents: write
+concurrency:
+  group: ir-writer
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name "IR Weekly"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m pip install requests beautifulsoup4 lxml
+      - name: Collect public metadata
+        if: inputs.mode != 'pilot'
+        run: |
+          python scripts/collect.py
+          if [[ "$(date -u +%u)" == 5 || "${{ inputs.mode }}" == weekly ]]; then python scripts/journals.py; fi
+          git add docs
+          git diff --cached --quiet || (git commit -m 'Refresh public indexes' && git push)
+      - name: Reserve budget
+        id: reserve
+        env:
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: |
+          if python scripts/qwen.py reserve ${{ inputs.mode == 'pilot' && 200000 || 2000000 }}; then
+            git add usage.json
+            git commit -m 'Reserve AI budget'
+            git push
+            echo "ok=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Translate and classify
+        if: steps.reserve.outputs.ok == 'yes'
+        env:
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: python scripts/enrich.py ${{ inputs.mode == 'pilot' && 10 || 300 }}
+      - if: always() && steps.reserve.outputs.ok == 'yes'
+        run: |
+          git add usage.json docs
+          git diff --cached --quiet || (git commit -m 'Update translations and settle estimate' && git push)

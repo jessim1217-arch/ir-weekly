@@ -1,0 +1,82 @@
+{
+  "CSIS": [
+    "https://www.csis.org/analysis",
+    "/analysis/"
+  ],
+  "Brookings": [
+    "https://www.brookings.edu/programs/foreign-policy/",
+    "/articles/"
+  ],
+  "Carnegie": [
+    "https://carnegieendowment.org/research",
+    "/research/20"
+  ],
+  "CFR": [
+    "https://www.cfr.org/",
+    "/(articles|reports|expert-brief|backgrounder|in-brief|blog)/"
+  ],
+  "RAND": [
+    "https://www.rand.org/pubs.html",
+    "/pubs/(research_reports|perspectives|commentary|research_briefs)/"
+  ],
+  "CNAS": [
+    "https://www.cnas.org/publications",
+    "/publications/(reports|commentary|policy-briefs|commentaries|briefing-papers)/"
+  ],
+  "ECFR": [
+    "https://ecfr.eu/feed/",
+    "/(article|publication)/"
+  ],
+  "Chatham House": [
+    "https://www.chathamhouse.org/publications",
+    "/20[2-9][0-9]/[01][0-9]/"
+  ],
+  "IISS": [
+    "https://www.iiss.org/online-analysis/",
+    "/online-analysis/.+/20"
+  ],
+  "RUSI": [
+    "https://www.rusi.org/explore-our-research/publications/commentary",
+    "/explore-our-research/publications/(commentary|occasional-papers|whitehall-reports)/."
+  ],
+  "SWP": [
+    "https://www.swp-berlin.org/en/publications",
+    "/en/publication/"
+  ],
+  "Ifri": [
+    "https://www.ifri.org/en/publications",
+    "/en/(papers|memos|briefings|studies|articles|reports|editorials|external-articles)/"
+  ],
+  "中国新闻网": [
+    "https://www.chinanews.com.cn/rss/world.xml",
+    "/gj/"
+  ],
+  "人民网": [
+    "http://www.people.com.cn/rss/world.xml",
+    "/n1/"
+  ],
+  "新华网": [
+    "https://www.news.cn/world/",
+    "/world/20"
+  ],
+  "央视网": [
+    "https://news.cctv.com/world/",
+    "/20[2-9][0-9]/"
+  ],
+  "BBC": [
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "/news/"
+  ],
+  "The Guardian": [
+    "https://www.theguardian.com/world/rss",
+    "/world/"
+  ],
+  "DW": [
+    "https://rss.dw.com/rdf/rss-en-world",
+    "/en/"
+  ],
+  "Al Jazeera": [
+    "https://www.aljazeera.com/xml/rss/all.xml",
+    "/news/"
+  ]
+}

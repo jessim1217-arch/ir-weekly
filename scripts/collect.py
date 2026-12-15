@@ -1,0 +1,63 @@
+import os,re,json,sys,requests,datetime as dt
+from email.utils import parsedate_to_datetime
+from pathlib import Path as P
+from urllib.parse import urljoin,urlsplit,quote
+from bs4 import BeautifulSoup as B
+from categories26 import rules
+from concurrent.futures import ThreadPoolExecutor
+os.chdir(P(__file__).resolve().parents[1])
+today=dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
+day=str(today)
+def load(name,default):
+ p=P('docs/'+name+'.js')
+ return json.loads(p.read_text(encoding='utf8').split('=',1)[1].strip().rstrip(';')) if p.exists() else default
+def save(name,key,obj):
+ P('docs/'+name+'.js').write_text('window.'+key+'='+json.dumps(obj,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8')
+def get(url):
+ r=requests.get(url,timeout=16);r.raise_for_status();return r.content
+def tags(t,a=''):
+ return [[k for k,p in g.items() if re.search(p,t if not i else t+' '+a,re.I)] for i,g in enumerate(rules)]
+sources=json.loads(P('scripts/feeds.json').read_text(encoding='utf8'))
+def collect(pair):
+ i,(s,(url,pattern))=pair
+ result={}
+ for fallback in [False,True]:
+  try:
+   host=urlsplit(url).hostname.removeprefix('www.')
+   if fallback:
+    if result or i>=12:break
+    raw=get('https://news.google.com/rss/search?q='+quote('site:'+host+' when:14d')+'&hl=en-US&gl=US&ceid=US:en')
+   else:raw=P('../feedcheck/'+str(i)).read_bytes() if 'cached' in sys.argv else get(url)
+   xml=b'<item' in raw
+   doc=B(raw,'xml' if xml else 'html.parser',from_encoding='utf-8')
+   for a in doc.select('item' if xml else 'a[href]'):
+    t=' '.join((a.title if xml else a).get_text(' ',strip=True).split())
+    u=urljoin(url,a.link.text if xml else a['href']).split('#')[0].split('?')[0]
+    z=urlsplit(u)
+    if z.scheme not in ('http','https') or not z.hostname or not 9<=len(t)<=260 or 'contributor-guidelines' in u:continue
+    if fallback:
+     if z.hostname!='news.google.com' or not a.source or host not in a.source.get('url',''):continue
+    elif not re.search(pattern,z.path) or (not xml and z.hostname!=urlsplit(url).hostname and not (i==14 and z.hostname.endswith('.news.cn'))):continue
+    d=''
+    when=a.find(['pubDate','date']) if xml else None
+    if when:
+     try:d=str(parsedate_to_datetime(when.text).date())
+     except ValueError:d=when.text[:10]
+    m=re.search(r'/(20\d\d)/?(\d\d)/?(\d\d)/',u)
+    if not d and m:d='-'.join(m.groups())
+    if d and (d>day or d<str(today-dt.timedelta(days=45))):continue
+    if not d and i>=12:continue
+    result[u]=dict(title=t,url=u,source=s,month=(d or day)[:7],date=d or day,basis='新闻索引' if fallback else '发布日期' if d else '收录日期',kind='news' if i>=12 else 'think',tags=tags(t))
+    if len(result)>=60:break
+  except Exception as e:print(s,type(e).__name__)
+ print(s,len(result),flush=True)
+ return s,result
+if __name__=='__main__':
+ old=load('feeds',dict(items=[],status={}))
+ records={r['url']:r for r in old['items']}
+ with ThreadPoolExecutor(4) as pool:
+  for s,result in pool.map(collect,enumerate(sources.items())):
+   old['status'][s]=[day,len(result)]
+   for u,r in result.items():records.setdefault(u,r)
+ old['items']=sorted(records.values(),key=lambda r:r['date'],reverse=True)
+ save('feeds','feeds',old)
