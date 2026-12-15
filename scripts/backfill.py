@@ -14,7 +14,28 @@ budget=Client()
 lock=threading.Lock()
 start=time.monotonic()
 failed=0
+next_at=0
+interval=.74
 def translate(u):
+ global interval,next_at
+ for attempt in range(4):
+  while True:
+   with lock:
+    if failed>=25 or budget.left<65000 or time.monotonic()-start>6750:return u,None
+    pause=next_at-time.monotonic()
+    if pause<=0:
+     next_at=time.monotonic()+interval
+     break
+   time.sleep(pause)
+  try:return attempt_one(u)
+  except BlockingIOError:
+   with lock:
+    if next_at<time.monotonic()+10:
+     interval=min(3,interval*1.3)
+     next_at=time.monotonic()+45
+     print('Rate limit: pausing and spacing requests',interval,flush=True)
+ return u,None
+def attempt_one(u):
  global failed
  with lock:
   if failed>=25 or budget.left<65000 or time.monotonic()-start>6800 or budget.k!=month():return u,None
@@ -26,6 +47,7 @@ def translate(u):
   t=c.ask(src[u])
   if len(re.findall('[一-龥]',t))<4 or len(t)<len(src[u])*.1:raise ValueError()
   return u,t
+ except BlockingIOError:raise
  except Exception as e:
   with lock:failed+=1
   print('Deferred',type(e).__name__,flush=True)
@@ -38,7 +60,7 @@ def checkpoint():
  Path('docs/progress.json').write_text(json.dumps(dict(translated=len(done),total=len(src)-sum(r['cn'] and r['url'] in src for r in js('year-data')),updated=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()))))
  print('Translated',len(done),'deferred',failed,'budget left',budget.left/1e6,flush=True)
 def batch():
- with ThreadPoolExecutor(12) as pool:
+ with ThreadPoolExecutor(8) as pool:
   for i in range(0,len(queue),200):
    if failed>=25 or budget.left<65000 or time.monotonic()-start>6800:break
    for j,(u,t) in enumerate(pool.map(translate,queue[i:i+200])):
