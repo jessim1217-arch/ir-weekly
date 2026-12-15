@@ -23,7 +23,7 @@ jobs:
         env:
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
         run: |
-          python scripts/qwen.py reserve 10000000
+          python scripts/qwen.py reserve "$(python -c 'import json; d=json.load(open("docs/progress.json")); print(min(10000000,max(150000,65000*(d["total"]-d["translated"]))))')"
           git add usage.json
           git commit -m 'Hold backfill budget'
           git push

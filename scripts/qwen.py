@@ -42,7 +42,7 @@ class Client:
    r=urllib.request.Request(ENDPOINT,body,{'Authorization':'Bearer '+os.environ['QWEN_API_KEY'],'Content-Type':'application/json'})
    with opener.open(r,timeout=45) as res:out=json.load(res)
   except urllib.error.HTTPError as err:
-   if err.code==429 and os.getenv('IR_ARCHIVE_KEY'):raise BlockingIOError() from None
+   if err.code==429 and os.getenv('IR_BATCH'):raise BlockingIOError() from None
    print('API status',err.code,req['model'],flush=True)
    raise RuntimeError('Model endpoint declined call') from None
   usage=out.get('usage',{})

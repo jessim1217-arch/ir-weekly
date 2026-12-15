@@ -7,6 +7,9 @@ def norm(j,t):return (j,re.sub(r'\W','',t.lower()))
 known={norm(r['source'],r['title']) for r in rows}
 status={}
 checks={}
+new_text={}
+def remember(url,a):
+ if a:new_text[url]=a
 annual_codes={'0162-2889','0020-8183','1750-8916','1521-9488','0020-8833','1749-5679','0129-797X'}
 def valid_abstract(a):
  return a if len(re.sub(r'\W','',a))>=20 else ''
@@ -57,10 +60,13 @@ def insert(j,url,t,by,month,basis,a='',issue='',estimated=False,ref=''):
  if re.search(r'cover and (front|back)|^front matter|^back matter|erratum|corrigendum|^correction[: ]|^editorial\b|^editors?.{0,3}(note|introduction|foreword)|^summaries$|^reviewers|^in memoriam|bernard brodie prize|^retract|^review of |^book review|^books received|^recent books|^acknowledg|^contents$|^contributors|^index to|^call for |^table of contents|^about the authors|^preface$|^letter to the editor|^卷首语|^编者按|^征稿|总目录|选题参考|选题方向|投稿须知|英文摘要|征订启事|^新书|^书评|^本刊|^目录$|^会议综述|^招聘',t,re.I) or t==j:return
  if not t or not url.startswith(('http://','https://')) or month>day[:7] or len(t)<4:return
  if url.lower() in seen:
-  if a:seen[url.lower()]['hasAbstract']=True
+  if a:
+   seen[url.lower()]['hasAbstract']=True
+   remember(seen[url.lower()]['url'],a)
   return
  if norm(j,t) in known or re.search('征稿|投稿须知|编委会|^目录$|^Editorial Board',t):return
  r=dict(source=j,url=url,title=t,author=by,month=month,basis=basis,cn=j in cn,tags=tags(t,a),issue=str(issue),estimated=estimated,ref=ref,hasAbstract=bool(a),seen=day)
+ remember(url,a)
  known.add(norm(j,t));seen[url.lower()]=r;rows.append(r)
 def foreign(j,c):
  if j=='Foreign Affairs':
@@ -148,6 +154,11 @@ def update(group,fn):
 if __name__=='__main__':
  with ThreadPoolExecutor(2) as pool:
   for task in [pool.submit(update,en,foreign),pool.submit(update,cn,china)]:task.result()
+ if os.getenv('IR_ARCHIVE_KEY'):
+  from archive_ir import pack,unpack
+  original=unpack('scripts/source.bin')
+  pending={k:v for k,v in new_text.items() if k not in original}
+  if pending:pack('scripts/source.bin',{**original,**pending})
  save('year-data','yearData',sorted(rows,key=lambda r:r['month'],reverse=True))
  save('health','health',dict(day=day,counts=status,checks=checks))
  print('Sources with results',sum(n>0 for n in status.values()),'total',len(rows))

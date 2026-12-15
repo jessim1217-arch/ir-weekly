@@ -11,6 +11,7 @@ for(const [i,r] of records.entries()){
  r.labels=[...new Set([...r.tags[0],...(r.ai.topics||[]),...(r.ai.regions||[])])]
  const d=r.basis.match(/(\d{4})-(\d{1,2})-(\d{1,2})/)
  r.when=r.date||(d?d[1]+'-'+d[2].padStart(2,'0')+'-'+d[3].padStart(2,'0'):r.seen||r.month)
+ r.dateLabel=r.cn&&r.issue?r.month.slice(0,4)+' 年第 '+r.issue+' 期':r.when
 }
 const cutoff=new Date(health.day+'T00:00:00Z')
 cutoff.setUTCDate(cutoff.getUTCDate()-6)
@@ -19,7 +20,7 @@ const sorted=records.slice().sort((a,b)=>b.when.localeCompare(a.when))
 function toggle(i){const u=records[i].url;saved.has(u)?saved.delete(u):saved.add(u);localStorage.setItem('ir-saved',JSON.stringify([...saved]));render()}
 async function openRecord(r){
  const v=r.ai
- modal('<small>'+safe(r.source+' · '+r.when+' · '+r.basis)+'</small><h2>'+safe(v.title||r.title)+'</h2>'+(v.title?'<h3>'+safe(r.title)+'</h3>':'')+'<div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · 中文翻译</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div><p>'+safe(r.labels.join(' · '))+'</p><a target="_blank" rel="noopener" href="'+link(r.url)+'">阅读原文 ↗</a>'+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
+ modal('<small>'+safe(r.source+' · '+r.dateLabel+' · '+r.basis)+'</small><h2>'+safe(v.title||r.title)+'</h2>'+(v.title?'<h3>'+safe(r.title)+'</h3>':'')+'<div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · 中文翻译</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div><p>'+safe(r.labels.join(' · '))+'</p><a target="_blank" rel="noopener" href="'+link(r.url)+'">阅读原文 ↗</a>'+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
  const el=$('#original')
  if(v.license)el.insertAdjacentHTML('afterend','<p><a href="'+link(v.license)+'" target="_blank" rel="noopener">原作许可 · '+(v.license.includes('/by-nc/')?'CC BY-NC':'CC BY')+' 4.0 ↗</a>　中文由 Qwen 翻译</p>')
  let original=v.original
@@ -28,7 +29,7 @@ async function openRecord(r){
   const doi=r.url.slice(16)
   try{
    const x=await (await fetch('https://api.crossref.org/works/'+encodeURI(doi),{signal:AbortSignal.timeout(6000)})).json()
-   original=x.message.abstract?.replace(/<[^>]+>/g,' ').trim()
+   original=x.message.abstract?.replace(/<[^>]+>/g,' ').trim();if(original?.length<20)original=''
   }catch{}
   if(!original)try{
    const x=await (await fetch('https://api.openalex.org/works/https://doi.org/'+encodeURI(doi),{signal:AbortSignal.timeout(5000)})).json()
@@ -59,7 +60,7 @@ function render(){
  $('section').className=mode?'list':''
  $('section').innerHTML=rows.slice(0,limit).map(r=>{
  const i=r.id,zh=r.ai.title,title=lang===1?r.title:zh||r.title
- return '<article onclick="openRecord(records['+i+'])"><div class="meta"><button class="sourceName" onclick="event.stopPropagation();fromCard('+i+')" title="查看该来源全部文章"><b class="book" style="--c:'+(r.kind?'#90632c':r.cn?'#893f55':'#335989')+'">'+safe(r.source.match(/[A-Z]/g)?.join('').slice(0,3)||r.source.slice(0,2))+'</b>'+safe(r.source)+'</button><button aria-label="收藏" class="save '+(saved.has(r.url)?'on':'')+'" onclick="event.stopPropagation();toggle('+i+')">'+$('#fav svg').outerHTML+'</button></div><div><h2><a href="'+link(r.url)+'" onclick="event.preventDefault()">'+safe(title)+(lang===2&&zh?'<br>'+safe(r.title):'')+'</a></h2><div class="by">'+safe([r.when,r.author].filter(Boolean).join(' · '))+'</div></div>'+(r.ai.zh||r.ai.summary||(r.cn&&r.ai.original)?'<p>'+safe((lang===1?r.ai.original:r.ai.zh)||r.ai.summary||r.ai.original)+'</p>':'')+'<footer><span>'+safe(r.basis==='新闻索引'?'索引':r.kind==='news'?'新闻':r.kind?'智库':'期刊')+'</span>'+safe(r.labels[0]||'')+'<button class="right">详情　›</button></footer></article>'
+ return '<article onclick="openRecord(records['+i+'])"><div class="meta"><button class="sourceName" onclick="event.stopPropagation();fromCard('+i+')" title="查看该来源全部文章"><b class="book" style="--c:'+(r.kind?'#90632c':r.cn?'#893f55':'#335989')+'">'+safe(r.source.match(/[A-Z]/g)?.join('').slice(0,3)||r.source.slice(0,2))+'</b>'+safe(r.source)+'</button><button aria-label="收藏" class="save '+(saved.has(r.url)?'on':'')+'" onclick="event.stopPropagation();toggle('+i+')">'+$('#fav svg').outerHTML+'</button></div><div><h2><a href="'+link(r.url)+'" onclick="event.preventDefault()">'+safe(title)+(lang===2&&zh?'<br>'+safe(r.title):'')+'</a></h2><div class="by">'+safe([r.dateLabel,r.author].filter(Boolean).join(' · '))+'</div></div>'+(r.ai.zh||r.ai.summary||(r.cn&&r.ai.original)?'<p>'+safe((lang===1?r.ai.original:r.ai.zh)||r.ai.summary||r.ai.original)+'</p>':'')+'<footer><span>'+safe(r.basis==='新闻索引'?'索引':r.kind==='news'?'新闻':r.kind?'智库':'期刊')+'</span>'+safe(r.labels[0]||'')+'<button class="right">详情　›</button></footer></article>'
  }).join('')||'<p>暂无匹配条目</p>'
  $('#more').hidden=rows.length<=limit
 }
@@ -90,7 +91,7 @@ function groups(p){
  }
  return '<div class="group"><h3>'+name+'</h3>'+[...map].sort((a,b)=>ar?b[0].localeCompare(a[0]):b[1]-a[1]).map(([k,n])=>{
  const count=health.counts[k]??feeds.status[k]?.[1]
- return '<button data-key="'+(keys.push(k)-1)+'"><span>'+safe(k)+(src?(count>0?' · '+safe(health.checks?.[k]||'最近检出')+' '+count:' · 待查'):'')+'</span><small>'+n+'</small></button>'
+ return '<button data-key="'+(keys.push(k)-1)+'"><span>'+safe(k)+(src?(count>0?' · '+safe(health.checks?.[k]||'最近检出')+' · '+count+' 条':' · 待查'):'')+'</span><small>'+n+'</small></button>'
  }).join('')+'</div>'
  }).join('')+'</div>'
  all('[data-key]').forEach(b=>b.onclick=()=>sourceMap.has(keys[b.dataset.key])?byName(keys[b.dataset.key]):go('weekly',keys[b.dataset.key]))
@@ -116,7 +117,7 @@ $('section').insertAdjacentHTML('afterend','<button id="more" style="margin:24px
 $('.hero .kicker').insertAdjacentHTML('beforeend','　<button id="week" style="color:var(--link)"></button>')
 $('#week').onclick=()=>go('weekly',scope==='近七天'?'':'近七天')
 const chooser=$('.tools select');chooser.options[0].value=''
-chooser.add(new Option('已译摘要','已译摘要'))
+chooser.add(new Option('已译摘要 · '+library.filter(r=>r.ai.zh).length,'已译摘要'))
 for(const t of new Set(records.flatMap(r=>r.labels)))chooser.add(new Option(t,t))
 chooser.onchange=()=>{filter=chooser.value;limit=36;render()}
 all('#mode button').forEach((b,i)=>b.onclick=()=>{mode=i;localStorage.setItem('ir-mode',i);render()})

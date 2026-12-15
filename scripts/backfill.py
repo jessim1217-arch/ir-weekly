@@ -2,6 +2,7 @@ from qwen import Client,month
 from archive_ir import *
 import re,time,threading,subprocess,sys
 from concurrent.futures import ThreadPoolExecutor
+os.environ['IR_BATCH']='1'
 p=Path('scripts/translations.bin')
 src=unpack('scripts/source.bin')
 done=unpack(p) if p.exists() else {}
@@ -15,7 +16,7 @@ lock=threading.Lock()
 start=time.monotonic()
 failed=0
 next_at=0
-interval=.74
+interval=1.55
 def translate(u):
  global interval,next_at
  for attempt in range(4):
@@ -75,4 +76,4 @@ try:batch()
 finally:
  checkpoint()
  budget.finish()
-if len(done)<len(queue)+len([u for u in done if u not in queue]):sys.exit('Pending items remain')
+if any(u not in done for u in queue):sys.exit('Pending items remain')

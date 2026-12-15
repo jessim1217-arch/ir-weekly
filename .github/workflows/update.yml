@@ -25,13 +25,17 @@ jobs:
       - run: |
           git config user.name "IR Weekly"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python -m pip install requests beautifulsoup4 lxml playwright
+          python -m pip install requests beautifulsoup4 lxml playwright cryptography
       - name: Collect public metadata
         if: inputs.mode != 'pilot'
+        env:
+          ARCHIVE: ${{ secrets.IR_ARCHIVE_KEY }}
         run: |
           python scripts/collect.py
-          if [[ "$(date -u +%u)" == 5 || "${{ inputs.mode }}" == weekly ]]; then python scripts/journals.py; fi
-          git add docs
+          if [[ "$(date -u +%u)" == 5 || "${{ inputs.mode }}" == weekly ]]; then
+            IR_ARCHIVE_KEY="$ARCHIVE" python scripts/journals.py
+           fi
+          git add docs scripts/source.bin
           git diff --cached --quiet || (git commit -m 'Refresh public indexes' && git push)
       - name: Reserve budget
         id: reserve
@@ -48,8 +52,9 @@ jobs:
         if: steps.reserve.outputs.ok == 'yes'
         env:
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+          IR_ARCHIVE_KEY: ${{ secrets.IR_ARCHIVE_KEY }}
         run: python scripts/enrich.py ${{ inputs.mode == 'pilot' && 10 || 300 }}
       - if: always() && steps.reserve.outputs.ok == 'yes'
         run: |
-          git add usage.json docs
+          git add usage.json docs scripts/translations.bin
           git diff --cached --quiet || (git commit -m 'Update translations and settle estimate' && git push)
