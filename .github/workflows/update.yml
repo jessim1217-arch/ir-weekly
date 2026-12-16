@@ -39,7 +39,7 @@ jobs:
           git diff --cached --quiet || (git commit -m 'Refresh public indexes' && git push)
       - name: Reserve budget
         id: reserve
-        if: vars.IR_AI_MODE != 'dot'
+        if: vars.IR_AI_MODE == 'legacy'
         env:
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
         run: |

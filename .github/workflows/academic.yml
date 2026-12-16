@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   academic:
-    if: vars.IR_AI_MODE != 'dot' && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    if: vars.IR_AI_MODE == 'legacy' && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 40
     env:

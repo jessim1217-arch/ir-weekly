@@ -28,7 +28,7 @@ jobs:
           python -m pip install requests beautifulsoup4 lxml
       - name: Reserve independent provider budgets
         id: hold
-        if: vars.IR_AI_MODE != 'dot'
+        if: vars.IR_AI_MODE == 'legacy'
         env:
           MODE: ${{ inputs.mode }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -49,7 +49,7 @@ jobs:
           MODE: ${{ inputs.mode }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: python scripts/deepseek_news.py "${MODE:-news}"
-      - name: Collect public feeds when AI budget is exhausted
+      - name: Collect public feeds for Dot or when legacy budget is exhausted
         if: steps.hold.outputs.ds != 'yes' || failure()
         run: python scripts/news.py
       - name: Translate titles with Qwen
@@ -58,7 +58,7 @@ jobs:
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
         run: python scripts/titles.py
       - name: Publish news and settle usage
-        if: always() && (steps.hold.outcome == 'success' || vars.IR_AI_MODE == 'dot')
+        if: always() && (steps.hold.outcome == 'success' || vars.IR_AI_MODE != 'legacy')
         run: |
           git add docs
           git add -u -- .
