@@ -1,0 +1,124 @@
+{
+  "batch": "e5e3bccb4d46ba50bead",
+  "records": [
+    {
+      "id": "05f1b174ce4cb2d27b73",
+      "translation": "Comprehensive Zero Tariffs Bring New Opportunities as China's Experience Supports Africa's Modernization",
+      "topics": [
+        "国际贸易",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "6c96336420e57ea512e8",
+      "translation": "Global Insights | U.S. Scholar Hopes the United States and China Will Work Together to Help All Sides Overcome Difficulties and Pursue Development",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6bc2ef7888e7bceab943",
+      "translation": "马克龙在巴黎迎接泽连斯基，将就乌克兰局势和二十国集团峰会情况举行会谈｜欧洲实时报道",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d4afbbda76ef655a3f97",
+      "translation": "最大规模战俘交换正在进行之际，俄罗斯对乌克兰发动致命袭击",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f04f2bdc89ba4920c144",
+      "translation": "梳理美国各地清真寺面临的日益加剧的威胁",
+      "topics": []
+    },
+    {
+      "id": "17b41cd2e206500e1361",
+      "translation": "Why Did Kazakhstan, Which Leases a Launch Site to Russia, Join the U.S.-Led Lunar Accords?",
+      "topics": [
+        "全球治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "5bf8d050e1f44f1e53f9",
+      "translation": "Meta 将竞争对手的智能体移出 WhatsApp 数日后，在印度推出 Muse AI 智能体",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "2604cc37e647b1141212",
+      "translation": "报告显示，欧洲民众愿意牺牲人工智能性能来换取本国控制权",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "a3ac796e7ff60336e7ee",
+      "translation": "美国职业橄榄球大联盟（NFL）伤病报告",
+      "topics": []
+    },
+    {
+      "id": "70b4932e12918da97169",
+      "translation": "格鲁伊契奇拿下18分，助拉德福德大学以93比43击败布卢菲尔德大学",
+      "topics": []
+    },
+    {
+      "id": "ec85af8d476ce2adf6fa",
+      "translation": "林登伍德大学以104比48击败密苏里州威斯敏斯特学院",
+      "topics": []
+    },
+    {
+      "id": "5120f030edd2149ca4b7",
+      "translation": "小石城队以84比69战胜密尔沃基队",
+      "topics": []
+    },
+    {
+      "id": "875a86f9193a6b7e3f80",
+      "translation": "查克·贝利三世得到25分，特拉华大学以71比68击败杜肯大学",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "马克龙在巴黎会晤泽连斯基",
+      "summary": "据《卫报》报道，法国总统马克龙在巴黎迎接乌克兰总统泽连斯基，双方会谈涉及乌克兰局势及二十国集团峰会情况。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "6bc2ef7888e7bceab943"
+      ]
+    },
+    {
+      "name": "俄乌进行战俘交换",
+      "summary": "据半岛电视台报道，俄乌最大规模的战俘交换正在进行。报道同时提及俄方对乌发动袭击。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "d4afbbda76ef655a3f97"
+      ]
+    },
+    {
+      "name": "哈萨克斯坦加入美国主导的月球协议",
+      "summary": "据观察者网报道，哈萨克斯坦加入美国主导的月球协议。该报道同时指出，哈萨克斯坦将一处发射场租给俄罗斯。",
+      "topics": [
+        "全球治理",
+        "大国关系"
+      ],
+      "ids": [
+        "17b41cd2e206500e1361"
+      ]
+    }
+  ]
+}
