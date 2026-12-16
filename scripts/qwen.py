@@ -29,11 +29,11 @@ class Client:
   if self.entry.get('run')!=os.environ['GITHUB_RUN_ID']+':'+os.environ['GITHUB_RUN_ATTEMPT']:raise SystemExit('Missing committed reservation')
   self.left=self.entry['reserved']
   self.calls=0
- def ask(self,text,mt=True):
+ def ask(self,text,mt=True,target='Chinese'):
   if self.k!=month() or self.left<65000:raise StopIteration
   if len(text.encode())>7400:raise ValueError('Input too long')
   req={'model':MT if mt else CHAT,'messages':[{'role':'user','content':text}]}
-  if mt:req['translation_options']={'source_lang':'auto','target_lang':'Chinese'}
+  if mt:req['translation_options']={'source_lang':'auto','target_lang':target}
   else:req.update(enable_thinking=False,max_tokens=900,response_format={'type':'json_object'})
   body=json.dumps(req,ensure_ascii=False).encode()
   self.calls+=1
