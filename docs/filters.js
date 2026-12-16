@@ -5,6 +5,10 @@ let feedContext='weekly',picker=null
 const filterKey='ir-weekly-filters-v1'
 const chevron='<svg viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="m6 8 4 4 4-4"/></svg>'
 const dimensionIndex=new Map()
+function sourceAliasMatches(name,query){
+ const alias={'Journal of Global Security Studies':'JoGSS','Global Studies Quarterly':'ISAGSQ'}
+ return [(name.match(/[A-Z]/g)||[]).join(''),alias[name]||''].some(a=>a.toLowerCase().includes(query))
+}
 function initFilters(){
  for(const r of records)if(r.study)r.study.dims.forEach((terms,i)=>terms.forEach(t=>dimensionIndex.set(t,i)))
  try{
@@ -187,7 +191,7 @@ function drawPicker(reset){
  const has=t=>t==='已译摘要'?f.translated:f[k].includes(t)
  const matches=values.filter(t=>{
   const type=src?(press?(chinese(t)?1:2):sourceType(t)):1+dimensionIndex.get(t)
-  return (!group||group===type)&&(!selected||has(t))&&(!q||display(t).toLowerCase().includes(q)||src&&[(t.match(/[A-Z]/g)||[]).join(''),({'Journal of Global Security Studies':'JoGSS','Global Studies Quarterly':'ISAGSQ'})[t]||''].some(a=>a.toLowerCase().includes(q)))
+  return (!group||group===type)&&(!selected||has(t))&&(!q||display(t).toLowerCase().includes(q)||src&&sourceAliasMatches(t,q))
  })
  picker.visible=matches.filter(t=>t!=='已译摘要')
  $('#pickAll').hidden=!src&&!group&&!q&&!selected&&!press

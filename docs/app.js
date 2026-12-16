@@ -13,9 +13,20 @@ function titleMarkup(r){
  if(lang===0&&r.zhTitle)return part(r.zhTitle,'zh-CN')
  return safe(r.title)+' <small>译名待补</small>'
 }
-function readOriginal(r){
+function originalUrl(r){
+ if(r.directUnavailable)return ''
  const url=r.directUrl||r.url
- if(!/^https?:\/\//i.test(url)||/^https?:\/\/signal\.sciencespo-lyon\.fr\//i.test(url)||r.directUnavailable)
+ try{
+  const {protocol,hostname,pathname}=new URL(url)
+  if(!['http:','https:'].includes(protocol)||hostname==='signal.sciencespo-lyon.fr'||url===r.ref)return ''
+  if(hostname==='doi.org'&&!/^\/10\.\d{4,9}\/\S+$/i.test(pathname))return ''
+  if(!r.kind&&!r.cn&&hostname!=='doi.org'&&!r.directUrl)return ''
+  return url
+ }catch{return ''}
+}
+function readOriginal(r){
+ const url=originalUrl(r)
+ if(!url)
   return '<p class="method" role="status">无法直接链接到原文，请手动搜索</p>'
  return '<a target="_blank" rel="noopener" href="'+link(url)+'">阅读原文 ↗</a>'
 }
@@ -62,7 +73,7 @@ async function openRecord(r){
    original=words.join(' ').trim()
   }catch{}
  }
- el.innerHTML=original?'<strong>作者摘要 · 原文</strong><p>'+safe(original)+'</p>':r.kind==='news'||v.summary?'':'<p>暂未取得可展示的摘要，请查看原文。</p>'
+ el.innerHTML=original?'<strong>作者摘要 · 原文</strong><p>'+safe(original)+'</p>':r.kind==='news'||v.summary?'':originalUrl(r)?'<p>暂未取得可展示的摘要，请查看原文。</p>':''
 }
 const tabs=['全部','中文期刊','外文期刊','智库']
 function buttons(arr,k,fn){return arr.map((s,i)=>'<button class="'+(i===k?'on':'')+'" onclick="'+fn+'('+i+')">'+safe(s)+'</button>').join('')}
@@ -142,7 +153,7 @@ function findSource(input){
  const q=input.value.trim().toLowerCase()
  for(const b of all('#sub [data-key]')){
   const t=b.querySelector('span').textContent.split(' · ')[0]
-  b.hidden=!t.toLowerCase().includes(q)&&!(t.match(/[A-Z]/g)||[]).join('').toLowerCase().includes(q)
+  b.hidden=!t.toLowerCase().includes(q)&&!sourceAliasMatches(t,q)
  }
 }
 function findCountry(input){

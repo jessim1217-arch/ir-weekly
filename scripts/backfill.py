@@ -45,8 +45,14 @@ def attempt_one(u):
  c=Client()
  c.left=65000
  try:
-  t=c.ask(src[u])
-  if len(re.findall('[一-龥]',t))<4 or len(t)<len(src[u])*.1:raise ValueError()
+  text=src[u]
+  # Some deposits supply the same abstract in English, French and Spanish.
+  # Keep the archive intact and translate the English section once.
+  parts=re.split(r'\n\s*(?=Dans cet article,|En este artículo,)',text)
+  if len(parts)==3 and parts[0].startswith('In this paper,') and parts[1].startswith('Dans cet article,') and parts[2].startswith('En este artículo,'):
+   text=parts[0].strip()
+  t=c.ask(text)
+  if len(re.findall('[一-龥]',t))<4 or len(t)<len(text)*.1:raise ValueError()
   return u,t
  except BlockingIOError:raise
  except Exception as e:

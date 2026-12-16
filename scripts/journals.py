@@ -165,6 +165,12 @@ def update(group,fn):
 if __name__=='__main__':
  with ThreadPoolExecutor(2) as pool:
   for task in [pool.submit(update,en,foreign),pool.submit(update,cn,china)]:task.result()
+ from article_links import refresh_issues,refresh_dois,is_issue_page,issue_abstracts
+ refresh_issues(rows,get)
+ refresh_dois(rows,today)
+ for link in {r['ref'] for r in rows if not r.get('hasAbstract') and is_issue_page(r.get('ref') or '')}:
+  try:new_text.update(issue_abstracts(rows,link,get(link)))
+  except requests.RequestException:pass
  if os.getenv('IR_ARCHIVE_KEY'):
   from archive_ir import pack,unpack
   original=unpack('scripts/source.bin')
