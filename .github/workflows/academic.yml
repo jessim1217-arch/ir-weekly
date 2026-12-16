@@ -5,7 +5,7 @@ on:
       mode:
         type: choice
         default: classify
-        options: [classify, pilot, search]
+        options: [classify, pilot, search, review]
   workflow_run:
     workflows: ["IR Update"]
     types: [completed]
@@ -30,6 +30,7 @@ jobs:
           git config user.name "IR Weekly"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python -m pip install requests beautifulsoup4 cryptography
+          python scripts/test_academic.py
       - name: Hold shared DeepSeek budget
         id: hold
         env:

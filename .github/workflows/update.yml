@@ -48,7 +48,7 @@ jobs:
             git push
             echo "ok=yes" >> "$GITHUB_OUTPUT"
           fi
-      - name: Translate and classify
+      - name: Translate with Qwen and check report summaries
         if: steps.reserve.outputs.ok == 'yes'
         env:
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
