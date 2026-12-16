@@ -1,6 +1,11 @@
 name: DeepSeek academic analysis
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        default: classify
+        options: [classify, pilot, search]
   workflow_run:
     workflows: ["IR Update"]
     types: [completed]
@@ -15,6 +20,8 @@ jobs:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    env:
+      MODE: ${{ inputs.mode || 'classify' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,7 +35,11 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
         run: |
-          python scripts/academic.py reserve
+          if [[ "$MODE" == classify ]]; then
+            python scripts/academic.py reserve
+          else
+            python scripts/study_search.py reserve "$MODE"
+          fi
           git add news-usage.json
           git commit -m "Reserve DeepSeek budget for journal and think tank analysis"
           git push
@@ -36,7 +47,12 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           IR_ARCHIVE_KEY: ${{ secrets.IR_ARCHIVE_KEY }}
-        run: python scripts/academic.py run
+        run: |
+          if [[ "$MODE" == classify ]]; then
+            python scripts/academic.py run
+          else
+            python scripts/study_search.py run "$MODE"
+          fi
       - name: Save validated classifications and settle reservation
         if: always() && steps.hold.outcome == 'success'
         run: |

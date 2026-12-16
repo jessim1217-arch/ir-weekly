@@ -102,7 +102,42 @@ def apply(group,results):
     for n,data in parsed:
         if not 1<=n<=len(group) or counts[n]!=1:continue
         r,a,key=group[n-1]
-        r['study']=dict(**data,key=key,abstract=bool(a))
+        r['study']=dict(**data,key=key,abstract=bool(a),topicCheck=True)
+
+EN_NAMES={"CN":"China","JP":"Japan","KR":"South Korea","KP":"North Korea","MN":"Mongolia","TW":"Taiwan","HK":"Hong Kong","MO":"Macao","SG":"Singapore","MY":"Malaysia","TH":"Thailand","ID":"Indonesia","PH":"Philippines","VN":"Vietnam","LA":"Laos","MM":"Myanmar (Burma)","BN":"Brunei","KH":"Cambodia","TL":"Timor-Leste","IN":"India","PK":"Pakistan","BD":"Bangladesh","LK":"Sri Lanka","NP":"Nepal","BT":"Bhutan","MV":"Maldives","AF":"Afghanistan","KZ":"Kazakhstan","UZ":"Uzbekistan","KG":"Kyrgyzstan","TJ":"Tajikistan","TM":"Turkmenistan","TR":"Türkiye","IR":"Iran","IQ":"Iraq","IL":"Israel","PS":"Palestine","JO":"Jordan","LB":"Lebanon","SY":"Syria","SA":"Saudi Arabia","AE":"United Arab Emirates","KW":"Kuwait","BH":"Bahrain","QA":"Qatar","OM":"Oman","YE":"Yemen","DZ":"Algeria","EG":"Egypt","TN":"Tunisia","LY":"Libya","MA":"Morocco","EH":"Western Sahara","ZA":"South Africa","NA":"Namibia","BW":"Botswana","MZ":"Mozambique","ZW":"Zimbabwe","ZM":"Zambia","MW":"Malawi","LS":"Lesotho","SZ":"Eswatini","AO":"Angola","MG":"Madagascar","SC":"Seychelles","KM":"Comoros","MU":"Mauritius","KE":"Kenya","UG":"Uganda","TZ":"Tanzania","RW":"Rwanda","BI":"Burundi","SS":"South Sudan","SD":"Sudan","SO":"Somalia","DJ":"Djibouti","ER":"Eritrea","ET":"Ethiopia","CF":"Central African Republic","CG":"Congo - Brazzaville","CD":"Congo - Kinshasa","GA":"Gabon","GQ":"Equatorial Guinea","CM":"Cameroon","TD":"Chad","NE":"Niger","NG":"Nigeria","BJ":"Benin","TG":"Togo","GH":"Ghana","CI":"Côte d’Ivoire","LR":"Liberia","SL":"Sierra Leone","GN":"Guinea","GW":"Guinea-Bissau","GM":"Gambia","SN":"Senegal","ML":"Mali","BF":"Burkina Faso","MR":"Mauritania","CV":"Cape Verde","ST":"São Tomé & Príncipe","AL":"Albania","AD":"Andorra","AT":"Austria","BY":"Belarus","BE":"Belgium","BA":"Bosnia & Herzegovina","BG":"Bulgaria","HR":"Croatia","CY":"Cyprus","CZ":"Czechia","DK":"Denmark","EE":"Estonia","FI":"Finland","FR":"France","DE":"Germany","GR":"Greece","HU":"Hungary","IS":"Iceland","IE":"Ireland","IT":"Italy","LV":"Latvia","LI":"Liechtenstein","LT":"Lithuania","LU":"Luxembourg","MT":"Malta","MD":"Moldova","MC":"Monaco","ME":"Montenegro","NL":"Netherlands","MK":"North Macedonia","NO":"Norway","PL":"Poland","PT":"Portugal","RO":"Romania","SM":"San Marino","RS":"Serbia","SK":"Slovakia","SI":"Slovenia","ES":"Spain","SE":"Sweden","CH":"Switzerland","UA":"Ukraine","GB":"United Kingdom","VA":"Vatican City","XK":"Kosovo","RU":"Russia","GE":"Georgia","AM":"Armenia","AZ":"Azerbaijan","US":"United States","CA":"Canada","MX":"Mexico","BR":"Brazil","AR":"Argentina","CL":"Chile","CU":"Cuba","GT":"Guatemala","HN":"Honduras","CO":"Colombia","VE":"Venezuela","PE":"Peru","PY":"Paraguay","EC":"Ecuador","UY":"Uruguay","BO":"Bolivia","PA":"Panama","CR":"Costa Rica","NI":"Nicaragua","BZ":"Belize","SV":"El Salvador","HT":"Haiti","JM":"Jamaica","DO":"Dominican Republic","TT":"Trinidad & Tobago","BB":"Barbados","BS":"Bahamas","AG":"Antigua & Barbuda","DM":"Dominica","GD":"Grenada","KN":"St. Kitts & Nevis","LC":"St. Lucia","VC":"St. Vincent & Grenadines","SR":"Suriname","GY":"Guyana","PR":"Puerto Rico","AU":"Australia","NZ":"New Zealand","FJ":"Fiji","PG":"Papua New Guinea","TO":"Tonga","WS":"Samoa","KI":"Kiribati","SB":"Solomon Islands","FM":"Micronesia","VU":"Vanuatu","PW":"Palau","MH":"Marshall Islands","NR":"Nauru","TV":"Tuvalu"}
+explicit={
+ 'CN':r'对华|涉华|中国|中美|中俄|中欧(?!洲|国家|地区)|中日|中德|中印(?!度)|中法(?!律)|中非(?!洲|共和国)|美中(?!美洲)|美对华|\b(?:Chinese|Sino|Beijing)\b',
+ 'US':r'美国|中美(?!洲)|美中|特朗普|美欧|美俄|美日|美对华|\b(?:United States|Trump|Washington|Biden)\b|\bUS\b|\bU\.S\.',
+ 'RU':r'中俄|美俄|俄乌|俄欧|\b(?:Russian|Moscow|Putin)\b',
+ 'JP':r'中日|美日|\bJapanese\b',
+ 'GB':r'英国|\b(?:UK|British|Britain)\b','DE':r'\bGerman\b','FR':r'\bFrench\b',
+ 'IN':r'\bIndian(?! Ocean)\b','KR':r'\bSouth Korean\b','KP':r'\bNorth Korean\b',
+ 'UA':r'俄乌|\bUkrainian\b','IL':r'\bIsraeli\b','PS':r'\bPalestinian\b',
+ 'TR':r'\bTurk(?:ey|ish)\b','IR':r'\bIranian\b','TW':r'台湾|\bTaiwan(?:ese)?\b',
+ 'CA':r'\bCanadian\b','AU':r'\bAustralian\b','BR':r'\bBrazilian\b'
+}
+# Only explicit mentions in the original title. Prefer longer, unambiguous names.
+geo_names={}
+for code,(area,name) in countries.items():
+    if code not in ('CG','CD','TW','HK','MO','GE','PR','DM'):
+        geo_names[name]=code
+    if code not in ('CG','CD','GE','DM'):
+        geo_names[EN_NAMES[code]]=code
+geo_pattern=re.compile('|'.join(re.escape(k) if not k.isascii() else r'\b'+re.escape(k)+r'\b' for k in sorted(geo_names,key=len,reverse=True)))
+def title_check(r):
+    s=r.get('study')
+    if not s or s['kind']==1:return
+    title=re.sub('(?:South|East) China Sea|中美洲|中东欧|蒙古族|Indian Ocean|New Mexico|New York Times|海地区|Chad M Pillai|朝鲜半岛',' ',r['title'].replace('Northern Ireland','UK').replace('北爱尔兰','英国'))
+    codes=[geo_names[m[0]] for m in geo_pattern.finditer(title)]
+    codes.extend(code for code,pattern in explicit.items() if re.search(pattern,title))
+    regions,names=s['dims'][3:]
+    for code in codes:
+        area,name=countries[code]
+        if area not in regions:regions.append(area)
+        if name not in names:names.append(name)
+    if names:s['kind']=0
+    for pattern,area in [(r'欧盟|欧洲|\b(?:Europe|European|EU)\b','欧洲'),(r'东盟|东南亚|\bASEAN\b','东南亚'),(r'非盟|非洲|\bAfrica(?:n)?\b','非洲'),(r'中东(?!欧)|\bMiddle East\b','中东'),(r'拉丁美洲|拉美|\bLatin America','拉丁美洲与加勒比'),(r'南海|South China Sea','南海')]:
+        if re.search(pattern,r['title']) and area not in regions:regions.append(area)
 
 def run(client):
     src=unpack('scripts/source.bin')
@@ -112,9 +147,13 @@ def run(client):
     for r in items:
         a=src.get(r['url'],'')
         key=hashlib.sha256(('2\0'+r['title']+'\0'+a).encode()).hexdigest()[:20]
-        if r.get('study',{}).get('key')!=key:todo.append((r,a,key))
+        existing=r.get('study',{})
+        if existing.get('key')!=key or (not existing.get('topicCheck') and existing.get('kind')!=1 and not existing['dims'][0]):todo.append((r,a,key))
     print('Academic queue',len(todo),'with abstracts',sum(bool(x[1]) for x in todo),flush=True)
-    if not todo:return
+    if not todo:
+        for r in items:title_check(r)
+        save('year-data','yearData',papers);save('feeds','feeds',feeds)
+        return
     start=time.monotonic()
     try:
         with ThreadPoolExecutor(16) as pool:
@@ -132,10 +171,11 @@ def run(client):
                         client.left+=refund
                         client.counts['digest']+=digests
                         apply(group,results)
-                    todo=[x for x in todo if x[0].get('study',{}).get('key')!=x[2]]
+                    todo=[x for x in todo if x[0].get('study',{}).get('key')!=x[2] or not x[0]['study'].get('topicCheck')]
                     print('Academic remaining',len(todo),'valid batches',client.counts['digest'],flush=True)
                 if not todo:break
     finally:
+        for r in items:title_check(r)
         save('year-data','yearData',papers);save('feeds','feeds',feeds)
         client.counts['pending']=len(todo)
         for group in ([r for r in papers if r['cn']],[r for r in papers if not r['cn']],items[len(papers):]):
