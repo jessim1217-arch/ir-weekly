@@ -62,4 +62,11 @@ class Books(unittest.TestCase):
                 {'message':{'items':[dict(self.raw,DOI='10.1093/another')],'total-results':2}}]
             self.assertEqual(len(b.discover('10.1093',b.day)),2)
             self.assertEqual(get.call_count,2)
+    def test_short_title_and_print_isbn(self):
+        self.row.update(source='The MIT Press',title='Epic Fail: How Hacktivists Expose Democracy’s Flaws',isbn=['9780262056441'],url='')
+        self.x['title']=self.row['title']
+        for slug in ('epic-failure','epic-fail'):
+            self.y['publisherPage']='https://mitpress.mit.edu/9780262056427/'+slug+'/'
+            review.review(self.db,self.pending,self.x,self.y,zh)
+            self.assertEqual(len(self.db['items']),int(slug=='epic-fail'))
 

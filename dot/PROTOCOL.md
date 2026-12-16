@@ -17,3 +17,5 @@ category 为 book 时逐条执行以下规则。书目每月更新，历史书�
 
 已验证条目每个返回 id、status 为 verified、publisherPage 为该出版社本书的完整 HTTPS 地址（去掉查询与锚点）、date 为 YYYY-MM-DD、edition 从 在线出版、正式出版、纸质出版 中选一。只接受 2025 年至当日已出版的版本。subjects 为 1 至 3 个标签，仅限 国际关系、国家安全、政治学、国际关系史、国际政治经济学。translation 为含副标题的完整简体中文译名，summary 为 80 至 160 字中文 AI 概述，根据实际公开内容说明作者追问什么、用哪些材料、有什么发现，信息不足时留空。basis 从 出版社书介、出版社摘要、出版社目录 中选真实依据。只概述学术研究，军事题材限历史与公共政策分析。不要输出其他链接或原始网页内容。
 
+使用发行出版社自己的详情页作为 publisherPage。例如 MIT Press 可用 mitpress.mit.edu，斯坦福大学出版社用 www.sup.org 或 sup.org，哈佛大学出版社用 www.hup.harvard.edu。其他社的图书即使在 De Gruyter Brill 平台发行，也要回到原出版社找书页，找不到时返回 unavailable。
+

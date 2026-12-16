@@ -79,7 +79,10 @@ def review(db,pending,x,y,zh):
     # A newly discovered URL must carry the matching ISBN, DOI stem or part of the title.
     slug=books.norm(urlsplit(url).path)
     tokens=[books.norm(w) for w in re.findall(r"[a-zA-Z]{5,}",r['title'])]
-    if url!=r['url'] and not (any(i in slug for i in r['isbn']) or any(t in slug for t in tokens)):return []
+    # A print ISBN can differ from the electronic one. Match short multiword titles as a complete path segment.
+    main_title=books.norm(r['title'].split(':',1)[0])
+    exact_title=len(main_title)>=7 and any(books.norm(segment)==main_title for segment in urlsplit(url).path.split('/'))
+    if url!=r['url'] and not (exact_title or any(i in slug for i in r['isbn']) or any(t in slug for t in tokens)):return []
     r.update(verified=date,url=url,subjects=list(dict.fromkeys(labels)),edition=y['edition'],status='verified')
     if zh(y.get('translation'),2,280):r['translation']=y['translation']
     if zh(y.get('summary'),40,420) and y.get('basis') in ('出版社书介','出版社目录','出版社摘要'):
