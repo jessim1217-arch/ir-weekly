@@ -49,7 +49,6 @@ section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 article{padding:16px;border-radius:10px;display:flex;flex-direction:column;min-width:0;background:var(--top);overflow-wrap:anywhere}
 article:hover{background:#414143}
 .meta{font-size:13px;font-weight:550;line-height:1.3;gap:9px;min-height:32px}
-.book{display:grid;place-items:center;flex:none;width:30px;height:32px;background:var(--mid);border-radius:5px;font:700 12px var(--ser);letter-spacing:-.04em}
 .save{margin-left:auto;color:var(--dim);padding:6px;align-self:flex-start}
 .save.on,.save:hover{color:var(--link)}.save.on svg{fill:currentColor}
 h2{text-wrap:balance;font-size:17px;line-height:1.48;font-weight:600;margin:16px 0 8px}
@@ -173,3 +172,25 @@ dialog:has(#sourceSearch){width:min(640px,94vw);padding:24px}
  dialog:has(#sourceSearch){padding:16px}
 }
 @media(max-width:370px){.filters .tabs button{padding-inline:6px}.tools{display:flex}.tools select{min-width:86px}}
+
+header strong{display:flex;align-items:baseline;gap:7px;white-space:nowrap}
+header .credit{font-size:13px;color:#d1d1d6;font-weight:420;letter-spacing:.01em}
+.cover{display:block;flex:0 0 auto;width:30px;height:36.67px;overflow:hidden;pointer-events:none;border-radius:3px 5px 5px 3px;box-shadow:0 1px 3px #0003;outline:1px solid #ffffff15;outline-offset:-1px}
+.cover.institute,.cover.media{border-radius:7px}
+.sourceName{gap:10px;line-height:1.38;align-items:center;flex:1}
+.sourceName:hover{text-decoration:none;background:none}
+.sourceName:hover span{text-decoration:underline;text-underline-offset:3px}
+.meta .save{align-self:center}
+.detailSource{display:flex;align-items:center;gap:10px;margin-right:52px}
+#sourceList button[data-source],.group button[data-key]{justify-content:flex-start;gap:11px}
+#sourceList button[data-source] span,.group button[data-key] span{flex:1;text-align:left;overflow-wrap:anywhere}
+#sourceList .cover,.group .cover,.list .cover,.paper .cover{width:24px;height:29.33px}
+#sourceList button[data-source]{min-height:48px}
+.paper small .cover{display:inline-block;margin-right:7px;vertical-align:middle}
+h2 span[lang],.paper span[lang]{display:block}
+h2 span[lang]+span[lang],.paper span[lang]+span[lang]{font-size:.88em;line-height:1.43;font-weight:450;color:#d2d2d7;margin-top:6px}
+@media(max-width:740px){
+ header strong{position:static;translate:none;display:flex;flex-direction:column;gap:0;line-height:1.25}
+ header .credit{font-size:11px}
+ header input{width:min(40vw,170px)}
+}

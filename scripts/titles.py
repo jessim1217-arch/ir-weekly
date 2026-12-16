@@ -47,7 +47,7 @@ def run(client,limit=1800):
   nonlocal failure
   en,part=job
   with lock:
-   if client.left<65000 or failure>=16 or month()!=client.k or time.monotonic()-start>limit:return {}
+   if client.left<65000 or failure>=25 or month()!=client.k or time.monotonic()-start>limit:return {}
    client.left-=65000
    client.calls+=1
   c=Client();c.left=65000
@@ -62,10 +62,10 @@ def run(client,limit=1800):
   finally:
    with lock:client.left+=c.left
  try:
-  with ThreadPoolExecutor(5) as pool:
+  with ThreadPoolExecutor(3) as pool:
    for round_ in range(3):
     for i in range(0,len(jobs),30):
-     if client.left<65000 or failure>=16 or time.monotonic()-start>limit:break
+     if client.left<65000 or failure>=25 or time.monotonic()-start>limit:break
      for got in pool.map(worker,jobs[i:i+30]):db.update(got)
      save(db)
      print('Translated',len(db),'requests',client.calls,'deferred',failure,flush=True)

@@ -1,6 +1,7 @@
 from collect import *
 from qwen import Client
 import time
+import titles
 started=time.monotonic()
 from archive_ir import pack,unpack
 client=Client()
@@ -61,6 +62,7 @@ def reports(n):
   except (ValueError,requests.RequestException):continue
 def run(n):
  papers=sorted(a,key=lambda x:(x['month'],x['hasAbstract']),reverse=True)
+ titles.run(client,limit=540)
  abstract_pass(papers,n)
  if client.calls>=n or time.monotonic()-started>900:return
  batch=[]
@@ -79,11 +81,6 @@ def run(n):
      db.setdefault(r['url'],{}).update(topics=[t for t in v['topics'] if t in topics][:2],regions=[t for t in v['regions'] if t in regions][:2])
   except (KeyError,ValueError,TypeError):continue
  if client.calls<n and time.monotonic()-started<1200:reports(n)
- for r in batch:
-  if client.calls>=n or time.monotonic()-started>1500:break
-  if r.get('cn') or re.search('[一-龥]',r['title']) or db.get(r['url'],{}).get('title'):continue
-  try:db.setdefault(r['url'],{})['title']=translate(r['title'])
-  except ValueError:continue
 if __name__=='__main__':
  try:run(int(sys.argv[1]))
  except StopIteration:pass

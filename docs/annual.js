@@ -45,7 +45,7 @@ function compare(){
    if(!g.length)return '<span>暂无样本</span>'
    const n=hits(g,t).length,pct=Math.round(100*n/g.length)
    return '<span>'+n+' 篇 · '+pct+'%<i><b style="width:'+pct+'%"></b></i></span>'
-  }).join('')+'</summary>'+hits(sample,t).map(r=>'<button class="paper" onclick="viewStudy('+r.n+')"><small>'+safe(r.source)+' · '+r.month+(r.estimated?'（估）':'')+'</small><strong>'+safe(language[r.url]?.title||r.title)+'</strong>↗</button>').join('')+'</details>'
+  }).join('')+'</summary>'+hits(sample,t).map(r=>'<button class="paper" onclick="viewStudy('+r.n+')"><small>'+safe(r.source)+' · '+r.month+(r.estimated?'（估）':'')+'</small><strong>'+titleMarkup(r)+'</strong>↗</button>').join('')+'</details>'
  }
  return html+'<p class="method">外文按在线或印刷发表时间、期刊目录归组。中文多数按期号与出版频率推算，跨季有误差。议题按题名匹配，理论及方法另查可用摘要。未识别表示规则未命中。部分期刊尚缺期次，书评等可能混入。仅供研究线索检索。</p>'
 }
