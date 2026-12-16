@@ -1,0 +1,59 @@
+{
+  "batch": "ec17cb80d2ec0459c166",
+  "records": [
+    {
+      "id": "0a1593b3614300664a1a",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262056212/arts-of-control/",
+      "date": "2026-12-15",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系史"
+      ],
+      "translation": "控制的艺术：冷战时期的文化生产与系统思维",
+      "summary": "作者追问冷战时期的控制论、系统理论和信息论如何进入艺术创作、批评和策展。全书利用六国档案，重点考察阿根廷、东德、英国和美国的版画、雕塑、参与式项目与邮件艺术，指出这些实践借系统思维重新理解社会联结，并回应当时的政治与技术变化。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "510e15fcf166add17ea3",
+      "status": "forthcoming",
+      "date": "2027-01-19"
+    },
+    {
+      "id": "58b5df427f3707b01788",
+      "status": "forthcoming",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "34550e83e46d30f532c9",
+      "status": "excluded"
+    },
+    {
+      "id": "4d63e47232435dcebb4e",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/addressing-population-ageing-in-china/7AFB6E76C8B9F4F18CE39618F12E4358",
+      "date": "2026-12-11",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "应对中国人口老龄化：公共政策与制度创新",
+      "summary": "作者结合中国与国际数据及相关研究，考察老龄化的速度、地区差异和政策后果。低生育率与预期寿命延长共同推高老年人口比重，农村和内陆地区的劳动年龄人口收缩尤为明显。书中讨论养老金、医疗和长期照护承压，并提出延迟退休配合岗位改造、扩大长期照护保障等对策。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "179f34c72557284be6e7",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63813",
+      "date": "2026-12-10",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "重新思考国际法下言论自由的界限",
+      "summary": "作者追问国际法能否防止国家以应对仇恨言论、诽谤或虚假信息等为由不当限制表达。他分析《公民权利和政治权利国际公约》第十九条第三款及相关判例，指出通常的比例原则审查不足以保护表达自由，并主张从个人责任出发，重新界定限制言论时国家需给出的正当理由。",
+      "basis": "出版社摘要"
+    }
+  ]
+}
