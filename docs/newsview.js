@@ -36,6 +36,6 @@ function buildNews(){
  const other=topics.filter(t=>!focus.includes(t)).sort((x,y)=>counts.get(y)-counts.get(x))
  return '<div id="newsDesk"><div class="deskTools"><select aria-label="新闻月份" onchange="newsFilter(\'month\',this.value)">'+optionsFor(months,newsMonth)+'</select>'+trigger('press','sources')+'<small>每 12 小时更新 · 北京时间 '+safe(feeds.newsTime||'')+'</small></div>'+
  chips('press')+'<div class="newsPicks">'+['',...focus,...other,misc].map(pick).join('')+'</div>'+
- (stories?'<div class="deskHeading"><h3>热点事件</h3><small>DeepSeek 根据完整事件归纳 · 展开查看筛选后的报道</small></div><div class="eventGrid">'+stories+'</div>'+(events.length>eventLimit?'<button class="moreNews" onclick="eventLimit+=6;hotPage()">更多事件 ↓</button>':''):'')+
+ (stories?'<div class="deskHeading"><h3>热点事件</h3><small>AI 根据完整事件归纳 · 展开查看筛选后的报道</small></div><div class="eventGrid">'+stories+'</div>'+(events.length>eventLimit?'<button class="moreNews" onclick="eventLimit+=6;hotPage()">更多事件 ↓</button>':''):'')+
  '<div class="deskHeading"><h3>媒体报道</h3><small>'+rows.length+' 条 · 同一报道可归入多个议题</small></div>'+rows.slice(0,reportLimit).map(storyLink).join('')+(rows.length>reportLimit?'<button class="moreNews" onclick="reportLimit+=35;hotPage()">更多报道 ↓</button>':'')+(rows.length?'':'<p class="method">本月该分类暂无报道。</p>')+'</div>'
 }

@@ -65,7 +65,7 @@ function compare(){
  const keys=[...index.keys()].sort((a,b)=>index.get(b).length-index.get(a).length||a.localeCompare(b,'zh'))
  const count=g=>new Set(g.map(r=>r.source)).size
  const coverage=sample.filter(r=>r.study.abstract).length
- let html=annualControls()+filters26()+'<div class="scope">'+year+' 年'+periods[period]+' · '+count(total)+' 本期刊 · '+total.length+' 条题录 · DeepSeek 已处理 '+(total.length-pending.length)+' 条 · 纳入对比 '+sample.length+' 篇 · 其中 '+coverage+' 篇有摘要</div>'
+ let html=annualControls()+filters26()+'<div class="scope">'+year+' 年'+periods[period]+' · '+count(total)+' 本期刊 · '+total.length+' 条题录 · AI 已处理 '+(total.length-pending.length)+' 条 · 纳入对比 '+sample.length+' 篇 · 其中 '+coverage+' 篇有摘要</div>'
  if(!period)html+='<div class="quarters">'+[1,2,3,4].map(q=>{
   const a=all.filter(r=>r.q===q&&included(r)),c=a.filter(r=>r.cn).length
   return '<button onclick="changePeriod('+q+')"><small>Q'+q+'　'+(q*3-2)+'–'+q*3+' 月</small><strong>'+a.length+' 篇</strong><small>中文 '+c+'　外文 '+(a.length-c)+'</small></button>'
@@ -98,6 +98,6 @@ function compare(){
  if(missing.size)html+='<div class="splitTitle">本维度无明确标签</div>'+[...missing].map(([k,rows])=>detail(k,rows)).join('')
  if(removed.length||pending.length)html+='<div class="splitTitle">未纳入对比</div>'
  if(removed.length)html+=detail('疑似书评、启事等',removed,false)
- if(pending.length)html+=detail('待 DeepSeek 处理',pending,false)
- return html+'<p class="method">DeepSeek 根据原题、可用摘要或同题检索片段提取标签。理论与概念包括核心分析概念，不能据此判定作者的理论立场。题名中的明确地名也会交叉核对。区域包括国别映射，同一区域每篇只计一次。按期刊语种分组，中文期刊部分月份按刊期估算，本组共 '+sample.filter(r=>r.estimated).length+' 篇估算。最近核查 '+safe(health.day)+'。</p>'
+ if(pending.length)html+=detail('待 AI 处理',pending,false)
+ return html+'<p class="method">AI 根据原题、可用摘要或同题检索片段提取标签。理论与概念包括核心分析概念，不能据此判定作者的理论立场。题名中的明确地名也会交叉核对。区域包括国别映射，同一区域每篇只计一次。按期刊语种分组，中文期刊部分月份按刊期估算，本组共 '+sample.filter(r=>r.estimated).length+' 篇估算。最近核查 '+safe(health.day)+'。</p>'
 }

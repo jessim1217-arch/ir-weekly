@@ -91,7 +91,7 @@ def foreign(j,c):
   start=str(max(2026,today.year-(today.month<=3)))+'-01-01'
   checks[j]='Crossref · 自 '+start+' 回查，按在线日期和期号核验'
  field='online-pub-date' if c in oxford_online else 'pub-date'
- url=f'https://api.crossref.org/journals/{c}/works?filter=from-{field}:{start},until-{field}:{day},type:journal-article&rows=1000&select=DOI,title,author,published-online,published-print,published,abstract,issue'
+ url=f'https://api.crossref.org/journals/{c}/works?filter=from-{field}:{start},until-{field}:{day},type:journal-article&rows=1000&select=DOI,title,author,published-online,published-print,published,abstract,issue,license'
  for attempt in range(3):
   try:
    data=json.loads(get(url))['message']
@@ -109,6 +109,14 @@ def ingest_crossref(j,c,data):
   if len(d)<2 or d>list(today.timetuple()[:3]) or d[0]<2026 or not x.get('title'):continue
   by=', '.join((i.get('given','')+' '+i.get('family',i.get('name',''))).strip() for i in x.get('author',[]))
   insert(j,'https://doi.org/'+x['DOI'],B(x['title'][0],'html.parser').get_text(),by,'%04d-%02d'%tuple(d[:2]),'ISEAS · 按期号推算' if inferred else 'Crossref · '+'-'.join(map(str,d)),B(x.get('abstract',''),'html.parser').get_text(),x.get('issue',''),inferred)
+  entry=seen.get(('https://doi.org/'+x['DOI']).lower())
+  if entry and not entry.get('study'):
+   for license in x.get('license',[]):
+    u=license.get('URL','')
+    start=license.get('start',{}).get('date-time','')[:10]
+    if re.fullmatch(r'https?://creativecommons\.org/licenses/by(-nc)?/4.0/?',u) and license.get('content-version') in ('vor','unspecified') and start and start<=day:
+     entry['openLicense']=u.replace('http:','https:')
+     break
  return len(data['items'])
 def china(j,c):
  i=list(cn).index(j)+1

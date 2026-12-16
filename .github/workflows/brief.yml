@@ -1,8 +1,15 @@
-name: IR Weekly briefing and trial
+name: IR Weekly Dot production
 on:
   schedule:
     - cron: '37 2,14 * * *'
+    - cron: '47 4,16 * * *'
+    - cron: '47 7,19 * * *'
   workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [prepare, publish]
+        default: prepare
 permissions:
   contents: write
 concurrency:
@@ -10,28 +17,60 @@ concurrency:
   cancel-in-progress: false
 jobs:
   brief:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && vars.IR_AI_MODE != 'legacy'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Check isolated results as data only
+      - run: |
+          git config user.name 'IR Weekly'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python -m pip install requests beautifulsoup4 cryptography
+      - name: Prepare public Dot batches
+        if: inputs.mode == 'prepare' || github.event.schedule == '37 2,14 * * *'
+        env:
+          IR_ARCHIVE_KEY: ${{ secrets.IR_ARCHIVE_KEY }}
+        run: python scripts/production.py prepare
+      - name: Validate receipts and persist accepted fields
+        id: plan
+        if: inputs.mode == 'publish' || (github.event_name == 'schedule' && github.event.schedule != '37 2,14 * * *')
+        env:
+          IR_ARCHIVE_KEY: ${{ secrets.IR_ARCHIVE_KEY }}
         run: |
           git fetch --depth=1 origin refs/heads/dot-trial
-          batch=$(python -c 'import json;print(json.load(open("docs/dot-trial.json"))["batch"])')
-          if git cat-file -e "FETCH_HEAD:results/$batch.json" 2>/dev/null; then
-            git show "FETCH_HEAD:results/$batch.json" > "$RUNNER_TEMP/result.json"
-            python scripts/trial_check.py "$RUNNER_TEMP/result.json"
-          else
-            echo "Waiting for Dot result for $batch" >> "$GITHUB_STEP_SUMMARY"
+          python scripts/production.py merge
+          git add dot docs scripts/translations.bin
+          git diff --cached --quiet || (git commit -m 'Accept validated Dot contributions' && git push)
+      - name: Reserve only required fallback budgets
+        id: reserve
+        if: steps.plan.outputs.mt == 'yes' || steps.plan.outputs.ds == 'yes'
+        env:
+          QWEN_API_KEY: ${{ steps.plan.outputs.mt == 'yes' && secrets.QWEN_API_KEY || '' }}
+          DEEPSEEK_API_KEY: ${{ steps.plan.outputs.ds == 'yes' && secrets.DEEPSEEK_API_KEY || '' }}
+        run: |
+          if [[ -n "$QWEN_API_KEY" ]] && python scripts/qwen.py reserve 2000000; then
+            git add usage.json
+            echo "mt=yes" >> "$GITHUB_OUTPUT"
           fi
-      - name: Refresh the weekly snapshot and blind test
+          if [[ -n "$DEEPSEEK_API_KEY" ]] && python scripts/deepseek_news.py reserve; then
+            git add news-usage.json
+            echo "ds=yes" >> "$GITHUB_OUTPUT"
+          fi
+          git diff --cached --quiet || (git commit -m 'Reserve capped fallback for missing fields' && git push)
+      - name: Process only missing fields
+        if: steps.reserve.outputs.mt == 'yes' || steps.reserve.outputs.ds == 'yes'
+        env:
+          IR_ARCHIVE_KEY: ${{ secrets.IR_ARCHIVE_KEY }}
+          MT: ${{ steps.reserve.outputs.mt }}
+          DS: ${{ steps.reserve.outputs.ds }}
+          QWEN_API_KEY: ${{ steps.reserve.outputs.mt == 'yes' && secrets.QWEN_API_KEY || '' }}
+          DEEPSEEK_API_KEY: ${{ steps.reserve.outputs.ds == 'yes' && secrets.DEEPSEEK_API_KEY || '' }}
+        run: python scripts/production.py backup
+      - name: Refresh briefing and settle actual usage
         if: always() && !cancelled()
         run: |
           python scripts/briefing.py
-          git config user.name 'IR Weekly'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/weekly.md docs/weekly.json docs/dot-trial.json
-          git diff --cached --quiet || (git commit -m 'Refresh public briefing and blind trial' && git push)
+          git add dot docs scripts/translations.bin usage.json news-usage.json
+          git diff --cached --quiet || (git commit -m 'Refresh IR Weekly production queue and briefing' && git push)

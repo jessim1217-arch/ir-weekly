@@ -1,7 +1,6 @@
-"""Public weekly facts and a blind sample. No provider calls or private archive access."""
+"""Public weekly facts for scheduled delivery. No provider calls or private archive access."""
 import datetime as dt, json, re, hashlib
 from collections import Counter
-from topic_vocab import ACADEMIC_EXTRA
 from pathlib import Path
 
 BASE=Path(__file__).resolve().parents[1]
@@ -94,21 +93,4 @@ def build():
     lines+=['','## 数据状态','',f"期刊核对日 {health['day']}，智库核对日 {facts['thinkCheck']}，新闻采集时间 {facts['newsCheck']}。",
             f"全库待补译题名 {facts['missingTitlesAll']} 条，待分类学术和智库记录 {facts['missingAcademicAnalysisAll']} 条，仅可手动检索的外文期刊记录 {facts['manualSearchAll']} 条。"]
     (DOCS/'weekly.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
-    # Only public inputs. Do not send the previous answer to the second reader.
-    samples=[]
-    for k in ('en','cn','think','news'):
-        choices=[r for r in items if group(r)==k and not r.get('directUnavailable') and r.get('study',{}).get('kind')!=1]
-        def priority(r):
-            return (r.get('seen','')>=start, bool(language.get(r['url'],{}).get('license')),'前沿科技治理' in r['tags'][0] if k=='news' else True,bool(r['tags'][0]) if k=='news' else True,published(r),r['url'])
-        ordered=sorted(choices,key=priority,reverse=True)
-        chosen=[]
-        for r in ordered:
-            if r['source'] not in {x['source'] for x in chosen}:chosen.append(r)
-            if len(chosen)>=3:break
-        for r in (chosen+[v for v in ordered if v not in chosen])[:3]:
-            samples.append(material(r,language))
-    spec=dict(records=samples,newsTopics=feeds['categories'],academicTopics=feeds['categories']+ACADEMIC_EXTRA)
-    batch=hashlib.sha256(json.dumps(spec,sort_keys=True).encode()).hexdigest()[:16]
-    write(DOCS/'dot-trial.json',dict(batch=batch,**spec))
-    print('Sample',batch,len(samples),'first indexed',facts['firstIndexed'],'published',facts['published'])
 if __name__=='__main__':build()
