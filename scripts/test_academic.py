@@ -35,6 +35,12 @@ class ClassificationTest(unittest.TestCase):
         title_check(r)
         self.assertEqual(r['study']['dims'][3:],[['欧洲','东南亚'],[]])
 
+    def test_institute(self):
+        r={'title':'An article about international affairs','url':'https://www.csis.org/analysis/article','source':'CSIS','kind':'think'}
+        example=dict(r,summary='An article on the governance of international relations. '*6)
+        self.assertTrue(match(r,example))
+        self.assertIsNone(match(r,dict(example,url='https://another.example/article')))
+
     def test_match(self):
         snippet={'title':'Other paper','url':'https://www.tandfonline.com/doi/10.1234/paper','summary':'这是一段测试文字。'*20}
         self.assertTrue(match(self.r,snippet))

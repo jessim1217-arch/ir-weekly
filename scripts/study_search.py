@@ -40,7 +40,7 @@ def match(r,item):
     chunks=re.split(r'(?i)\b(?:references|related articles|bibliography|cited by|recommended articles)\b|参考文献|相关文章|相似文献',page,maxsplit=1)[0]
     marker=re.search(r'(?i)\babstract\b|摘\s*要[：: ]',chunks)
     if marker and name[:36] in compact(chunks[:marker.start()]):snippet=chunks[marker.end():].strip()[:2000]
-    if len(compact(snippet).replace(name,''))<(65 if r['cn'] else 150):return
+    if len(compact(snippet).replace(name,''))<(65 if r.get('cn') else 150):return
     if not re.search(r'[一-龥]{4}|[A-Za-z]{3,} [A-Za-z]{3,}',snippet):return
     return snippet[:2000],host
 
