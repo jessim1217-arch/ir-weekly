@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-16T18:49+08:00",
- "start": "2026-12-10",
- "end": "2026-12-16",
+ "generatedBeijing": "2026-12-17T06:18+08:00",
+ "start": "2026-12-11",
+ "end": "2026-12-17",
  "firstIndexed": {
   "cn": 63,
   "en": 246,
   "think": 0,
-  "news": 406
+  "news": 537
  },
  "published": {
   "cn": 0,
-  "en": 32,
-  "think": 124,
-  "news": 557
+  "en": 27,
+  "think": 90,
+  "news": 685
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,65 +22,68 @@
   "news": 160
  },
  "journalCheck": "2026-12-16",
- "newsCheck": "2026-12-16 17:35",
+ "newsCheck": "2026-12-17 05:01",
  "thinkCheck": "2026-12-16",
  "zeroOrFailedJournals": [],
- "zeroOrFailedFeeds": [],
+ "zeroOrFailedFeeds": [
+  "Associated Press",
+  "MIT Technology Review"
+ ],
  "manualSearchAll": 12,
- "missingTitlesAll": 0,
+ "missingTitlesAll": 131,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [
    [
     "外交政策",
-    10
-   ],
-   [
-    "冲突与和平",
-    5
-   ],
-   [
-    "国际秩序与战略",
-    5
+    9
    ],
    [
     "国际组织",
     4
    ],
    [
-    "军事议题",
+    "冲突与和平",
     4
    ],
    [
     "国际安全",
     4
+   ],
+   [
+    "气候与环境",
+    3
+   ],
+   [
+    "国际秩序与战略",
+    3
    ]
   ],
   "think": [
    [
     "国际安全",
-    26
+    20
    ],
    [
     "军事议题",
-    19
-   ],
-   [
-    "外交政策",
-    18
+    14
    ],
    [
     "冲突与和平",
-    15
-   ],
-   [
-    "国内政治与公共政策",
     13
    ],
    [
-    "前沿科技治理",
+    "国内政治与公共政策",
+    11
+   ],
+   [
+    "外交政策",
     9
+   ],
+   [
+    "大国关系",
+    7
    ]
   ],
   "news": [
@@ -89,24 +92,24 @@
     100
    ],
    [
+    "冲突与和平",
+    77
+   ],
+   [
     "外交政策",
     73
    ],
    [
-    "冲突与和平",
+    "军事议题",
     71
    ],
    [
     "国际安全",
-    60
-   ],
-   [
-    "军事议题",
-    60
+    68
    ],
    [
     "前沿科技治理",
-    43
+    48
    ]
   ]
  },
@@ -292,92 +295,84 @@
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号",
-   "alternate": "Piecing Together a Combat System, Developing Advanced Weapons: Japan’s Shift in Security Policy Sends Out Dangerous Signals",
-   "published": "2026-12-16",
-   "indexed": "2026-12-16",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml"
-  },
-  {
-   "group": "news",
-   "source": "人民网",
-   "title": "“欢迎习主席来迈阿密！”",
-   "alternate": "“Welcome President Xi to Miami!”",
-   "published": "2026-12-16",
-   "indexed": "2026-12-16",
-   "topics": [
-    "外交政策",
-    "大国关系"
-   ],
-   "url": "https://world.people.com.cn/n1/2026/1216/c1002-40852541.html"
-  },
-  {
-   "group": "news",
-   "source": "新华网",
-   "title": "泽连斯基称如能停战愿下台且不再参选",
-   "alternate": "Zelenskyy says he is willing to step down and not run for office again if a ceasefire can be achieved.",
-   "published": "2026-12-16",
-   "indexed": "2026-12-16",
-   "topics": [
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://www.news.cn/world/20261216/513d2528bf614bacae202a01b3ad2e3f/c.html"
-  },
-  {
-   "group": "news",
    "source": "央视网",
-   "title": "也门胡塞武装称打击沙特多个目标",
-   "alternate": "Yemen’s Houthi forces say they targeted several locations in Saudi Arabia.",
-   "published": "2026-12-16",
-   "indexed": "2026-12-16",
+   "title": "2029年国际奥委会全会候选举办地提名公布",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
-    "国际安全",
-    "冲突与和平",
-    "军事议题"
+    "选举政治"
    ],
-   "url": "https://news.cctv.com/2026/12/16/ARTI1VtUOxvx9qBjhyi6FeQO261216.shtml"
+   "url": "https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "alternate": "特朗普在G20峰会闭幕时表示，普京希望达成协议，但泽连斯基并不愿意",
-   "published": "2026-12-16",
-   "indexed": "2026-12-16",
+   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
-    "全球治理",
-    "国际组织",
-    "大国关系",
-    "冲突与和平"
+    "移民与难民"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no"
   },
   {
    "group": "news",
    "source": "The Guardian",
-   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
-   "alternate": "食品、卫生纸和现金：新西兰民众在新一轮网络攻击潮中被建议储备必需品",
-   "published": "2026-12-16",
-   "indexed": "2026-12-16",
+   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
     "国际安全",
-    "科技治理",
-    "前沿科技治理"
+    "冲突与和平"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks"
+   "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ukraine wants to boost mobilization despite war fatigue",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
+   "topics": [
+    "金融与投资"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军误击联合国哨所致人死伤，以方披露初步调查结果",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
+   "topics": [
+    "国际组织"
+   ],
+   "url": "https://www.thepaper.cn/newsDetail_forward_34717123"
   }
  ],
  "books": {
   "checked": "2026-12-16",
   "total": 58,
   "firstIndexed": 58,
-  "published": 12,
+  "published": 9,
   "failedPrefixes": [],
   "pending": 1883
  },

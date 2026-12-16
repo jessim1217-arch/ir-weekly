@@ -1,0 +1,319 @@
+{
+ "batch": "3e700f618ad385fb2a7c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+   "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
+   "id": "3a3f9c6b85bec764d2a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+   "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+   "id": "fea564e85a1006e8833a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+   "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+   "id": "7f67ff6bfef81f674c3d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Iran: How war and poverty are militarizing classrooms",
+   "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713",
+   "id": "6a3b55b1c232bb119869",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "India-US trade deal: What's at stake for the Indian economy?",
+   "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648",
+   "id": "fb085c7c509d89904cd0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Cocaine consumption on the rise in Europe, US, Australia",
+   "url": "https://www.dw.com/en/cocaine-consumption-on-the-rise-in-europe-us-australia/a-80231650",
+   "id": "7796c54473ee10d0592e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "AfD control of eastern state tests postwar consensus in Germany",
+   "url": "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498",
+   "id": "00aa7f52ff497c8cd007",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US states seek moratorium on AI development without safeguards",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards",
+   "id": "949e5b74f9d9a150df56",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+   "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term",
+   "id": "40ea6c0e89fb84dadedf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli fire kills at least four UN peacekeepers in southern Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria",
+   "id": "3423f51aa9fc4d1f276b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "华为云携任意门、元汐推出多场景交互AI硬件解决方案",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qYzg3UGI1QkNhclNFOHd5N24zZVctVFhncksybzQxaklaUmRzbW5Md0FWczZTZEdVaDVTYUlIVERLYnNaYm1ROFU0QUVXcWpsTmRmTjl4YW1Ca2llc0ZESzVqV0U",
+   "id": "a39adafc1ca76690fe55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "习近平对高校思想政治工作作出重要指示",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vZzd1NHJHSVJwMF9WT1B6U2IxQTIwY09YZjNmdlRKQ25pc05EbW9EbnlMeXg4NE5yWXNaVDI2UjdOM25LRW9uLTl4cGQyYjl1NlE5WlEyTmRvNGlPMk1nWEVlRERTMXVJdHJuUWdDaTRQTjhxS2c",
+   "id": "2b2beccfcf4940e10807",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "遭美方扣押的俄罗斯记者获释回国",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34716215",
+   "id": "35470c95af3984d8e9c3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "尼泊尔通报8月泥石流灾害已造成4627人死亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34716066",
+   "id": "880285e21320399cf8aa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军称误击联合国在叙利亚一处设施，有人员伤亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34716061",
+   "id": "381cebc8baf7961c2fe6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EU and India sign free trade agreement",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc",
+   "id": "67c40229ff5276dfd107",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVUxIbGZwQy15OTBjTlZlb091RnluYWRhSGFqeGFsd0lxX3VnUTVmLWNWMEI0THh4OG4yZ3V6dmUwT1NsV3lRRTNWR0xubWViYWViaW1UWXN0MTl0V3VXcU8wTS05NWtRbWtqVElxYzNENVVzUFd5YWZNaGozcjdlZ2RDMHVoNEdRaVlqOEhPLXNRN2tEazlTRWl5N1JRSjRsS01PTW12Ukswa1ZKYzhnVUdyb2J5SnpEUFRWLVBJaHdvcGFf",
+   "id": "2a392f4e62396a02dff4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURiUTh2d1JmQUNnZnVwaEstUGV5dDRtVEM1UGlJeDRZd3Y1N09MdHEyUFRXUTZmT1hIS3JaMDlBLUtkV1o1QmFLMVcxSE10OWp4ZWdDajFzX0lkaUItWUt3azJSTWlqV3F3ME92VGIxSUxCR284bm05dzlGSkJmM2tXRzhRTXliYzJiYmhMMFFfRFV6MTBSa3FfakxKODhKenpXRHJ0cF80QzlBd2dWbjZpVnFIV2dU",
+   "id": "d3f094acf3b14fc1b9f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Volkswagen clears way for Audi's first US plant, softens stance on German factories",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNFVFb21GWjBscG96eC1hRVlVV0VpS1FMUktnN1g5czU0TlRGLWpUTmNyTnpLdTZHTEthdHFCMlBVb0YzMlN2OUFsdnlyZFFaX0J0NG9uakpRLWdtY09kaVlnUzZ2WlFfNF81dnlGR0tsOG5kS21pNXhSWHh5N1U0a0txUDRuY3A0dG9Ka2hzWERhTnlHNG42U0lKQQ",
+   "id": "6170920e98c252edeee3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw",
+   "id": "1fbc3c3140b7603c4976",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Poland plans bomb shelter construction drive amid fears of Russian attack",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSTRzQkdpbVZJQTRGN1JlQnk1amNGZFJkX3pxQWlzOWpHdlh3Z3BNNkdBdlNhMC1GUW0zNjJqclpEUDFOdW1ESlYwN1BkTloyVXdwYWhoTDRab1B2bHV3NGRVV0t6Tnd0Wk9UYTBlRTNSMkVHdHpBY2JSajZrMmVWNjF5YkwzTGoyNXhNNnJWNXdVM2k3YWFvZC1iRVFNV3V1T0laZ3psUzdBUlU0RkU2b2xn",
+   "id": "6a8f2e5c9a3412267d62",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "In Russia, a campaign to return statue of feared Soviet secret policeman 'Iron Felix' gathers pace",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVkxiVWhhR3djSUpraFNlM2FtOWZuWVptSWNyaUZMYzNSNTIxOHZoRXBUckUtd0ZTZVVIZ092VEx6Mm5FcTkxUWlYUlNUS3I0QXEwZFQyWGpSTTJHLUlvTk80UWNRdDZTTEFFOEVDNEhnVWdSaWlYc3lqQXRwdlJvejBvV012Mzk4Tms4LU9ka3NGU28zNEM4aXhudWRFQUNrMjBrVzFabTYzb1dhQ1llc19RczhsdXZZUDhSUmpVQWFfQnZzVGlB",
+   "id": "3f83fd6e3c616df036ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Global confectionery, cola giants rally against India's near-school food curbs",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQng0ZUFDLUozVGhyVGplaEVqajViNXdLaDVaaU90SWRkNklIT0FsU1M3QnVYS0pNNjVtZGFFY1ZGeU1DX0hSV1NvU2Q0MUxCMDlVWGtEM0FJbVRoc2xaRDliT1ZteERBM0xfWjZXMFhYbTZ4emc5S2l3MzZrRWp0QXpZZXR0dGJDWUJFdHd0WTJNQ3UzRzJWTnBYUGVkMGt3UThnU2tvS2lDN0p3TVhiN0Yyanp4MGItUG9FQ1NlcE15dw",
+   "id": "57d9b9cdd5ba8e85a119",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Italy says Ukraine aid approved years ago still undelivered",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU19pTk9hUkpLaXhhX3NoX213SkRkdkdjRC1YYUJnejJ1Z1hHUGh5VW1BMnF6a1MtdjlBV01MclU2MmJWMWZSYWtBelZqQ2xwVzBJM3BVUHZjdFRPT215ajZNUlRXQ1luUndqa1JVSmVpcWgxUHUzc0czZlN5NW5TVEdhQ1k1WnlzVUtaR2ppbng5THdJUXNjdmdLZ3RfVjJmX1Nj",
+   "id": "ec28f1ae19b60d2ed3f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

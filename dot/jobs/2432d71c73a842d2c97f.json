@@ -1,0 +1,319 @@
+{
+ "batch": "2432d71c73a842d2c97f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "India opens to free trade with developed world in historic policy pivot",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA",
+   "id": "e7777d82e3b1a0c71051",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkhXWXBRdUNNSHVreDV2UjBUaWxpRk9sOHRRRkNHY0FDM1hpcG43VTl3SmV1VFUtaFFBbzlKWDludDhmNldyN1dSMTQ1N0RtWU1XM1ZZa2VZbG5YR2s2ZE9LRWxpYWlOVWNEdVhJZ3hrb2xtaGV0VVl6MlU0QnBLakVqcnUtQXExWndWaUxVQTd1cWQyMm1LVXB3UDRoRGdmeGRPVkZrRW1WQUNVRE4tVzJTSjR2alptZ2Viclk3bUdadnZOS3k5M2JTc2RYVjg",
+   "id": "99c11aabe85353ebdfde",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Police release video of educator shot by off-duty customs officer in San Francisco",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUY0UjFlcEtxbzFMT0dRdTd4VmVxV284U2dfWmRtM3kyazdUbFVuLWtLdXBkdHJnSVhsYlNmbUdieTcxdUFNUl90d2twcEZkdHltUUlyY1lLX2hBMWxLZ3RLSlU3cFlwc1dHX2tzZ3FQRnJDSVJSTzFvTVBpRWhRR0lRZ3FJTmt1M2h6LS1fUWI4ZTU5NW9wWXppek9QMWdPN29JM2R2VU5HMDA2dW5VMVFyYngxQXFLMmc",
+   "id": "613f01d3c93d00b61b79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+   "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+   "id": "084e5a5ef30636792198",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+   "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+   "id": "07b8fe6b0ffa99fb2555",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+   "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+   "id": "b2ba9e502cba8389c69d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+   "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+   "id": "17e3456bdb14e1f597cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
+   "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
+   "id": "184622f7be2e1a856500",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+   "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+   "id": "7869dceb839b83efb739",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Italy Joins the List of Countries Trying to Keep Children Off Social Media",
+   "url": "https://www.nytimes.com/2026/12/16/world/europe/social-media-bans-italy.html",
+   "id": "e0324ad85cff918b223b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
+   "url": "https://www.foxnews.com/world/nazi-salute-death-threats-abuse-fuel-antisemitism-concerns-uks-national-health-service",
+   "id": "d87643e5a5982351006d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
+   "url": "https://www.foxnews.com/world/germanys-afd-targets-illegal-migration-austrian-politician-tells-asylum-seekers-our-country-our-rules",
+   "id": "9047d78bb018ebe06e17",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
+   "url": "https://www.foxnews.com/world/trumps-iran-blockade-nears-crucial-deadline-tehran-scrambles-keep-regime-afloat",
+   "id": "070cbbd7ce03bd02a479",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Thousands of Arab nomads expelled by Niger seek refuge in northeastern Nigeria",
+   "url": "https://abcnews.com/International/wireStory/thousands-arab-nomads-expelled-niger-seek-refuge-northeastern-138974739",
+   "id": "ff4623ad3adf06e8b16c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Zimbabwe mine collapse death toll climbs to 9 as search ends",
+   "url": "https://abcnews.com/International/wireStory/zimbabwe-mine-collapse-death-toll-climbs-9-search-138974738",
+   "id": "ac433617df8f8b389c1c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Brazil’s Supreme Court upholds law that could reduce prison time for former President Bolsonaro",
+   "url": "https://abcnews.com/International/wireStory/brazils-supreme-court-upholds-law-reduce-prison-time-138973995",
+   "id": "46ed0593896e06e71987",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
+   "url": "https://abcnews.com/International/wireStory/rescuers-continue-searching-site-serbian-arms-factory-blast-138969032",
+   "id": "bc1af4455d17997cdf8d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Zelenskyy seeks European backing to build a new missile defense system for Ukraine",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-seeks-european-backing-build-new-missile-defense-138968032",
+   "id": "3041a387490e06e1a2f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Far-right British activist known as Tommy Robinson avoids jail over harrassment",
+   "url": "https://abcnews.com/International/wireStory/british-activist-tommy-robinson-avoids-jail-term-harassing-138967851",
+   "id": "178809d94eca443d2bd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Igor Dodik, son of former president, elected prime minister to lead Bosnia's Serbs",
+   "url": "https://abcnews.com/International/wireStory/igor-dodik-son-former-president-elected-prime-minister-138966778",
+   "id": "3d149cd8cf4b73e9c827",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+   "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+   "id": "18b746cd334bf919e086",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+   "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+   "id": "55f569564cbf720a62bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+   "url": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+   "id": "52ae38bfdaf421644a80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
+   "url": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+   "id": "b1964ba58256fb475007",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

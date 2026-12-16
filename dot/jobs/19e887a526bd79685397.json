@@ -1,0 +1,103 @@
+{
+ "batch": "19e887a526bd79685397",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503648098",
+   "source": "Stanford University Press",
+   "title": "The Arms Control Paradox: Managing Uncertainty in an Insecure World",
+   "author": "Amy J. Nelson",
+   "isbn": [
+    "9781503648098"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "57e7095572f72656f54f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7551/mitpress/15835.001.0001",
+   "source": "The MIT Press",
+   "title": "The Military Entertainment Complex: Chimurenga Afrosonic Making of Zimbabwe",
+   "author": "Mhoze Chikowero",
+   "isbn": [
+    "9780262053327"
+   ],
+   "registered": "2026-07-14",
+   "publisherPage": "https://direct.mit.edu/books/book/6169/The-Military-Entertainment-ComplexChimurenga",
+   "tasks": [
+    "book"
+   ],
+   "id": "2718699c056dbff5b211"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/kenn20114",
+   "source": "Columbia University Press",
+   "title": "Coding Capitalism: Computers and the Remaking of the Postwar US Economy",
+   "author": "Devin Kennedy",
+   "isbn": [
+    "9780231566070"
+   ],
+   "registered": "2026-07-07",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b55d514dc4f2b88b8904"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300291216",
+   "source": "Yale University Press",
+   "title": "Fugitive Religion: The Ghost Dance and Indigenous Resistance After the U.S. Civil War",
+   "author": "Tiffany M. Hale",
+   "isbn": [
+    "9780300291216"
+   ],
+   "registered": "2026-06-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "f53ce5a7887f85599383"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674305427",
+   "source": "Harvard University Press",
+   "title": "The President's Echo System: How Foreign Policy Is Sold to Americans",
+   "author": "Chad Levinson",
+   "isbn": [
+    "9780674305427"
+   ],
+   "registered": "2026-06-02",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "fea767e16e0aef79de2a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003749714",
+   "source": "Routledge",
+   "title": "The Concept of Motion in International Law: A Kinopolitical Critique of the Law of the Sea in the Arctic",
+   "author": "Apostolos Tsiouvalas",
+   "isbn": [
+    "9781003749714"
+   ],
+   "registered": "2026-12-11",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003749714",
+   "tasks": [
+    "book"
+   ],
+   "id": "bfc276c2c1c08dc38ba0"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "04ac0db7551fae6e1a22",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+   "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+   "id": "3c0e1fc5d53ed3aace07",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+   "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+   "id": "22ddcc044216dcd02f6d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Israeli Fire Kills Two Peacekeepers in Southern Syria, U.N. Says",
+   "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+   "id": "049026b07ac964111e5f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
+   "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+   "id": "0604924b66cd68eb73b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+   "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+   "id": "8e8ac8d468ca22309792",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Resurgence of Hamas",
+   "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+   "id": "22662dd8799039ff936f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy",
+   "url": "https://www.foxnews.com/world/un-chiefs-farewell-presser-puts-him-defensive-over-officials-antisemitism-controversy",
+   "id": "e735b5f44944e9556235",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Indigenous leader Raoni laid to rest in Brazilian Amazon village",
+   "url": "https://abcnews.com/International/wireStory/indigenous-leader-raoni-laid-rest-brazilian-amazon-village-138983820",
+   "id": "451ec0302117d88bd997",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years",
+   "url": "https://abcnews.com/International/wireStory/lone-wolf-plotted-behead-king-charles-iii-sentenced-138983228",
+   "id": "0d5eb3befcdfca6d37ae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Pope in call with Israel president raises Gaza humanitarian crisis, settler violence",
+   "url": "https://abcnews.com/International/wireStory/pope-call-israel-president-raises-humanitarian-crisis-gaza-138978736",
+   "id": "514dbb4530178ed85031",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+   "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+   "id": "acfde6b939cc1815ce86",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "根特大学汉学家：中国传统智慧为国际协作提供启示",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750026.shtml",
+   "id": "0ea4a512b90b68fccbe1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "胡塞武装称也门一营地遭袭致13人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750048.shtml",
+   "id": "b946c11b836593523a86",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "国际观察：舆论操弄背后，是日本安保政策的危险转向",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750025.shtml",
+   "id": "55ab0805e887a0108941",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本推进修订“安保三文件” 多方反对松动“无核三原则”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750024.shtml",
+   "id": "3492b959b9b451aa7953",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "高市早苗G20峰会争议不断：6个鞠躬被批作秀，仪态失当遭日本网友吐槽",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750007.shtml",
+   "id": "28abd1670bedc4174f1a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国11月就业人数增幅创5个月来新低",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749856.shtml",
+   "id": "c1d9a1c0f1cf8c94ae3d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o",
+   "id": "5d0351490cc614b0b547",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+   "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo",
+   "id": "36c302c1e43714f48313",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+   "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro",
+   "id": "b973448717cc32f4fafe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
+   "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro",
+   "id": "a5361e63b694cbcce0ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
+   "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko",
+   "id": "a46d3b316bd11ff5bf7a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
+   "id": "ff0f02c2754611243c6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US immigration agent charged with murder over Alex Pretti shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+   "id": "1133dccc1cefc4fe221d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

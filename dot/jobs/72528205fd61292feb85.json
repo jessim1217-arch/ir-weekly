@@ -1,0 +1,319 @@
+{
+ "batch": "72528205fd61292feb85",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "2029年国际奥委会全会候选举办地提名公布",
+   "url": "https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml",
+   "id": "4a8a1dbcdf20506b179f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+   "id": "0881acc502090879dbde",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+   "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
+   "id": "2fc373cc19d87429919c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
+   "id": "a95c5af9e64074ad6fcb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+   "id": "d44f72d6c1be25099455",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Florida couple charged after pet raccoon kills baby at nursery",
+   "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo",
+   "id": "7dbf04f8abad254e4c77",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+   "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo",
+   "id": "22fa68183c98b831ee2d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo",
+   "id": "b88507ea608a3840e455",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+   "id": "739ac68eb3edd8af5436",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Canada spy chief says Iran likely behind targeting of synagogues and US consulate in Toronto",
+   "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+   "id": "ac4d0e9283d727a64503",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+   "url": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+   "id": "d38da52ce2f45cd44d83",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "id": "344a7f646464dd9613fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel approves new settlement expansion in occupied West Bank",
+   "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+   "id": "629a2b09dbfcef027ab6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ukraine wants to boost mobilization despite war fatigue",
+   "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135",
+   "id": "9356db14822c05697f4a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Could US President Trump push for military intervention in Cuba?",
+   "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821",
+   "id": "646e1ec78f2bffa02db2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says",
+   "id": "65b716829387acd88641",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Alaska says no criminality in same-name US Senate race investigation",
+   "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation",
+   "id": "081a4ebaa204e2fad750",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know",
+   "id": "84f81fd226d3d4c8b325",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president",
+   "id": "fc1ee2a73286577a8017",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Film on Hind Rajab’s killing in Gaza makes Oscars shortlist",
+   "url": "https://www.aljazeera.com/news/2026/12/16/film-on-hind-rajabs-killing-in-gaza-makes-oscars-shortlist",
+   "id": "d1e7bbe0e18e1a5f8df1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+   "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation",
+   "id": "a0d5849e86595892e7e5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "As costs rise, Britons worry Burnham’s 10-year-plan to focus heavily on AI",
+   "url": "https://www.aljazeera.com/news/2026/12/16/as-costs-rise-britons-worry-burnhams-10-year-plan-will-focus-on-ai",
+   "id": "ad085de54f4f386b773a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay",
+   "id": "77fe3180e39bc32d0e97",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+   "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies",
+   "id": "10723c336d9228299ffc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

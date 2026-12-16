@@ -1,0 +1,40 @@
+{
+ "batch": "d6f22f881ff40adebc1a",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "Brookings",
+   "title": "China’s growing retaliatory toolkit",
+   "url": "https://www.brookings.edu/articles/chinas-growing-retaliatory-toolkit/",
+   "id": "409d8f80378b60513039",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "Brookings",
+   "title": "Home, abroad, undersea, or orbit? Building the next generation of frontier AI data centers",
+   "url": "https://www.brookings.edu/articles/home-abroad-undersea-or-orbit-building-the-next-generation-of-frontier-ai-data-centers/",
+   "id": "4eb4080b9d48786d87e9",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "Brookings",
+   "title": "Fieldnotes from Beijing and Shenzhen: The year in US-China relations and what comes next",
+   "url": "https://www.brookings.edu/articles/fieldnotes-from-beijing-and-shenzhen-the-year-in-us-china-relations-and-what-comes-next/",
+   "id": "ecc1e6f7aaa79cb14188",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

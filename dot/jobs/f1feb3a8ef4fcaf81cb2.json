@@ -1,0 +1,150 @@
+{
+ "batch": "f1feb3a8ef4fcaf81cb2",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+   "url": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+   "id": "01308920209afcf784e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "比亚迪在英国提起诉讼，要求裁定路虎卫士设计权无效",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Gczc1dl9oTy1BWVFFQXRlLXhXTndQb0d5eFVmN0d2eDNnY0tCOEMxc213TklYRWI2MjNXVXZYX1lwVURCT2Z4UXFOSk5IeWI5cUd4b3NXTWFXYVg0MzByOUFR",
+   "id": "7c34148c5189d9d230a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "涉光伏电站建工险纠纷 永诚保险被招银金租索赔4.39亿元",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yMWFCd2NBSzRvd0EzbVVwR0d3MlBYLUJ4Wk5QNHlHNXpiWGFiWlk4aGpPaHJ4WFMwUGxMZndDcVFkTnlTQ2RNUFhwaFltNUVkRWZBb1lzOEpUU19YeTdKOXBwZ1BNQTUydkVJYlYxTFdwdm9kandfbDlB",
+   "id": "576de3ab56b2a22d1c55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "民航巨头入局低空，“飞行汽车”的热闹进入下半场",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5FNEt5NWJ3VXU1M19rYzdhVnZ2Yms5WjVuQzQ1NEpfYldXWUN2ekRfc0taN21neXdxUy1hUUFNa1NCWnRrRFpzLVlGZWlqX29OaEhjeVBIX3dZRDB3Mll0ekpB",
+   "id": "8a3bafdf38c847575801",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "泰国政府将收取旅游入境费，用于外国游客安全保障等",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nRWZzc1FmTTMwYXhMOTMwYkVVZGNaWFYzcXFqZ3phbzRxZXpsR3oxMUJSYnBJaDhoOFN1SkZheW03cjhlYzJBSUw4aFNTRUNJTlNKR25XamlaU2tRRVZlLURpVHZfUElWVGVBRGhsMWZpSDg",
+   "id": "55f695d3de58e66541ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "2040年欧盟会解体？欧洲议会忍不住来推演了…",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGRIby1kb2F0YjdKaVpnRkwwVURjdldMUm9ndWVkN1lYR0dTRi1zbEdYaUVORTV6RkJZLVlmX2o5d0p5ZTE0YUMxVzZjWG84bWJ0N1RJUFdZczY0cDhDclJ6TGM1azBRbDhXZmN0Wmd6X3dVNEtfNDVpYmo0bEVfX25NQQ",
+   "id": "83b813d1183157889060",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "有最强芯片就是赢家？AI的下一章并非只在美国",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KTlJud0Q2VzNpMGtVMUxiVWFYc0JpUGR6YkdmdmZzRENycWRjb01RajlUYkRfcFBhWW53QkhSU2JGXzdSbmJPNFp0NzhoZHctendXSzVOLVZleElneWdlcWl5b2I",
+   "id": "fb02a252e7b1ef73fc78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "六大行集体发声",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UZ3VtVzdkZkpLdVBESDA1NVZqZDdoRXAzUTZKR1dOSWZJcGZoSTJQRTdERzRBemV0dFl6SzkzeW9GLTR6OHdYRVh3c1puS3hNc0hIOVVPZFVNWDVFLUpFYjJlcllIQQ",
+   "id": "8bd14dc5764332a3bc1c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "吴启讷：为什么孙中山想做没做成的事，中国共产党超额完成了？",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPV2x4TzdjcXJsNHB3RlFtZ055UnJfVmtoWmlpdUNMX0xnc3p1eTlHSG4wSkVyMmlESEpaMWtmVlg0STJ3RTdjVWVJTy1yN0VGQV81Wmw5YUtzMlIxMTNmVHNjQQ",
+   "id": "25fb3b6059eea800d1be",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "国家统计局：11月份经济运行总体平稳，向新向优态势明显",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4NVJYeG93ZllabHgwamxlSktJY0JuSmt2VHFyWUh2R2VtaUJPUGstWjdGU0hLRVExTmp1eUVQSldPenZhRXQ2d1JTeHhHQ3g0bWozbzlHUlVOYzBIYTVJOFFHcEhxdw",
+   "id": "b8847538f734671d5494",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "沃尔夫冈·明肖：德国不必为选择党恐慌，这个国家有大得多的麻烦",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uSFBJQlp2SWxYYmNuc3JKNDZDWEJRR1NnVkpNYWk4dTU4S0JQSGdVUFhjb29GQUE1OC1pOF9kaWRoSXZLX0pfN1cxOEprbkdfcGdVM05ZVEs1ei1EQnNxN0VRQ0x4djFnakpDc25TVQ",
+   "id": "a82ad1ed96ce6e3d9dc5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-15"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

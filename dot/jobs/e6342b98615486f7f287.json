@@ -1,0 +1,108 @@
+{
+ "batch": "e6342b98615486f7f287",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003646372",
+   "source": "Routledge",
+   "title": "Routledge Handbook of International Criminal Law",
+   "author": "William A. Schabas, Michelle Coleman, Caleb H. Wheeler",
+   "isbn": [
+    "9781003646372"
+   ],
+   "registered": "2026-12-13",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003646372",
+   "tasks": [
+    "book"
+   ],
+   "id": "202e7236eb4fd868c9b7"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009655507",
+   "source": "Cambridge University Press",
+   "title": "Corporate War Profiteering and International Law",
+   "author": "Shahd Hammouri",
+   "isbn": [
+    "9781009655507",
+    "9781009655514",
+    "9781009655477"
+   ],
+   "registered": "2026-12-02",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009655507/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "bed11e4c8778ce2f5675"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112231678",
+   "source": "De Gruyter",
+   "title": "Wings of Globalization: New Approaches to the History of Commercial Aviation, 1920s–2020s",
+   "author": "Andreas Greiner, Stefan Rinke",
+   "isbn": [
+    "9783112231661",
+    "9783112231678",
+    "9783112231685"
+   ],
+   "registered": "2026-11-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112231678/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "1d1a57ba9b55ffd16241"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780198979142.001.0001",
+   "source": "Oxford University Press",
+   "title": "Open Parliaments: The Reality of Public Engagement in European Democracies",
+   "author": "Sofia Serra-Silva",
+   "isbn": [
+    "9780198979142",
+    "9780198979159"
+   ],
+   "registered": "2026-11-23",
+   "publisherPage": "https://academic.oup.com/book/63700",
+   "tasks": [
+    "book"
+   ],
+   "id": "29d06ae6f51e4b9960c3"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501789021",
+   "source": "Cornell University Press",
+   "title": "Flying Brothers: From Dogfights to Diplomacy in Cold War Southeast Asia",
+   "author": "Daniel Jackson",
+   "isbn": [
+    "9781501789021"
+   ],
+   "registered": "2026-10-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "8aadc00776aac609f335"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691285528",
+   "source": "Princeton University Press",
+   "title": "An American Problem: How the Country Built—and the Supreme Court Broke—the Voting Rights Act",
+   "author": "Michael G. Miller, Kevin T. Morris",
+   "isbn": [
+    "9780691285528"
+   ],
+   "registered": "2026-10-06",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "edbb29e378960fc690f1"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}

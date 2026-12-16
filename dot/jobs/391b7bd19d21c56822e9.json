@@ -1,0 +1,108 @@
+{
+ "batch": "391b7bd19d21c56822e9",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009552240",
+   "source": "Cambridge University Press",
+   "title": "Reclaiming Development in the World Trading System: Principles of International Trade Law",
+   "author": "Yong-Shik Lee",
+   "isbn": [
+    "9781009552240",
+    "9781009552233",
+    "9781009552219"
+   ],
+   "registered": "2026-12-02",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009552240/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "88a46cce3bc49e930440"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112221693",
+   "source": "De Gruyter",
+   "title": "The German Nuclear Question: An International History, 1955–1963",
+   "author": "Andreas Lutsch, Jörg Echternkamp, Dominik Geppert, Holger Löttel",
+   "isbn": [
+    "9783119142632",
+    "9783112221693",
+    "9783112222041"
+   ],
+   "registered": "2026-11-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112221693/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "b202e00440c3172ba511"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780198906421.001.0001",
+   "source": "Oxford University Press",
+   "title": "Constitutional Democracy and Political Philosophy: Selected Writings",
+   "author": "Hans Kelsen",
+   "isbn": [
+    "9780198906421",
+    "9780198906452"
+   ],
+   "registered": "2026-11-19",
+   "publisherPage": "https://academic.oup.com/book/63578",
+   "tasks": [
+    "book"
+   ],
+   "id": "9ddd4afaeefd73e4259b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501789052",
+   "source": "Cornell University Press",
+   "title": "Refusenik's Son: A Story of Spies, Bioweapons, and Cold War Survival",
+   "author": "Alex Goldfarb",
+   "isbn": [
+    "9781501789052"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "c22615fc2d3bbae94b58"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691245676",
+   "source": "Princeton University Press",
+   "title": "The Spirit of the British Constitution: Parliamentary Reform from the Civil War to the Great Reform Act",
+   "author": "Max Skjönsberg",
+   "isbn": [
+    "9780691245676"
+   ],
+   "registered": "2026-10-06",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "d6f2f54dfe654f7ad997"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503647091",
+   "source": "Stanford University Press",
+   "title": "Jewish Iran: Modern Nationalism in Print",
+   "author": "Daniel Amir",
+   "isbn": [
+    "9781503647091"
+   ],
+   "registered": "2026-07-28",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "e4ef6d1c7a13662f8f57"
+  }
+ ],
+ "created": "2026-12-17T06:18+08:00"
+}
