@@ -20,7 +20,7 @@ for(const [i,r] of records.entries()){
  const other=window.alternateTitles[r.url]||r.ai.title||''
  r.zhTitle=originalChinese?r.title:other
  r.enTitle=originalChinese?other:r.title
- r.labels=[...new Set([...r.tags[0],...(r.ai.topics||[]),...(r.ai.regions||[])])]
+ r.labels=r.kind==="news"?r.tags[0]:[...new Set([...r.tags[0],...(r.ai.topics||[]),...(r.ai.regions||[])])]
  const d=r.basis.match(/(\d{4})-(\d{1,2})-(\d{1,2})/)
  r.when=r.date||(d?d[1]+'-'+d[2].padStart(2,'0')+'-'+d[3].padStart(2,'0'):r.seen||r.month)
  r.dateLabel=r.cn&&r.issue?r.month.slice(0,4)+' 年第 '+r.issue+' 期':r.when
@@ -32,7 +32,7 @@ const sorted=records.slice().sort((a,b)=>b.when.localeCompare(a.when))
 function toggle(i){const u=records[i].url;saved.has(u)?saved.delete(u):saved.add(u);localStorage.setItem('ir-saved',JSON.stringify([...saved]));render()}
 async function openRecord(r){
  const v=r.ai
- modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe(r.source+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div><p>'+safe(r.labels.join(' · '))+'</p><a target="_blank" rel="noopener" href="'+link(r.url)+'">阅读原文 ↗</a>'+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
+ modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div><p>'+safe(r.labels.join(' · '))+'</p><a target="_blank" rel="noopener" href="'+link(r.url)+'">阅读原文 ↗</a>'+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
  const el=$('#original')
  if(v.license)el.insertAdjacentHTML('afterend','<p><a href="'+link(v.license)+'" target="_blank" rel="noopener">原作许可 · '+(v.license.includes('/by-nc/')?'CC BY-NC':'CC BY')+' 4.0 ↗</a>　中文由 Qwen 翻译</p>')
  let original=v.original
@@ -108,21 +108,12 @@ function groups(p){
  }).join('')+'</div>'
  all('[data-key]').forEach(b=>b.onclick=()=>sourceMap.has(keys[b.dataset.key])?byName(keys[b.dataset.key]):go('weekly',keys[b.dataset.key]))
 }
-function selectHot(i){newsView=i===1;hotPage()}
+function selectHot(i){newsView=i===1;history.replaceState(null,'',newsView?'#news':'#hot');hotPage()}
 function hotPage(){
  const years=[...new Set(library.map(r=>r.month.slice(0,4)))].sort().reverse()
  let html=intro('热点')+'<div class="tabs">'+buttons(['学术热点','新闻热点'],+newsView,'selectHot')+'</div>'
  if(!newsView)html+='<select aria-label="年份" onchange="year=+this.value;hotPage()">'+years.map(y=>'<option '+(year==y?'selected':'')+'>'+y+'</option>').join('')+'</select>'+compare()
- else{
- const rows=news.filter(r=>r.month===newsMonth)
- html+='<select aria-label="新闻月份" onchange="newsMonth=this.value;hotPage()">'+months.map(m=>'<option '+(m===newsMonth?'selected':'')+'>'+m+'</option>').join('')+'</select><p class="method">当月已收录 '+rows.length+' 条新闻，按标题议题统计。同一报道可归入多项。</p>'
- const cats=new Map()
- for(const r of rows)for(const k of new Set([...r.tags[0],...(r.ai.topics||[])]))cats.set(k,[...(cats.get(k)||[]),r])
- for(const [k,g] of [...cats].sort((a,b)=>b[1].length-a[1].length).concat([['全部报道',rows]])){
- const cn=g.filter(r=>/[一-龥]/.test(r.source)).length
- html+='<details class="metric"><summary>'+safe(k)+'　·　中文媒体 '+cn+'　海外媒体 '+(g.length-cn)+'</summary>'+g.map(r=>'<button class="paper" onclick="openRecord(records['+r.id+'])"><small>'+cover(r.source)+safe(r.source+' '+r.date)+'</small><strong>'+titleMarkup(r)+'</strong></button>').join('')+'</details>'
- }
- }
+ else html+=buildNews()
  $('#sub').innerHTML=html
 }
 $('section').insertAdjacentHTML('afterend','<button id="more" style="margin:24px auto" onclick="limit+=36;render()">加载更多 ↓</button>')
@@ -136,7 +127,7 @@ all('#mode button').forEach((b,i)=>b.onclick=()=>{mode=i;localStorage.setItem('i
 all('#lang button').forEach((b,i)=>b.onclick=()=>{lang=i;localStorage.setItem('ir-lang',i);render()})
 $('input').oninput=()=>{if($('main').hidden)go('weekly','',true);else{limit=36;render()}}
 document.onkeydown=e=>{if(!$('dialog').open&&e.key==='/'&&e.target!==$('input')){e.preventDefault();$('input').focus()}}
-function route(){const p=location.hash.slice(1);if(p.startsWith('source=')){const key=new URLSearchParams(p).get('source');if(sourceMap.has(key))return byName(key,true)}if(p==='translated'){go('weekly','',true);chooser.value='已译摘要';chooser.onchange();return}period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','sources','archive','saved'].includes(p)?p:'weekly','',true)}
+function route(){const p=location.hash.slice(1);if(p==='news'){newsView=true;go('hot','',true);return}if(p.startsWith('source=')){const key=new URLSearchParams(p).get('source');if(sourceMap.has(key))return byName(key,true)}if(p==='translated'){go('weekly','',true);chooser.value='已译摘要';chooser.onchange();return}period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','sources','archive','saved'].includes(p)?p:'weekly','',true)}
 
 const sourceMap=new Map()
 for(const r of records){
