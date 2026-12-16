@@ -113,6 +113,7 @@ def collect_news(ds=None):
  old['items']=sorted(current,key=lambda r:r['date'],reverse=True)
  old['newsTime']=dt.datetime.now(TZ).strftime('%Y-%m-%d %H:%M')
  old['categories']=topics
+ old['newsMedia']=media
  return old
 def update_papers():
  papers=load('year-data',[])
