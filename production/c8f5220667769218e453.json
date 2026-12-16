@@ -1,0 +1,68 @@
+{
+  "batch": "c8f5220667769218e453",
+  "records": [
+    {
+      "id": "c8e1f7ab032d02c817bd",
+      "status": "excluded"
+    },
+    {
+      "id": "1f1f5b3e3f78f77957c2",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/theory-of-disinterested-governments/982C4188EB6D410BBD21AB63C63E1D83",
+      "date": "2026-12-03",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "超然政府理论：对中国经济崛起的政治经济学解释",
+      "summary": "作者提出不代表特定社会集团、也不受其俘获的政府为何可能改善资源配置。他结合联盟形成模型、跨国案例和回归分析，将政治平等、政府的相对超然与经济表现联系起来，并以中国改革时期为例说明其提出的机制。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "718f840ef0fc30e7da32",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111711140/html",
+      "date": "2026-11-16",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系",
+        "国际政治经济学"
+      ],
+      "translation": "非洲的新冷战：全球政治与地方行动者的能动性",
+      "summary": "作者追问非洲如何既成为外部竞争的场域，又能反过来影响竞争进程。全书将国际关系理论与田野调查案例结合，比较中国、美国、俄罗斯和欧盟在非洲的利益及行动，强调非洲领导人和其他地方行动者并非被动接受外部安排，也会调整合作选择以争取本地利益。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "dd42273f8ebc378265d3",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63706",
+      "date": "2026-11-25",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系"
+      ],
+      "translation": "全球城市的协同治理：加快净零转型的网络路径",
+      "summary": "作者比较多伦多、伦敦和维也纳，追问城市气候治理网络如何把参与者之间的合作转化为减排行动。研究发现，咨询权限、融资不足与资源动员困难限制了落实，地方治理网络也未必与跨国城市网络的气候外交目标相衔接。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "36a7f630416210b429e3",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262054775/the-carbon-wave/",
+      "date": "2026-09-01",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "碳浪潮：民主、为人父母与保护地球的竞赛",
+      "summary": "作者以参与美国气候政策工作的亲历叙述，追踪从2018年绿色新政到2022年联邦气候立法通过的过程。书中将政策设计与游说、议会谈判和民主问责联系起来，并以育儿经历说明政策时间表与气候行动紧迫性之间的张力。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "0438fed1eefbaf4896b1",
+      "status": "unavailable"
+    }
+  ]
+}
