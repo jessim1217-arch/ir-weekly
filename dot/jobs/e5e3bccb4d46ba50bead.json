@@ -1,0 +1,176 @@
+{
+ "batch": "e5e3bccb4d46ba50bead",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全面零关税带来新机遇 中国经验助力非洲现代化",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749817.shtml",
+   "id": "05f1b174ce4cb2d27b73",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球洞察│美学者：期待美中携手合作，带动各方渡难关谋发展",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749732.shtml",
+   "id": "6c96336420e57ea512e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Macron welcomes Zelenskyy in Paris for talks on Ukraine and G20 debrief – Europe live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+   "id": "6bc2ef7888e7bceab943",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+   "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+   "id": "d4afbbda76ef655a3f97",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Mapping the growing threats facing mosques across the US",
+   "url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us",
+   "id": "f04f2bdc89ba4920c144",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "租借发射场给俄罗斯的哈萨克斯坦，为何加入美国的月球协议？",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfOU5xX0pJNGUzUVFSVTNMRGdIR3pKRTRiZnNINmNWRHp4dG5sb1lZS3pMS0JWRlBlZjZmT3Y1V3FPZ0VxTEszTmd5OVprUlhlSE9vamQ3cEJPQ28taHdwaHhkcjZUd25ZQ1JIeUpSMlJWXzkxQVBOSEdLQ3d2bjg",
+   "id": "17b41cd2e206500e1361",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3",
+   "id": "5bf8d050e1f44f1e53f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Europeans willing to trade AI performance for national control, report shows",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdkg0TDR5aGdTcFIxamRVY2RQY3F1WUtGbjI2azJPZzJxY2dOVGJKLTQyY0dWcXNZNmY2bFcwZFM3VktzaEVxcmk0T1lqSjNvWkJGMlVsSWN5LXpNT3dpSjV1WXlaQ0F4Wk9iZkpXSG5sME05R1NGekdPT3I5U0pkSF9UXzN6aVRNMkFuX0JlbkVtdjMteW9WdG1TZl9DX0xaTUlweGF4TlZnTGR5b3hMRi1vYVphQkU",
+   "id": "2604cc37e647b1141212",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "NFL Injury Report",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DMXViUUpJeVZnWG1JX3ZmSG5LUktWTTdSenBCaUE2akduWFhIZXBqQ0J5bkxuVURCZnNkUVU3ekJaZzZnS3ZBUTRUTGhsdEZqVHdGa1FYUzdTVFA5TmJBT0M2R1Y2Yl9LYkRIeWxvMUZjVm96Nm5n",
+   "id": "a3ac796e7ff60336e7ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Grujicic’s 18 help Radford down Bluefield University 93-43",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONzRvNUxEVUs5bHVoLWk5b08wbVBIZnRtZjVvU1JReWhwX2Ywc0JzV3hnWTNTekhoRWhlRnJFMzhNWjJQbTg2bmx1c1ZIY3ZadTU3VGozZnI0YjJjRm5hMWxFVVEyRzBBNEhuelNBV1JEUVlJazBiQ3h6aDRzS1VSUTFrX2ZZcWZEVlotZUZBbkRub2tPTm5LbFZZb0dZWTl5cDJxZlZwdEUwRDVFbnNkMDNsSmlMaXhNMkROOGpKTGdKWE1MMGQwaXFB",
+   "id": "70b4932e12918da97169",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Lindenwood defeats Westminster (MO) 104-48",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM19PckFXV2JQR2JKeGVUM0tJR0QyUGF3eTdNekdmdDhjWkdPRXlTM0hacUtOSUdfTnlrdUdNakVqRDVrX0M0Rm0yaGJ2RGF5ZTNXS29yMC1JUEtXRnVvb01ncTdFMWdRLXhKNVdwMW84YnhiYWhNZThhWHZFMGY2dEZOd05SaTlIZ0tiWkM2dTV3TFF1TkpTR0NVem93MXFwc0dNM2NRSHM5WnRpc0FrUkYtanc5WjQwbFRQQ2VIWEY1TzBfXy1HQzlYUmZ5LWNWLWgtRHZB",
+   "id": "ec85af8d476ce2adf6fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Little Rock earns 84-69 victory over Milwaukee",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLU1pbzlsaVlHczVyZGdfdG84RG8xZEhvdHpGcTBfa2V6V25QQ2dsMjR6ZzFlbEtaTEFmOWtZRlFnYUZQcnc2NTlzSEZ4QmtueHVfTHNoU2RIZXVHZGdHeGdjQ2tRTEZSNWc4U1NvWms1Yll6Z2lUZldrRzNRYi1pYVR6MnJxcTFNRF9XMHhUMm04bEtNbVlCNHdBdjdTa0hjWEpOZTNxZXNqdHMzQUd5NE5TRzlTT2RoUDQtWHNLS2Nhb1BCeFpSSXktQzU2a01YYTR4MHhKUFpjQQ",
+   "id": "5120f030edd2149ca4b7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Chuck Bailey III has 25 points, Delaware wins 71-68 against Duquesne",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQjctT1g2Y0d6bk4zX25mTFpablhIbzNXcVFhaTJsNkE5SXhPbEtCbmYzeFVpQS1ibnlkU0txaFFpRUNvbGtWZ2FhRHo1bzVXUHcxcm5pR21QMWtpTml0dDZXWlN6SVYtbXYxMnhBYWtlNUpCZnRPYUJfLWJxb2t3NER5T0NPT1ljRHZpa0owQXRxVWU1UFNfUXV3",
+   "id": "875a86f9193a6b7e3f80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-16T17:39+08:00"
+}

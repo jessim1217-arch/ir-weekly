@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-16T17:28+08:00",
+ "generatedBeijing": "2026-12-16T17:39+08:00",
  "start": "2026-12-10",
  "end": "2026-12-16",
  "firstIndexed": {
   "cn": 63,
   "en": 246,
   "think": 0,
-  "news": 393
+  "news": 406
  },
  "published": {
   "cn": 0,
   "en": 32,
   "think": 124,
-  "news": 544
+  "news": 557
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,12 +22,12 @@
   "news": 160
  },
  "journalCheck": "2026-12-16",
- "newsCheck": "2026-12-16 16:57",
+ "newsCheck": "2026-12-16 17:35",
  "thinkCheck": "2026-12-16",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 12,
- "missingTitlesAll": 0,
+ "missingTitlesAll": 13,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
@@ -106,7 +106,7 @@
    ],
    [
     "前沿科技治理",
-    41
+    43
    ]
   ]
  },

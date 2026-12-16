@@ -1,0 +1,19 @@
+{
+ "jobs": [
+  {
+   "batch": "e5e3bccb4d46ba50bead",
+   "category": "news",
+   "count": 13,
+   "file": "dot/jobs/e5e3bccb4d46ba50bead.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "8b43c31d313ae906a250",
+   "category": "report",
+   "count": 3,
+   "file": "dot/jobs/8b43c31d313ae906a250.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  }
+ ],
+ "generated": "2026-12-16T17:39+08:00"
+}

@@ -1,0 +1,40 @@
+{
+ "batch": "8b43c31d313ae906a250",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "2026: That Was the Year That Was",
+   "url": "https://www.csis.org/analysis/2026-was-year-was",
+   "id": "a1574a14a522a4c54bb5",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "China Broke Its WTO Bargain. What Comes Next?",
+   "url": "https://www.csis.org/analysis/china-broke-its-wto-bargain-what-comes-next",
+   "id": "9248486bb5fcaff43933",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Spain Turns Right. What About Its Foreign Policy?",
+   "url": "https://www.csis.org/analysis/spain-turns-right-what-about-its-foreign-policy",
+   "id": "e295d28807ecf105efa1",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-16T17:39+08:00"
+}
