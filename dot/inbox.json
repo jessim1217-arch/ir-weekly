@@ -1,4 +1,33 @@
 {
- "jobs": [],
- "generated": "2026-12-16T17:39+08:00"
+ "jobs": [
+  {
+   "batch": "7e9d3991e77ef81a337b",
+   "category": "report",
+   "count": 3,
+   "file": "dot/jobs/7e9d3991e77ef81a337b.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "ec17cb80d2ec0459c166",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/ec17cb80d2ec0459c166.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "1c1b9623f645899663e8",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/1c1b9623f645899663e8.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "6478c63cc2ed7f8a7cae",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/6478c63cc2ed7f8a7cae.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  }
+ ],
+ "generated": "2026-12-16T18:24+08:00"
 }

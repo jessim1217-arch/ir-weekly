@@ -1,0 +1,108 @@
+{
+ "batch": "6478c63cc2ed7f8a7cae",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003794103",
+   "source": "Routledge",
+   "title": "Sexual Violence Wrong(ed) Bodies and Global Politics",
+   "author": "Paula Drumond, Maria Stern, Marysia Zalewski",
+   "isbn": [
+    "9781003794103"
+   ],
+   "registered": "2026-12-15",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003794103",
+   "tasks": [
+    "book"
+   ],
+   "id": "55bc96acc8f6696cdb5e"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111610092",
+   "source": "De Gruyter",
+   "title": "Rethinking the Undergraduate Political Science Major",
+   "author": "John Ishiyama, Michelle D. Deardorff",
+   "isbn": [
+    "9783111608709",
+    "9783111610092",
+    "9783111610115"
+   ],
+   "registered": "2026-12-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111610092/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "23e37fa56e5d35de563d"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501790638",
+   "source": "Cornell University Press",
+   "title": "The Paramilitary Turn: Cold War Policing and the American Garrison State",
+   "author": "Ryan T. Reynolds",
+   "isbn": [
+    "9781501790638"
+   ],
+   "registered": "2026-12-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "369c8bbb115b018982a3"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009650540",
+   "source": "Cambridge University Press",
+   "title": "The Cambridge Companion to Indian Politics and Society",
+   "author": "Indrajit Roy, Manali Desai",
+   "isbn": [
+    "9781009650540",
+    "9781009650502",
+    "9781009650533"
+   ],
+   "registered": "2026-12-10",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009650540/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "8e14c2cb6b6b456af42a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197856215.001.0001",
+   "source": "Oxford University Press",
+   "title": "Global Order in the Age of Artificial Intelligence",
+   "author": "Emilia Justyna Powell, Jarek Nabrzyski",
+   "isbn": [
+    "9780197856178",
+    "9780197856215"
+   ],
+   "registered": "2026-12-09",
+   "publisherPage": "https://academic.oup.com/book/63809",
+   "tasks": [
+    "book"
+   ],
+   "id": "e6554e7c74f2cbb146a8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300304787",
+   "source": "Yale University Press",
+   "title": "The Hard Path to Unity: Why We Must Reform the Left to Rescue Democracy",
+   "author": "Barney Frank",
+   "isbn": [
+    "9780300304787"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "e49a21b6db32c2678f77"
+  }
+ ],
+ "created": "2026-12-16T18:24+08:00"
+}

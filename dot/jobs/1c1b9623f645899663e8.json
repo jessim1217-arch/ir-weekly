@@ -1,0 +1,103 @@
+{
+ "batch": "1c1b9623f645899663e8",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300304978",
+   "source": "Yale University Press",
+   "title": "Valiant Men of War: Black Soldiers' Fight for Family, Honor, and Nation in the Civil War South",
+   "author": "Jonathan Lande",
+   "isbn": [
+    "9780300304978"
+   ],
+   "registered": "2026-11-17",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "4e5612a7b97e30f05443"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503648470",
+   "source": "Stanford University Press",
+   "title": "Writing on Water: Cold War Literary Translations and the Chinese Diaspora",
+   "author": "L. Maria Bo",
+   "isbn": [
+    "9781503648470"
+   ],
+   "registered": "2026-11-10",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "8c83408cb35640976e98"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691279787",
+   "source": "Princeton University Press",
+   "title": "The Great Refusal: The Global Politics of Homosexuality",
+   "author": "Jason L. Ferguson",
+   "isbn": [
+    "9780691279787"
+   ],
+   "registered": "2026-11-03",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "0992eb3d4991bcf7f928"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/issa21680",
+   "source": "Columbia University Press",
+   "title": "Reckoning with Racial Capitalism: Settler Colonialism, Anti-Blackness, and Left Critique Beyond Neoliberalism",
+   "author": "Siddhant Issar",
+   "isbn": [
+    "9780231561358"
+   ],
+   "registered": "2026-10-27",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "2b8d153e9edea3ae6f74"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674305335",
+   "source": "Harvard University Press",
+   "title": "Pentagon Capitalism: How the Cold War US Military Modeled Itself on Private Business",
+   "author": "A. J. Murphy",
+   "isbn": [
+    "9780674305335"
+   ],
+   "registered": "2026-08-04",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "1eccd395956dac37e598"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7551/mitpress/14188.001.0001",
+   "source": "The MIT Press",
+   "title": "Epic Fail: How Hacktivists Expose Democracy's Flaws",
+   "author": "Ashley E. Gorham",
+   "isbn": [
+    "9780262056441"
+   ],
+   "registered": "2026-11-10",
+   "publisherPage": "https://direct.mit.edu/books/book/6244/Epic-FailHow-Hacktivists-Expose-Democracy-s-Flaws",
+   "tasks": [
+    "book"
+   ],
+   "id": "42d0b2c2ed503ce76fd8"
+  }
+ ],
+ "created": "2026-12-16T18:24+08:00"
+}

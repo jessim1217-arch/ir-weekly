@@ -1,0 +1,40 @@
+{
+ "batch": "7e9d3991e77ef81a337b",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "New Defense Budget Expands Japan’s Buildup but Highlights Domestic Constraints",
+   "url": "https://www.csis.org/analysis/new-defense-budget-expands-japans-buildup-highlights-domestic-constraints",
+   "id": "fce48e328a9d87174470",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Powering the Next Texas Miracle: Independence Without Isolation",
+   "url": "https://www.csis.org/analysis/powering-next-texas-miracle-independence-without-isolation",
+   "id": "b124674232d1e6ecac65",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "China and Southeast Asia: An Increasingly Unbalanced Relationship",
+   "url": "https://www.csis.org/analysis/china-and-southeast-asia-unbalanced-relationship",
+   "id": "91eabc5dad8d59a5994a",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-16T18:24+08:00"
+}
