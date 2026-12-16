@@ -4,7 +4,7 @@ function modal(t){$('#detail').innerHTML=t;$('dialog').showModal()}
 function link(u){return /^https?:\/\//i.test(u)?safe(u):'#'}
 const saved=new Set(JSON.parse(localStorage.getItem('ir-saved')||'[]'))
 const news=feeds.items.filter(r=>r.kind==='news'),months=[...new Set(news.map(r=>r.month))].sort().reverse()
-let dimension=0,tab=0,lang=Number(localStorage.getItem("ir-lang"))||0,mode=Number(localStorage.getItem('ir-mode')||0),limit=36,scope='',filter='',page='weekly',newsMonth=months[0],newsView=false
+let dimension=0,tab=0,lang=Number(localStorage.getItem("ir-lang"))||0,mode=Number(localStorage.getItem('ir-mode')||0),limit=36,scope='',page='weekly',newsMonth=months[0],newsView=false
 function cover(name){return sourceCovers[name]||''}
 function titleMarkup(r){
  const part=(text,code)=>'<span lang="'+code+'">'+safe(text)+'</span>'
@@ -60,30 +60,42 @@ async function openRecord(r){
 }
 const tabs=['全部','中文期刊','外文期刊','智库']
 function buttons(arr,k,fn){return arr.map((s,i)=>'<button class="'+(i===k?'on':'')+'" onclick="'+fn+'('+i+')">'+safe(s)+'</button>').join('')}
-function choose(i){if(selectedSource&&i!==sourceType(selectedSource)){selectedSource='';history.replaceState(null,'','#weekly')}tab=i;limit=36;render()}
-function render(){
+function choose(i){
+ if(feedContext==='direct'&&i&&i!==sourceType(selections.direct.sources[0])){
+  feedContext='weekly';history.replaceState(null,'','#weekly')
+ }
+ tab=i;limit=36;render()
+}
+function feedBase(type){
  const q=$('input').value.trim().toLowerCase()
- const rows=sorted.filter(r=>(r.kind!=='news'||q||page==='saved'||scope===r.source)&&(!selectedSource||r.source===selectedSource)&&(page!=='saved'||saved.has(r.url))&&(!scope||(scope==="近七天"&&r.when>=week)||[r.month,r.source,...r.labels].includes(scope))&&(!filter||(filter==='已译摘要'&&r.ai.zh)||r.labels.includes(filter))&&(!q||[r.zhTitle,r.enTitle,r.author,r.source,...r.labels].join(' ').toLowerCase().includes(q))&&(!tab||tab===(r.kind?3:r.cn?1:2)&&r.kind!=='news'))
- $('#bySource span').textContent=selectedSource||'全部期刊与智库'
- $('#bySource').classList.toggle('active',!!selectedSource)
+ return sorted.filter(r=>(r.kind!=='news'||q||page==='saved'||scope===r.source)&&(page!=='saved'||saved.has(r.url))&&(!scope||(scope==='近七天'&&r.when>=week)||[r.month,r.source,...r.labels].includes(scope))&&(!q||[r.zhTitle,r.enTitle,r.author,r.source,...r.labels].join(' ').toLowerCase().includes(q))&&(!type||type===(r.kind?3:r.cn?1:2)&&r.kind!=='news'))
+}
+function render(){
+ const q=$('input').value.trim()
+ const f=selections[feedContext]
+ const rows=feedBase(tab).filter(r=>facetMatch(r,f))
+ const selectedSource=feedContext==='direct'?f.sources[0]:''
+ $('#feedPicks').innerHTML=trigger(feedContext,'sources','bySource')+trigger(feedContext,'topics','byTopic')
+ $('#activeFacets').innerHTML=chips(feedContext)
  $('#clearSource').hidden=!selectedSource
+ $('#clearSource').textContent='返回最新收录'
  $('#browseSources').classList.toggle('current',!!selectedSource)
  $('nav button').classList.toggle('current',page==='weekly'&&!selectedSource)
  $('.hero h1').textContent=selectedSource||(q?'搜索结果':scope)||(page==='saved'?'我的收藏':'国际关系研究周报')
  $('.hero .row').textContent=rows.length+' 条　·　'+health.day+' 核查'
  $('#week').textContent=scope==='近七天'?'查看全部收录':'近七天'
- $('#week').hidden=!!q||page==='saved'
+ $('#week').hidden=!!q||page==='saved'||!!scope&&scope!=='近七天'
  $('.filters .tabs').innerHTML=buttons(tabs,tab,'choose')
  for(const [sel,val] of [['#lang',lang],['#mode',mode]])all(sel+' button').forEach((b,i)=>b.classList.toggle('on',i===val))
  $('section').className=mode?'list':''
  $('section').innerHTML=rows.slice(0,limit).map(r=>{
  const i=r.id
- return '<article onclick="openRecord(records['+i+'])"><div class="meta"><button class="sourceName" onclick="event.stopPropagation();fromCard('+i+')" title="查看该来源全部文章">'+cover(r.source)+'<span>'+safe(r.source)+'</span></button><button aria-label="收藏" class="save '+(saved.has(r.url)?'on':'')+'" onclick="event.stopPropagation();toggle('+i+')">'+$('#fav svg').outerHTML+'</button></div><div><h2><a href="'+link(r.url)+'" onclick="event.preventDefault()">'+titleMarkup(r)+'</a></h2><div class="by">'+safe([r.dateLabel,r.author].filter(Boolean).join(' · '))+'</div></div>'+(r.ai.zh||r.ai.summary||(r.cn&&r.ai.original)?'<p>'+safe((lang===1?r.ai.original:r.ai.zh)||r.ai.summary||r.ai.original)+'</p>':'')+'<footer><span>'+safe(r.basis==='新闻索引'?'索引':r.kind==='news'?'新闻':r.kind?'智库':'期刊')+'</span>'+safe(r.labels[0]||'')+'<button class="right">详情　›</button></footer></article>'
+ return '<article onclick="openRecord(records['+i+'])"><div class="meta"><button class="sourceName" onclick="event.stopPropagation();fromCard('+i+')" title="查看该来源全部文章">'+cover(r.source)+'<span>'+safe(r.source)+'</span></button><button aria-label="收藏" class="save '+(saved.has(r.url)?'on':'')+'" onclick="event.stopPropagation();toggle('+i+')">'+$('#fav svg').outerHTML+'</button></div><div><h2><a href="'+link(r.url)+'" onclick="event.preventDefault()">'+titleMarkup(r)+'</a></h2><div class="by">'+safe([r.dateLabel,r.author].filter(Boolean).join(' · '))+'</div></div>'+(r.ai.zh||r.ai.summary||(r.cn&&r.ai.original)?'<p>'+safe((lang===1?r.ai.original:r.ai.zh)||r.ai.summary||r.ai.original)+'</p>':'')+'<footer><span>'+safe(r.basis==='新闻索引'?'索引':r.kind==='news'?'新闻':r.kind?'智库':'期刊')+'</span>'+safe(f.topics.find(t=>r.labels.includes(t))||(r.labels.includes(scope)&&scope)||r.labels[0]||'')+'<button class="right">详情　›</button></footer></article>'
  }).join('')||'<p>暂无匹配条目</p>'
  $('#more').hidden=rows.length<=limit
 }
-function go(p,s='',keep=false){
- selectedSource='';page=p;scope=s;tab=0;limit=36;filter='';$('.tools select').value=''
+function go(p,s='',keep=false,ctx=p==='saved'?'saved':'weekly'){
+ feedContext=ctx;page=p;scope=s;tab=0;limit=36
  if(!keep)$('input').value=''
  all('nav button').forEach((b,i)=>b.classList.toggle('current',['weekly','hot','topics','directory','sources','archive','saved'][i]===p))
  const main=p==='weekly'||p==='saved'
@@ -98,9 +110,9 @@ function intro(t){return '<div class="intro"><div class="kicker">IR WEEKLY</div>
 function groups(p){
  const src=p==='sources',ar=p==='archive'
  const sets=ar?['按月归档']:src?['中文期刊','外文期刊','智库与媒体']:['主要议题','研究区域','国别与地区']
- const rows=records.filter(r=>r.kind!=='news')
+ const rows=records.filter(r=>r.kind!=='news'&&(src||facetMatch(r,selections[p])))
  let keys=[]
- $('#sub').innerHTML=intro(src?'监控来源':ar?'往期归档':'主题')+'<p class="method">'+(src?'数字为累计收录。外文按 OOIR 可见的 49 刊与补位刊 International Relations 统计。最近检出含重复及非论文条目，零结果标待查。新闻索引可能含活动与人物页。':ar?'按发表月或估算月归档。智库缺少发布日期时按首次收录月归档。':'DeepSeek 已处理 '+rows.filter(r=>r.study).length+' / '+rows.length+' 条期刊与智库题录。点击标签查看相关文章。')+'</p><div class="groups">'+sets.map((name,i)=>{
+ $('#sub').innerHTML=intro(src?'监控来源':ar?'往期归档':'主题')+(src?'<input class="countryFind sourceFind" type="search" placeholder="查找监控来源" aria-label="查找监控来源" oninput="findSource(this)">':filterBar(p))+'<p class="method">'+(src?'数字为累计收录。外文按 OOIR 可见的 49 刊与补位刊 International Relations 统计。最近检出含重复及非论文条目，零结果标待查。新闻索引可能含活动与人物页。':ar?'按发表月或估算月归档。智库缺少发布日期时按首次收录月归档。':'DeepSeek 已处理 '+rows.filter(r=>r.study).length+' / '+rows.length+' 条期刊与智库题录。点击标签查看相关文章。')+'</p><div class="groups">'+sets.map((name,i)=>{
  const map=new Map()
  if(src&&i===2)for(const s in feeds.status)map.set(s,0)
  for(const r of src?records:rows){
@@ -112,7 +124,20 @@ function groups(p){
  return '<button data-key="'+(keys.push(k)-1)+'">'+(src?cover(k):'')+'<span>'+safe(k)+(src?(count>0?' · '+safe(health.checks?.[k]||'最近检出')+' · '+count+' 条':' · 待查'):'')+'</span><small>'+n+'</small></button>'
  }).join('')+'</div>'
  }).join('')+'</div>'
- all('[data-key]').forEach(b=>b.onclick=()=>sourceMap.has(keys[b.dataset.key])?byName(keys[b.dataset.key]):go('weekly',keys[b.dataset.key]))
+ if(!src&&!rows.length)$('#sub .groups').innerHTML='<p class="method">暂无匹配记录，请调整筛选条件。</p>'
+ all('[data-key]').forEach(b=>b.onclick=()=>{
+  const key=keys[b.dataset.key]
+  if(sourceMap.has(key))return byName(key)
+  if(src)selections.direct=blankFilters()
+  go('weekly',key,false,src?'direct':p)
+ })
+}
+function findSource(input){
+ const q=input.value.trim().toLowerCase()
+ for(const b of all('#sub [data-key]')){
+  const t=b.querySelector('span').textContent.split(' · ')[0]
+  b.hidden=!t.toLowerCase().includes(q)&&!(t.match(/[A-Z]/g)||[]).join('').toLowerCase().includes(q)
+ }
 }
 function findCountry(input){
  for(const button of input.parentElement.querySelectorAll('button'))button.hidden=!button.querySelector('span').textContent.includes(input.value.trim())
@@ -127,27 +152,15 @@ function hotPage(){
 }
 $('section').insertAdjacentHTML('afterend','<button id="more" style="margin:24px auto" onclick="limit+=36;render()">加载更多 ↓</button>')
 $('.hero .kicker').insertAdjacentHTML('beforeend','　<button id="week" style="color:var(--link)"></button>')
-$('#week').onclick=()=>go('weekly',scope==='近七天'?'':'近七天')
-const chooser=$('.tools select');chooser.options[0].value=''
-chooser.add(new Option('已译摘要 · '+library.filter(r=>r.ai.zh).length,'已译摘要'))
-const listed=new Set()
-for(const i of [0,3,4,1,2]){
- const options=document.createElement('optgroup')
- options.label=studyTabs[i]
- const labels=new Set(records.flatMap(r=>r.study?.dims[i]||(!i?r.labels:[])))
- for(const t of [...labels].sort((a,b)=>a.localeCompare(b,'zh'))){
-  if(listed.has(t))continue
-  listed.add(t)
-  options.append(new Option(t,t))
- }
- chooser.append(options)
+$('#week').onclick=()=>{
+ if(scope&&scope!=='近七天'){go('weekly','近七天');return}
+ scope=scope?'':'近七天';limit=36;render()
 }
-chooser.onchange=()=>{filter=chooser.value;limit=36;render()}
 all('#mode button').forEach((b,i)=>b.onclick=()=>{mode=i;localStorage.setItem('ir-mode',i);render()})
 all('#lang button').forEach((b,i)=>b.onclick=()=>{lang=i;localStorage.setItem('ir-lang',i);render()})
 $('input').oninput=()=>{if($('main').hidden)go('weekly','',true);else{limit=36;render()}}
 document.onkeydown=e=>{if(!$('dialog').open&&e.key==='/'&&e.target!==$('input')){e.preventDefault();$('input').focus()}}
-function route(){const p=location.hash.slice(1);if(p==='news'){newsView=true;go('hot','',true);return}if(p.startsWith('source=')){const key=new URLSearchParams(p).get('source');if(sourceMap.has(key))return byName(key,true)}if(p==='translated'){go('weekly','',true);chooser.value='已译摘要';chooser.onchange();return}period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','sources','archive','saved'].includes(p)?p:'weekly','',true)}
+function route(){const p=location.hash.slice(1);if(p==='news'){newsView=true;go('hot','',true);return}if(p.startsWith('source=')){const key=new URLSearchParams(p).get('source');if(sourceMap.has(key))return byName(key,true)}if(p==='translated'){selections.direct={...blankFilters(),translated:true};go('weekly','',true,'direct');return}period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','sources','archive','saved'].includes(p)?p:'weekly','',true)}
 
 const sourceMap=new Map()
 for(const r of records){
@@ -157,40 +170,22 @@ for(const r of records){
 }
 const sourceNames=[...sourceMap.keys()].sort((a,b)=>sourceType(a)-sourceType(b)||a.localeCompare(b,'zh'))
 function sourceType(name){return sourceMap.get(name)?.type}
-let selectedSource='',directoryTab=0
 function byName(name,fromHash=false){
  if($('dialog').open)$('dialog').close()
- go('weekly','',true)
+ if(!name){go('weekly');return}
+ selections.direct={...blankFilters(),sources:[name]}
  $('input').value=''
- selectedSource=name
- tab=sourceType(name)||0
  if(!fromHash){
-  const hash=name?'#source='+encodeURIComponent(name):'#weekly'
+  const hash='#source='+encodeURIComponent(name)
   if(location.hash!==hash)history.pushState(null,'',hash)
  }
- render()
+ go('weekly','',true,'direct')
 }
 function fromCard(i){
  const s=records[i].source
  if(sourceMap.has(s))byName(s)
- else go('weekly',s)
+ else {selections.direct=blankFilters();go('weekly',s,false,'direct')}
 }
-$('#clearSource').onclick=()=>byName('')
-function pickSource(){
- directoryTab=0
- modal('<h2 class="directoryTitle">期刊与智库</h2><input id="sourceSearch" type="search" aria-label="查找期刊或智库" placeholder="输入刊名、智库名称或英文缩写"><div class="tabs" id="sourceTabs"></div><div id="sourceList"></div>')
- $('#sourceSearch').oninput=showDirectory
- $('#sourceSearch').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();$('#sourceList button[data-source]')?.click()}}
- showDirectory()
- $('#sourceSearch').focus()
-}
-function directoryChoose(i){directoryTab=i;showDirectory()}
-function showDirectory(){
- $('#sourceTabs').innerHTML=buttons(tabs,directoryTab,'directoryChoose')
- const q=$('#sourceSearch').value.trim().toLocaleLowerCase()
- const hits=sourceNames.filter(s=>(!directoryTab||directoryTab===sourceType(s))&&(!q||s.toLowerCase().includes(q)||(s.match(/[A-Z]/g)||[]).join('').toLowerCase().includes(q)))
- $('#sourceList').innerHTML=(!q&&!directoryTab?'<button onclick="byName(\'\')">全部期刊与智库<small>'+sourceNames.length+' 家</small></button>':'')+hits.map(s=>'<button data-source="'+safe(s)+'" aria-pressed="'+(selectedSource===s)+'">'+cover(s)+'<span>'+safe(s)+'</span><small>'+sourceMap.get(s).count+' 篇</small></button>').join('')+(hits.length?'':'<p>没有匹配的来源</p>')
- all('#sourceList [data-source]').forEach(b=>b.onclick=()=>byName(b.dataset.source))
- $('#sourceList').scrollTop=0
-}
+$('#clearSource').onclick=()=>go('weekly')
+initFilters()
 window.onhashchange=route;route()

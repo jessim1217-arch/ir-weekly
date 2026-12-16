@@ -1,6 +1,6 @@
 let period=4,year=2026
 let geoFilter='',includeOther=false
-let journalFilter='', precise=false, withAbstract=false
+let precise=false, withAbstract=false
 function researchSet(){
  return window.yearData.map((r,n)=>({...r,n,q:Math.ceil(Number(r.month.slice(5))/3),idx:window.publicEdition?-1:data.findIndex(a=>a[9].toLowerCase()===r.url.toLowerCase())}))
 }
@@ -12,7 +12,7 @@ function placeFilter(){
  return '<select aria-label="研究区域和国别" onchange="geoFilter=this.value;hotPage()"><option value="">全部区域与国别</option>'+options.join('')+'</select>'
 }
 function filters26(){
- return '<div class="scopeTools"><select aria-label="分析期刊" onchange="journalFilter=this.value;hotPage()"><option value="">全部期刊</option>'+[...new Set(library.map(r=>r.source))].sort((a,b)=>a.localeCompare(b,'zh')).map(t=>'<option '+(t===journalFilter?'selected':'')+'>'+safe(t)+'</option>').join('')+'</select>'+placeFilter()+'<button aria-pressed="'+precise+'" onclick="precise=!precise;hotPage()">排除估算月份</button><button aria-pressed="'+withAbstract+'" onclick="withAbstract=!withAbstract;hotPage()">仅有摘要</button><button aria-pressed="'+includeOther+'" onclick="includeOther=!includeOther;hotPage()">含疑似非研究条目</button><a href="2026-coverage.csv" download>2026 初始核查表 ↓</a></div>'
+ return '<div class="scopeTools">'+trigger('academic','sources')+trigger('academic','topics')+placeFilter()+'<button aria-pressed="'+precise+'" onclick="precise=!precise;hotPage()">排除估算月份</button><button aria-pressed="'+withAbstract+'" onclick="withAbstract=!withAbstract;hotPage()">仅有摘要</button><button aria-pressed="'+includeOther+'" onclick="includeOther=!includeOther;hotPage()">含疑似非研究条目</button><a href="2026-coverage.csv" download>2026 初始核查表 ↓</a></div>'+chips('academic')
 }
 const library=researchSet()
 const periods=['全年','第一季度','第二季度','第三季度','第四季度']
@@ -41,8 +41,9 @@ function filterAreas(input){
  const q=input.value.trim()
  for(const el of document.querySelectorAll('#metrics details'))el.hidden=!el.querySelector('strong').textContent.includes(q)
 }
+function academicBase(r){return Number(r.month.slice(0,4))===year&&(!geoFilter||r.study?.dims.slice(3).flat().includes(geoFilter))&&(!precise||!r.estimated)&&(!withAbstract||r.abstract||r.hasAbstract)}
 function compare(){
- const all=library.filter(r=>Number(r.month.slice(0,4))===year&&(!geoFilter||r.study?.dims.slice(3).flat().includes(geoFilter))&&(!journalFilter||r.source===journalFilter)&&(!precise||!r.estimated)&&(!withAbstract||r.abstract||r.hasAbstract))
+ const all=library.filter(r=>academicBase(r)&&facetMatch(r,selections.academic))
  const total=all.filter(r=>!period||r.q===period)
  const included=r=>r.study&&(includeOther||r.study.kind!==1)
  const removed=total.filter(r=>!includeOther&&r.study?.kind===1)
