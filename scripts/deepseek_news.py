@@ -1,4 +1,4 @@
-"""DeepSeek only for news. Separate micro-CNY ledger, committed before calls."""
+"""DeepSeek shared micro-CNY ledger for news and academic classification."""
 import os,json,sys,urllib.request,urllib.error,datetime as dt,re,time
 from pathlib import Path as P
 os.chdir(P(__file__).resolve().parents[1])
@@ -8,14 +8,14 @@ ledger=P('news-usage.json')
 def save(data):ledger.write_text(json.dumps(data,indent=2)+'\n')
 def read():return json.loads(ledger.read_bytes()) if ledger.exists() else {}
 def run_id():return os.environ['GITHUB_RUN_ID']+':'+os.environ['GITHUB_RUN_ATTEMPT']
-def reserve():
+def reserve(maximum=730000):
  if not os.getenv('DEEPSEEK_API_KEY'):raise SystemExit('Missing DeepSeek secret')
  data=read();k=month()
  last=data.get(k,{})
  if last.get('run')==run_id():raise SystemExit('Duplicate reservation')
  used=last.get('total',0)
- hold=min(730000,49000000-used)
- if hold<150000:raise SystemExit('DeepSeek monthly guard reached')
+ hold=min(maximum,49000000-used)
+ if hold<175000:raise SystemExit('DeepSeek monthly guard reached')
  data[k]=dict(total=used+hold,reserved=hold,run=run_id())
  save(data)
 class Direct(urllib.request.HTTPRedirectHandler):

@@ -1,0 +1,44 @@
+name: DeepSeek academic analysis
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["IR Update"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: ir-writer
+  cancel-in-progress: false
+jobs:
+  academic:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name "IR Weekly"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m pip install requests beautifulsoup4 cryptography
+      - name: Hold shared DeepSeek budget
+        id: hold
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: |
+          python scripts/academic.py reserve
+          git add news-usage.json
+          git commit -m "Reserve DeepSeek budget for journal and think tank analysis"
+          git push
+      - name: Classify titles and available abstracts
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          IR_ARCHIVE_KEY: ${{ secrets.IR_ARCHIVE_KEY }}
+        run: python scripts/academic.py run
+      - name: Save validated classifications and settle reservation
+        if: always() && steps.hold.outcome == 'success'
+        run: |
+          git add docs/year-data.js docs/feeds.js news-usage.json
+          git diff --cached --quiet || (git commit -m 'Refresh academic and geographic classifications' && git push)
