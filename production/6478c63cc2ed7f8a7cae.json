@@ -1,0 +1,69 @@
+{
+  "batch": "6478c63cc2ed7f8a7cae",
+  "records": [
+    {
+      "id": "55bc96acc8f6696cdb5e",
+      "status": "verified",
+      "publisherPage": "https://www.routledge.com/Sexual-Violence-Wronged-Bodies-and-Global-Politics/Drumond-Stern-Zalewski/p/book/9781041343943",
+      "date": "2026-12-09",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "性暴力、被视为异端与遭受侵害的身体及全球政治",
+      "summary": "论文集追问，性暴力为何会因受害者身份和所处场域不同而被看见、统计或否认。各章讨论战区、监狱、医疗机构与难民处境，指出种族化、殖民遗产和异性恋规范不仅影响谁容易遭受暴力，也影响谁的伤害能被承认、谁能得到保护。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "23e37fa56e5d35de563d",
+      "status": "forthcoming",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "369c8bbb115b018982a3",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/de/document/doi/10.1515/9781501790638/html",
+      "date": "2026-12-15",
+      "edition": "在线出版",
+      "subjects": [
+        "国家安全",
+        "国际关系史"
+      ],
+      "translation": "准军事化转向：冷战时期的警务与美国的要塞国家",
+      "summary": "作者追问民事警察如何成为美国国家安全体系的一部分。他利用警察部门、联邦机构和国际警务项目等档案，追溯从进步时代到冷战的制度变化，指出国内警务与对外安全项目并非彼此隔绝，部分军事职能也通过维持民事身份的机构得到扩展。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "8e14c2cb6b6b456af42a",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/cambridge-companion-to-indian-politics-and-society/46F0708F926C031C09B3777A9D417B09",
+      "date": "2026-12-10",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "剑桥印度政治与社会指南",
+      "summary": "论文集追问，1989年以来的社会动员如何改变印度独立后形成的政治制度和国家观念。各章从联邦制、地区政党、社会运动等层面切入，指出经济自由化、反种姓动员和印度教民族主义重塑了制度运作与政治参与，需要将精英权力和社会动员放在一起考察。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "e6554e7c74f2cbb146a8",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63809",
+      "date": "2026-12-09",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "人工智能时代的全球秩序",
+      "summary": "这部论文集追问人工智能如何进入既有国际制度，以及哪些行为体有权改变全球互动规则。作者从政治学、国际法、技术与安全研究等角度讨论治理、伦理、人权和可持续发展，把人工智能的技术应用与制度授权区分开来，未将全球秩序的变化归结为单一技术因素。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "e49a21b6db32c2678f77",
+      "status": "excluded"
+    }
+  ]
+}
