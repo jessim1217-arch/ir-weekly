@@ -8,13 +8,6 @@
    "deadline": "2026-12-17T02:30+08:00"
   },
   {
-   "batch": "ec17cb80d2ec0459c166",
-   "category": "book",
-   "count": 6,
-   "file": "dot/jobs/ec17cb80d2ec0459c166.json",
-   "deadline": "2026-12-17T02:30+08:00"
-  },
-  {
    "batch": "1c1b9623f645899663e8",
    "category": "book",
    "count": 6,
@@ -29,5 +22,13 @@
    "deadline": "2026-12-17T02:30+08:00"
   }
  ],
- "generated": "2026-12-16T18:24+08:00"
+ "generated": "2026-12-16T18:24+08:00",
+ "lastReview": {
+  "time": "2026-12-16T18:29+08:00",
+  "accepted": {
+   "book": 3,
+   "bookDeferred": 3
+  },
+  "needsBackup": {}
+ }
 }
