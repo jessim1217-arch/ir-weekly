@@ -115,6 +115,29 @@ li{font-size:14px;padding:6px}
 .metric span:last-child b{background:#bfc4ce}
 .method{color:var(--dim);font-size:13px}
 .results{flex-wrap:wrap}
+.paired{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:12px 0 0}
+.paired>div{border-left:3px solid var(--link);padding:2px 12px}
+.paired>div+div{border-color:#bfc4ce}
+.paired p{margin:4px 0 0;font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}
+.studyTabs{max-width:100%;flex-wrap:wrap}
+.splitTitle{margin:18px 0 10px;font-size:13px;color:var(--dim);font-weight:600}
+.studyInfo{border-top:1px solid var(--line);padding:14px 0;margin:14px 0;font-size:13px;line-height:1.9}
+.studyInfo div small{display:inline-block;min-width:90px}
+.countryFind,.areaFilter{width:100%;border-radius:6px;background:var(--mid);padding:8px 9px;margin-bottom:10px}
+.areaFilter{max-width:290px;background:var(--top)}
+.countryFind:focus-visible,.areaFilter:focus-visible{outline:2px solid var(--blue)}
+#sub>select[aria-label="年份"]{margin-bottom:10px}
+.matrix{font-variant-numeric:tabular-nums}
+@media(max-width:700px){
+ .paired{grid-template-columns:1fr;gap:12px}
+ .results .studyTabs{display:flex;gap:3px;background:none;justify-content:flex-start}
+ .results .studyTabs button{padding:6px;font-size:12px}
+ .results .studyTabs button.on{background:var(--active)}
+ .metric .matrix{grid-template-columns:1fr 1.24fr 1.24fr;gap:6px}
+ .metric .paper{display:flex;padding:10px 0;gap:8px}
+ .metric .paper small{font-size:11px}
+ .metric .paper strong{font-size:13px}
+}
 @media(max-width:650px){.matrix{gap:8px;font-size:12px}.results .tabs button{padding:4px 7px}}
 .periods,.quarters{display:grid;gap:8px;grid-template-columns:repeat(5,1fr)}
 .periods button{background:var(--top);padding:8px 0}

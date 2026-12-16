@@ -13,6 +13,12 @@ function titleMarkup(r){
  if(lang===0&&r.zhTitle)return part(r.zhTitle,'zh-CN')
  return safe(r.title)+' <small>译名待补</small>'
 }
+function studyInfo(r){
+ if(!r.study)return '<p>'+safe(r.labels.join(' · '))+'</p>'
+ const labels=r.study.dims.map((xs,i)=>xs.length?'<div><small>'+studyTabs[i]+'</small>'+safe(xs.join(' · '))+'</div>':'').join('')
+ const evidence=r.study.abstract?'依据原题及摘要':r.study.sourceHost?'依据原题及同题检索片段 · '+safe(r.study.sourceHost):'仅依据原题'
+ return '<div class="studyInfo"><small>DeepSeek · '+evidence+(r.study.kind===1?' · 疑似非研究条目':'')+'</small>'+labels+'</div>'
+}
 const records=[...library,...feeds.items]
 for(const [i,r] of records.entries()){
  r.id=i;r.ai=language[r.url]||{}
@@ -20,7 +26,7 @@ for(const [i,r] of records.entries()){
  const other=window.alternateTitles[r.url]||r.ai.title||''
  r.zhTitle=originalChinese?r.title:other
  r.enTitle=originalChinese?other:r.title
- r.labels=r.kind==="news"?r.tags[0]:[...new Set([...r.tags[0],...(r.ai.topics||[]),...(r.ai.regions||[])])]
+ r.labels=r.study?[...new Set(r.study.dims.flat())]:r.kind==="news"?r.tags[0]:[...new Set([...r.tags[0],...(r.ai.topics||[]),...(r.ai.regions||[])])]
  const d=r.basis.match(/(\d{4})-(\d{1,2})-(\d{1,2})/)
  r.when=r.date||(d?d[1]+'-'+d[2].padStart(2,'0')+'-'+d[3].padStart(2,'0'):r.seen||r.month)
  r.dateLabel=r.cn&&r.issue?r.month.slice(0,4)+' 年第 '+r.issue+' 期':r.when
@@ -32,7 +38,7 @@ const sorted=records.slice().sort((a,b)=>b.when.localeCompare(a.when))
 function toggle(i){const u=records[i].url;saved.has(u)?saved.delete(u):saved.add(u);localStorage.setItem('ir-saved',JSON.stringify([...saved]));render()}
 async function openRecord(r){
  const v=r.ai
- modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div><p>'+safe(r.labels.join(' · '))+'</p><a target="_blank" rel="noopener" href="'+link(r.url)+'">阅读原文 ↗</a>'+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
+ modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div>'+studyInfo(r)+'<a target="_blank" rel="noopener" href="'+link(r.url)+'">阅读原文 ↗</a>'+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
  const el=$('#original')
  if(v.license)el.insertAdjacentHTML('afterend','<p><a href="'+link(v.license)+'" target="_blank" rel="noopener">原作许可 · '+(v.license.includes('/by-nc/')?'CC BY-NC':'CC BY')+' 4.0 ↗</a>　中文由 Qwen 翻译</p>')
  let original=v.original
@@ -91,22 +97,25 @@ function sources(){go('sources')}function archive(){go('archive')}function favor
 function intro(t){return '<div class="intro"><div class="kicker">IR WEEKLY</div><h1>'+t+'</h1></div>'}
 function groups(p){
  const src=p==='sources',ar=p==='archive'
- const sets=ar?['按月归档']:src?['中文期刊','外文期刊','智库与媒体']:['主要议题','区域国别']
+ const sets=ar?['按月归档']:src?['中文期刊','外文期刊','智库与媒体']:['主要议题','研究区域','国别与地区']
  const rows=records.filter(r=>r.kind!=='news')
  let keys=[]
- $('#sub').innerHTML=intro(src?'监控来源':ar?'往期归档':'主题')+'<p class="method">'+(src?'数字为累计收录。外文按 OOIR 可见的 49 刊与补位刊 International Relations 统计。最近检出含重复及非论文条目，零结果标待查。新闻索引可能含活动与人物页。':ar?'按发表月或估算月归档。智库缺少发布日期时按首次收录月归档。':'期刊与智库按关键词及 Qwen 分类，区域国别随翻译任务逐步补充。')+'</p><div class="groups">'+sets.map((name,i)=>{
+ $('#sub').innerHTML=intro(src?'监控来源':ar?'往期归档':'主题')+'<p class="method">'+(src?'数字为累计收录。外文按 OOIR 可见的 49 刊与补位刊 International Relations 统计。最近检出含重复及非论文条目，零结果标待查。新闻索引可能含活动与人物页。':ar?'按发表月或估算月归档。智库缺少发布日期时按首次收录月归档。':'DeepSeek 已处理 '+rows.filter(r=>r.study).length+' / '+rows.length+' 条期刊与智库题录。点击标签查看相关文章。')+'</p><div class="groups">'+sets.map((name,i)=>{
  const map=new Map()
  if(src&&i===2)for(const s in feeds.status)map.set(s,0)
  for(const r of src?records:rows){
- const labels=src?((r.kind?2:r.cn?0:1)===i?[r.source]:[]):ar?[r.month]:i?r.ai.regions||[]:[...new Set([...r.tags[0],...(r.ai.topics||[])])]
+ const labels=src?((r.kind?2:r.cn?0:1)===i?[r.source]:[]):ar?[r.month]:r.study?.dims[[0,3,4][i]]||[]
  for(const k of labels)map.set(k,(map.get(k)||0)+1)
  }
- return '<div class="group"><h3>'+name+'</h3>'+[...map].sort((a,b)=>ar?b[0].localeCompare(a[0]):b[1]-a[1]).map(([k,n])=>{
+ return '<div class="group"><h3>'+name+'</h3>'+(!src&&!ar&&i===2?'<input class="countryFind" aria-label="查找国别或地区" placeholder="查找国别或地区" oninput="findCountry(this)">':'')+[...map].sort((a,b)=>ar?b[0].localeCompare(a[0]):b[1]-a[1]).map(([k,n])=>{
  const count=health.counts[k]??feeds.status[k]?.[1]
  return '<button data-key="'+(keys.push(k)-1)+'">'+(src?cover(k):'')+'<span>'+safe(k)+(src?(count>0?' · '+safe(health.checks?.[k]||'最近检出')+' · '+count+' 条':' · 待查'):'')+'</span><small>'+n+'</small></button>'
  }).join('')+'</div>'
  }).join('')+'</div>'
  all('[data-key]').forEach(b=>b.onclick=()=>sourceMap.has(keys[b.dataset.key])?byName(keys[b.dataset.key]):go('weekly',keys[b.dataset.key]))
+}
+function findCountry(input){
+ for(const button of input.parentElement.querySelectorAll('button'))button.hidden=!button.querySelector('span').textContent.includes(input.value.trim())
 }
 function selectHot(i){newsView=i===1;history.replaceState(null,'',newsView?'#news':'#hot');hotPage()}
 function hotPage(){
@@ -121,7 +130,18 @@ $('.hero .kicker').insertAdjacentHTML('beforeend','　<button id="week" style="c
 $('#week').onclick=()=>go('weekly',scope==='近七天'?'':'近七天')
 const chooser=$('.tools select');chooser.options[0].value=''
 chooser.add(new Option('已译摘要 · '+library.filter(r=>r.ai.zh).length,'已译摘要'))
-for(const t of new Set(records.flatMap(r=>r.labels)))chooser.add(new Option(t,t))
+const listed=new Set()
+for(const i of [0,3,4,1,2]){
+ const options=document.createElement('optgroup')
+ options.label=studyTabs[i]
+ const labels=new Set(records.flatMap(r=>r.study?.dims[i]||(!i?r.labels:[])))
+ for(const t of [...labels].sort((a,b)=>a.localeCompare(b,'zh'))){
+  if(listed.has(t))continue
+  listed.add(t)
+  options.append(new Option(t,t))
+ }
+ chooser.append(options)
+}
 chooser.onchange=()=>{filter=chooser.value;limit=36;render()}
 all('#mode button').forEach((b,i)=>b.onclick=()=>{mode=i;localStorage.setItem('ir-mode',i);render()})
 all('#lang button').forEach((b,i)=>b.onclick=()=>{lang=i;localStorage.setItem('ir-lang',i);render()})
