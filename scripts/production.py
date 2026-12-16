@@ -66,7 +66,7 @@ def prepare():
           concepts=academic.ideas, methods=academic.methods, regions=academic.regions))
     active={x['url'] for j in inbox['jobs'] for x in json.loads(jobfile(j['batch']).read_bytes())['records']}
     buckets={'academic':[], 'news':[], 'report':[]}
-    for u,r in index.items():
+    for u,r in sorted(index.items(),key=lambda pair:lang.get(pair[0],{}).get('lastCheck','')):
         if u in active:continue
         k=briefing.group(r)
         row=briefing.material(r,lang)
@@ -74,7 +74,7 @@ def prepare():
         if not names.get(u):todo.append('translation')
         if k=='news':
             if 'newsTopics' not in r:todo.append('topics')
-            if ('topics' in todo or r.get('eventChecked') is False) and not r.get('eventChecked'):todo.append('events')
+            if r.get('eventChecked') is False or ('topics' in todo and not r.get('eventChecked')):todo.append('events')
         else:
             if not r.get('study'):todo.append('study')
             if k=='en' and u in src and u not in translated:
@@ -166,6 +166,7 @@ def apply_field(x,y,f):
             return True
     if f=='summary':
         v=lang.setdefault(u,{})
+        v['lastCheck']=NOW.isoformat(timespec='minutes')
         if v.get('reportChecked') or u in src or v.get('original'):return True
         if y.get('status') in ('hasAbstract','notArticle'):
             v.update(reportChecked=True,reportStatus=y['status'])
@@ -206,7 +207,7 @@ def merge():
         batch=j['batch']
         rows=json.loads(jobfile(batch).read_bytes())['records']
         out=receipt(batch)
-        if not out and NOW<dt.datetime.fromisoformat(j['deadline']):
+        if not out.get('records') and NOW<dt.datetime.fromisoformat(j['deadline']):
             keep.append(j)
             continue
         valid=[y for y in out.get('records',[]) if isinstance(y,dict) and isinstance(y.get('id'),str)]
@@ -229,9 +230,11 @@ def merge():
                     index[u]['eventChecked']=False
                     missing.setdefault(u,[]).append('events')
     inbox['jobs']=keep
+    pending=Counter(k for tasks in missing.values() for k in tasks)
+    if done or pending:
+        inbox['lastReview']=dict(time=NOW.isoformat(timespec='minutes'),accepted=dict(done),needsBackup=dict(pending))
     persist()
     write(PLAN,missing)
-    pending=Counter(k for tasks in missing.values() for k in tasks)
     print('Dot accepted',dict(done),'fallback fields',dict(pending),'waiting batches',len(keep))
     if os.getenv('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'],'a') as stream:
@@ -283,6 +286,7 @@ def backup_ds(plan,client):
         ds.curate(selected,client)
         feeds['events']=selected['events']+feeds.get('events',[])
         if selected['events']:
+            feeds['digestTime']=selected['digestTime']
             for r in selected['items']:r['eventChecked']=True
     todo=[]
     for r in subset('study'):
