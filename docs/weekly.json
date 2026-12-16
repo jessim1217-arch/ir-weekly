@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-16T18:42+08:00",
+ "generatedBeijing": "2026-12-16T18:49+08:00",
  "start": "2026-12-10",
  "end": "2026-12-16",
  "firstIndexed": {
@@ -375,11 +375,11 @@
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 47,
-  "firstIndexed": 47,
-  "published": 11,
+  "total": 58,
+  "firstIndexed": 58,
+  "published": 12,
   "failedPrefixes": [],
-  "pending": 1898
+  "pending": 1883
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 1838,
