@@ -110,5 +110,13 @@
   "ABC News": [
     "https://abcnews.go.com/abcnews/internationalheadlines",
     "/International/"
+  ],
+  "WIRED": [
+    "https://www.wired.com/feed/rss",
+    "^/story/[^/]+/?$"
+  ],
+  "MIT Technology Review": [
+    "https://www.technologyreview.com/feed/",
+    "^/20\\d{2}/\\d{2}/\\d{2}/\\d+/"
   ]
 }

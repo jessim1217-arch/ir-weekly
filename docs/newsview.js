@@ -1,5 +1,5 @@
 let eventLimit=6,reportLimit=35
-const newsAliases={'Reuters':'路透社','Associated Press':'美联社','The New York Times':'纽约时报','Fox News':'福克斯新闻','ABC News':'美国广播公司','BBC':'英国广播公司','The Guardian':'卫报','DW':'德国之声','Al Jazeera':'半岛电视台'}
+const newsAliases={'WIRED':'连线','MIT Technology Review':'麻省理工科技评论','Reuters':'路透社','Associated Press':'美联社','The New York Times':'纽约时报','Fox News':'福克斯新闻','ABC News':'美国广播公司','BBC':'英国广播公司','The Guardian':'卫报','DW':'德国之声','Al Jazeera':'半岛电视台'}
 function mediaLabel(s){return newsAliases[s]?newsAliases[s]+' · '+s:s}
 function optionsFor(values,selected,caption,display=x=>x){
  return (caption?'<option value="">'+caption+'</option>':'')+values.map(x=>'<option value="'+safe(x)+'" '+(x===selected?'selected':'')+'>'+safe(display(x))+'</option>').join('')
