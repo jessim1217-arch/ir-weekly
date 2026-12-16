@@ -1,0 +1,58 @@
+{
+  "batch": "13a49c1c001644ee9580",
+  "records": [
+    {
+      "id": "3e06911a1f1536fbc79a",
+      "status": "unavailable"
+    },
+    {
+      "id": "a261aae09be4d03e1685",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/hardcover/9780691290379/marketing-radicalism",
+      "date": "2026-10-13",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "营销激进主义：当代匈牙利极右翼民粹主义的文化生产",
+      "summary": "作者追问匈牙利极右翼民粹主义如何在选举之外扩大影响。她考察服装、旅游纪念品等文化商品及其生产与消费，指出民粹主义也通过日常文化实践重塑国族身份和文化公民身份，而不只是依靠政党动员或政治话语。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "77d5a1874342d85d9110",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/the-black-sojourner-press/9780231566612/",
+      "date": "2026-09-15",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "黑人旅人报刊：从解放到去殖民化的黑人期刊文化实验",
+      "summary": "作者追踪多代跨境流动的黑人报刊编辑，并阅读美国、西非和英国的期刊，考察报刊如何把不同地方的政治议题联系起来。她指出，编辑与刊物的迁移并非只是在传播既有思想，也改变了黑人政治文化和文学表达的形成方式。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "803f74f6e7ad65fa9c9d",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300279993/reboot/",
+      "date": "2026-06-23",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "重启：人工智能与拯救民主的竞赛",
+      "summary": "作者追问民主制度能否主动设计和治理人工智能，让它改善公共决策而非加强权力集中。她结合在政府工作的经验，考察欧洲城市的公众参与、拉美立法和美国州政府的服务实践，强调民主成效取决于制度如何使用技术及让公民参与，而非技术自身。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "ea9833323024c0b6f954",
+      "status": "unavailable"
+    },
+    {
+      "id": "00df8714eca7c0227c04",
+      "status": "forthcoming",
+      "date": "2027-01-26"
+    }
+  ]
+}
