@@ -127,7 +127,7 @@ def collect_news(ds=None):
   added=0
   for key,r in recent.items():
    if r['url'] in seen or (s,key) in titles:continue
-   seen.add(r['url']);titles.add((s,key));current.append(r);added+=1
+   seen.add(r['url']);titles.add((s,key));r["seen"]=day;current.append(r);added+=1
   print(s,len(recent),'new',added,flush=True)
  old['items']=sorted(current,key=lambda r:r['date'],reverse=True)
  old['newsTime']=dt.datetime.now(TZ).strftime('%Y-%m-%d %H:%M')

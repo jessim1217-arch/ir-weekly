@@ -1,0 +1,37 @@
+name: IR Weekly briefing and trial
+on:
+  schedule:
+    - cron: '37 2,14 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ir-writer
+  cancel-in-progress: false
+jobs:
+  brief:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check isolated results as data only
+        run: |
+          git fetch --depth=1 origin refs/heads/dot-trial
+          batch=$(python -c 'import json;print(json.load(open("docs/dot-trial.json"))["batch"])')
+          if git cat-file -e "FETCH_HEAD:results/$batch.json" 2>/dev/null; then
+            git show "FETCH_HEAD:results/$batch.json" > "$RUNNER_TEMP/result.json"
+            python scripts/trial_check.py "$RUNNER_TEMP/result.json"
+          else
+            echo "Waiting for Dot result for $batch" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Refresh the weekly snapshot and blind test
+        if: always() && !cancelled()
+        run: |
+          python scripts/briefing.py
+          git config user.name 'IR Weekly'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/weekly.md docs/weekly.json docs/dot-trial.json
+          git diff --cached --quiet || (git commit -m 'Refresh public briefing and blind trial' && git push)

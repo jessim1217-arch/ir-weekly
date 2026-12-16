@@ -1,0 +1,381 @@
+{
+ "generatedBeijing": "2026-12-16T17:11+08:00",
+ "start": "2026-12-10",
+ "end": "2026-12-16",
+ "firstIndexed": {
+  "cn": 63,
+  "en": 246,
+  "think": 0,
+  "news": 393
+ },
+ "published": {
+  "cn": 0,
+  "en": 32,
+  "think": 124,
+  "news": 544
+ },
+ "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
+ "unknownFirstSeen": {
+  "cn": 893,
+  "en": 2729,
+  "think": 309,
+  "news": 160
+ },
+ "journalCheck": "2026-12-16",
+ "newsCheck": "2026-12-16 16:57",
+ "thinkCheck": "2026-12-16",
+ "zeroOrFailedJournals": [],
+ "zeroOrFailedFeeds": [],
+ "manualSearchAll": 12,
+ "missingTitlesAll": 0,
+ "missingAcademicAnalysisAll": 0,
+ "topics": {
+  "cn": [],
+  "en": [
+   [
+    "外交政策",
+    10
+   ],
+   [
+    "冲突与和平",
+    5
+   ],
+   [
+    "国际秩序与战略",
+    5
+   ],
+   [
+    "国际组织",
+    4
+   ],
+   [
+    "军事议题",
+    4
+   ],
+   [
+    "国际安全",
+    4
+   ]
+  ],
+  "think": [
+   [
+    "国际安全",
+    26
+   ],
+   [
+    "军事议题",
+    19
+   ],
+   [
+    "外交政策",
+    18
+   ],
+   [
+    "冲突与和平",
+    15
+   ],
+   [
+    "国内政治与公共政策",
+    13
+   ],
+   [
+    "前沿科技治理",
+    9
+   ]
+  ],
+  "news": [
+   [
+    "大国关系",
+    98
+   ],
+   [
+    "外交政策",
+    71
+   ],
+   [
+    "冲突与和平",
+    69
+   ],
+   [
+    "军事议题",
+    60
+   ],
+   [
+    "国际安全",
+    59
+   ],
+   [
+    "前沿科技治理",
+    41
+   ]
+  ]
+ },
+ "reading": [
+  {
+   "group": "cn",
+   "source": "太平洋学报",
+   "title": "中国周边板块中的南亚:整体观察、区域特质与合作导向",
+   "alternate": "South Asia within China’s Peripheral Region: A Holistic Overview, Regional Characteristics, and Cooperation-Oriented Directions",
+   "published": "",
+   "indexed": "2026-12-16",
+   "topics": [
+    "区域一体化",
+    "外交政策"
+   ],
+   "url": "https://shisu.dps.qikan.cn/pc/maga/text-read?id=d8d020261001"
+  },
+  {
+   "group": "cn",
+   "source": "政治学研究",
+   "title": "政治主体性视角下党的领导新阐释",
+   "alternate": "A New Interpretation of the Party’s Leadership from the Perspective of Political Subjectivity",
+   "published": "",
+   "indexed": "2026-12-16",
+   "topics": [
+    "国内政治与公共政策"
+   ],
+   "url": "https://ncpssd.org/Literature/articleinfo?id=ZZXYJ2026005001&type=journalArticle&nav=1&langType=1"
+  },
+  {
+   "group": "en",
+   "source": "Millennium-Journal of International Studies",
+   "title": "Hindu Nationalism, Eco-Anxiety, and the Imminent End of the Ganges",
+   "alternate": "印度教民族主义、生态焦虑与恒河的迫近终结",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "气候与环境",
+    "民族与宗教"
+   ],
+   "url": "https://doi.org/10.1177/03058298261499123"
+  },
+  {
+   "group": "en",
+   "source": "JCMS-Journal of Common Market Studies",
+   "title": "Small States and the Politics of Institutional Choice: Voting Rules in the Common Agricultural Policy",
+   "alternate": "小国与制度选择的政治：共同农业政策中的投票规则",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "国际贸易"
+   ],
+   "url": "https://doi.org/10.1111/jcms.70207"
+  },
+  {
+   "group": "en",
+   "source": "British Journal of Politics & International Relations",
+   "title": "Vulnerable ‘womenandchildren’ and suffering men: Gendered representations of refugee vulnerability in UK parliamentary debates",
+   "alternate": "弱势的“妇女儿童”与受苦的男性：英国议会辩论中难民脆弱性的性别化表征",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "移民与难民"
+   ],
+   "url": "https://doi.org/10.1177/13691481261513255"
+  },
+  {
+   "group": "en",
+   "source": "Global Studies Quarterly",
+   "title": "Human Protection in Climate Security: Communities of Practices in the EU, NATO, and OSCE",
+   "alternate": "气候安全语境下的人员保护：欧盟、北约与欧安组织中的实践共同体",
+   "published": "2026-12-15",
+   "indexed": "2026-12-16",
+   "topics": [
+    "气候与环境",
+    "国际安全",
+    "国际组织"
+   ],
+   "url": "https://doi.org/10.1093/isagsq/ksag164"
+  },
+  {
+   "group": "en",
+   "source": "World Trade Review",
+   "title": "Accession Duration to the WTO: The Content of Commitments, Democracy, and Economic Size",
+   "alternate": "加入世界贸易组织的时长：承诺内容、民主制度与经济体量",
+   "published": "2026-12-14",
+   "indexed": null,
+   "topics": [
+    "国际贸易",
+    "国际组织"
+   ],
+   "url": "https://doi.org/10.1017/s1474745626101736"
+  },
+  {
+   "group": "en",
+   "source": "Cooperation and Conflict",
+   "title": "Fear, anxiety, and inclusivity: Kashmiri identities during disaster and conflict",
+   "alternate": "恐惧、焦虑与包容性：灾难与冲突中的克什米尔身份认同",
+   "published": "2026-12-13",
+   "indexed": null,
+   "topics": [
+    "冲突与和平"
+   ],
+   "url": "https://doi.org/10.1177/00108367261515027"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "From Leverage to Durable Influence: American Power in the Indo-Pacific - Carnegie Endowment for International Peace",
+   "alternate": "从杠杆到持久影响力：美国在印太地区的实力——卡内基国际和平基金会",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "大国关系",
+    "国际秩序与战略"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnJhbmJLdjFzYnV5Qjlib0g2YXdTVDdMVEMzUy1QcDhicm1DMnFLRGVFOXBweHNydU9rVkRyNEx0NzFUd1dIejg3RF9Zd3dLeno4RUxGYXctMnlkMlJHN2hyQlNXOWdLVkRTb3FCMHN6R3BUTklJR1dKM2trckxVNHc0SUNmcHF4ZEt1dlRLQS1URnFubjdNT3lRV2pLOXJNSC1iZnNkU3NTOUJ5RTRBRmdHa0FUTDQ"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "News Literacy Survey, Spring 2026 - RAND",
+   "alternate": "新闻素养调查，2026年春季——兰德公司",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "传播与舆论",
+    "教育与文化"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0hDbWRtbU9IV0tqWDdTOUc5blE2ZTY5VlI5cTg0LXcyN1dHU012blo4dUkxN05KOFYzZnNVZXl0YkJ2Z1JlbmZmeHlGeVhON19iMlZMNFZXQllESjJIOFR0MVNNZW44OS1JZ2VsRGF1Z2RWcHk5ZWhpdWtwSXlCU1NwSTBIaVNfeUdGVmVZOGJqSXEyVVRWcFVUYjdFU1l5Nk5MZm9SamNaZ1VzMEZUeF9EMmtXSldpbzVnbWNPOTZBTHVu"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
+   "alternate": "比刀剑更强大：欧盟应对美国科技胁迫的法律武器库",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "外交政策",
+    "科技治理"
+   ],
+   "url": "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/"
+  },
+  {
+   "group": "think",
+   "source": "IISS",
+   "title": "Japan’s 2026: the year in review with Dr Mireya Solís and Professor Adam Liff - The International Institute for Strategic Studies",
+   "alternate": "日本2026年：与米雷娅·索利斯博士和亚当·利夫教授一起回顾这一年——国际战略研究所",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "外交政策"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkc0dTFpOXBtcWEwRl9IaEZHSV9SNHUzLTlOTENDdkVieS15WE9QU1JncGMtOWw1bGp0MTRVd0JuTUlKOHVrYy1BeWJFcFh3SEhSaDRndmV6aWhwSU0xbGlrVHhucDVBQlR6d3Rhdm9WeVRNYWViREVLaEF6VEhURU1RUXk1OExWeTNTb2ZLS3ZnX3FNa1BFbV8wNDFKSUdQZmdYUWlmamZITlEzUGhzWjhqOC03blZUXzZ6cUpHVXZCMGc"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "FSB Centre 16: Putin’s hackers trying to plunge Britain into darkness - Royal United Services Institute (RUSI)",
+   "alternate": "FSB第16中心：普京的黑客试图让英国陷入黑暗——皇家联合军种研究所（RUSI）",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "国际安全",
+    "科技治理"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTllYQ1JqN1BsNHJQQTRRWHh1RkZjVUdHV0xlOEloMC15d0thRV9Sb3BWR2pyeURPSl9SR2dMRnM0VU9qbk8tT2VGSzBwVzBfcGYxaFFNSlJVNW92TktuZTB6bWpoQkVReEktV2x0UlRRQ0hac0loY2hCVWkzNGZOOGJTM3cxUE5MTGhKOVpCU3dWZ2wwb2paSkw5RVFBcUJ3aTRtWWhZaENUWXlhY3c"
+  },
+  {
+   "group": "think",
+   "source": "SWP",
+   "title": "Julian Kuttig - Stiftung Wissenschaft und Politik (SWP)",
+   "alternate": "朱利安·库蒂格——德国科学与政治基金会（SWP）",
+   "published": "2026-12-15",
+   "indexed": null,
+   "topics": [
+    "冲突与和平",
+    "国内政治与公共政策",
+    "政治暴力与恐怖主义"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hQXh3N1UwY0tZNUdwUE8xTXYxYi0xbFNVcGRDVWRpTEFFRHk0QUQyYW5ZZ04ySW9GVjhRZzRjc1M4ZkR0ZDdBb0huNnFfYU1CWDlpalNzQm5HYmpJYWxvMG90TnU"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "拼凑作战体系 发展先进武器 日本安保政策转向释放危险信号",
+   "alternate": "Piecing Together a Combat System, Developing Advanced Weapons: Japan’s Shift in Security Policy Sends Out Dangerous Signals",
+   "published": "2026-12-16",
+   "indexed": "2026-12-16",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "url": "https://www.chinanews.com.cn/gj/2026/12-16/10749557.shtml"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“欢迎习主席来迈阿密！”",
+   "alternate": "“Welcome President Xi to Miami!”",
+   "published": "2026-12-16",
+   "indexed": "2026-12-16",
+   "topics": [
+    "外交政策",
+    "大国关系"
+   ],
+   "url": "https://world.people.com.cn/n1/2026/1216/c1002-40852541.html"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "泽连斯基称如能停战愿下台且不再参选",
+   "alternate": "Zelenskyy says he is willing to step down and not run for office again if a ceasefire can be achieved.",
+   "published": "2026-12-16",
+   "indexed": "2026-12-16",
+   "topics": [
+    "外交政策",
+    "冲突与和平"
+   ],
+   "url": "https://www.news.cn/world/20261216/513d2528bf614bacae202a01b3ad2e3f/c.html"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "也门胡塞武装称打击沙特多个目标",
+   "alternate": "Yemen’s Houthi forces say they targeted several locations in Saudi Arabia.",
+   "published": "2026-12-16",
+   "indexed": "2026-12-16",
+   "topics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
+   ],
+   "url": "https://news.cctv.com/2026/12/16/ARTI1VtUOxvx9qBjhyi6FeQO261216.shtml"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "alternate": "特朗普在G20峰会闭幕时表示，普京希望达成协议，但泽连斯基并不愿意",
+   "published": "2026-12-16",
+   "indexed": "2026-12-16",
+   "topics": [
+    "全球治理",
+    "国际组织",
+    "大国关系",
+    "冲突与和平"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+   "alternate": "食品、卫生纸和现金：新西兰民众在新一轮网络攻击潮中被建议储备必需品",
+   "published": "2026-12-16",
+   "indexed": "2026-12-16",
+   "topics": [
+    "国际安全",
+    "科技治理",
+    "前沿科技治理"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks"
+  }
+ ],
+ "abstractQueueAtLastCheckpoint": {
+  "total": 1838,
+  "translated": 1838,
+  "updated": "2026-12-16T08:46:25Z"
+ }
+}
