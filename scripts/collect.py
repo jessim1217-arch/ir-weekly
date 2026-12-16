@@ -56,7 +56,7 @@ if __name__=='__main__':
  old=load('feeds',dict(items=[],status={}))
  records={r['url']:r for r in old['items']}
  with ThreadPoolExecutor(4) as pool:
-  for s,result in pool.map(collect,enumerate(sources.items())):
+  for s,result in pool.map(collect,enumerate(list(sources.items())[:12])):
    old['status'][s]=[day,len(result)]
    for u,r in result.items():records.setdefault(u,r)
  old['items']=sorted(records.values(),key=lambda r:r['date'],reverse=True)

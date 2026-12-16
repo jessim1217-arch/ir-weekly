@@ -21,3 +21,6 @@ rules[0].update({
 '移民与难民':r'移民|难民|难民署|migration|migrants?|refugee|asylum'
 })
 rules[0].pop('气候治理',None)
+
+rules[0]['前沿科技治理']=rules[0]['科技治理']+r'|人工智能治理|大模型|算法监管|量子|芯片管制|数据主权|数字主权|算力|生成式|深度伪造|网络治理|\b(quantum|advanced chips?|chip controls?|foundation models?|generative ai|frontier technolog\w*|emerging technolog\w*|deepfakes?|digital sovereignty|data governance|algorithmic regulation|artificial intelligence)\b'
+rules[0]['军事议题']=r'军事|军队|军演|军费|军备|军控|防务|国防|武装力量|海军|空军|陆军|军方|联演|军力|军售|军工|驻军|空袭|战机|防长|航母|防空|无人机|导弹|舰队|北约|军舰|\b(military|armed forces|armed conflict|defen[sc]e|troops?|naval|navy|armies|army|air force|pentagon|NATO|arms control|arms race|airstrikes?|drones?|missiles?|warships?|joint exercises?|forces deployment)\b'

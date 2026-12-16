@@ -52,7 +52,7 @@
     "/gj/"
   ],
   "人民网": [
-    "http://www.people.com.cn/rss/world.xml",
+    "https://world.people.com.cn/",
     "/n1/"
   ],
   "新华网": [
@@ -78,5 +78,37 @@
   "Al Jazeera": [
     "https://www.aljazeera.com/xml/rss/all.xml",
     "/news/"
+  ],
+  "观察者网": [
+    "https://www.guancha.cn/column/JunShi?s=dhjunshi",
+    "/.*20\\d\\d_\\d\\d_\\d\\d_"
+  ],
+  "澎湃新闻": [
+    "https://www.thepaper.cn/list_25429",
+    "/newsDetail_forward_"
+  ],
+  "TWZ": [
+    "https://www.twz.com/feed",
+    "/[^/]+/"
+  ],
+  "Reuters": [
+    "https://www.reuters.com/world/",
+    "/world/"
+  ],
+  "Associated Press": [
+    "https://apnews.com/world-news",
+    "/article/"
+  ],
+  "The New York Times": [
+    "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "/(20|live/20)"
+  ],
+  "Fox News": [
+    "https://moxie.foxnews.com/google-publisher/world.xml",
+    "/world/"
+  ],
+  "ABC News": [
+    "https://abcnews.go.com/abcnews/internationalheadlines",
+    "/International/"
   ]
 }

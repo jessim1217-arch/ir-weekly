@@ -9,7 +9,7 @@ src=unpack('scripts/source.bin')
 translations=unpack('scripts/translations.bin')
 before=len(translations)
 a=load('year-data',[])
-b=load('feeds',{})['items']
+b=[r for r in load('feeds',{})['items'] if r['kind']=='think']
 db=load('language',{})
 topics=list(rules[0])
 regions='中国 美国 欧洲 俄罗斯 中亚 东亚 东南亚 南亚 中东 非洲 拉美 大洋洲 北极 全球'.split()

@@ -1,0 +1,57 @@
+name: News every 12 hours
+on:
+  schedule:
+    - cron: '17 0,12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ir-writer
+  cancel-in-progress: false
+jobs:
+  news:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          git config user.name 'IR Weekly'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python -m pip install requests beautifulsoup4 lxml
+      - name: Reserve independent provider budgets
+        id: hold
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: |
+          if python scripts/deepseek_news.py reserve; then
+            git add news-usage.json
+            echo "ds=yes" >> "$GITHUB_OUTPUT"
+          fi
+          if python scripts/qwen.py reserve 380000; then
+            git add usage.json
+            echo "mt=yes" >> "$GITHUB_OUTPUT"
+          fi
+          git diff --cached --quiet || (git commit -m 'Reserve news and title budgets' && git push)
+      - name: Search and group reports with DeepSeek
+        if: steps.hold.outputs.ds == 'yes'
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python scripts/deepseek_news.py news
+      - name: Collect public feeds when AI budget is exhausted
+        if: steps.hold.outputs.ds != 'yes' || failure()
+        run: python scripts/news.py
+      - name: Translate titles with Qwen
+        if: steps.hold.outputs.mt == 'yes' && steps.hold.outcome == 'success' && !cancelled()
+        env:
+          QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
+        run: python scripts/titles.py
+      - name: Publish news and settle usage
+        if: always() && steps.hold.outcome == 'success'
+        run: |
+          git add docs
+          git add -u -- .
+          git diff --cached --quiet || (git commit -m 'Update news, event digests and translations' && git push)
