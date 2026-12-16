@@ -1,0 +1,40 @@
+{
+ "batch": "0ae34e2019882afcd74c",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "China’s Biotechnology Landscape: An Emergent Innovator Still Interdependent with the West",
+   "url": "https://www.csis.org/analysis/chinas-biotechnology-landscape-emergent-innovator-still-interdependent-west",
+   "id": "002c7d98d424253bbeff",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Foreign Adversaries Are Targeting AI and Tech Companies. It’s Time to Shore Up Defenses",
+   "url": "https://www.csis.org/analysis/foreign-adversaries-are-targeting-ai-and-tech-companies-its-time-shore-defenses",
+   "id": "58c015bd3c43cdf4f649",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "Brookings",
+   "title": "Today’s evolving drug crisis requires new metrics and goals",
+   "url": "https://www.brookings.edu/articles/todays-evolving-drug-crisis-requires-new-metrics-and-goals/",
+   "id": "c5ee6399799ced861372",
+   "tasks": [
+    "summary"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-16T18:42+08:00"
+}

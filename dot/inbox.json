@@ -6,9 +6,37 @@
    "count": 3,
    "file": "dot/jobs/7e9d3991e77ef81a337b.json",
    "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "0ae34e2019882afcd74c",
+   "category": "report",
+   "count": 3,
+   "file": "dot/jobs/0ae34e2019882afcd74c.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "79ac912162008f988e7d",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/79ac912162008f988e7d.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "13a49c1c001644ee9580",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/13a49c1c001644ee9580.json",
+   "deadline": "2026-12-17T02:30+08:00"
+  },
+  {
+   "batch": "c8f5220667769218e453",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/c8f5220667769218e453.json",
+   "deadline": "2026-12-17T02:30+08:00"
   }
  ],
- "generated": "2026-12-16T18:24+08:00",
+ "generated": "2026-12-16T18:42+08:00",
  "lastReview": {
   "time": "2026-12-16T18:42+08:00",
   "accepted": {

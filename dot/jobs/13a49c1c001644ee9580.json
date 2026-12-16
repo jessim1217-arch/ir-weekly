@@ -1,0 +1,103 @@
+{
+ "batch": "13a49c1c001644ee9580",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503648227",
+   "source": "Stanford University Press",
+   "title": "Politics of the Periphery: Governance and Elections in Brazil’s Urban Margins",
+   "author": "Martijn Koster",
+   "isbn": [
+    "9781503648227"
+   ],
+   "registered": "2026-10-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "3e06911a1f1536fbc79a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691290393",
+   "source": "Princeton University Press",
+   "title": "Marketing Radicalism: The Cultural Production of Far-Right Populism in Contemporary Hungary",
+   "author": "Virág Molnár",
+   "isbn": [
+    "9780691290393"
+   ],
+   "registered": "2026-10-13",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "a261aae09be4d03e1685"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/bilb22297",
+   "source": "Columbia University Press",
+   "title": "The Black Sojourner Press: Experiments in Black Periodical Culture Between Emancipation and Decolonization",
+   "author": "Marina Bilbija",
+   "isbn": [
+    "9780231564489"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "77d5a1874342d85d9110"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300292411",
+   "source": "Yale University Press",
+   "title": "Reboot: AI and the Race to Save Democracy",
+   "author": "Beth Simone Noveck",
+   "isbn": [
+    "9780300292411"
+   ],
+   "registered": "2026-06-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "803f74f6e7ad65fa9c9d"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674305274",
+   "source": "Harvard University Press",
+   "title": "Harnessing the State: Oppressed Groups and the Pursuit of Radical Democracy",
+   "author": "Hari Ramesh",
+   "isbn": [
+    "9780674305274"
+   ],
+   "registered": "2026-06-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "ea9833323024c0b6f954"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003615798",
+   "source": "Routledge",
+   "title": "Marx and Financialisation: The Political Economy of Financial Capitalism",
+   "author": "Giovanni Scarano",
+   "isbn": [
+    "9781003615798"
+   ],
+   "registered": "2026-12-14",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003615798",
+   "tasks": [
+    "book"
+   ],
+   "id": "00df8714eca7c0227c04"
+  }
+ ],
+ "created": "2026-12-16T18:42+08:00"
+}
