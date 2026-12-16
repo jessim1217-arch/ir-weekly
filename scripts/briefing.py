@@ -55,6 +55,15 @@ def build():
            'missingTitlesAll':sum(not titles.get(r['url']) for r in items),
            'missingAcademicAnalysisAll':sum(not r.get('study') for r in items if group(r)!='news'),
            'topics':{},'reading':[]}
+    bookfile=DOCS/'books.js'
+    if bookfile.exists():
+        catalog=load('books')
+        entries=catalog['items']
+        facts['books']={'checked':catalog.get('checked'),'total':len(entries),
+                        'firstIndexed':sum(start<=b.get('seen','')<=end for b in entries),
+                        'published':sum(start<=b['date']<=end for b in entries),
+                        'failedPrefixes':[k for k,v in catalog['status'].items() if not v['ok']],
+                        'pending':len(load('bookpending')) if (DOCS/'bookpending.js').exists() else 0}
     progress=json.loads((DOCS/'progress.json').read_text('utf8'))
     facts['abstractQueueAtLastCheckpoint']={k:progress.get(k) for k in ['total','translated','updated']}
     for k in ('cn','en','think','news'):
@@ -90,6 +99,9 @@ def build():
             url=x['url'].replace(')','%29').replace('(','%28').replace(' ','%20')
             when=x['published'] or '收录于 '+x['indexed']
             lines.append(f"- [{title}]({url}) · {x['source']} · {when}")
+    if 'books' in facts:
+        info=facts['books']
+        lines+=['','## 学术书籍','',f"已核实 {info['total']} 本，本周入库 {info['firstIndexed']} 本，按出版日计算本周出版 {info['published']} 本。另有 {info['pending']} 条候选书目待核。"]
     lines+=['','## 数据状态','',f"期刊核对日 {health['day']}，智库核对日 {facts['thinkCheck']}，新闻采集时间 {facts['newsCheck']}。",
             f"全库待补译题名 {facts['missingTitlesAll']} 条，待分类学术和智库记录 {facts['missingAcademicAnalysisAll']} 条，仅可手动检索的外文期刊记录 {facts['manualSearchAll']} 条。"]
     (DOCS/'weekly.md').write_text('\n'.join(lines)+'\n',encoding='utf8')

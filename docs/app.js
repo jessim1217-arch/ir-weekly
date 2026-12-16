@@ -110,15 +110,20 @@ function render(){
  return '<article onclick="openRecord(records['+i+'])"><div class="meta"><button class="sourceName" onclick="event.stopPropagation();fromCard('+i+')" title="查看该来源全部文章">'+cover(r.source)+'<span>'+safe(r.source)+'</span></button><button aria-label="收藏" class="save '+(saved.has(r.url)?'on':'')+'" onclick="event.stopPropagation();toggle('+i+')">'+$('#fav svg').outerHTML+'</button></div><div><h2><a href="'+link(r.url)+'" onclick="event.preventDefault()">'+titleMarkup(r)+'</a></h2><div class="by">'+safe([r.dateLabel,r.author].filter(Boolean).join(' · '))+'</div></div>'+(r.ai.zh||r.ai.summary||(r.cn&&r.ai.original)?'<p>'+safe((lang===1?r.ai.original:r.ai.zh)||r.ai.summary||r.ai.original)+'</p>':'')+'<footer><span>'+safe(r.basis==='新闻索引'?'索引':r.kind==='news'?'新闻':r.kind?'智库':'期刊')+'</span>'+safe(f.topics.find(t=>r.labels.includes(t))||(r.labels.includes(scope)&&scope)||r.labels[0]||'')+'<button class="right">详情　›</button></footer></article>'
  }).join('')||'<p>暂无匹配条目</p>'
  $('#more').hidden=rows.length<=limit
+ $('#savedBooks')?.remove()
+ if(page==='saved'&&savedBookCount())$('.hero').insertAdjacentHTML('afterend','<button id="savedBooks" onclick="shelf.pending=false;shelf.saved=true;shelf.subject=shelf.publisher=shelf.year=\'\';go(\'books\')">收藏的学术书籍 · '+savedBookCount()+' 本　›</button>')
 }
 function go(p,s='',keep=false,ctx=p==='saved'?'saved':'weekly'){
  feedContext=ctx;page=p;scope=s;tab=0;limit=36
  if(!keep)$('input').value=''
- all('nav button').forEach((b,i)=>b.classList.toggle('current',['weekly','hot','topics','directory','sources','archive','saved'][i]===p))
+ all('nav button').forEach((b,i)=>b.classList.toggle('current',['weekly','hot','topics','books','directory','sources','archive','saved'][i]===p))
  const main=p==='weekly'||p==='saved'
  $('main').hidden=!main;$('#sub').hidden=main;$('#reader').scrollTop=0;window.scrollTo(0,0)
  if(!keep)history.replaceState(null,'','#'+p)
+ $('header input').placeholder=p==='books'?'书名、作者、出版社、ISBN':'搜索标题、作者或来源'
+ $('header input').setAttribute('aria-label',$('header input').placeholder)
  if(main)render()
+ else if(p==='books')booksPage()
  else if(p==='hot')hotPage()
  else groups(p)
 }
@@ -175,9 +180,9 @@ $('#week').onclick=()=>{
 }
 all('#mode button').forEach((b,i)=>b.onclick=()=>{mode=i;localStorage.setItem('ir-mode',i);render()})
 all('#lang button').forEach((b,i)=>b.onclick=()=>{lang=i;localStorage.setItem('ir-lang',i);render()})
-$('input').oninput=()=>{if($('main').hidden)go('weekly','',true);else{limit=36;render()}}
+$('input').oninput=()=>{if(page==='books'){shelf.limit=30;bookResults();return}if($('main').hidden)go('weekly','',true);else{limit=36;render()}}
 document.onkeydown=e=>{if(!$('dialog').open&&e.key==='/'&&e.target!==$('input')){e.preventDefault();$('input').focus()}}
-function route(){const p=location.hash.slice(1);if(p==='news'){newsView=true;go('hot','',true);return}if(p.startsWith('source=')){const key=new URLSearchParams(p).get('source');if(sourceMap.has(key))return byName(key,true)}if(p==='translated'){selections.direct={...blankFilters(),translated:true};go('weekly','',true,'direct');return}period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','sources','archive','saved'].includes(p)?p:'weekly','',true)}
+function route(){const p=location.hash.slice(1);if(p==='news'){newsView=true;go('hot','',true);return}if(p.startsWith('source=')){const key=new URLSearchParams(p).get('source');if(sourceMap.has(key))return byName(key,true)}if(p==='translated'){selections.direct={...blankFilters(),translated:true};go('weekly','',true,'direct');return}period=Number(p.match(/Q([1-4])/)?.[1]||0);newsView=false;go(p==='annual'||p.startsWith('compare')?'hot':['hot','topics','books','sources','archive','saved'].includes(p)?p:'weekly','',true)}
 
 const sourceMap=new Map()
 for(const r of records){

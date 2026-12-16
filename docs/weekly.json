@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-16T17:47+08:00",
+ "generatedBeijing": "2026-12-16T18:23+08:00",
  "start": "2026-12-10",
  "end": "2026-12-16",
  "firstIndexed": {
@@ -373,6 +373,14 @@
    "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks"
   }
  ],
+ "books": {
+  "checked": "2026-12-16",
+  "total": 37,
+  "firstIndexed": 37,
+  "published": 7,
+  "failedPrefixes": [],
+  "pending": 1913
+ },
  "abstractQueueAtLastCheckpoint": {
   "total": 1838,
   "translated": 1838,

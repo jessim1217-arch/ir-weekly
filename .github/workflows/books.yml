@@ -1,0 +1,39 @@
+name: Monthly academic books
+on:
+  schedule:
+    - cron: '17 1 1 * *'
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: Recheck all records since January 2025
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: ir-writer
+  cancel-in-progress: false
+jobs:
+  books:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install requests beautifulsoup4
+      - name: Refresh book metadata and preserve earlier records
+        env:
+          BACKFILL: ${{ inputs.backfill }}
+        run: |
+          if [[ "$BACKFILL" == true ]]; then
+            python scripts/books.py --backfill
+          else
+            python scripts/books.py
+          fi
+          python scripts/book_review.py
+          git config user.name 'IR Weekly'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/books.js docs/bookpending.js dot/books.json
+          git diff --cached --quiet || (git commit -m 'Refresh monthly academic books for Dot' && git push)

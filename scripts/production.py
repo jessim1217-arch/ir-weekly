@@ -8,6 +8,8 @@ import subprocess
 import sys
 from pathlib import Path
 from collections import Counter
+import books
+import book_review
 import academic
 import briefing
 import deepseek_news as ds
@@ -17,6 +19,8 @@ import titles
 from archive_ir import pack, unpack
 from collect import load, save, day, sources, B, requests, urlsplit
 
+book_db=None
+book_pending={}
 ROOT = Path('dot')
 INBOX = ROOT/'inbox.json'
 PLAN = Path(os.getenv('RUNNER_TEMP', '.'))/'ir-missing.json'
@@ -33,6 +37,9 @@ def deadline(now):
             return (slot+dt.timedelta(hours=3)).isoformat(timespec='minutes')
 
 def state():
+    global book_db,book_pending
+    book_db=books.catalog()
+    book_pending=books.queue()
     global papers, feeds, lang, names, src, translated, prior, index, inbox
     papers = load('year-data', [])
     feeds = load('feeds', {})
@@ -45,6 +52,8 @@ def state():
     inbox = json.loads(INBOX.read_bytes()) if INBOX.exists() else {'jobs':[]}
 
 def persist():
+    if book_db is not None:
+        book_review.release(book_db,book_pending)
     save('year-data','yearData',papers)
     save('feeds','feeds',feeds)
     titles.save(names)
@@ -92,6 +101,7 @@ def prepare():
         row.update(tasks=todo,date=briefing.published(r))
         row['id']=digest(row)
         buckets['report' if 'summary' in todo else 'news' if k=='news' else 'academic'].append(row)
+    buckets['book']=book_review.book_jobs(book_pending,active,digest)
     inbox['generated']=NOW.isoformat(timespec='minutes')
     for category,rows in buckets.items():
         n=24 if category=='news' else 6
@@ -216,6 +226,12 @@ def merge():
         eventrows={}
         for x in rows:
             u=x['url']
+            if x.get('group')=='book':
+                issues=book_review.review(book_db,book_pending,x,answers.get(x['id'],{}),zh)
+                if issues:missing[u]=issues
+                elif u[16:] not in book_pending:done['book']+=1
+                else:done['bookDeferred']+=1
+                continue
             if index.get(u,{}).get('title')!=x['title']:continue
             y=answers.get(x['id'],{})
             for f in x['tasks']:
@@ -241,7 +257,7 @@ def merge():
             if set(pending)&MT:print('mt=yes',file=stream)
             if set(pending)-MT:print('ds=yes',file=stream)
 
-MT={'translation','abstractZh','privateTranslation'}
+MT={'bookTitle','translation','abstractZh','privateTranslation'}
 
 def report_backup(r,client):
     u=r['url']
@@ -269,6 +285,7 @@ def backup_mt(plan,client):
         for f in fields:
             if f not in MT:continue
             try:
+                if f=='bookTitle':book_review.fallback(book_pending,u,f,client,zh)
                 if f=='translation' and not names.get(u):
                     title=index[u]['title']
                     t=client.ask(title,target='English' if re.search('[一-龥]',title) else 'Chinese')
@@ -296,6 +313,8 @@ def backup_ds(plan,client):
         academic.apply(group,client.digest(prompt))
         for r,_,_ in group:academic.title_check(r)
     for r in subset('summary'):report_backup(r,client)
+    for u,fields in plan.items():
+        if 'bookSummary' in fields:book_review.fallback(book_pending,u,'bookSummary',client,zh)
 
 def backup():
     plan=json.loads(PLAN.read_bytes())
@@ -305,7 +324,11 @@ def backup():
             client=provider()
             try:fn(plan,client)
             finally:client.finish()
-    finally:persist()
+    finally:
+        for u,fields in plan.items():
+            if set(fields)&{'bookTitle','bookSummary'} and u[16:] in book_pending:
+                book_review.finalize(book_db,book_pending,book_pending[u[16:]])
+        persist()
 
 if __name__=='__main__':
     state()

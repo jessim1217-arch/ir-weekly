@@ -50,6 +50,10 @@
 - [特朗普在G20峰会闭幕时表示，普京希望达成协议，但泽连斯基并不愿意](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po) · BBC · 2026-12-16
 - [食品、卫生纸和现金：新西兰民众在新一轮网络攻击潮中被建议储备必需品](https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks) · The Guardian · 2026-12-16
 
+## 学术书籍
+
+已核实 37 本，本周入库 37 本，按出版日计算本周出版 7 本。另有 1913 条候选书目待核。
+
 ## 数据状态
 
 期刊核对日 2026-12-16，智库核对日 2026-12-16，新闻采集时间 2026-12-16 17:35。
