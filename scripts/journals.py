@@ -10,7 +10,8 @@ checks={}
 new_text={}
 def remember(url,a):
  if a:new_text[url]=a
-annual_codes={'0162-2889','0020-8183','1750-8916','1521-9488','0020-8833','1749-5679','0129-797X'}
+oxford_online={'0020-8833','1749-5679','1743-8586','2057-3170','2634-3797'}
+annual_codes=oxford_online|{'0162-2889','0020-8183','1750-8916','1521-9488','0129-797X'}
 def valid_abstract(a):
  return a if len(re.sub(r'\W','',a))>=20 else ''
 def pacific(j):
@@ -89,7 +90,8 @@ def foreign(j,c):
  if c in annual_codes:
   start=str(max(2026,today.year-(today.month<=3)))+'-01-01'
   checks[j]='Crossref · 自 '+start+' 回查，按在线日期和期号核验'
- url=f'https://api.crossref.org/journals/{c}/works?filter=from-pub-date:{start},until-pub-date:{day},type:journal-article&rows=1000&select=DOI,title,author,published-online,published-print,published,abstract,issue'
+ field='online-pub-date' if c in oxford_online else 'pub-date'
+ url=f'https://api.crossref.org/journals/{c}/works?filter=from-{field}:{start},until-{field}:{day},type:journal-article&rows=1000&select=DOI,title,author,published-online,published-print,published,abstract,issue'
  for attempt in range(3):
   try:
    data=json.loads(get(url))['message']
@@ -97,7 +99,9 @@ def foreign(j,c):
   except (requests.RequestException,ValueError):
    if attempt==2:raise
    time.sleep(6*(attempt+1))
- if len(data['items'])!=data['total-results']:raise ValueError()
+ return ingest_crossref(j,c,data)
+def ingest_crossref(j,c,data):
+ if len(data['items'])!=data['total-results']:raise ValueError('Incomplete Crossref response')
  for x in data['items']:
   d=next(x[f]['date-parts'][0] for f in ['published-online','published-print','published'] if x.get(f))
   inferred=c=='0129-797X' and len(d)==1 and x.get('issue') in ('1','2','3')
@@ -129,7 +133,7 @@ def china(j,c):
   return len(hits)
  step=1 if i in [6,10,16,18] else 3 if i in [8,20] else 2
  count=0
- for offset in range(4):
+ for offset in range(6 if c=='82131X' else 4):
   y,m=divmod(today.year*12+today.month-1-offset*step,12)
   if y<2026:continue
   n=m//step+1
@@ -138,14 +142,21 @@ def china(j,c):
   import urllib.request
   try:doc=B(urllib.request.urlopen(u,timeout=12).read(),'html.parser')
   except OSError:continue
-  if not doc.h1 or j.split('(')[0] not in doc.h1.text or not doc.select_one('.feiyouxian') or f'{y}年第{n}期' not in doc.select_one('.feiyouxian').get_text(strip=True):continue
-  for a in doc.select('.ct-detail .caption a'):
-   code=re.search(r'articleinfo\?id=([\w-]+)',a.get('onclick',''))
-   if not code:continue
-   by=a.find_parent('p').select_one('.writer')
-   insert(j,'https://ncpssd.org/Literature/articleinfo?id='+code[1]+'&type=journalArticle&nav=1&langType=1',a.get_text(strip=True),by.get_text(strip=True) if by else '',f'{y}-{n*step:02}','文献中心 · 刊期估算',issue=n,estimated=True,ref=u)
-   count+=1
+  count+=ingest_issue(j,y,n,step,u,doc)
  return count
+def ingest_issue(j,y,n,step,u,doc):
+ if not doc.h1 or j.split('(')[0] not in doc.h1.text or not doc.select_one('.feiyouxian') or f'{y}年第{n}期' not in doc.select_one('.feiyouxian').get_text(strip=True):return 0
+ ids=set()
+ for a in doc.select('.ct-detail .caption a'):
+  code=re.search(r'articleinfo\?id=([\w-]+)',a.get('onclick',''))
+  if not code or code[1] in ids:continue
+  title=a.get_text(strip=True)
+  if j=='政治学研究' and re.search(r'(年会|会议|研讨会|座谈会)综述$|——评三卷本',title):continue
+  by=a.find_parent('p').select_one('.writer')
+  author=re.sub(r'\[\d+\]','',by.get_text(strip=True)).strip(';').replace(';','、') if by else ''
+  insert(j,'https://ncpssd.org/Literature/articleinfo?id='+code[1]+'&type=journalArticle&nav=1&langType=1',title,author,f'{y}-{n*step:02}','文献中心 · 刊期估算',issue=n,estimated=True,ref=u)
+  ids.add(code[1])
+ return len(ids)
 def update(group,fn):
  for j,c in group.items():
   try:status[j]=fn(j,c)

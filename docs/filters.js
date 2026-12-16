@@ -187,7 +187,7 @@ function drawPicker(reset){
  const has=t=>t==='已译摘要'?f.translated:f[k].includes(t)
  const matches=values.filter(t=>{
   const type=src?(press?(chinese(t)?1:2):sourceType(t)):1+dimensionIndex.get(t)
-  return (!group||group===type)&&(!selected||has(t))&&(!q||display(t).toLowerCase().includes(q)||src&&(t.match(/[A-Z]/g)||[]).join('').toLowerCase().includes(q))
+  return (!group||group===type)&&(!selected||has(t))&&(!q||display(t).toLowerCase().includes(q)||src&&[(t.match(/[A-Z]/g)||[]).join(''),({'Journal of Global Security Studies':'JoGSS','Global Studies Quarterly':'ISAGSQ'})[t]||''].some(a=>a.toLowerCase().includes(q)))
  })
  picker.visible=matches.filter(t=>t!=='已译摘要')
  $('#pickAll').hidden=!src&&!group&&!q&&!selected&&!press

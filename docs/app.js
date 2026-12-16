@@ -13,6 +13,12 @@ function titleMarkup(r){
  if(lang===0&&r.zhTitle)return part(r.zhTitle,'zh-CN')
  return safe(r.title)+' <small>译名待补</small>'
 }
+function readOriginal(r){
+ const url=r.directUrl||r.url
+ if(!/^https?:\/\//i.test(url)||/^https?:\/\/signal\.sciencespo-lyon\.fr\//i.test(url)||r.directUnavailable)
+  return '<p class="method" role="status">无法直接链接到原文，请手动搜索</p>'
+ return '<a target="_blank" rel="noopener" href="'+link(url)+'">阅读原文 ↗</a>'
+}
 function studyInfo(r){
  if(!r.study)return '<p>'+safe(r.labels.join(' · '))+'</p>'
  const labels=r.study.dims.map((xs,i)=>xs.length?'<div><small>'+studyTabs[i]+'</small>'+safe(xs.join(' · '))+'</div>':'').join('')
@@ -38,7 +44,7 @@ const sorted=records.slice().sort((a,b)=>b.when.localeCompare(a.when))
 function toggle(i){const u=records[i].url;saved.has(u)?saved.delete(u):saved.add(u);localStorage.setItem('ir-saved',JSON.stringify([...saved]));render()}
 async function openRecord(r){
  const v=r.ai
- modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div>'+studyInfo(r)+'<a target="_blank" rel="noopener" href="'+link(r.url)+'">阅读原文 ↗</a>'+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
+ modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div>'+studyInfo(r)+readOriginal(r)+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
  const el=$('#original')
  if(v.license)el.insertAdjacentHTML('afterend','<p><a href="'+link(v.license)+'" target="_blank" rel="noopener">原作许可 · '+(v.license.includes('/by-nc/')?'CC BY-NC':'CC BY')+' 4.0 ↗</a>　中文由 Qwen 翻译</p>')
  let original=v.original
@@ -112,7 +118,7 @@ function groups(p){
  const sets=ar?['按月归档']:src?['中文期刊','外文期刊','智库与媒体']:['主要议题','研究区域','国别与地区']
  const rows=records.filter(r=>r.kind!=='news'&&(src||facetMatch(r,selections[p])))
  let keys=[]
- $('#sub').innerHTML=intro(src?'监控来源':ar?'往期归档':'主题')+(src?'<input class="countryFind sourceFind" type="search" placeholder="查找监控来源" aria-label="查找监控来源" oninput="findSource(this)">':filterBar(p))+'<p class="method">'+(src?'数字为累计收录。外文按 OOIR 可见的 49 刊与补位刊 International Relations 统计。最近检出含重复及非论文条目，零结果标待查。新闻索引可能含活动与人物页。':ar?'按发表月或估算月归档。智库缺少发布日期时按首次收录月归档。':'DeepSeek 已处理 '+rows.filter(r=>r.study).length+' / '+rows.length+' 条期刊与智库题录。点击标签查看相关文章。')+'</p><div class="groups">'+sets.map((name,i)=>{
+ $('#sub').innerHTML=intro(src?'监控来源':ar?'往期归档':'主题')+(src?'<input class="countryFind sourceFind" type="search" placeholder="查找监控来源" aria-label="查找监控来源" oninput="findSource(this)">':filterBar(p))+'<p class="method">'+(src?'数字为累计收录。当前监控 50 本外文期刊、21 本中文期刊和 12 家智库。最近检出含重复及非论文条目，零结果标待查。新闻索引可能含活动与人物页。':ar?'按发表月或估算月归档。智库缺少发布日期时按首次收录月归档。':'DeepSeek 已处理 '+rows.filter(r=>r.study).length+' / '+rows.length+' 条期刊与智库题录。点击标签查看相关文章。')+'</p><div class="groups">'+sets.map((name,i)=>{
  const map=new Map()
  if(src&&i===2)for(const s in feeds.status)map.set(s,0)
  for(const r of src?records:rows){
