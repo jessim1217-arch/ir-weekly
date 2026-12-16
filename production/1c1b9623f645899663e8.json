@@ -1,0 +1,85 @@
+{
+  "batch": "1c1b9623f645899663e8",
+  "records": [
+    {
+      "id": "4e5612a7b97e30f05443",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300289893/valiant-men-of-war/",
+      "date": "2026-11-17",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "英勇的战士：美国内战时期南方黑人士兵为家庭、荣誉与国家而战",
+      "summary": "作者追问美国内战中南方黑人为何加入联邦军，又如何理解服役的意义。全书从军营、联邦控制下的城镇及家属的处境入手，指出这些士兵既为联邦作战，也通过保护亲人、抗拒军中歧视和参与战后重建，争取尊严及在新政治秩序中的地位。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "8c83408cb35640976e98",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/de/document/doi/10.1515/9781503648470/html",
+      "date": "2026-11-10",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史"
+      ],
+      "translation": "水上书写：冷战时期的文学翻译与华人离散社群",
+      "summary": "作者考察冷战时期华盛顿与北京如何借文学翻译争取海外华人读者。通过细读跨语言流通的文本，并追踪外交机构、出版社和高校参与的传播网络，她指出翻译并非单向传递政治立场，也促成了跨越东亚、东南亚与美国的英语华人身份与读者社群。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "0992eb3d4991bcf7f928",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/paperback/9780691279763/the-great-refusal",
+      "date": "2026-11-03",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "大拒绝：同性恋的全球政治",
+      "summary": "作者追问西方国家将同性恋权利纳入外交与发展项目后，为何有时会激起反弹。他以塞内加尔为核心案例，结合民族志、档案和文献，在全球、国家和地方层面展开分析。书中指出，外部介入可能使本地性少数群体被当成西方影响的象征，从而承受原本指向西方的不满。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "2b8d153e9edea3ae6f74",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/reckoning-with-racial-capitalism/9780231216807/",
+      "date": "2026-10-27",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "直面种族资本主义：定居殖民主义、反黑人主义与超越新自由主义的左翼批判",
+      "summary": "作者追问忽视种族的左翼批判为何难以解释美国的新自由主义。全书结合政治理论、黑人与原住民研究、批判政治经济学及社会运动的思想实践，追溯资本积累与反黑人主义、定居殖民主义之间的关系，主张不应把反种族主义、反殖民与反资本主义视为彼此竞争的目标。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "1eccd395956dac37e598",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.4159/9780674305335/html",
+      "date": "2026-08-04",
+      "edition": "在线出版",
+      "subjects": [
+        "国家安全",
+        "国际关系史"
+      ],
+      "translation": "五角大楼资本主义：冷战时期美国军队如何以私营企业为范本",
+      "summary": "作者追问冷战时期规模扩张的美国军队为何借用企业管理办法。全书考察军费预算、内部供应、工时考核与军官培训等制度改革，以及越战后对管理主义的反弹，认为企业管理逻辑持久改变了军队的工作方式，并为美国国家安全职能的私有化创造了条件。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "42d0b2c2ed503ce76fd8",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262056427/epic-fail/",
+      "date": "2026-11-10",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "惨败：黑客行动主义者如何揭示民主的缺陷",
+      "summary": "作者追问黑客行动主义为何能揭示民主实践的问题，又有哪些局限。书中借民主理论分析电子扰动剧场、维基解密与匿名者三个案例，把行动失败与认识论民主、激进民主各自的难题相对照，指出这些挫折既是民主行动难以避免的一部分，也能帮助反思民主理论。",
+      "basis": "出版社书介"
+    }
+  ]
+}
