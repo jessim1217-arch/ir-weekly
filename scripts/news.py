@@ -8,7 +8,8 @@ hosts=dict(zip(media,['chinanews.com.cn','people.com.cn','news.cn','cctv.com','b
 topics=list(rules[0])
 extra=topics[-2:]
 def topic_update(item):
- names=set(item['tags'][0])|set(tags(item['title'])[0])|set(item.get('editorTopics',[]))
+ names=set(item.get('newsTopics',item['tags'][0]))|set(item.get('editorTopics',[]))
+ if item.get('kind')!='news' or 'newsTopics' not in item:names.update(tags(item['title'])[0])
  if item['source']=='TWZ' or item.get('channel')=='军事栏目':names.add('军事议题')
  item['tags'][0]=[t for t in topics if t in names]
 def origin(u,s):
@@ -93,7 +94,9 @@ def collect_news(ds=None):
    ('观察者网','军事 国防外交 军事演习'),('观察者网','国际关系 全球治理'),('澎湃新闻','国际 全球速报'),
    ('TWZ','defense policy military'),('Reuters','world geopolitics'),('Associated Press','international diplomacy'),
    ('The New York Times','international relations'),('Fox News','world diplomacy'),('ABC News','world affairs'),
-   ('人民网','人工智能治理 科技政策'),('BBC','AI regulation international security')]:
+   ('人民网','人工智能治理 科技政策'),('BBC','AI regulation international security'),
+   ('新华网','国际关系 外交'),('中国新闻网','国际 全球治理'),('央视网','国际新闻'),
+   ('The Guardian','foreign policy'),('DW','international relations'),('Al Jazeera','diplomacy')]:
    for a in ds.search(q+' site:'+hosts[s]+' after:'+str(today-dt.timedelta(days=2))):
     u=a.get('url','')
     if not origin(u,s):continue

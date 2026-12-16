@@ -6,7 +6,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [news, review]
+        options: [news, review, classify]
         default: news
 permissions:
   contents: write
@@ -37,7 +37,7 @@ jobs:
             git add news-usage.json
             echo "ds=yes" >> "$GITHUB_OUTPUT"
           fi
-          if [[ "$MODE" != review ]] && python scripts/qwen.py reserve 380000; then
+          if [[ "$MODE" != review && "$MODE" != classify ]] && python scripts/qwen.py reserve 380000; then
             git add usage.json
             echo "mt=yes" >> "$GITHUB_OUTPUT"
           fi
