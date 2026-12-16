@@ -1,0 +1,70 @@
+{
+  "batch": "79ac912162008f988e7d",
+  "records": [
+    {
+      "id": "d8b28d22575954189f5f",
+      "status": "forthcoming",
+      "date": "2027-02-04"
+    },
+    {
+      "id": "56782f377fb57ea40125",
+      "status": "verified",
+      "publisherPage": "https://cornellpress.cornell.edu/book/9781501790485/from-empire-to-internationalism/",
+      "date": "2026-12-15",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "从帝国走向国际主义：日本融入战后世界秩序",
+      "summary": "作者追问战败的日本何以在1956年加入联合国时被接纳为和平国家。她从美国制定战后安排追踪到日本入联，指出帝国被拆解后，日本精英借用自决、人民主权和人权等去殖民化语言重新讲述本国的帝国历史。这为单从冷战格局解释日本重返国际社会提供了补充。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "bd95cd95139138bfd5c9",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/trust-is-priceless/505895591670774D4EDE19F27E5B841D",
+      "date": "2026-12-06",
+      "edition": "在线出版",
+      "subjects": [
+        "国际政治经济学",
+        "政治学"
+      ],
+      "translation": "信任无价：重建对资本主义与公共政策的信心",
+      "summary": "作者追问经济社会中的低信任为何会削弱市场与公共政策。书中从社会信任与市场制度的关系谈起，并以欧盟的相互信任难题等政策场景展开分析，主张经济协调不仅依赖个人利益和制度约束，还需要能促成互助与共同价值的安排。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "646edc062e2fdfbb7247",
+      "status": "forthcoming",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "079709edd11163426a08",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63737",
+      "date": "2026-11-30",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "跨领域治理的模式：政策与行政改革的比较研究",
+      "summary": "作者利用1980至2014年间13个经合组织国家在四个政策领域的改革数据，并结合英国、法国的案例，追问政府何时会整合跨部门目标或协调行政职能。研究发现，不同体制采用的协调方式不一，问题压力上升也往往只引发单一部门改革。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "a6097f25c4b52a257906",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262056489/the-trembling-city/",
+      "date": "2026-10-27",
+      "edition": "纸质出版",
+      "subjects": [
+        "国家安全",
+        "国际关系"
+      ],
+      "translation": "颤动的城市：振动战争中的声音与大气暴力",
+      "summary": "作者以加沙和贝鲁特为例，追问战争与占领如何改变居民对城市声音和空间的感知。她通过听觉见证、档案和取证材料，指出日常环境中持续的声响及声音的消失都可能塑造不安全感，并讨论倾听如何帮助记录常被忽略的平民经历。",
+      "basis": "出版社书介"
+    }
+  ]
+}
