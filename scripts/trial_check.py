@@ -27,7 +27,8 @@ def assess(batch,answer):
             require(isinstance(values,list) and len(values)<=10,'invalid tags')
             for v in values:text(v,1,35)
             require(len(set(values))==len(values),'repeated tag')
-        require(set(r['topics']).issubset(batch['newsTopics']),'invalid topic')
+        allowed=batch['newsTopics'] if source.get('group')=='news' else batch.get('academicTopics',batch['newsTopics'])
+        require(set(r['topics']).issubset(allowed),'invalid topic')
         if 'original' in source:
             text(r['abstractZh'],max(24,len(source['original'])//7),len(source['original'])*2)
             text(r['summary'],12,200)

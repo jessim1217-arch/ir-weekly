@@ -1,6 +1,7 @@
 """Public weekly facts and a blind sample. No provider calls or private archive access."""
 import datetime as dt, json, re, hashlib
 from collections import Counter
+from topic_vocab import ACADEMIC_EXTRA
 from pathlib import Path
 
 BASE=Path(__file__).resolve().parents[1]
@@ -106,7 +107,8 @@ def build():
             if len(chosen)>=3:break
         for r in (chosen+[v for v in ordered if v not in chosen])[:3]:
             samples.append(material(r,language))
-    batch=hashlib.sha256(' '.join(r['id'] for r in samples).encode()).hexdigest()[:16]
-    write(DOCS/'dot-trial.json',dict(batch=batch,records=samples,newsTopics=feeds['categories']))
+    spec=dict(records=samples,newsTopics=feeds['categories'],academicTopics=feeds['categories']+ACADEMIC_EXTRA)
+    batch=hashlib.sha256(json.dumps(spec,sort_keys=True).encode()).hexdigest()[:16]
+    write(DOCS/'dot-trial.json',dict(batch=batch,**spec))
     print('Sample',batch,len(samples),'first indexed',facts['firstIndexed'],'published',facts['published'])
 if __name__=='__main__':build()
