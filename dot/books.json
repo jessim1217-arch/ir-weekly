@@ -126,7 +126,9 @@
   ],
   "date": "2026-11-30",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112221693/html",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-24"
  },
  "10.1515/9783111603179": {
   "doi": "10.1515/9783111603179",
@@ -145,23 +147,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111603179/html",
   "seen": "2026-12-16"
  },
- "10.1515/9783112231678": {
-  "doi": "10.1515/9783112231678",
-  "isbn": [
-   "9783112231661",
-   "9783112231678",
-   "9783112231685"
-  ],
-  "source": "De Gruyter",
-  "title": "Wings of Globalization: New Approaches to the History of Commercial Aviation, 1920s–2020s",
-  "author": "Andreas Greiner, Stefan Rinke",
-  "subjects": [
-   "国际政治经济学"
-  ],
-  "date": "2026-11-30",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112231678/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9783112287057": {
   "doi": "10.1515/9783112287057",
   "isbn": [
@@ -177,40 +162,6 @@
   ],
   "date": "2026-11-27",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112287057/html",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009552240": {
-  "doi": "10.1017/9781009552240",
-  "isbn": [
-   "9781009552240",
-   "9781009552233",
-   "9781009552219"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Reclaiming Development in the World Trading System: Principles of International Trade Law",
-  "author": "Yong-Shik Lee",
-  "subjects": [
-   "国际政治经济学"
-  ],
-  "date": "2026-12-02",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009552240/type/book",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009655507": {
-  "doi": "10.1017/9781009655507",
-  "isbn": [
-   "9781009655507",
-   "9781009655514",
-   "9781009655477"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Corporate War Profiteering and International Law",
-  "author": "Shahd Hammouri",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-12-02",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009655507/type/book",
   "seen": "2026-12-16"
  },
  "10.1017/9781009389266": {
@@ -314,7 +265,9 @@
   ],
   "date": "2026-12-13",
   "url": "https://www.taylorfrancis.com/books/9781003646372",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-24"
  },
  "10.4324/9781003749714": {
   "doi": "10.4324/9781003749714",
@@ -329,7 +282,10 @@
   ],
   "date": "2026-12-11",
   "url": "https://www.taylorfrancis.com/books/9781003749714",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-02-03",
+  "status": "forthcoming"
  },
  "10.4324/9781003711889": {
   "doi": "10.4324/9781003711889",
@@ -890,53 +846,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111317595/html",
   "seen": "2026-12-16"
  },
- "10.1515/9781501789021": {
-  "doi": "10.1515/9781501789021",
-  "isbn": [
-   "9781501789021"
-  ],
-  "source": "Cornell University Press",
-  "title": "Flying Brothers: From Dogfights to Diplomacy in Cold War Southeast Asia",
-  "author": "Daniel Jackson",
-  "subjects": [
-   "国际关系史",
-   "国际关系"
-  ],
-  "date": "2026-10-15",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.1515/9780691285528": {
-  "doi": "10.1515/9780691285528",
-  "isbn": [
-   "9780691285528"
-  ],
-  "source": "Princeton University Press",
-  "title": "An American Problem: How the Country Built—and the Supreme Court Broke—the Voting Rights Act",
-  "author": "Michael G. Miller, Kevin T. Morris",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-10-06",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.1515/9780691245676": {
-  "doi": "10.1515/9780691245676",
-  "isbn": [
-   "9780691245676"
-  ],
-  "source": "Princeton University Press",
-  "title": "The Spirit of the British Constitution: Parliamentary Reform from the Civil War to the Great Reform Act",
-  "author": "Max Skjönsberg",
-  "subjects": [
-   "国家安全",
-   "政治学"
-  ],
-  "date": "2026-10-06",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9783112231791": {
   "doi": "10.1515/9783112231791",
   "isbn": [
@@ -1068,7 +977,9 @@
   ],
   "date": "2026-09-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-24"
  },
  "10.1515/9783111519869": {
   "doi": "10.1515/9783111519869",
@@ -1100,7 +1011,9 @@
   ],
   "date": "2026-09-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-24"
  },
  "10.1515/9783112218976": {
   "doi": "10.1515/9783112218976",
@@ -1272,7 +1185,9 @@
   ],
   "date": "2026-07-28",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-24"
  },
  "10.1515/9781503646971": {
   "doi": "10.1515/9781503646971",
@@ -8701,38 +8616,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780198979142.001.0001": {
-  "doi": "10.1093/9780198979142.001.0001",
-  "isbn": [
-   "9780198979142",
-   "9780198979159"
-  ],
-  "source": "Oxford University Press",
-  "title": "Open Parliaments: The Reality of Public Engagement in European Democracies",
-  "author": "Sofia Serra-Silva",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-23",
-  "url": "https://academic.oup.com/book/63700",
-  "seen": "2026-12-16"
- },
- "10.1093/oso/9780198906421.001.0001": {
-  "doi": "10.1093/oso/9780198906421.001.0001",
-  "isbn": [
-   "9780198906421",
-   "9780198906452"
-  ],
-  "source": "Oxford University Press",
-  "title": "Constitutional Democracy and Political Philosophy: Selected Writings",
-  "author": "Hans Kelsen",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-19",
-  "url": "https://academic.oup.com/book/63578",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197926505.001.0001": {
   "doi": "10.1093/9780197926505.001.0001",
   "isbn": [
@@ -13130,7 +13013,9 @@
   ],
   "date": "2026-07-07",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-24"
  },
  "10.7312/alda22096": {
   "doi": "10.7312/alda22096",
@@ -13510,7 +13395,9 @@
   ],
   "date": "2026-06-02",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-24"
  },
  "10.4159/9780674304109": {
   "doi": "10.4159/9780674304109",
@@ -13665,21 +13552,6 @@
   "attempts": 1,
   "retry": "2026-12-23",
   "status": "excluded"
- },
- "10.12987/9780300291216": {
-  "doi": "10.12987/9780300291216",
-  "isbn": [
-   "9780300291216"
-  ],
-  "source": "Yale University Press",
-  "title": "Fugitive Religion: The Ghost Dance and Indigenous Resistance After the U.S. Civil War",
-  "author": "Tiffany M. Hale",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-06-16",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/9780300291865": {
   "doi": "10.12987/9780300291865",
@@ -13905,21 +13777,6 @@
   ],
   "date": "2025-01-16",
   "url": "",
-  "seen": "2026-12-16"
- },
- "10.7551/mitpress/15835.001.0001": {
-  "doi": "10.7551/mitpress/15835.001.0001",
-  "isbn": [
-   "9780262053327"
-  ],
-  "source": "The MIT Press",
-  "title": "The Military Entertainment Complex: Chimurenga Afrosonic Making of Zimbabwe",
-  "author": "Mhoze Chikowero",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-07-14",
-  "url": "https://direct.mit.edu/books/book/6169/The-Military-Entertainment-ComplexChimurenga",
   "seen": "2026-12-16"
  },
  "10.7551/mitpress/16093.001.0001": {
