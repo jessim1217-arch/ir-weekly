@@ -1,0 +1,82 @@
+{
+  "batch": "ccc7835bad7eb3a61306",
+  "records": [
+    {
+      "id": "567e3ded12487815ab43",
+      "topics": [
+        "科技治理",
+        "前沿科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "b0f8ba6cb5b100c4be57",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "地中海"
+      ],
+      "countries": [
+        "GR=Greece",
+        "TR=Türkiye"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7650354c22752f7c69cc",
+      "topics": [
+        "国际组织",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=American"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "bdd5b1a107df321e9f3f",
+      "topics": [
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "e9797d7ff344d7a51982",
+      "topics": [
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "19d26ffca81fcffe1b48",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
