@@ -1,0 +1,94 @@
+{
+  "batch": "f1feb3a8ef4fcaf81cb2",
+  "records": [
+    {
+      "id": "01308920209afcf784e8",
+      "translation": "为病因不明的疾病争取医保覆盖的家长，在让美国再次健康运动中找到了盟友",
+      "topics": []
+    },
+    {
+      "id": "7c34148c5189d9d230a8",
+      "translation": "BYD Files Suit in the UK Seeking to Invalidate the Land Rover Defender’s Design Rights",
+      "topics": [
+        "国际贸易",
+        "国际法"
+      ]
+    },
+    {
+      "id": "576de3ab56b2a22d1c55",
+      "translation": "Yongcheng Insurance Faces a RMB 439 Million Claim from CMB Financial Leasing in a Dispute over Construction Insurance for a Solar Power Plant",
+      "topics": []
+    },
+    {
+      "id": "8a3bafdf38c847575801",
+      "translation": "Civil Aviation Giants Enter the Low-Altitude Sector as the ‘Flying Car’ Boom Enters Its Second Half",
+      "topics": []
+    },
+    {
+      "id": "55f695d3de58e66541ec",
+      "translation": "Thailand to Charge a Tourist Entry Fee, in Part to Support Foreign Visitors’ Safety",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "83b813d1183157889060",
+      "translation": "Could the EU Break Up by 2040? The European Parliament Couldn’t Resist Running the Scenarios…",
+      "topics": [
+        "国际组织",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "fb02a252e7b1ef73fc78",
+      "translation": "Do the Most Powerful Chips Guarantee Victory? The Next Chapter of AI Isn’t Limited to the United States",
+      "topics": [
+        "经济安全",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "8bd14dc5764332a3bc1c",
+      "translation": "Six Major Banks Speak Out Together",
+      "topics": []
+    },
+    {
+      "id": "25fb3b6059eea800d1be",
+      "translation": "Wu Qina: Why Did the Communist Party of China Surpass What Sun Yat-sen Had Hoped but Failed to Accomplish?",
+      "topics": []
+    },
+    {
+      "id": "b8847538f734671d5494",
+      "translation": "National Bureau of Statistics: The Economy Was Generally Stable in November, with Clear Signs of Innovation and Improvement",
+      "topics": []
+    },
+    {
+      "id": "a82ad1ed96ce6e3d9dc5",
+      "translation": "Wolfgang Münchau: Germany Need Not Panic About the AfD. The Country Has Much Bigger Problems",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "比亚迪在英国挑战路虎卫士设计权",
+      "summary": "比亚迪在英国提起诉讼，请求裁定路虎卫士的设计权无效，报道未提及法院已经作出裁决。",
+      "topics": [
+        "国际贸易",
+        "国际法"
+      ],
+      "ids": [
+        "7c34148c5189d9d230a8"
+      ]
+    },
+    {
+      "name": "泰国将收取旅游入境费",
+      "summary": "泰国政府将收取旅游入境费，相关收入将用于保障外国游客安全等用途。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "55f695d3de58e66541ec"
+      ]
+    }
+  ]
+}
