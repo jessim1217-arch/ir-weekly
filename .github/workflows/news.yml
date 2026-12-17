@@ -1,7 +1,7 @@
-name: News every 12 hours
+name: News every hour
 on:
   schedule:
-    - cron: '17 0,12 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -28,7 +28,7 @@ jobs:
           python -m pip install requests beautifulsoup4 lxml
       - name: Reserve independent provider budgets
         id: hold
-        if: vars.IR_AI_MODE == 'legacy'
+        if: github.event_name == 'workflow_dispatch' && vars.IR_AI_MODE == 'legacy'
         env:
           MODE: ${{ inputs.mode }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
@@ -58,7 +58,7 @@ jobs:
           QWEN_API_KEY: ${{ secrets.QWEN_API_KEY }}
         run: python scripts/titles.py
       - name: Publish news and settle usage
-        if: always() && (steps.hold.outcome == 'success' || vars.IR_AI_MODE != 'legacy')
+        if: (github.event_name == 'schedule' && success()) || (github.event_name == 'workflow_dispatch' && always() && (steps.hold.outcome == 'success' || vars.IR_AI_MODE != 'legacy'))
         run: |
           git add docs
           git add -u -- .
