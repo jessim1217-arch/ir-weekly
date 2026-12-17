@@ -1,0 +1,87 @@
+{
+  "batch": "95a446bccd82eaded193",
+  "records": [
+    {
+      "id": "aaaf3bf13547b6138739",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "a60ef2a2ae5907313954",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [
+        "VE=Venezuela"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "dcf00550f58a4b54147e",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "38f7ae9081478f40707c",
+      "topics": [
+        "太空治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "325980499ad9c847c665",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索",
+        "欧洲",
+        "北美"
+      ],
+      "countries": [
+        "RU=Russia",
+        "US=Americans"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "15d49a3842f8c912f4bf",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
