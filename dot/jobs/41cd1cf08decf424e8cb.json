@@ -1,0 +1,78 @@
+{
+ "batch": "41cd1cf08decf424e8cb",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "The Untapped Power of the Faith Economy - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoSXpVOHZ6bzI3M2JjOFkzRnV4LUZpLVMzalI1ZXB0aFNmTkFZRVVEQ0xXUmctdnRqSTI3NFpldi10TWdsTGpKRWI5SGNVMFpPRFBLOUlWSkYtWG4xNndOQ0xCZGt1aHM",
+   "id": "6aea541488f9d3a6de72",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Bennett Freeman - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYVGtUdnk5TFRGWXNQRXc5NWxvY0RlNjA0a3Qza0xjYlBqTk4td2hYejFOMWJidlpDNWZyYXFUNGd0aG9rNDhPUFZXZVN4Q1FmdmNHYjB3",
+   "id": "feb8ea19e6d2e335757a",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "Ifri",
+   "title": "European Defense: Between Nascent Momentum and Illusion - l'Institut français des relations internationales (IFRI)",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEVET0t1X0hnOW96N2gzZ1VVeXJ3Yk4wMHlrN254cjFMYzZTM0YtdHZLWWJMOWlVT3ZaSk5NS0xPTC1LMmpVaS1udm1xZDhIaGxjNy1ieERpeVppS3c4VHlhQkdBVXpBN0NjTEhGQ2dOeXNXQkV0TWt2Nk9KQ0VzMDVrTm96dnZyakk3SFFacUZiQ2JKa2J0VzBzT21zeE9HeV9yUHpneXRYVS1QSUx4NW00YzJ1T1U",
+   "id": "8734219fa02d4f8850e2",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Lost in ratification: How to build support for EU enlargement in France",
+   "url": "https://ecfr.eu/publication/lost-in-ratification-how-to-build-support-for-eu-enlargement-in-france/",
+   "id": "51ebc1f9391b0a27b2a3",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "CSIS Press Briefing: Previewing the G20 Leaders' Summit - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONkh5a3hsdTZOM3pJV2x2dUplMXp6aWM4VlRnM1M3cnB6NU1NaW5VQUdZYkxReEt4S3RCRXVSY2lyQ3QzNjlTRXJVLWFWWmxsZm10RWdaNVgzbzJzSzZSZ3hoRGpHVzVNRTBmMGJIZTE0SF9GaXBaUVdGSUtQamVOTDd6WkNQQQ",
+   "id": "05829a374d3a1eae958f",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Raise the Ceiling, Lower the Floor: The AI-Driven Step Change in the Cyber Threat Landscape Has Arrived - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUJuZFV5Z3doRTVkc2RQM0xWM1kxYngwelJzV2JpOWc5QU9EdnIxYmNCTUZyWkoxSWltUEJYV2J4b1ZDRGdETjlrZVBxUzlpRmlwejVJajJXRXR1S0ZmUF9uVHpyYW5kVHM3NTdJa3p3OU9ScTg1MEhTLWNGQmMybXd6YzJwYXA3NEVRN3VleUVWdUxNOEpuTGdGWkQ3ajB6azJQbXBrU1p5bjZGYzlEYml3",
+   "id": "d62be30962a342608401",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-07"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

@@ -1,0 +1,74 @@
+{
+ "batch": "b02b24422e2075b2202b",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Red Lines",
+   "url": "https://www.cnas.org/publications/reports/red-lines",
+   "id": "0ccce541c4b193070d0d",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Adversarial Distillation",
+   "url": "https://www.cnas.org/publications/reports/adversarial-distillation",
+   "id": "8b0d86e25ff4ad248573",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Thwarting Communications Blackout",
+   "url": "https://www.cnas.org/publications/reports/thwarting-communications-blackout",
+   "id": "850f8254da3ecf1bf7e5",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "The Entanglement Edge",
+   "url": "https://www.cnas.org/publications/reports/the-entanglement-edge",
+   "id": "1c71f5964e641eb6c2a5",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Invested Allies",
+   "url": "https://www.cnas.org/publications/reports/invested-allies",
+   "id": "c9739cb87a603f77f22a",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
+   "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/",
+   "id": "956e454f3d017de01f0d",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

@@ -1,0 +1,78 @@
+{
+ "batch": "3865ebf2aa511a6f62b4",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "How Beijing drowned out Tusk’s “voice of Europe”",
+   "url": "https://ecfr.eu/article/how-beijing-drowned-out-tusks-voice-of-europe/",
+   "id": "a3148c3076d859f1b044",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Disarming Hezbollah in Lebanon: A Whole-of-Government Approach - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeXpXMjN5bHpnM0wtUXFCN09TTmFMX1hXV2F0Zl9tN3p1c2l1cEVaemwzb0lQSERWUmhWNGlmaWY2ZWlYMUNNWC13Sk11b1NUaGFfNDlWVnkwbjhBbXVwMnV1MGRxRldDTDFRbDFhcDVRUFpIQURGQzRaMzFKbnY1VjEySDRUemJ3NWpz",
+   "id": "ea5cf5e3cfdfc24627f5",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Foreign Adversaries Are Targeting AI and Tech Companies. It’s Time to Shore Up Defenses - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc3pCY0l0dlRxVmlsSWZQX3JyU2JHTnlXdUdWS3dKOFVwM3Z3a0lIdnhPelBLTnBzNE9hdkRzS0dHX2trcXNtem5lZjRySm5VTkhKYnFwS1h1U0pOdk9PeWNldl9XdnI1bG4zVnNmalQwYWN6Ri1Sdm5hd2JLSzVpVnFueHJlN1RRR3E1U2RKak5iblB1dTd3dmVOSWZYTXQ3c1VLUmJhSm1taC04MXc",
+   "id": "12215ba1422c4845a72d",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Voluntary Agreements: Reclaiming a Tool of the Defense Production Act - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHo5a21ic1dTVGpRRWU3dm9Kc3k3Ym5uSW51WG5EcWZpVnBCVUI0ajhIdGhOUzZsUHcyUG1iNWxFU2tBNERQdFJWbllxZFlqRlp3THNIM2pwcVlXdWhGWGgyR29iS0N0NW4zdDBxVnhjNDYyRlR2Tkt1ZGJpeW9rY2RNNFVlZlppNEM0MUFfUFE5c3c",
+   "id": "67daf93ee8fd319f2e77",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Somalia’s Elections Are Set for 2027. Will They Happen? - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmlJS1E3QXhycEc1Rjk5TUx0cUlYUnB2VU5IWl9CVE1TTjQ5UHhFSWxqUHFEQ3RUeVVjT0k1TjQxRmVVS2x2ZlA2V0x0UVhmWThTdTdPcjl2eUZBQXQ5Sy0yN29nTWxNem82VHNRbGh0STVwN3hlcmFLRlJwZGZ1NXBYTFY",
+   "id": "c9fc7046cf4b61b74917",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "China and India: A Conversation with Vijay Gokhale - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSk1qdGl5VHJweVZXTXRBYVo4VjRvM2xFVUtSM0oySUdkZTJVRlkwY3NCRThjdjRoSUFvQW5pMGF4WlpGWmhCY1IzMlBRTjJwX2NvQTBCNWlmZkttMWhHX1M1UW4ydTBPcUpkUHdFaWIzQ0FfY29mWkliNlh6Zms5Z2FpdUE0cmVweXotMQ",
+   "id": "90b77b0a49a11628363a",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-10"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

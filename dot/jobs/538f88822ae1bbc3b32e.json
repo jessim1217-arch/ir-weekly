@@ -1,0 +1,319 @@
+{
+ "batch": "538f88822ae1bbc3b32e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "泰国为诗丽吉王太后举行葬礼",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853115.html",
+   "id": "e869d4c2f29e90270528",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“2026中国中东欧政党对话”举行",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853123.html",
+   "id": "2a36e56ec4ca2dfe2576",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "环球走笔：共护湄公河一江安澜",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40852834.html",
+   "id": "df706db1b96b44f2200b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中非总统：中非与中国医疗合作彰显两国友谊",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853031.html",
+   "id": "956e0c80e2c804143fef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "\"我们看见了一个可信、可爱、可敬的中国\"",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853157.html",
+   "id": "7e675749d96a0cd1927b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "锚定共享富足愿景 引领全球能源合作",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853146.html",
+   "id": "026d6d41b7db7838d414",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "欧盟拟禁止AI裁人 人事决定权须留人手",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853043.html",
+   "id": "cc789bf4bf698385132a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "俄乌再次交换千余名被俘人员",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853021.html",
+   "id": "a9b12f9b21301934f6bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "菲律宾中部发生海龟大规模死亡事件",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853032.html",
+   "id": "f7e968601aa0b9fc4445",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "叙利亚谴责以色列袭击叙南部联合国设施",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853007.html",
+   "id": "f579a5559dcf2a9e897c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴墨加宣布启动关键矿产等领域三边合作",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853039.html",
+   "id": "b4fd9bac0d981cdaf895",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美在内蒙古｜驭雪而行",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853244.html",
+   "id": "77d2623953c2afc1d29e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "近镜头丨习主席阐释全球能源共享富足的中国主张",
+   "url": "https://www.news.cn/world/20261217/8214147cdeea4188b50527ae237f73c1/c.html",
+   "id": "81979a3b82cc9bf5c83d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "马克龙：希望俄乌节日停火转化为持久休战",
+   "url": "https://www.news.cn/world/20261217/c75de26c18fb40cf90dd0cee1460991f/c.html",
+   "id": "8ffac6eb0aadefbab61c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国裁军大使：应坚持多边主义理念 全面平衡加强《禁止生物武器公约》",
+   "url": "https://www.news.cn/world/20261217/3b68261d8716419e8938c0951372f59a/c.html",
+   "id": "4d9b38a796966f397740",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "安理会举行联合国秘书长遴选第十一轮意向性投票",
+   "url": "https://www.news.cn/world/20261217/eed6166da94944c396aa3462f9161893/c.html",
+   "id": "041913c1e9b8b49bbd0b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古特雷斯赞赏中国支持联合国和助力全球能源转型",
+   "url": "https://www.news.cn/world/20261217/078234a701cc4ac3b5a2d3fb709041f1/c.html",
+   "id": "e234f3a7708c658164bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本自卫队霸凌致命事件发酵 在野党欲追责防卫相",
+   "url": "https://www.news.cn/world/20261217/8aaf63de7426469bb74aec75c7bd919d/c.html",
+   "id": "a92dd598904b931ca88f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "塞尔维亚爆炸军工厂明火已被扑灭",
+   "url": "https://www.news.cn/world/20261217/1a61f87ed0f44d6bbf7f1b72a1ee64ce/c.html",
+   "id": "0475f6b71e22af329bfc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以军：炮弹偏离目标致联合国维和人员伤亡",
+   "url": "https://www.news.cn/world/20261217/17623058c0fb4b14af481485f3f4abff/c.html",
+   "id": "e5345938624ed0b147c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+   "id": "a168a27c88ce7383d6ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+   "id": "6d29d2aec6351bc3d8f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+   "id": "4f96b9c6d6de56e1f016",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Latvian security guard jailed for spying for Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
+   "id": "ed0ca74e134c680b6234",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

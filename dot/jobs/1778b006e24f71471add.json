@@ -1,0 +1,319 @@
+{
+ "batch": "1778b006e24f71471add",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗称4艘油轮在霍尔木兹海峡爆炸 宣布海峡通行管控进入“新阶段”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750217.shtml",
+   "id": "803a0a673c581d822232",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本学者：日政府企图修订“无核三原则”错误且危险",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750159.shtml",
+   "id": "2e0876491538237a627d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾首都地区部署逾1.2万警力 应对副总统莎拉弹劾案裁决",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750194.shtml",
+   "id": "7702b37f6eb17235cdb3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本大阪发生多车相撞事故 致11人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750196.shtml",
+   "id": "f242819c74753dbdaaf1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“四海传福——福文化走进印尼”活动在雅加达举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750173.shtml",
+   "id": "6670c15f1d081a3dbf75",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本执政联盟就“无核三原则”磋商仍存分歧",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750165.shtml",
+   "id": "e744dfe6746eb38c4276",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml",
+   "id": "0f112c0644a9cc31429f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml",
+   "id": "8045fedfe73839078d1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "中柬音乐交流专场活动在柬埔寨金边举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750160.shtml",
+   "id": "4bae7cd58088dde1e331",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "最新天文研究：天基观测地球建模或助探寻类地宜居行星",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
+   "id": "80f0e26ad33195904594",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "云南援建尼泊尔太阳能公共浴室交付使用",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750085.shtml",
+   "id": "eeaadaa9361a8e16c175",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军炮击联合国驻地致4死 叙利亚谴责局势升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750132.shtml",
+   "id": "9135d497172a8d49428c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "柬埔寨首相：2027年柬经济料增长4.8%",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750084.shtml",
+   "id": "ffdde573c101a8d412d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄乌大换俘，3404人创纪录，特朗普女婿也来了",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750120.shtml",
+   "id": "1646f9bbc006eec421e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "尼泊尔：8月泥石流灾害遇难人数已超4000人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750078.shtml",
+   "id": "33a4fdbd8efe9e15c6ef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml",
+   "id": "5ceb723166a47445f3d7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "塞尔维亚军工厂大火已被扑灭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750074.shtml",
+   "id": "8f2bd7570f62c5dc42e2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“反弹道导弹联盟”会议在巴黎举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750073.shtml",
+   "id": "e82644fb8643ad6cfa82",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "英国11月CPI同比涨幅3.6% 央行加息预期仍存",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750072.shtml",
+   "id": "fd4edec3a39ff05fe434",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄乌两天交换2004名被俘军人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750071.shtml",
+   "id": "c5b6cda3876ce47725da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“四海传福——福文化走进印尼”主题交流活动在雅加达举行",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853261.html",
+   "id": "25684ae43e47208809d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国援桑医疗队温暖守护海岛童心",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853260.html",
+   "id": "9f2fd88bbb3f88528250",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中老青年跨国公益行沿中老铁路启程",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853255.html",
+   "id": "55c74f13bd112a1eadff",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "望海楼：体现在全球治理中的大国担当",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853147.html",
+   "id": "92d75744393ed3904021",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

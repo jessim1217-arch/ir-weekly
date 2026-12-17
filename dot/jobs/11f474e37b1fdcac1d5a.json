@@ -1,0 +1,319 @@
+{
+ "batch": "11f474e37b1fdcac1d5a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE",
+   "id": "a2dfd49a18832ad723b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Top French court sets stage for Le Pen appeal ruling before election",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNW9IRWhkWlRIYUxwUzJqTHBYMXRFMlJUM2dmUnR0TmhvbmU3dmlSV3A2clVfRTVpVFdwNURrZEJPNElDY2lXekZaaUZDZlNabE9Nd3FkSEFGR096Rlkzc2NzOFUxemV0M0JWVEhJWTdqMXN6amVEc3c2amx1TENoX3VZVmJOaVdOeG5UZUExV3g3alZvMHVaS2FaWDlGcDJ4dTA3bkVwSjVNZw",
+   "id": "c71ba9a9ed65fa30e615",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine's Zelenskiy calls for efforts to support holiday ceasefires as step to peace",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGRzUU41clpGampQdGRYeU5PeXNpTzk5ZTd6WlFuOXJaUHhNakFpVDY0TDczb2E3SmNMVnlFX05SZjJpU2VKc2podXVqSnE1ZURUVkxYbFVSMU11QzZVN05pT3drbFRCWFZ1LWplN1NGRGJmZS13MmtQZTBwMTl5ZTRvSFNldG5ObzVNQkpfUmZ4dVQ5eld1MTh4UmEtTEtmSk9LNkFjWHVSWTN2a2J5MXJ3",
+   "id": "5c986f24a9faebf1cad4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israel approves the advancement of new settlement plans in occupied West Bank",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdmVKQWcxSE15aGFuLTFpTkpwRUtBMjdCeTBUY3A2YUdzRVdUNkpVNjVjaEtNRXcxdWtBUTRZcHlsekxlMHNmeVJBQUl0SlRXME1UVzZ0OGV1V1daOW0teGlYNEE2ZEEtaUNnX3ktOUVMS1BoOWl2bXFadmtEUWNsLTFzSkNreUZKRHRpMTc1UTdiYnlIWE1Kakg3VWhjSFdndG9sSC1hNzhWOFY1Uml5T3kxRW9SYWtVYmthWVpn",
+   "id": "efec5c70bbc198b3db25",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran says oil tankers on fire in Hormuz, announces new 'phase of management'",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc",
+   "id": "78fba367ccf6537eb3b5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc21vRlViWGxneEJ2clRKbkduaF9FQTZUVndONlc0QldObVQwZ3d0dlBNaW1VSGlaTld0XzFQSUZzdkFWdUdhcTFWa3ZPV2E1cllsallzczJ4V1N5WmM1YkJWRHhVc2ljcllJWVRObU5UbXlrUWw0cWo0RlIwTmN5QUkwVGd0eC1USHpaUjI3QlBhVkdmNDZsbmlLazlrOUpacUN1RnBQZVVER3JPUTZ4YU8xQUFibHlYTHc",
+   "id": "8e90d3bd819a441042aa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "TSMC confirms new $22.6 billion factory in Texas",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM",
+   "id": "7c5affc87130c521f6e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Canada's spy agency says shooting at US consulate in Toronto bears 'hallmarks' of Iran",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQzJmSEc0amZ3Q0RwMlN3QnJoZmpJb2g4cnUxZGhVZTdRNGgwMGR6eGJOZ1Q4YWZ3QkY3ZkMtZjdsejIybVJuam5ZNGhYcGpHN1hJVkRFb1UxTE1uNHVuMkZzVU9DM3FlSWxQczNoMFM2YW5hYlhKZzZYcUp2SnlKaWduRExZOVR4eVJ2RUZWZVRpZkEtSDc1T1lKeFhmbzRWM1JMOFRLX0tpT1otbDJGdXVNUzdZZmxsOFNkd0doTy1KbnM",
+   "id": "c6e0e74ac3835635e5af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump vetoes legislation requiring release of Epstein files",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaE9lMnlJQW5vZm5icnEyc3FibVplc002V0d1OHN3cFpBYnlxZy1QT0Q3OXRqZlhVa2FGWkhpR3NmU2xxMzRvbERYRTFKVGNiY1lMTDhDRjN3MTBSVzB2OEZDUWU3OEtZMzJCSEZLQmFXa2UxRGV3VXpuYVBhazhKaG9xWTREN0hScUp1Z0VGVll4alVXZU0zMzZnanhWaWM",
+   "id": "a4a37a6cedf7673379c3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Morocco's landmark move to name first-ever ambassador to Israel prompts calls for new protests",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMzduVnBOci1kSWY0cFU1ZUV0ak10Sm5fMUFtNU1WMlV4cVlZMmFabTBoZ3hZamRCX0xxSGVheHZjal9BOUNaSDFWeXlWbFZnZktWYmh1blBfTzFXODNEYXEwWnVnQl9NOGRmdktoM2JFZGsyQkFfWDIwYWVCZlI3UjVBdTNJM1laNEZTdEg2TXE3NEFZWFFXc1RzUEE",
+   "id": "4b957294bfa3ffaf7197",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWNNMWR5aHY1MDFfb0Z4NXQ3Z3hhbzFnYjBuSkVQNmxrYWZKQ2FGOUpqeTVvMGswek03d0M2bTVTci05MHFFWmJVOW1temotOURNREZVMEdwYWdKV0hob2dNNm5ub0hfc2JGQ2gtN1J5Q3NUY3VYbFpHVDU5WFFFakhaVFBEcEh3TmZTZkMyeHZoM3ozVWdLOG1OOElqMDBQbmlKS2NCOEZETU0",
+   "id": "f2e3d63f5a0013766e9a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "With time running out, UN fails to agree on a successor to Guterres for the 11th time",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDIyY0RWSldGQ0Z5eGVqbFdXMkVQdUhYUm5XYmxlODF0bTJqWmp4TEdkLUszQU82enFPdlFFWFVoRGlpZ01SbHVybFhLYjgtdVRMM25fR3dMUTk5V2hqR251NHRqcUNiQlRPMUtvX0xNMFVMSVRLYkFFbmpDd2tISngxd09qSy00dElhVUF5YTJ5b0RLNk0zOHhFTkl6YUtNb3lubEJseHQ",
+   "id": "4d5980741a7734b93073",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "The UK plans to charge every household to fund the BBC",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnZFWlNwcWxzY0VrOXBST2YyUDEzSW1MQV9QdXpMQjBHd000WV9OVXRTRjlNNGRHODg4bjVPb1hRRFZib1RPRTQtbXpCckZZbjI4NmRyZTFCb2xWYTdYQkowLXFVRU5SX3g1aUJGbjl0TjBsVTdrcjNpZllfNzh6TG03RlJRd1hCR2FfOEVCLU44QXNFMXc",
+   "id": "a3115b224b51f240b24c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeEdHNzh0cWlpUXF0OERCbC1hQkRpamYxMGYyQmwzV0xjYktKQk4ybXFkRE5sQUMteEttbENGYTEwZlJiYk5Zd2lMbmRGQUlvU05VTGFCblkyRXhqZmc3YVFGX3RBa1k3cDl6TTJmMWtuOUZJX3ExazRFS0hrQ0lhVkV6OUkzbGc1cV84ZjY3dlVzVW9JTG5jcEIyMExPWDNEMkhuYy1EdG1OZ1Q4UFE",
+   "id": "7373e56d39dd03da840e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+   "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+   "id": "6634eb4be49f36df462a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+   "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+   "id": "009cfdbf97b568b3f63c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
+   "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+   "id": "59d1840462d06ac5d275",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+   "id": "fc168a79e9f91080ef8c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+   "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+   "id": "d9ef985d0037d70798aa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+   "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+   "id": "c20ed8e07d0fa6a57ce1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump’s Turkey F-35 deal faces years of delays; expert warns of Israel’s military edge",
+   "url": "https://www.foxnews.com/world/trump-turkey-f-35-deal-faces-years-delays-expert-warns-israel-military-edge",
+   "id": "ed5a325e9f06ea2c06a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+   "url": "https://www.foxnews.com/world/huckabee-meets-new-israeli-pm-eisenkot-high-stakes-mar-a-lago-talks-trump",
+   "id": "70915fbba975249595da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
+   "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers",
+   "id": "85244ab8625b6c6e2b2a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Vote by Philippine senators to oust or acquit VP Duterte will have impact",
+   "url": "https://abcnews.com/International/wireStory/cliff-hanger-vote-philippine-senators-oust-acquit-vp-138990226",
+   "id": "74fa32dfe6404f2622db",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

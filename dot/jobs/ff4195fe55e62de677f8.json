@@ -1,0 +1,77 @@
+{
+ "batch": "ff4195fe55e62de677f8",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Ruwaished, a Transit Outpost in the Jordanian Desert - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdnBtVzR4ZVFMeXM5ZnRYTkVzcHRyT3dPSEhYd2N1S0Zmc0NDalRWazZlbHRHaDBhM1R4Vy0zVWNxR3pscDdTb04zNjZOdUx4X1FNWmg5cmhGZmR3Y0VRcnZrSUY4V0h5RUcyOUhZakYtYTRiQ1JVT3VBVWcyenN0Y2hhbFFydGJZU2dkUmxEVnRsQkRxVjBOZEx5SFFMandncEZqYk1YTkE0d1ZVcGdv",
+   "id": "7edf745252e9d97b2d70",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "America After November 3: A Conversation with Rahm Emanuel - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTmd0bUd5WmtsaWlSc01scjZxSV8yT1d1b3VPaDFOVGh3dmRFckN1Z0tOV0VNWDlLY3Bfc1ZsVUxtbDM3cHUzRGhhOWpTNXpqQWZ1aWlKQlFMMHkzenRTR0Nlanh2ZnBhem9RdnlidjdfZEpaMmoxUjljVnpacy1fakR1OVRMS2VVT18wbFF4WGpnR0QxcDNFY3JvU2R4SEx2RzBfWXFRa0FXOWJFVG9NTVpSWUQ",
+   "id": "79f03826f8a31feff8aa",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "group": "think",
+   "source": "IISS",
+   "title": "Technology and Terrorism in the Twenty-first Century - The International Institute for Strategic Studies",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaWxOTkhqUUlNMHhjTmh0ZDU4UmNYVWVPS184aFNvOHZ3OGxlbUZwdW5Gb1AxTWxDWTdRbGlvRmFWbThZMUNtcXlOdzlNZllPRk5jTW8zVS1kRlhiR2NrTC1FZEJsWFVxdk9SNUtyQmRoY1lXU3pSN09hZFZMQU8tMjNxdktuVml5QmVUdkxvZWo3MnZNd3pydUtTVFlOX3oybXVreDdZU2pIWkVKOU1KajczS1o",
+   "id": "f98a90c1ee3a9412e5b3",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "group": "think",
+   "source": "IISS",
+   "title": "US–China Summitry and the Restraint Gap - The International Institute for Strategic Studies",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU19MSlVzTkdBWWEzT1M0c0dTbUNraUdDOS1NREw4UXRPX3A5WEEzWVZKZ0FrdFFPYVlVUzdSbmhTUzFjVVBlRTk2dGx2VWlTY1phSG1CU0NZeEVHNkVwbHVtWXh5bW45amhxOUJ5azRvYmZvdVF2elJlUDk2OERla3dVdElDNE1yQlBrVWhDU3NyaVA3bUoyRk1aNmpnUnVoREE",
+   "id": "66ad02827955dd8d1ec5",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Two years on: How Europeans can help Syria’s transition hold",
+   "url": "https://ecfr.eu/article/two-years-on-how-europeans-can-help-syrias-transition-hold/",
+   "id": "9db4693fd70c5aec8aa6",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Plot twist: How Europeans can rewrite the Lukoil saga’s ending",
+   "url": "https://ecfr.eu/article/plot-twist-how-europeans-can-rewrite-the-lukoil-sagas-ending/",
+   "id": "5ee2d349d28cacb49e6f",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-03"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

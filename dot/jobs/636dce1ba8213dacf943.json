@@ -1,0 +1,73 @@
+{
+ "batch": "636dce1ba8213dacf943",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The Three Crises Congress Needs to Confront",
+   "url": "https://www.cfr.org/articles/the-three-crises-congress-needs-to-confront",
+   "id": "c20e1d175176b4ba943d",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "After the Midterms, Trump Still Holds the Reins on Foreign Policy",
+   "url": "https://www.cfr.org/articles/after-the-midterms-trump-still-holds-the-reins-on-foreign-policy",
+   "id": "134d01ca27ef5aff4ec9",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "In These Midterms, Foreign Policy Mattered",
+   "url": "https://www.cfr.org/articles/in-these-midterms-foreign-policy-mattered",
+   "id": "f01e10ab47a1d75ab5d4",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "They Won’t Say It Out Loud, but Asian Leaders Are Happy About the Midterms",
+   "url": "https://www.cfr.org/articles/they-wont-say-it-out-loud-but-asian-leaders-are-happy-about-the-midterms",
+   "id": "ea183687c5d2cf1546f4",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Read More",
+   "url": "https://www.cfr.org/articles/internet-freedom-under-threat-inside-the-global-surge-in-shutdowns",
+   "id": "1fff1046862af48454ef",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Paul Stares",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-paul-stares",
+   "id": "d65b3872f2cc2dff6f37",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

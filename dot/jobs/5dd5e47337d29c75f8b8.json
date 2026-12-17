@@ -1,0 +1,73 @@
+{
+ "batch": "5dd5e47337d29c75f8b8",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Bypassing the Pharma Chokepoint",
+   "url": "https://www.cfr.org/reports/bypassing-the-pharma-chokepoint",
+   "id": "31cf6bff879d01744c47",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Betting on Democracy",
+   "url": "https://www.cfr.org/reports/betting-on-democracy",
+   "id": "48dd466bfcaacfb031e2",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "China in South Asia: November 2026",
+   "url": "https://www.cfr.org/articles/china-in-south-asia-november-2026",
+   "id": "12a30468700b940e1213",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "A Sectoral Agreement on Semiconductors",
+   "url": "https://www.cnas.org/publications/reports/a-sectoral-agreement-on-semiconductors",
+   "id": "ee71be85cbc40d636600",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Partners in Proliferation",
+   "url": "https://www.cnas.org/publications/reports/partners-in-proliferation",
+   "id": "47a612d8aac58b4f3b83",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Sovereign Agents",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "id": "275724230edba37e10e2",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

@@ -1,0 +1,73 @@
+{
+ "batch": "5ba87a825556ba34a39d",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The Doral G20: Geopolitics Trumps Economics",
+   "url": "https://www.cfr.org/articles/the-doral-g20-geopolitics-trumps-economics",
+   "id": "8bea9e78226967880967",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Ten Elections to Watch in 2027",
+   "url": "https://www.cfr.org/articles/ten-elections-to-watch-in-2027",
+   "id": "a27c470dbe060ef688df",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "India’s Parliament Expansion Favors the BJP—but Won’t Decide 2029 Election",
+   "url": "https://www.cfr.org/articles/indias-parliament-expansion-favors-the-bjp-but-wont-decide-2029-election",
+   "id": "25193ebd176a85b435bf",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "What to Expect From the G20 Summit: A Sherpa’s View",
+   "url": "https://www.cfr.org/articles/what-to-expect-from-the-g20-summit-a-sherpas-view",
+   "id": "299f4bdf394923099a6c",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Israel Formed a New Government. Who’s in It?",
+   "url": "https://www.cfr.org/articles/israel-formed-a-new-government-whos-in-it",
+   "id": "642c4126e2295d793b14",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The Gulf’s Guns-and-Butter Problem Could Ripple Across the Globe",
+   "url": "https://www.cfr.org/articles/the-gulfs-guns-and-butter-problem-could-ripple-across-the-globe",
+   "id": "e5b45aed6cb2187363a8",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

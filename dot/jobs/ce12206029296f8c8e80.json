@@ -1,0 +1,77 @@
+{
+ "batch": "ce12206029296f8c8e80",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Meet me at Atreju: What Meloni’s rapprochement with Le Pen means for Europe",
+   "url": "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/",
+   "id": "16956622fefbf1907afc",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "The jungle playbook: How the EU can adapt to survive",
+   "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+   "id": "129d6e23ec3b36b920f8",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblhJemhGbHpNWkhYTWtRc1BxSXBuSUdDSzg2bzh0bTNRS0ZMalBUQWs1cVNZS2FIMHo5TzFXdGl3azNpMEVpUlh1dnBiRmZLeXVodVlvUGtRSTM4VXlDRUIxb3V2bHFWVF84TGRvbW9CNU1Wb1ZDQkNPT1JjZ1FzdGs2Tl93c2hxN0xXX3VwNGpOZFJTaWpyLThuc1dmSGVJYkFDR3BQVDZMZw",
+   "id": "85124cf3e23c9659aada",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Two Years On: Syria's Transition in Six Charts - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jRG9zQUgzS0hpYUUyaDZ2eUlYSnI0VFhZNlFOcHlCZmI2N3NNWFdBYk1BVzNFN0piTTNBU3VKejAyYl9xOHIzM21hZnNheWJzcEJaVUxMMzlLUkJURm9WWnNpNmxHTmF0dktTYlp2NndnN3dhMS1R",
+   "id": "1d7009985231529fb905",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "More Red Ink: The Industrial Policy Spending Arms Race by China and Others - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5udXZ6QlJYS2RiXzFOV3pTekcwM2d4Si1Sd1NXb1AzU1N0VW5sb3BoMXJWUHJsbFZXT3B5OWpZNGtMMXVTT3Y3N2dyRVp5ZE9zZXBtMA",
+   "id": "e74667e2f33cea3682bc",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Confrontation in Beirut: What's Next for Lebanon's Sovereignty Agenda? - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbGN6QTNBUmNwV0IwakR2QkVheTgybWpYU3VCMnc1bDZYWkVkd1pGd0R5eUxYamhLN3duVWp6cHgtalE0NjFXY3ZuczRMbFU4TVBXN3JpQkhJZ0o3NFZZdE9qVjdweFNwSGxpb1ZFcVhmcmRjRWpJejlPNTRHdnM5d0tIZmlOdUU5ZzFQeDZ3ZjQ",
+   "id": "a244a8a7bd248234d282",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-08"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

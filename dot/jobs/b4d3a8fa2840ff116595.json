@@ -1,0 +1,73 @@
+{
+ "batch": "b4d3a8fa2840ff116595",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Is Singapore the Next Ireland?",
+   "url": "https://www.cfr.org/articles/is-singapore-the-next-ireland",
+   "id": "ae6b2bdbed4eaacfa137",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling?",
+   "url": "https://www.cfr.org/articles/after-jensen-huangs-testimony-can-washington-stop-ai-chip-smuggling",
+   "id": "7eba0aba6305db8169d7",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "What the NSA’s Post-Quantum Encryption Warning Really Means",
+   "url": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means",
+   "id": "febe01d81547398f4b20",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The Next Chip Race: Why America Must Look Beyond Silicon",
+   "url": "https://www.cfr.org/articles/the-next-chip-race-why-america-must-look-beyond-silicon",
+   "id": "fc5f96403629dedbbb3a",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "What the G20 Meeting in Miami Means for the Future of Global Governance",
+   "url": "https://www.cfr.org/articles/what-the-g20-meeting-in-miami-means-for-the-future-of-global-governance",
+   "id": "0bedda0ab6e3a0adb0b1",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Eisenkot Takes a Key Step Toward Leading Israel—and Tough Tests Ahead",
+   "url": "https://www.cfr.org/articles/eisenkot-takes-a-key-step-toward-leading-israel-and-tough-tests-ahead",
+   "id": "61c557f4c931b64a7e85",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

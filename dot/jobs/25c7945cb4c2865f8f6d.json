@@ -1,0 +1,73 @@
+{
+ "batch": "25c7945cb4c2865f8f6d",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Washington's Growing Portfolio: Tracking U.S. Government Investments",
+   "url": "https://www.cfr.org/articles/washingtons-growing-portfolio-tracking-u-s-government-investments",
+   "id": "e4b8c9c05d833e9293fa",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Global Monetary Policy Tracker",
+   "url": "https://www.cfr.org/articles/global-monetary-policy-tracker",
+   "id": "d62417389ecfe3ab6374",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "CFR Sovereign Risk Tracker",
+   "url": "https://www.cfr.org/articles/cfr-sovereign-risk-tracker",
+   "id": "cfa2cfeab8fd943cbf52",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Central Bank Currency Swaps Tracker",
+   "url": "https://www.cfr.org/articles/central-bank-currency-swaps-tracker",
+   "id": "a7991d5498efa73f86a3",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Global Inflation Tracker",
+   "url": "https://www.cfr.org/articles/global-inflation-tracker",
+   "id": "dbd0c90a2ee4039f9a85",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Global Trade Tracker",
+   "url": "https://www.cfr.org/articles/global-trade-tracker",
+   "id": "58763971190c6e3dc3bb",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

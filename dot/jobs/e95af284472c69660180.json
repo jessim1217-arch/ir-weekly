@@ -1,0 +1,75 @@
+{
+ "batch": "e95af284472c69660180",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Rage bait: How information warfare is undermining peace efforts in Africa",
+   "url": "https://ecfr.eu/article/rage-bait-how-information-warfare-is-undermining-peace-efforts-in-africa/",
+   "id": "7136576282759db10efa",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
+   "url": "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/",
+   "id": "22d479db30a3487cf6f5",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Are we heading for world war three? No, but maybe for something just as dangerous",
+   "url": "https://ecfr.eu/article/are-we-heading-for-world-war-three-no-but-maybe-for-something-just-as-dangerous/",
+   "id": "90019e50aa4ed03ef8d5",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Licence to trade: Why bureaucracy could hobble the EU-India agreement",
+   "url": "https://ecfr.eu/article/licence-to-trade-why-bureaucracy-could-hobble-the-eu-india-agreement/",
+   "id": "40ad06daaf1b64c8e9c9",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Shock treatment: What Europeans should tell Xi in Miami",
+   "url": "https://ecfr.eu/article/shock-treatment-what-europeans-should-tell-xi-in-miami/",
+   "id": "f9b76e20208aea40a7ca",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Where does the AfD go next?",
+   "url": "https://ecfr.eu/article/where-does-the-afd-go-next/",
+   "id": "c2df9e94524b16c8b105",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-10"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

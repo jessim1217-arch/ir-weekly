@@ -1,0 +1,73 @@
+{
+ "batch": "2202af03950559b90c19",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Redrawing the Map",
+   "url": "https://www.cnas.org/publications/reports/redrawing-the-map",
+   "id": "85d8ee6e1dc1e4efb797",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Superpowers and AGI",
+   "url": "https://www.cnas.org/publications/reports/superpowers-and-agi",
+   "id": "37f157a704be44ac2b0c",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Whither the Coalition?",
+   "url": "https://www.cnas.org/publications/reports/whither-the-coalition",
+   "id": "d04e8b1ad68afb138a16",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "An Uphill Climb",
+   "url": "https://www.cnas.org/publications/reports/an-uphill-climb",
+   "id": "9564c248021bc27ebb60",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Hibernating Bear",
+   "url": "https://www.cnas.org/publications/reports/hibernating-bear",
+   "id": "a80497dac7135f867ed7",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Forecasting the Future of the Axis of Upheaval",
+   "url": "https://www.cnas.org/publications/reports/forecasting-the-future-of-the-axis-of-upheaval",
+   "id": "fe3702cb810dc1417700",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

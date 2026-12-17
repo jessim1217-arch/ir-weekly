@@ -1,0 +1,202 @@
+{
+ "batch": "fc588ca617b0389218b1",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Italy’s family-run Beretta marks 500 years",
+   "url": "https://abcnews.com/International/wireStory/italys-family-run-beretta-marks-500-years-venetian-138996585",
+   "id": "8fa938d54284f42f448f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "根特大学汉学家：中国传统智慧为国际协作提供启示",
+   "url": "https://www.news.cn/world/20261216/124f29fbc3634b7fb9a87f73be2740c4/c.html",
+   "id": "362adc882fe359f11a25",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "“文创里的古代中国”主题特展在巴黎开幕",
+   "url": "https://www.news.cn/world/20261216/454335e143a14f17a3f89263e785c452/c.html",
+   "id": "374c775064c02284407b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+   "url": "https://www.news.cn/world/20261216/b109636230414e67af67ab662c7b1ff2/c.html",
+   "id": "84c2a5fae049dc961942",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "第一观察·瞬间｜一次具有承前启后重要意义的会晤",
+   "url": "https://www.news.cn/world/20261216/1150d69559d948408dc50ed9442eb120/c.html",
+   "id": "3c1afa88fa27d08a1544",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄乌再次交换千余名被俘人员",
+   "url": "https://www.news.cn/world/20261216/da83296cc9674ef2b5b97f26f839d4f6/c.html",
+   "id": "6c55192b12953efb790a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "泰国为诗丽吉王太后举行葬礼",
+   "url": "https://www.news.cn/world/20261216/69d342e6afb941eea3ed62daa85b1bfb/c.html",
+   "id": "0b8ea35aa655ddd75180",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧盟拟禁止AI裁人 人事决定权须留人手",
+   "url": "https://www.news.cn/world/20261216/19115afcf51849b0b7367a866614f753/c.html",
+   "id": "2052924f324361259144",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+   "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714",
+   "id": "ab12c37934cdd8814e63",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0I2TUZpUW9RVy1vR1pKbUlEdWtaS2hWazFjbVduMnJlNUdoMTZLTmNQY0pEaXVCc2FaX0pZdXJjS1NSYkVrdUpnRGtVUWt6dG0ySmJ5eXdLeFhOWlU2bGZDcE11TDJWUmVxNHFWNW5hZkhWbFVZMS1TaVdpNGJxVzNWUzJnTVBG",
+   "id": "e801cfccddd035faf32b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "North Korea again launches ballistic missile toward the sea",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaWZNZU9xMVJEdl9XRFR0VVBWLUtYdmV6Qjk0VUU5aXJfRHQ5QW9rYXBfcnhwOXA3YVN1YWlSRmRRNUZCQkJ4c0lJaTRrZ0pGN3RiZnFoNHlxRnlCRnFXNmlwaS11UDJ2VHdKNnhnZnBjZnZPczhfaUk1cXBYLWkxa2k4YXh6X0pvUEtxemx5TmNKZjFfUFB3Zw",
+   "id": "7da4219f100813d080e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRHBPUDJZUHNKdXZkSkhYYjNhcGtSSUJqNXVhVTFpeEFBWkdaVXp2bW1Kc3RDOUFPR0ZmZlhFUTl3X3Y4Y2NnUVNRUF90M1B6TE9ac1lpSWtLV3ZjMDh6cGtlbm9yczNJQTVqWDZkQ0RVUUFUdkJMVDVxamVzNHJIa1c0WU5LMVZzM3RqX25YUndVeGlwcy12TEpLVEVOX243SDc4N1RXVURGbjDSAbABQVVfeXFMUDRIcDRfdHBWR1pUS0NvWnF3YjZkaXBXeTh5NWNyTXk5bTRBakdOSWJZRlVPa0Ztd25feW9uRnhSbHlWMVlhMzVmMmJZT3A0dDZBc3FQcXp6UjhQVndBc01zVXlURTNSeVItWVlUMGZNVHZ3SVhFRmoxZnRrQ2FfUzlNTzlhQldjemY4OXJWRTloRE5uZC1qU1BKazBPTXl2bnQ0aW5kSGg4VktsOUNWR0E",
+   "id": "fdd2db7e8d773f499185",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Introducing AI @ Work",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CX1hzWk9RVHZWN0Y0Qk5xZmtLTnE3a2JtMzRuSk8wRTRSOXJacHlZX0w3Mi1TTDd2R3VWY2YtS1B1RGwtaHBRNmY5NjFfMnM2aXJWZmdJLWY5X2hBaHBhOHFkaWZXRUdVUUlKLTQxQXFhczRTTnA1Y0JHM2bSAYIBQVVfeXFMT2gwME5ZWkd0N1ZReGowcFJrNzZFZVR0NU10VmtJN3lMSEVxM3ltdWVaUC1mSUhpVlNfTXctaFNodkxlNHhrSVBhdDAtb1BPN0dvdVRNVTJaNnZUZzRRZFpNeVVKUkJfOXo0R2RyQVVaYzEtS19GbklUdXBPaGktcHNJdw",
+   "id": "40b8255f265cb735d38a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Modernizing enterprise infrastructure for AI",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHBEQVdPZFlYdzVpOVRKNzB0SUM4ck8yYUJlQ3JBeFVzWEJlMFdxVHY1Mm1hNXJHWkItam4tWHhBRWVhekpkekd4WG1Ta05sRFFyMkZEYUZlSHNLVDRHRWl1WHBwUU9zdjAybUUteElGV1NlYTdBdEl3eU9uQ29nODQyaF9aWWpibjQzYUREclpaZ0hRUzZmZUlIN0NnQdIBowFBVV95cUxNQmNTY1FTTW8wNFE5aG5CMzlZS1ZLck4tUUFXTHNOZzNfNW1SV1h0Q1lRWUlGM0lFX21uc1cxckVjZlJDWmduLUJMb0J3T1R4bDlYWm9kT3A5ZnE3czgtWFp3Z1dxN3JYeXJXellGczAzMTBNaFh6NWZRLS05ci0xZWNscFN1dy1Ma0wwcFJIQlhDbzJBVUVqdEtqQnVHTF82cVBZ",
+   "id": "f7c5b1b7a33b3baec557",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Your guide to applying AI in your life and workplace.",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NQzI0R0xiTjItaE9LM3JLdjktN19hc3FGQXY2YllpUDFWUFpJSlFMdkRrVGc5VlVnT1hVRDZXYmZoOFUtVkVYMEUzdTZDaExhRkFRbWk5anU2UQ",
+   "id": "7600b4ab67a07e0fcac3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

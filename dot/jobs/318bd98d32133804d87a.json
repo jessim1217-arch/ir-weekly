@@ -1,0 +1,73 @@
+{
+ "batch": "318bd98d32133804d87a",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Michelle Nunn",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-michelle-nunn",
+   "id": "bd16dabc170893e93e40",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Manjari Chatterjee Miller",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-manjari-chatterjee-miller",
+   "id": "b344e260abf9017ba6a3",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Rebecca Bill Chavez",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-rebecca-bill-chavez",
+   "id": "801c17716014cf06baa7",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Rebecca Blumenstein",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-rebecca-blumenstein",
+   "id": "2f8ad24e20b9bf66582d",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Edward Fishman",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-edward-fishman",
+   "id": "51e50016e4d68a203ccd",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The AfD Now Leads a German State. What Comes Next?",
+   "url": "https://www.cfr.org/articles/the-afd-now-leads-a-german-state-what-comes-next",
+   "id": "7e90befb659429aab5ce",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

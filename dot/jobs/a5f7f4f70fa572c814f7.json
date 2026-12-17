@@ -1,0 +1,319 @@
+{
+ "batch": "a5f7f4f70fa572c814f7",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Young Africans hired to play video games for Chinese players",
+   "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+   "id": "136abf4ca97537b89fa2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+   "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko",
+   "id": "87eff5807211390ebbd2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+   "id": "a3c4bc2f64665851dab8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+   "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+   "id": "b5b22bc019c1e96c39ff",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+   "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+   "id": "2b87c9fd7ed827e13384",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+   "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+   "id": "862ecb5bebcbec1541ef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Security Council continues to be in deadlock over next UN chief",
+   "url": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496",
+   "id": "944def15a4a5c2d975b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups",
+   "id": "d630c52fc130a0520c6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
+   "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill",
+   "id": "f5c5e060f76f32c6893d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+   "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase",
+   "id": "8292a1f188a07bc0bccc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Former marine extradited to US over China pilot training allegations",
+   "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations",
+   "id": "3d4723e90883f69330dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
+   "id": "8946548f4069dcdefb92",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+   "url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation",
+   "id": "7f67faa593aba79e0898",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "France’s top court rejects Marine Le Pen’s graft case challenge",
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge",
+   "id": "4dc3431725e644ad972e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Security Council fails to break deadlock over next UN secretary-general",
+   "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general",
+   "id": "e4341ff5f3071c5a4422",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
+   "url": "https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects",
+   "id": "933cee13bbd4108bbb68",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+   "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants",
+   "id": "d085cc4346a9004ec536",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US Supreme Court takes up New Jersey magazine cap in major gun-rights test",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test",
+   "id": "08a4992ff3e2e9130342",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+   "id": "5e86048d9e9a7df1164d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
+   "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte",
+   "id": "570483b9836ec15eb24d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti",
+   "id": "bf1f76bdc784d6988600",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+   "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines",
+   "id": "3cb4b4a1d19f0e50c1ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster",
+   "id": "41af8760db0a3be820af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "以色列承认“误击”联合国哨所致4人死亡，古特雷斯发声",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJbmtUQjVQTHFPNUJQSU81Mi1xZkliQjRrTkN1T0dMeTBXQ09ZLXBWaFhjelVEMC15M3h4Um1sc0FKUFpHclEyQndVTkJ6THB3OWlzWXdJanh5dFhnTHRsY0QzT2lXX05PckRwbUgxYjExMU0",
+   "id": "806c4cc48001fa73008e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

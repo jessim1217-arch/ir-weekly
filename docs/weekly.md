@@ -5,8 +5,8 @@
 |---|---:|---:|
 | 中文期刊 | 63 | 0 |
 | 外文期刊 | 246 | 27 |
-| 智库 | 0 | 90 |
-| 新闻 | 537 | 685 |
+| 智库 | 127 | 151 |
+| 新闻 | 672 | 820 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -30,18 +30,18 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 20 条、军事议题 14 条、冲突与和平 13 条、国内政治与公共政策 11 条、外交政策 9 条、大国关系 7 条
+按发表日统计，议题可以重叠。国际安全 31 条、冲突与和平 24 条、军事议题 20 条、科技治理 12 条、前沿科技治理 11 条、国内政治与公共政策 11 条
 
-- [从杠杆到持久影响力：美国在印太地区的实力——卡内基国际和平基金会](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnJhbmJLdjFzYnV5Qjlib0g2YXdTVDdMVEMzUy1QcDhicm1DMnFLRGVFOXBweHNydU9rVkRyNEx0NzFUd1dIejg3RF9Zd3dLeno4RUxGYXctMnlkMlJHN2hyQlNXOWdLVkRTb3FCMHN6R3BUTklJR1dKM2trckxVNHc0SUNmcHF4ZEt1dlRLQS1URnFubjdNT3lRV2pLOXJNSC1iZnNkU3NTOUJ5RTRBRmdHa0FUTDQ) · Carnegie · 2026-12-15
-- [新闻素养调查，2026年春季——兰德公司](https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0hDbWRtbU9IV0tqWDdTOUc5blE2ZTY5VlI5cTg0LXcyN1dHU012blo4dUkxN05KOFYzZnNVZXl0YkJ2Z1JlbmZmeHlGeVhON19iMlZMNFZXQllESjJIOFR0MVNNZW44OS1JZ2VsRGF1Z2RWcHk5ZWhpdWtwSXlCU1NwSTBIaVNfeUdGVmVZOGJqSXEyVVRWcFVUYjdFU1l5Nk5MZm9SamNaZ1VzMEZUeF9EMmtXSldpbzVnbWNPOTZBTHVu) · RAND · 2026-12-15
-- [比刀剑更强大：欧盟应对美国科技胁迫的法律武器库](https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/) · ECFR · 2026-12-15
-- [日本2026年：与米雷娅·索利斯博士和亚当·利夫教授一起回顾这一年——国际战略研究所](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkc0dTFpOXBtcWEwRl9IaEZHSV9SNHUzLTlOTENDdkVieS15WE9QU1JncGMtOWw1bGp0MTRVd0JuTUlKOHVrYy1BeWJFcFh3SEhSaDRndmV6aWhwSU0xbGlrVHhucDVBQlR6d3Rhdm9WeVRNYWViREVLaEF6VEhURU1RUXk1OExWeTNTb2ZLS3ZnX3FNa1BFbV8wNDFKSUdQZmdYUWlmamZITlEzUGhzWjhqOC03blZUXzZ6cUpHVXZCMGc) · IISS · 2026-12-15
-- [FSB第16中心：普京的黑客试图让英国陷入黑暗——皇家联合军种研究所（RUSI）](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTllYQ1JqN1BsNHJQQTRRWHh1RkZjVUdHV0xlOEloMC15d0thRV9Sb3BWR2pyeURPSl9SR2dMRnM0VU9qbk8tT2VGSzBwVzBfcGYxaFFNSlJVNW92TktuZTB6bWpoQkVReEktV2x0UlRRQ0hac0loY2hCVWkzNGZOOGJTM3cxUE5MTGhKOVpCU3dWZ2wwb2paSkw5RVFBcUJ3aTRtWWhZaENUWXlhY3c) · RUSI · 2026-12-15
-- [朱利安·库蒂格——德国科学与政治基金会（SWP）](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hQXh3N1UwY0tZNUdwUE8xTXYxYi0xbFNVcGRDVWRpTEFFRHk0QUQyYW5ZZ04ySW9GVjhRZzRjc1M4ZkR0ZDdBb0huNnFfYU1CWDlpalNzQm5HYmpJYWxvMG90TnU) · SWP · 2026-12-15
+- [2026年末美国家庭的粮食安全状况](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXp4NVp4ZEdQd3Jpa0RjMjVtSmIySktiUUV4cFFjLS1ZYzVrVGQ1XzdnMlRfVU83b3l4THRWdzA0cmlKLTVqdk1ZVEc5alNXVndGalFmQ1VuaHQ1cUR2Z3lJM21YLUhYRVpRT0t5MWlHMTJhXzQ1WnpHSHRPUXcyQXFWbw) · CSIS · 2026-12-16
+- [希腊与土耳其的竞争早已不只是两国之间的事](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGktYjM1aVctVGQ3c2NKZU01VWwtNklMM3ZBVlMtTGxoMVpYb1FuY0xaclhxVFVNUkhmVERlWXNPMGRaTmk0ZGppWkZoTjdxaW1lTmx5UG9hUFhfZy1PbjViREo0QXFYc2JOU3d3aGNYUW4zSkdWS2xpZUFndC1zNmtuZnJJTjI0dnpXcVJyNUptS3B4ZXN2dDh6OF9hZXJhbkRwTGpYV1VTWjEwRV9uQg) · Carnegie · 2026-12-16
+- [以人的速度开展认知防御](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1Rrc20wZUNXY3BEQXFnMG5TNkNhVmNzVE9Rc3gzeGxROUNiVTFPWm15VHZhVjI5ODJoeWhDZ0J4NVc4aEltNVVuV1JnSFV4cS1GLV8tSndaeU8xUFNnTjJKRzBGekluX0dubUR5azRMSFVlT3p5QUlTdzY1WENodWxwMW5UbGVkdmc) · RAND · 2026-12-16
+- [当对冲失灵：伊朗战争如何削弱海湾国家与中国的关系](https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/) · ECFR · 2026-12-16
+- [关注非洲：尼日利亚的制度机构准备好举办一场可信的选举了吗？](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U) · Chatham House · 2026-12-16
+- [2026全球安全与创新峰会：回顾与思考](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEw2NzJGMzg4QnVhRWVqY1NpcnhJVkkwSEdTTEh4VHFkZVFpRWU1UkF0YUlrRlFLUUF4el9OMnRrdE9pZFhKWFVVSTc1RkZfRXB2bS1QV3dPNDVNOXRCNFJWWjVyOVFobWlGckx4UVZRWXN4QmxZVUVQYnFoWjl0cVQwc04tWjQtdnpKUHdBaTVGNjZSc1lZWWNvb2RJOW1HOXNEWVFQQTh4Z2FHRlpV) · IISS · 2026-12-16
 
 ## 新闻
 
-按发表日统计，议题可以重叠。大国关系 100 条、冲突与和平 77 条、外交政策 73 条、军事议题 71 条、国际安全 68 条、前沿科技治理 48 条
+按发表日统计，议题可以重叠。大国关系 101 条、冲突与和平 82 条、军事议题 80 条、国际安全 77 条、外交政策 73 条、前沿科技治理 53 条
 
 - [2029年国际奥委会全会候选举办地提名公布](https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml) · 央视网 · 2026-12-17
 - [Minnesota seeks arrest of immigration agent charged over Alex Pretti's death](https://www.bbc.co.uk/news/articles/c8wy599yl94no) · BBC · 2026-12-17
@@ -56,5 +56,5 @@
 
 ## 数据状态
 
-期刊核对日 2026-12-16，智库核对日 2026-12-16，新闻采集时间 2026-12-17 05:01。
-全库待补译题名 131 条，待分类学术和智库记录 0 条，仅可手动检索的外文期刊记录 12 条。
+期刊核对日 2026-12-16，智库核对日 2026-12-17，新闻采集时间 2026-12-17 13:48。
+全库待补译题名 325 条，待分类学术和智库记录 127 条，仅可手动检索的外文期刊记录 12 条。

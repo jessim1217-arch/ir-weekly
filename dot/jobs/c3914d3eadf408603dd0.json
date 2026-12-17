@@ -1,0 +1,73 @@
+{
+ "batch": "c3914d3eadf408603dd0",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO.",
+   "url": "https://www.cfr.org/articles/why-estonia-closed-its-border-with-russia-and-what-it-means-for-natos-eastern-flank",
+   "id": "8dad38e66c5e9361eafc",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Why Taiwan’s Local Elections Matter for Deterring China",
+   "url": "https://www.cfr.org/articles/why-taiwans-local-elections-matter-for-deterring-china",
+   "id": "0e260493afdeb47b05e2",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The Significance of Trump, Xi, and Putin’s First Trilateral Meeting",
+   "url": "https://www.cfr.org/articles/six-experts-on-what-trump-xi-and-putins-first-trilateral-means",
+   "id": "89d8f6784af731d09990",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Of Affordability and Oversight: Congress on the Case",
+   "url": "https://www.cfr.org/articles/of-affordability-and-oversight-congress-on-the-case",
+   "id": "1de093869c85c7929040",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "America Just Passed the Most Important Energy Law in a Generation",
+   "url": "https://www.cfr.org/articles/america-just-passed-the-most-important-energy-law-in-a-generation",
+   "id": "fd9412fdc524e63e05ad",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How Congress Can Use the Funding Deadline to Constrain the Iran War",
+   "url": "https://www.cfr.org/articles/how-congress-can-use-the-funding-deadline-to-constrain-the-iran-war",
+   "id": "8860a4573f2a59cadd05",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

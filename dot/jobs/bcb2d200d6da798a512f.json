@@ -1,0 +1,73 @@
+{
+ "batch": "bcb2d200d6da798a512f",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Global Imbalances Tracker",
+   "url": "https://www.cfr.org/articles/global-imbalances-tracker",
+   "id": "cee100bef97fad225bd2",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Preventing Regional War in the Horn of Africa",
+   "url": "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa",
+   "id": "8be237675d8520b82917",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The Making of a Global Hunger Crisis",
+   "url": "https://www.cfr.org/reports/the-making-of-a-global-hunger-crisis",
+   "id": "4df0702d1454a2f049f6",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The End of Convergence",
+   "url": "https://www.cfr.org/reports/the-end-of-convergence",
+   "id": "872f06ddaf6fbbdf70c5",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The War on Military Talent",
+   "url": "https://www.cfr.org/reports/the-war-on-military-talent",
+   "id": "fd4818c9646603bb636e",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Europe’s Defense Dilemma",
+   "url": "https://www.cfr.org/reports/europes-defense-dilemma",
+   "id": "9a0b43308740bddc91f4",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

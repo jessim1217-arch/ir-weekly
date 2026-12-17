@@ -1,0 +1,73 @@
+{
+ "batch": "5f4850c37d778e4abd77",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Colombia’s Peace Deal Is Under Strain. Why Is Violence Rising?",
+   "url": "https://www.cfr.org/articles/colombias-peace-deal-is-under-strain-why-is-violence-rising",
+   "id": "185cff2936003ef41db3",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "UN Climate Talks",
+   "url": "https://www.cfr.org/articles/un-climate-talks",
+   "id": "9730d9e33f4627ed07c7",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "A Guide to Trump’s Second-Term Sanctions",
+   "url": "https://www.cfr.org/articles/a-guide-to-major-u-s-sanctions-imposed-during-trumps-second-term",
+   "id": "92ec4c5cdcc08c8c5e18",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Washington’s Indian Ocean Misread",
+   "url": "https://www.cfr.org/articles/washingtons-indian-ocean-misread",
+   "id": "bc357cbcefb16574c6c1",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Taiwan’s Ruling Party Emerges Stronger From Local Elections",
+   "url": "https://www.cfr.org/articles/taiwans-ruling-party-emerges-stronger-from-local-elections",
+   "id": "c8f96d5818b7082007ed",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Tracking China’s Investment in Airports",
+   "url": "https://www.cfr.org/articles/tracking-chinas-investment-airports",
+   "id": "029f0dcdf67e510e9c5e",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

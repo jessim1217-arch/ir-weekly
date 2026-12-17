@@ -1,0 +1,73 @@
+{
+ "batch": "41c45f6a2a85c9d6fb37",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Charting the New Nuclear Age",
+   "url": "https://www.cnas.org/publications/reports/charting-the-new-nuclear-age",
+   "id": "611aab6516f35e7dc1f6",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Munitions Procurement and the Fiscal Year 2027 Defense Budget",
+   "url": "https://www.cnas.org/publications/reports/munitions-procurement-and-the-fiscal-year-2027-defense-budget",
+   "id": "9810bd5a3c87569d4424",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Behind the Front Line",
+   "url": "https://www.cnas.org/publications/reports/behind-the-front-line",
+   "id": "49695070dfef064a6aae",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "The Russia Stability Tracker",
+   "url": "https://www.cnas.org/publications/reports/the-russia-stability-tracker-sep26",
+   "id": "1bc91834a62fcf4f6ba5",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "The AGI Moment",
+   "url": "https://www.cnas.org/publications/reports/the-agi-moment",
+   "id": "1c1437f6c22cd29203d3",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Drones, Missiles, and the U.S. Munitions Shortage",
+   "url": "https://www.cnas.org/publications/reports/drones-missiles-and-the-u-s-munitions-shortage",
+   "id": "8447079155804ec0e228",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

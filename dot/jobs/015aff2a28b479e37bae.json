@@ -1,0 +1,78 @@
+{
+ "batch": "015aff2a28b479e37bae",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Taiwan and the Pacific - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxVHp0Q2FYeVJwSkFYTHRBeWdHaUE2UFhVWnB1QkRPVjNRN0xfTTh1N056bnlwcFZTeUFSUUtZZkI2M21iT1Q2UnBGdDdIa3pUTGZmcElxdWs1UQ",
+   "id": "98b37d55114b93f7da81",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Venezuela One Year Later: Public Opinion and the Road Ahead - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUVp1ZktLaEVlMmJLcVZEOHQ4aTRVWVpweGdicWk3RzFRZEhSTHRVQlFVdHpUVUlQcXZGS29hS0p6UVdzNGJLdHNCa2VXWmJ2MjBXcEVpZk5mM3ZZbE90eDNsc1A4YXBqMUxmWjd5bzlpV1JVZVcxZldKZTJybVdaMXhRbW1HdVVQOVE",
+   "id": "50bd2d145a427a94c8e9",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Trendlines December 2026 Newsletter - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hSVR6a2F4dHFvS2lpNlJUbE1pMnR5YWVmN1I4VjJYOE1PWS12QmNWQ0RjQnJJWnRSWGtHVmtTWERwSU0yX1NLSVN3dEZGd2FNQUdUeDVROFpoS3N4RWJQbUt4b2k4RkFhU3U2NUpxX2pKeXc",
+   "id": "a71cc0995c34026b8aea",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Energy Shots: Can Trump Forge a New Energy Consensus at the G20? - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbEp6TlRXOEsyZVhBQUlSc2V0UGVNaTNra0xuUm9saVpMd3h6WXNWRmlrTzE2aHpfNlNSUGhnOTBZRmlOb1JZS2FNZFhDdC1OLXlWNTRodnl6STE5VVpzcHhyeFJkYW02OThIS05UdVdZMk9FRXMxSFpoXzRJNTNyWjFKZEM2V0tR",
+   "id": "2817d15db8a024eafdab",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Richard Sullivan - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYbGZQbERKVmE5TW5qaTVsNEZMUTJPSzFWdUdBTzRiUm16Zk1WXzNNcGJYZFNzOHFNMXM4UTE5bTlrZlYyb2NqSllmZ1JZT3M",
+   "id": "bb70f96ed0792a9126c5",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Shockwaves from Saxony-Anhalt: The AfD in power and Europe’s German question",
+   "url": "https://ecfr.eu/article/shockwaves-from-saxony-anhalt-the-afd-in-power-and-europes-german-question/",
+   "id": "3ca674bc01c5f8d0a85e",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-08"
+  }
+ ],
+ "created": "2026-12-17T16:46+08:00"
+}

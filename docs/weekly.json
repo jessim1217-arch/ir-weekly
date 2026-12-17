@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-17T09:03+08:00",
+ "generatedBeijing": "2026-12-17T16:46+08:00",
  "start": "2026-12-11",
  "end": "2026-12-17",
  "firstIndexed": {
   "cn": 63,
   "en": 246,
-  "think": 0,
-  "news": 537
+  "think": 127,
+  "news": 672
  },
  "published": {
   "cn": 0,
   "en": 27,
-  "think": 90,
-  "news": 685
+  "think": 151,
+  "news": 820
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,16 +22,15 @@
   "news": 160
  },
  "journalCheck": "2026-12-16",
- "newsCheck": "2026-12-17 05:01",
- "thinkCheck": "2026-12-16",
+ "newsCheck": "2026-12-17 13:48",
+ "thinkCheck": "2026-12-17",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [
-  "Associated Press",
-  "MIT Technology Review"
+  "SWP"
  ],
  "manualSearchAll": 12,
- "missingTitlesAll": 131,
- "missingAcademicAnalysisAll": 0,
+ "missingTitlesAll": 325,
+ "missingAcademicAnalysisAll": 127,
  "topics": {
   "cn": [],
   "en": [
@@ -63,36 +62,44 @@
   "think": [
    [
     "国际安全",
-    20
-   ],
-   [
-    "军事议题",
-    14
+    31
    ],
    [
     "冲突与和平",
-    13
+    24
+   ],
+   [
+    "军事议题",
+    20
+   ],
+   [
+    "科技治理",
+    12
+   ],
+   [
+    "前沿科技治理",
+    11
    ],
    [
     "国内政治与公共政策",
     11
-   ],
-   [
-    "外交政策",
-    9
-   ],
-   [
-    "大国关系",
-    7
    ]
   ],
   "news": [
    [
     "大国关系",
-    100
+    101
    ],
    [
     "冲突与和平",
+    82
+   ],
+   [
+    "军事议题",
+    80
+   ],
+   [
+    "国际安全",
     77
    ],
    [
@@ -100,16 +107,8 @@
     73
    ],
    [
-    "军事议题",
-    71
-   ],
-   [
-    "国际安全",
-    68
-   ],
-   [
     "前沿科技治理",
-    48
+    53
    ]
   ]
  },
@@ -217,81 +216,77 @@
   },
   {
    "group": "think",
-   "source": "Carnegie",
-   "title": "From Leverage to Durable Influence: American Power in the Indo-Pacific - Carnegie Endowment for International Peace",
-   "alternate": "从杠杆到持久影响力：美国在印太地区的实力——卡内基国际和平基金会",
-   "published": "2026-12-15",
-   "indexed": null,
+   "source": "CSIS",
+   "title": "Household Food Security in the United States in Late 2026 - CSIS | Center for Strategic and International Studies",
+   "alternate": "2026年末美国家庭的粮食安全状况",
+   "published": "2026-12-16",
+   "indexed": "2026-12-17",
    "topics": [
-    "大国关系",
-    "国际秩序与战略"
+    "国际安全"
    ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnJhbmJLdjFzYnV5Qjlib0g2YXdTVDdMVEMzUy1QcDhicm1DMnFLRGVFOXBweHNydU9rVkRyNEx0NzFUd1dIejg3RF9Zd3dLeno4RUxGYXctMnlkMlJHN2hyQlNXOWdLVkRTb3FCMHN6R3BUTklJR1dKM2trckxVNHc0SUNmcHF4ZEt1dlRLQS1URnFubjdNT3lRV2pLOXJNSC1iZnNkU3NTOUJ5RTRBRmdHa0FUTDQ"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXp4NVp4ZEdQd3Jpa0RjMjVtSmIySktiUUV4cFFjLS1ZYzVrVGQ1XzdnMlRfVU83b3l4THRWdzA0cmlKLTVqdk1ZVEc5alNXVndGalFmQ1VuaHQ1cUR2Z3lJM21YLUhYRVpRT0t5MWlHMTJhXzQ1WnpHSHRPUXcyQXFWbw"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Greek-Turkish Rivalry Is No Longer Just About Greece and Türkiye - Carnegie Endowment for International Peace",
+   "alternate": "希腊与土耳其的竞争早已不只是两国之间的事",
+   "published": "2026-12-16",
+   "indexed": "2026-12-17",
+   "topics": [
+    "冲突与和平"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGktYjM1aVctVGQ3c2NKZU01VWwtNklMM3ZBVlMtTGxoMVpYb1FuY0xaclhxVFVNUkhmVERlWXNPMGRaTmk0ZGppWkZoTjdxaW1lTmx5UG9hUFhfZy1PbjViREo0QXFYc2JOU3d3aGNYUW4zSkdWS2xpZUFndC1zNmtuZnJJTjI0dnpXcVJyNUptS3B4ZXN2dDh6OF9hZXJhbkRwTGpYV1VTWjEwRV9uQg"
   },
   {
    "group": "think",
    "source": "RAND",
-   "title": "News Literacy Survey, Spring 2026 - RAND",
-   "alternate": "新闻素养调查，2026年春季——兰德公司",
-   "published": "2026-12-15",
-   "indexed": null,
+   "title": "Cognitive Defense at Human Speed - RAND",
+   "alternate": "以人的速度开展认知防御",
+   "published": "2026-12-16",
+   "indexed": "2026-12-17",
    "topics": [
-    "传播与舆论",
-    "教育与文化"
+    "国际安全",
+    "军事议题"
    ],
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM0hDbWRtbU9IV0tqWDdTOUc5blE2ZTY5VlI5cTg0LXcyN1dHU012blo4dUkxN05KOFYzZnNVZXl0YkJ2Z1JlbmZmeHlGeVhON19iMlZMNFZXQllESjJIOFR0MVNNZW44OS1JZ2VsRGF1Z2RWcHk5ZWhpdWtwSXlCU1NwSTBIaVNfeUdGVmVZOGJqSXEyVVRWcFVUYjdFU1l5Nk5MZm9SamNaZ1VzMEZUeF9EMmtXSldpbzVnbWNPOTZBTHVu"
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1Rrc20wZUNXY3BEQXFnMG5TNkNhVmNzVE9Rc3gzeGxROUNiVTFPWm15VHZhVjI5ODJoeWhDZ0J4NVc4aEltNVVuV1JnSFV4cS1GLV8tSndaeU8xUFNnTjJKRzBGekluX0dubUR5azRMSFVlT3p5QUlTdzY1WENodWxwMW5UbGVkdmc"
   },
   {
    "group": "think",
    "source": "ECFR",
-   "title": "Mightier than the sword: The EU’s legal armoury against US tech coercion",
-   "alternate": "比刀剑更强大：欧盟应对美国科技胁迫的法律武器库",
-   "published": "2026-12-15",
-   "indexed": null,
+   "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
+   "alternate": "当对冲失灵：伊朗战争如何削弱海湾国家与中国的关系",
+   "published": "2026-12-16",
+   "indexed": "2026-12-17",
    "topics": [
-    "外交政策",
-    "科技治理"
+    "国际安全",
+    "冲突与和平"
    ],
-   "url": "https://ecfr.eu/publication/mightier-than-the-sword-the-eus-legal-armoury-against-us-tech-coercion/"
+   "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/"
+  },
+  {
+   "group": "think",
+   "source": "Chatham House",
+   "title": "Africa Aware: Are Nigeria’s institutions ready to deliver a credible election? - Chatham House",
+   "alternate": "关注非洲：尼日利亚的制度机构准备好举办一场可信的选举了吗？",
+   "published": "2026-12-16",
+   "indexed": "2026-12-17",
+   "topics": [
+    "选举政治"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U"
   },
   {
    "group": "think",
    "source": "IISS",
-   "title": "Japan’s 2026: the year in review with Dr Mireya Solís and Professor Adam Liff - The International Institute for Strategic Studies",
-   "alternate": "日本2026年：与米雷娅·索利斯博士和亚当·利夫教授一起回顾这一年——国际战略研究所",
-   "published": "2026-12-15",
-   "indexed": null,
+   "title": "Global Security and Innovation Summit 2026: Reflections - The International Institute for Strategic Studies",
+   "alternate": "2026全球安全与创新峰会：回顾与思考",
+   "published": "2026-12-16",
+   "indexed": "2026-12-17",
    "topics": [
-    "外交政策"
+    "国际安全"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUkc0dTFpOXBtcWEwRl9IaEZHSV9SNHUzLTlOTENDdkVieS15WE9QU1JncGMtOWw1bGp0MTRVd0JuTUlKOHVrYy1BeWJFcFh3SEhSaDRndmV6aWhwSU0xbGlrVHhucDVBQlR6d3Rhdm9WeVRNYWViREVLaEF6VEhURU1RUXk1OExWeTNTb2ZLS3ZnX3FNa1BFbV8wNDFKSUdQZmdYUWlmamZITlEzUGhzWjhqOC03blZUXzZ6cUpHVXZCMGc"
-  },
-  {
-   "group": "think",
-   "source": "RUSI",
-   "title": "FSB Centre 16: Putin’s hackers trying to plunge Britain into darkness - Royal United Services Institute (RUSI)",
-   "alternate": "FSB第16中心：普京的黑客试图让英国陷入黑暗——皇家联合军种研究所（RUSI）",
-   "published": "2026-12-15",
-   "indexed": null,
-   "topics": [
-    "国际安全",
-    "科技治理"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTllYQ1JqN1BsNHJQQTRRWHh1RkZjVUdHV0xlOEloMC15d0thRV9Sb3BWR2pyeURPSl9SR2dMRnM0VU9qbk8tT2VGSzBwVzBfcGYxaFFNSlJVNW92TktuZTB6bWpoQkVReEktV2x0UlRRQ0hac0loY2hCVWkzNGZOOGJTM3cxUE5MTGhKOVpCU3dWZ2wwb2paSkw5RVFBcUJ3aTRtWWhZaENUWXlhY3c"
-  },
-  {
-   "group": "think",
-   "source": "SWP",
-   "title": "Julian Kuttig - Stiftung Wissenschaft und Politik (SWP)",
-   "alternate": "朱利安·库蒂格——德国科学与政治基金会（SWP）",
-   "published": "2026-12-15",
-   "indexed": null,
-   "topics": [
-    "冲突与和平",
-    "国内政治与公共政策",
-    "政治暴力与恐怖主义"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hQXh3N1UwY0tZNUdwUE8xTXYxYi0xbFNVcGRDVWRpTEFFRHk0QUQyYW5ZZ04ySW9GVjhRZzRjc1M4ZkR0ZDdBb0huNnFfYU1CWDlpalNzQm5HYmpJYWxvMG90TnU"
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEw2NzJGMzg4QnVhRWVqY1NpcnhJVkkwSEdTTEh4VHFkZVFpRWU1UkF0YUlrRlFLUUF4el9OMnRrdE9pZFhKWFVVSTc1RkZfRXB2bS1QV3dPNDVNOXRCNFJWWjVyOVFobWlGckx4UVZRWXN4QmxZVUVQYnFoWjl0cVQwc04tWjQtdnpKUHdBaTVGNjZSc1lZWWNvb2RJOW1HOXNEWVFQQTh4Z2FHRlpV"
   },
   {
    "group": "news",
