@@ -1,0 +1,68 @@
+{
+  "batch": "f966807f2477728e838d",
+  "records": [
+    {
+      "id": "9607922ccbef5478a2ea",
+      "translation": "领土控制与强制性经济治理带来的反恐融资挑战",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "caeebcbcac8569a7330a",
+      "translation": "尤利娅·莫伊塞",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "08ee7bcbf544d4d81ce8",
+      "translation": "恐怖主义与暴力极端主义",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "5272b4862969632df8a4",
+      "translation": "跨国极右翼极端主义与恐怖主义的联系",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "023d426dc45771b3c0ad",
+      "status": "read",
+      "summary": "作者回顾以往入盟条约的批准时长，指出国内选举、公投和双边争议可能拉长本轮欧盟扩员的等待期。他们建议在签署与生效之间为加入国安排过渡角色，例如扩大观察员参与，或临时适用条约部分内容，以维持改革和融入动力。"
+    },
+    {
+      "id": "4bb00672b820eb1ec99a",
+      "translation": "生物学的下一条成本曲线：当预测遇上培养皿",
+      "topics": [
+        "前沿科技治理",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
