@@ -1,49 +1,45 @@
 {
- "generatedBeijing": "2026-12-17T22:37+08:00",
- "start": "2026-12-11",
- "end": "2026-12-17",
+ "generatedBeijing": "2026-12-18T03:13+08:00",
+ "start": "2026-12-12",
+ "end": "2026-12-18",
  "firstIndexed": {
   "cn": 63,
   "en": 246,
-  "think": 127,
-  "news": 672
+  "think": 128,
+  "news": 821
  },
  "published": {
   "cn": 0,
-  "en": 27,
-  "think": 151,
-  "news": 820
+  "en": 24,
+  "think": 130,
+  "news": 963
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
   "cn": 893,
   "en": 2729,
-  "think": 309,
+  "think": 308,
   "news": 160
  },
  "journalCheck": "2026-12-16",
- "newsCheck": "2026-12-17 13:48",
+ "newsCheck": "2026-12-17 23:37",
  "thinkCheck": "2026-12-17",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [
   "SWP"
  ],
  "manualSearchAll": 12,
- "missingTitlesAll": 194,
- "missingAcademicAnalysisAll": 127,
+ "missingTitlesAll": 343,
+ "missingAcademicAnalysisAll": 128,
  "topics": {
   "cn": [],
   "en": [
    [
     "外交政策",
-    9
+    8
    ],
    [
     "国际组织",
-    4
-   ],
-   [
-    "冲突与和平",
     4
    ],
    [
@@ -57,42 +53,46 @@
    [
     "国际秩序与战略",
     3
+   ],
+   [
+    "军事议题",
+    3
    ]
   ],
   "think": [
    [
     "国际安全",
-    31
+    28
    ],
    [
     "冲突与和平",
-    24
+    23
    ],
    [
     "军事议题",
-    20
+    18
    ],
    [
     "科技治理",
-    12
-   ],
-   [
-    "前沿科技治理",
     11
    ],
    [
     "国内政治与公共政策",
     11
+   ],
+   [
+    "大国关系",
+    8
    ]
   ],
   "news": [
    [
-    "大国关系",
-    106
+    "冲突与和平",
+    114
    ],
    [
-    "冲突与和平",
-    105
+    "大国关系",
+    107
    ],
    [
     "外交政策",
@@ -100,15 +100,15 @@
    ],
    [
     "国际安全",
-    85
+    93
    ],
    [
     "军事议题",
-    82
+    87
    ],
    [
     "前沿科技治理",
-    53
+    55
    ]
   ]
  },
@@ -373,7 +373,7 @@
   "checked": "2026-12-16",
   "total": 68,
   "firstIndexed": 68,
-  "published": 9,
+  "published": 7,
   "failedPrefixes": [],
   "pending": 1872
  },

@@ -1,0 +1,319 @@
+{
+ "batch": "117deab296f272cfb1fc",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本广岛市通过决议 要求坚持“无核三原则”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750711.shtml",
+   "id": "c66f79ae7b4193c18d8a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾中东部9处海域受赤潮影响 贝类及小虾禁采禁食",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750679.shtml",
+   "id": "ab8c6e0e4bdd91fca06a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "最后一刻，特朗普否决涉爱泼斯坦案文件透明法案，法案面临再表决",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750670.shtml",
+   "id": "c504f4ad829d06618d1b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "涉案逾2亿美元：美国警方追回被盗英伟达芯片，逮捕两名非法入境印度公民",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750668.shtml",
+   "id": "c34f95db31e614c9ebf5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印度矿难遇难人数升至33人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750657.shtml",
+   "id": "d874ed66988eee61c1b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚内政部：今年境外查获61起涉马来西亚毒品走私案",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750638.shtml",
+   "id": "6f254e37e28fc888ad90",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "欧盟对俄罗斯发起第22轮制裁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750628.shtml",
+   "id": "c700f7d00cfedf7a3ecb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾副总统莎拉遭弹劾 永久取消担任公职资格",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750625.shtml",
+   "id": "3bb4aad20744c31d1836",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚单日新增386例登革热病例",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750621.shtml",
+   "id": "5d52942c21a5adfbacc3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾央行连续第五次加息 基准利率升至5.75%",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750606.shtml",
+   "id": "a2c6042db0a3afa0b1f0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军宣布：打死哈马斯政治局成员之子及海军部队指挥官",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750531.shtml",
+   "id": "c16921eaedb5d79f7b8a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾副总统莎拉被弹劾",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750485.shtml",
+   "id": "2a0e2fabb320313cd19c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "事关中国，马斯克四次发声",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750484.shtml",
+   "id": "4d23ff97d4a0e19cb186",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球洞察 | 非洲专家：中方主张对全球经济增长至关重要",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750363.shtml",
+   "id": "d3bf88db5176dbcfeec9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "霍尔木兹海峡一油轮遭不明投射物击中",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750327.shtml",
+   "id": "24df4e2f08ace27a433d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本执政联盟就“安保三文件”修订草案达成一致",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750375.shtml",
+   "id": "c1358ac17ad7761ac7e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古特雷斯赞赏中国支持联合国和助力全球能源转型",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750353.shtml",
+   "id": "7a7b60d6a98978a1c9ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦丨“这是中美关系前所未有的里程碑”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750364.shtml",
+   "id": "e400966b02e098a73301",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国6名高考作弊考生被禁考十年",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750317.shtml",
+   "id": "dd210f1adc27fcb69225",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "柬埔寨再增一例输入性猴痘确诊病例",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750269.shtml",
+   "id": "f7f8ea68cbd2359cc368",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印尼东努省、巴厘省教育工作者代表团访问语合中心",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750268.shtml",
+   "id": "9bdfd11e4bcaa74b27a5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国两大航空公司正式合并",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750265.shtml",
+   "id": "9edef005772e86add8f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "中国和平发展基金会柬埔寨绿色可持续发展工程项目启动",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750257.shtml",
+   "id": "e79671e3968ca67270a4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "报告预测：法国经济年末有望回升 明年上半年仍低迷",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750219.shtml",
+   "id": "08b54979a382d73d5026",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}

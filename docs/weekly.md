@@ -1,12 +1,12 @@
 # IR Weekly · 最近七天
-2026-12-11 至 2026-12-17（北京时间）
+2026-12-12 至 2026-12-18（北京时间）
 
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
 | 中文期刊 | 63 | 0 |
-| 外文期刊 | 246 | 27 |
-| 智库 | 127 | 151 |
-| 新闻 | 672 | 820 |
+| 外文期刊 | 246 | 24 |
+| 智库 | 128 | 130 |
+| 新闻 | 821 | 963 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -19,7 +19,7 @@
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。外交政策 9 条、国际组织 4 条、冲突与和平 4 条、国际安全 4 条、气候与环境 3 条、国际秩序与战略 3 条
+按发表日统计，议题可以重叠。外交政策 8 条、国际组织 4 条、国际安全 4 条、气候与环境 3 条、国际秩序与战略 3 条、军事议题 3 条
 
 - [印度教民族主义、生态焦虑与恒河的迫近终结](https://doi.org/10.1177/03058298261499123) · Millennium-Journal of International Studies · 2026-12-15
 - [小国与制度选择的政治：共同农业政策中的投票规则](https://doi.org/10.1111/jcms.70207) · JCMS-Journal of Common Market Studies · 2026-12-15
@@ -30,7 +30,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 31 条、冲突与和平 24 条、军事议题 20 条、科技治理 12 条、前沿科技治理 11 条、国内政治与公共政策 11 条
+按发表日统计，议题可以重叠。国际安全 28 条、冲突与和平 23 条、军事议题 18 条、科技治理 11 条、国内政治与公共政策 11 条、大国关系 8 条
 
 - [2026年末美国家庭的粮食安全状况](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXp4NVp4ZEdQd3Jpa0RjMjVtSmIySktiUUV4cFFjLS1ZYzVrVGQ1XzdnMlRfVU83b3l4THRWdzA0cmlKLTVqdk1ZVEc5alNXVndGalFmQ1VuaHQ1cUR2Z3lJM21YLUhYRVpRT0t5MWlHMTJhXzQ1WnpHSHRPUXcyQXFWbw) · CSIS · 2026-12-16
 - [希腊与土耳其的竞争早已不只是两国之间的事](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGktYjM1aVctVGQ3c2NKZU01VWwtNklMM3ZBVlMtTGxoMVpYb1FuY0xaclhxVFVNUkhmVERlWXNPMGRaTmk0ZGppWkZoTjdxaW1lTmx5UG9hUFhfZy1PbjViREo0QXFYc2JOU3d3aGNYUW4zSkdWS2xpZUFndC1zNmtuZnJJTjI0dnpXcVJyNUptS3B4ZXN2dDh6OF9hZXJhbkRwTGpYV1VTWjEwRV9uQg) · Carnegie · 2026-12-16
@@ -41,7 +41,7 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。大国关系 106 条、冲突与和平 105 条、外交政策 98 条、国际安全 85 条、军事议题 82 条、前沿科技治理 53 条
+按发表日统计，议题可以重叠。冲突与和平 114 条、大国关系 107 条、外交政策 98 条、国际安全 93 条、军事议题 87 条、前沿科技治理 55 条
 
 - [2029年国际奥委会全会候选举办地提名公布](https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml) · 央视网 · 2026-12-17
 - [机构称，叙利亚南部四名联合国维和人员死于以方袭击](https://www.bbc.co.uk/news/articles/c6j9mkke711no) · BBC · 2026-12-17
@@ -52,9 +52,9 @@
 
 ## 学术书籍
 
-已核实 68 本，本周入库 68 本，按出版日计算本周出版 9 本。另有 1872 条候选书目待核。
+已核实 68 本，本周入库 68 本，按出版日计算本周出版 7 本。另有 1872 条候选书目待核。
 
 ## 数据状态
 
-期刊核对日 2026-12-16，智库核对日 2026-12-17，新闻采集时间 2026-12-17 13:48。
-全库待补译题名 194 条，待分类学术和智库记录 127 条，仅可手动检索的外文期刊记录 12 条。
+期刊核对日 2026-12-16，智库核对日 2026-12-17，新闻采集时间 2026-12-17 23:37。
+全库待补译题名 343 条，待分类学术和智库记录 128 条，仅可手动检索的外文期刊记录 12 条。

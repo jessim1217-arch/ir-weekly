@@ -1,0 +1,319 @@
+{
+ "batch": "b002008a6d7a05e27bd2",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA",
+   "id": "51ad0185a602506c14e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt",
+   "id": "efe4207608f93ede4cd6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc",
+   "id": "f8bb84b143370e3687ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Venezuela's Maduro due in court to argue for immunity from US charges",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGVtQ3hDdFhiand6ckxqMjhPN1ZYVTl2TFJ0MzlubzdMS3NHWDVDZUd3UzBjOTNqYUE5WDhkMDR1VlpsMm5NcGlRSXBHMlVrZDdTTGVWUkNCQmdkNThEZEFTa0h1UmM1QkxLTnl1UVV3d2REcDdVVmZ0MHp3YXFEa0RRU1lrRTF1dUo2X0dHUVhYd2cwbzZjLUpwbnd5Q0dXcTBaa1Nvaw",
+   "id": "7297130da3ed9fc9e2e3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE",
+   "id": "e601e5bd2b8a85d6bc63",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Lukashenko tells US: ask Putin if you want Ukraine to export grain via Belarus",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGk4dW9RemZBTjdqc2tKdDdHNUdhVjhnYXZCckdVUFNnR2JPdHJTYXlNbE9DM1E2RDh2TXg4ejJqZVVQT3o4V2ctSlZYV09ESWd5QWdjem9tWWVPZVFZUUQxcDlHUWhJMjYtMVNlRUh1eDZHN0hLQ19ZOFlRZm9GalJOS2E3N2NCa0x6MzZDUU52akNValVyNmVSM2ZuZEVteGgxblV3dEgtZ1FsNWJBNHZMSjVuR3RxMEF1bkppNms",
+   "id": "6f7c97ad29e0ca53de86",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Philippine Senate convicts VP Duterte, disqualifies her from future office",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0ExbXlrMTdMNmZkWFZra09HZklTOHRCTlpiTHA5Y0s1bWNHbHhSTDFqN0NpTE5Obm5zX0ctRV8ycFVZbDlXQ2w1NnNndGJ0Z0xIZjFhUU1XUEVFdHc3SW9HS1ZHZFFxLXI0RTJIc1U0elhBTUpILUlNeEZJVUloZzJZVXFIcThuVXAtQVZoUlczV05SNElLWTlRR1pyQjliRnNFemZsQzM2VGRvcHlRaWptaGVLWE9qZXB1V1JiMzM",
+   "id": "f30c90af277f868f20bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn",
+   "id": "ea7fb82ecbe02fd9cdd2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli PM Eisenkot to meet Trump on December 22, his office says",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTNDRm55ZzlMd0NxWnpjdUFvOUh4N3l6R0dGeVNrRVpQVDJ6R1NJWWwwejlKWGJ2Sm92VUtjRlBUVGhMRW1uZGdOSmpvbW1jZUpKWG04SzhrQ2dBOUZNR0F1ZEMtQzhRSGZKRXBhZ19KVU9ZWmlxOG5PTENjek1WSkFvajRaQ2Q1TjBkNERIdGduQk1CMFZDM08tRl9UbU5xMGZwejFn",
+   "id": "aac3b72e31fe23b7c16b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China and US will work to extend trade truce, Chinese ministry says",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEI3bVVXVWJnNWEyTUZNRDVUWWhMWXUxMnA4TEhCT3dEMGZSbU5HZmJWZmdWcVJhOEM5emp0d1E1eHJFeUQyTWUtS2lRSzhqbzZUMGExckNJUXB5RFUxWlFOdVRqQTVJSzJUOTlnSnd3VXRob05xWUgyS0NWbEs2NTVWZ0IyUWJWWEZKUWFMOVd4NC03WnhweXlfVUZnaDQ3ZGg5bnBObUpkRjA",
+   "id": "0a528a14285a290a75d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "PM Burnham unveils 10-year plan to reshape Britain, revive state",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUdVZUJjdjlEVjNVWnJWVFVqcV9Qb3E0NWRsQjk1OThZVk1aUi1YLXF2MWgtVzg2QWJ6T2xjZjd5TnlYdkZuRHZrenNzQkJSMTZHQlpCYzR6SG90TVFIamxUTDRBcS01cGgtMEMycUJVRHYzbTNURzBCTGtWUFQwQ2Z4ZHlsUE5OT2ZBNTRpb1VTWjVMajB3azlNWE81VW5kR0I1cXBwQUIwX3A2NXc",
+   "id": "6a34eb048119d9e50bfe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6",
+   "id": "eb6926e72d175d087afe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Music labels seek to overturn OpenAI's landmark court win in India",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN",
+   "id": "31422ad94d91b383a2f0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Taiwan says it reached agreement with China on new airport to ensure flight safety",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORW45YmRBcXhuNElHc1dGMENYdzVTZ1dqWGtqaTU5RTNTRjJFTkU3SmtXSTZfcHJUYzBiSkVIMVN3S1B0UjQ0VnBpZDkyVjYtRGxKNFhqeVVwTUtDUGw2NWw4S2lmR2F6X0dtRFBvUHNhQ05RT0t4cl83Z0FSWUhKNThVZHNiQlZqc0hyTVJRYTlhUGpjclVneWdHRS0yS1hzWTh5MFA4S0hDWjJBY1R3QWx5ZE1CaXQxSmlzNUMwLVdvUQ",
+   "id": "8bdf586ff167d793b47f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Lutnick's close friendship with Trump raises stakes of Senate hearing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa09nN2NkVEFMc29vc0JTMlViQkRzdFo5dDFpa2JkeUNKM1BCb2NJek5oenVLY3dfbE9NOE1EcFRNREZNWU84a2VuNjhLWmtJRVpRcnN1azRodGZrMmdhb3VfYUM0LXhnUl9yMTJKOEY3cVk3QWFTNkljVEpwc2h4OTdIRlQzcFlIWlVFZXhaV3hxT185X1RhMmN1M0tIdFhhY0tOLW1kV2JESFIwS1J3",
+   "id": "1d3a799bb6fd6f9cadc3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Brawl erupts in Kosovo parliament after lawmaker slaps colleague",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORnVscmVUYVc0eFVyd3pwNXBnU3BNS29HdUljZ3dlbmpFRDloOGNaV0J6YlVDZks4b21CaDFSaXB5bGJmU3BzUTdGSk9neDlwVlRoZkFIdWJzX3N4SXp5dDVzQ05WZ1lzUXdiVDNFYjFpaXhjbjVsN3NwRjdDbmF1aGotdTJqazFyZk1SQ2k3VjgwelpsTjA3OGcwODNHbUROa1RvQ0VR",
+   "id": "ef77e19d76947734c901",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Philippine VP Duterte set to be convicted in impeachment trial",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWjByVW1vNjFzR09NZWZsRnNOemVVazV2TGlFRWN1SDE5YTFGQzFMLVdMZHU2cHV1QTZDdDF1NlNCOHgtbkE3VjhlcTFCWHd0MjZZM3lrd21CVTZsWHNia2RLWGhvdzcxTmYtWURmTkRiMlMzbHNpalFva1BjYnY4ckIwbkFaM0UzSVFxaHNSVjhSZzZjVGh4YTh3T1BDZEY4MVFFajhfR2k5d3JvR2xOQw",
+   "id": "a23ceed9bd55f2846108",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "What next for Le Pen's legal woes ahead of French presidential election",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN3hyTFJHOFhCckgwWm5PYW1qT1RwRVZwS0hxTnhtZDNTaV93eEhkeldzZndLU0tIWVJzaklpLVVncmhCZy1TS1BKR1JORzgxUVllMWRIMnBaRnZZa0NwNExmeUpEUXRXc1F0eDBhX0pYNFBqbFpwWHY1ZV92SVlDdkxnRTRib3FsNDJVRHV4ZTB6djJtU3JiWjhFcTRYMDA0OEljQVQ0eFg",
+   "id": "2f0a65a334156e9f28b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ex-Marine accused of training Chinese pilots extradited to US from Australia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzNITC15OV9haEVyNDgxWkNodGo2VG1aRFpEWlhia1JOLUJPbTV2Mi1JY0ktVDRXWFR5dHNVTjN0OEY3MGoyMXpfSkJfUGtEQnVfZXViOGFCdlZuZDhEbEZlSHlWXzQ1NUs2NVFlNEpraXVNTFVFelNPOGNtN2RqdDJKdDFQZXB1WHp2YnBlRTY4Q25CemhlVk14cFBwTmJRRC1pZE9JNnVTWTBkcFIxTWVnR2ZTdlI4OFJraQ",
+   "id": "d1e965793c3fd0cdd259",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UK's Burnham to unveil sweeping 10-year plan to reshape Britain",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw",
+   "id": "f2ee2dbb5b63544b8441",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gold gains as dollar weakens; Fed rate concerns linger",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ",
+   "id": "df2be505b70dcb29bc55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Djibouti says 19 rescued, 7 missing after oil tanker catches fire",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw",
+   "id": "74e4347a643592127fb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "One of Germany’s Christmas markets is playing AI music to skirt licensing fees this year",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORElJR0xsbndFUm10UnBkWlRjNzR4MzBUTTFpM1NtWjNaaUpUN3ZkVHd3eWdGVVhYdk1hTnlzLVBjVUd6T0lqZXZJb0FwTDZvMS1qSnkwbXFtTENXMU1VQi1uZUd4NXNIT2g4b0s3R3dsRjdLeWRWaWdidDllMldOaWh6Ni15aWhRY3lTcVh0cw",
+   "id": "e00be97ab67afc659c95",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Andy Burnham has a 10-year plan to fix Britain but might not get a decade to enact it",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOc25sVV9LbU5oUmE1YXVmdnotRTRKbjBHd2ZWYTRoSlk2eFRwejIxVTNIRHdiMHFiVy1HSGNTbFcyZmxRVHpFd0otcXdSXy1Nd05rLWlwVnlRQUxCMUdMdWphM3I5VmRjckNpUF82ZGVBZGd2OFZMR25JS2dNZ3hkdXRsNUpqUEtkSGQ2YmdSVDBRQQ",
+   "id": "6c9ddbce8970a42a9c1a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}

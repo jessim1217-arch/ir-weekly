@@ -1,0 +1,108 @@
+{
+ "batch": "e681a7c53dfe047523fa",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112287057",
+   "source": "De Gruyter",
+   "title": "Nuancen der Moderne. Architektur der Zwischenkriegszeit im südlichen Ostseeraum: Nuances of Modernism. Architecture of the Interwar Period in the Baltic Region",
+   "author": "Rafał Makała, Beate Störtkuhl",
+   "isbn": [
+    "9783112287040",
+    "9783112287057",
+    "9783112287064"
+   ],
+   "registered": "2026-11-27",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112287057/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "0a9ecff77899d6c4bbb0"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009687461",
+   "source": "Cambridge University Press",
+   "title": "American Exceptionalism?: Nationalization and Polarization in Fifteen Democracies",
+   "author": "Frederik Hjorth, Daniel J. Hopkins, Gall Olle Sigler",
+   "isbn": [
+    "9781009687461",
+    "9781009687423",
+    "9781009687447"
+   ],
+   "registered": "2026-11-26",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009687461/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "741647b02cb0b3305591"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197830352.001.0001",
+   "source": "Oxford University Press",
+   "title": "Constitutional Democracy in Crisis? II",
+   "author": "Mark A Graber, Mark Tushnet, Sanford Levinson, Antonia Baraggia",
+   "isbn": [
+    "9780197830352",
+    "9780197830314"
+   ],
+   "registered": "2026-11-11",
+   "publisherPage": "https://academic.oup.com/book/63666",
+   "tasks": [
+    "book"
+   ],
+   "id": "7ec0ae9199dd2df50fd2"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691288864",
+   "source": "Princeton University Press",
+   "title": "Die Your Own Death: Walt Whitman’s Existential Democracy",
+   "author": "Jack Turner",
+   "isbn": [
+    "9780691288864"
+   ],
+   "registered": "2026-09-01",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "0acec77de8ecffc0e2cd"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787720",
+   "source": "Cornell University Press",
+   "title": "Unions, Race, and Popular Democracy: Building a Progressive Labor Movement",
+   "author": "Kim Scipes",
+   "isbn": [
+    "9781501787720"
+   ],
+   "registered": "2026-08-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "e00105ebeb94e640d7ce"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503647190",
+   "source": "Stanford University Press",
+   "title": "Decolonial Endurance: Lisu Worldmaking Against Chinese Settler Colonialism",
+   "author": "Ting Hui Lau",
+   "isbn": [
+    "9781503647190"
+   ],
+   "registered": "2026-07-21",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "422dce5efac7017a2630"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}

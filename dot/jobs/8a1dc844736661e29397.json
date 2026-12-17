@@ -1,0 +1,319 @@
+{
+ "batch": "8a1dc844736661e29397",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日媒：日本政府拟于18日通过新版“安保三文件”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750283.shtml",
+   "id": "8bf2fdc74d55729e711d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "视频丨共享机遇 共创繁荣——国际人士高度评价习近平主席在二十国集团领导人第二十一次峰会上的重要讲话",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750190.shtml",
+   "id": "2532fcc4e3ab246a5c8a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本民众广岛集会抗议 要求政府坚持“无核三原则”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750248.shtml",
+   "id": "d197a676f61a8fff969b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "从同舟到同心：习近平主席复信见证中澳青年友谊",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853297.html",
+   "id": "0b373027ea5496eed61e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | 暗戳中国？高市早苗G20峰会发言是贼喊捉贼",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853293.html",
+   "id": "2b23cf8b4d6e773628e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | 漫评：“失衡”",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853292.html",
+   "id": "094ba5c961cae1730b07",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "从咖啡豆到数字经济：巴中经贸合作呈现新图景",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853282.html",
+   "id": "483afe322bac33b290bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "英国拟全民分摊BBC收视许可费",
+   "url": "https://www.news.cn/world/20261217/7dea83a46382407ca3819fa26dd0b0af/c.html",
+   "id": "6911a89aa9b49bb216c6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "民调：近六成意大利人反对军援乌克兰",
+   "url": "https://www.news.cn/world/20261217/a656aa9a1aff4eef9b508a002c3f4643/c.html",
+   "id": "69cd0989ffa0ce92d463",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "金色相框丨习近平主席迈阿密之行",
+   "url": "https://www.news.cn/world/20261217/cb38dc6e4a3e441bbc335a2f92cf5d99/c.html",
+   "id": "064d6863e94360cf902d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "习近平结束出席二十国集团领导人第二十一次峰会回到北京",
+   "url": "https://www.news.cn/world/20261217/3046bcb6220a43778ed0a9cebe035e54/c.html",
+   "id": "d8472817040031bb0d8f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日媒：日本政府拟于18日通过新版“安保三文件”",
+   "url": "https://www.news.cn/world/20261217/cf79b1cc84ff4ad0a8be82d7dbd5bd13/c.html",
+   "id": "c2bacabd226416ba9d19",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中方呼吁国际社会协助冲突后国家加强治理能力",
+   "url": "https://www.news.cn/world/20261217/0176f67511744fe4a551a65cc641f129/c.html",
+   "id": "ef9643a2d02f54abc54b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧洲理事会任命德科斯为欧洲央行下任行长",
+   "url": "https://www.news.cn/world/20261217/afaa40a40d9448218a635abdf678c64c/c.html",
+   "id": "259db4802416d96c02af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "阿尔及利亚要求法国为其在阿核试验作出赔偿",
+   "url": "https://www.news.cn/world/20261217/6dc26417f4e14aaf868aef26b5cd1f91/c.html",
+   "id": "4e183a838f35d4892c9c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "沙特南部一发电站遭袭 部分用户停电",
+   "url": "https://www.news.cn/world/20261217/8edd4b308c4c454087c2c9d783b53241/c.html",
+   "id": "ce9963550803eae191f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以色列军队袭击叙南部致4名维和人员死亡",
+   "url": "https://www.news.cn/world/20261217/3cfa2598a971469abeb6d1225b42a7bd/c.html",
+   "id": "46bfe721af0701148ec7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以色列新政府寻求深化与法国和阿联酋关系",
+   "url": "https://www.news.cn/world/20261217/b736a4ee08624867ad1721b74e6b8994/c.html",
+   "id": "90f901a3b727db765512",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+   "id": "f288243eb355f4e52ca9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+   "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+   "id": "7831ac5bc46ffcfee41d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
+   "id": "ead18d4a93385cf0aa4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+   "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+   "id": "0e9ae26600ecb30adb3b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o",
+   "id": "206d7380acd833bbf3f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+   "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
+   "id": "c9545df8bef06f33eb11",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}

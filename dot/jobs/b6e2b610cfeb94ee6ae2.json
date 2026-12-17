@@ -1,0 +1,319 @@
+{
+ "batch": "b6e2b610cfeb94ee6ae2",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o",
+   "id": "7a02d39a12ab68374daf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Nigeria hit by nationwide blackout after power grid collapse",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+   "id": "47a281f9fe174bbd499d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
+   "id": "ce4af4307b08f7db0151",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Former fighter pilot extradited from Australia to face charges in US",
+   "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo",
+   "id": "2c5a239c456ded111729",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+   "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
+   "id": "6be224c79628eee759b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+   "id": "2af93ddaaf1f88f24fa5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
+   "id": "2736bc69f18800bdd172",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+   "id": "9059ad8d50532814d372",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+   "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro",
+   "id": "a70c2566ec50e131afb6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+   "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+   "id": "422d9187306406024e68",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+   "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+   "id": "f644642d17fc3b543018",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+   "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+   "id": "05fd0de8b28076f54586",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+   "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+   "id": "4cc7eb3baaa9ae827920",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+   "id": "5154b85ce0566a73c9bd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Danish police seize seven reindeer from van and launch search for owner",
+   "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+   "id": "854413f8f1bcbd128107",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
+   "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+   "id": "55f579d778d8abf67912",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "ECB raises interest rates again amid Iran war energy inflation",
+   "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905",
+   "id": "95905387605adff8bd5d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+   "url": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549",
+   "id": "a5adbc250af2264ab86f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "India's energy security faces major test amid Middle East conflict",
+   "url": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853",
+   "id": "fc65d4f896d2361191e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Is China's AI boom starting to show signs of being a bubble?",
+   "url": "https://www.dw.com/en/is-china-s-ai-boom-starting-to-show-signs-of-being-a-bubble/a-80218710",
+   "id": "c9ec34befdfd873a3c1b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Between hope and regret: South African refugees in the US",
+   "url": "https://www.dw.com/en/between-hope-and-regret-south-african-refugees-in-the-us/a-80247126",
+   "id": "4a5d400797fcaa038efe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UK’s Burnham announces plan to replace House of Lords with elected senate",
+   "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+   "id": "f9ebf26adec863f85403",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+   "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units",
+   "id": "1c15f5564368340374af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills",
+   "id": "f8deb789210304fc63b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}

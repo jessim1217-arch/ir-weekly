@@ -1,0 +1,72 @@
+{
+ "batch": "2ade75b7a9654ad294e5",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+   "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+   "id": "a15313a248ac13f97a64",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
+   "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/",
+   "id": "1552ff2d472910679848",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85dzMwSGRqd1BQUWZXQVRicm5RT0M5YXlsNG8wc0RXN1BVV3BuQ0pyRXpFTEdaNUExYUMtejVvZkdkZWREQkkyS1JjdTd5bHdGOXNqeEg4clJFSXZmcGZtSW9WaWNwRXJYV1R3NFRyRjNBbW5QWHfSAXtBVV95cUxObkZ3LXh6QlNoOVRubWdtSDV4UE1jNXYwN08yUWxseXg3TF9oV254LTlIZFNidm9na0xaT3lrTmpJRUFIWHhXRDRxZjFhcEgxSDVNandHc3JaSXk3TXJsakNyV3NqTm5OX2FGd3BIaUo4NzUyaFJNUzk5Slk",
+   "id": "e3ea55532b79b033de53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "- MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SY2VBUjZDX0pOenpBVmwzbTFBeTdHZkJVMEk3X0U1a0tfX0JNSElpWUJxVm82S1o3SmlwcmhPZjR3WEdtOUJvQk9jYkdOX2M",
+   "id": "5f0578e11661fa87838e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Why is the world so worried about China’s control of rare earths?",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORHF5c1Nhek5qcEhJdjhSejFuZXZrbjhzYVc5MjY4T1JsR3pkSzI5UkxicGxIMENlc01XNHRPOWtIZWZYZTlvRUFHelZJUjZQZHFPSF9YNW9Gd2tQNnZ1cjhHVzBIN0tVcnlsOV9mTzFyTnJzNno5bFRlRTJBbTVjTWFR0gGHAUFVX3lxTE1RUWhUSmIwYlZsZXdiU1F0WGVHTWMtckNOUG1LUERBQ2FJeHhubXYzMFlsUzJJNHYyZHRRUzYzQnB4eVJXeWxoaWdBT1BkSkNJbjJwM3B5eHJ2U2pJVFYxLWJTZzJKbDhYRnBTeTlRaFR4Ny1WaXZxV0o1U2VJcHR6aUdPYkd6NA",
+   "id": "b749af12724c5271cd36",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}

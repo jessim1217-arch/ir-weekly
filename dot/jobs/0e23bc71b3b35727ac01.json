@@ -1,0 +1,319 @@
+{
+ "batch": "0e23bc71b3b35727ac01",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Japanese police arrest 5 men over alleged assault of army lieutenant who later died",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZnEwNkpNRTgxTkdreG1oaUNia1gzSEx5YlRJa2V4aUgwdklZSjZjcjJST3FXemVpeDgyRm95VVZtamMwaUE4dU5wWFFiVUQ5cjVlanZkWU8ybVhwQ3dtYnA4WEU2Q3ZtaDJ5UVZkZ3JlZUswV25tWEQ1ZTl5OW5tdEVBam5CRnVTY1dMaFMtUWk0UkFvU0lGaHR3",
+   "id": "ea0498afc2c22b17a93e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+   "id": "e5a74788b608d08714b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+   "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+   "id": "dd64832663238837bd4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+   "id": "13f857b38f15e112657b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+   "id": "036da20313450df6feeb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+   "id": "035f3bb8779166aea8f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
+   "id": "e81e91058934777aea7a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+   "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+   "id": "a92bf94413778f3a4768",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
+   "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+   "id": "405b573ccba97b33620a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
+   "url": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
+   "id": "24496bea2b8231712079",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
+   "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
+   "id": "44ad6042591c62eb2b5d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iran War Pushed Global Coal Use to a Record High",
+   "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+   "id": "d3677c0b36e8faf67317",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Beloved Christmas markets on high security alert amid terror fears",
+   "url": "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears",
+   "id": "107785d3c6cf1334b73d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "EU hits TikTok hit with record 1.9 billion euro fine for breaching its digital rules",
+   "url": "https://abcnews.com/International/wireStory/eu-hits-tiktok-hit-record-19-billion-euro-138999375",
+   "id": "e426d654e9a5c9bc6be7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Prosecutors search offices of Spain's Vox party as part of fraud investigation",
+   "url": "https://abcnews.com/International/wireStory/european-prosecutors-search-offices-spains-vox-party-part-138998522",
+   "id": "f7136f40c94a07008704",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A rattling ball and constant shouts help guide players in a soccer game adapted for the blind",
+   "url": "https://abcnews.com/International/wireStory/rattling-ball-constant-shouts-guide-players-soccer-game-138997102",
+   "id": "6d7f422d9b03ea42ec24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why",
+   "url": "https://abcnews.com/International/wireStory/europe-speed-building-alternative-us-made-patriot-batteries-138999802",
+   "id": "5189fac31886356a1e20",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
+   "url": "https://abcnews.com/International/wireStory/european-union-leaders-rally-zelenskyy-us-moves-closer-138998864",
+   "id": "c8a0dcd7b1f45f06d786",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Police make arrests over death of Japan military officer linked to hazing",
+   "url": "https://abcnews.com/International/wireStory/police-arrest-former-serving-members-japans-military-officers-138995570",
+   "id": "87917f63a270adf1320e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "EU Commission president visits Serbia after deadly factory blast",
+   "url": "https://abcnews.com/International/wireStory/eu-commission-president-visits-serbia-after-deadly-factory-139003107",
+   "id": "9bb1ec8baa85f3460bfd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
+   "url": "https://abcnews.com/International/wireStory/israels-new-government-reversing-netanyahu-policies-hoping-ease-138996148",
+   "id": "edead478ee5dafdb4604",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "European Central Bank raises rates by a quarter point to contain inflation",
+   "url": "https://abcnews.com/International/wireStory/european-central-bank-raises-rates-quarter-point-inflation-139002251",
+   "id": "db4001e84d3b722d7392",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A Saudi-linked oil tanker sank off Djibouti and 7 people are missing",
+   "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+   "id": "d0ec35368b2c59ffbc81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+   "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+   "id": "605f1aaa0864e8df2f2d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}

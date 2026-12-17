@@ -1,0 +1,319 @@
+{
+ "batch": "c18c1381bde2bd577203",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+   "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design",
+   "id": "e5970e8c40f1cc3592c6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions",
+   "id": "eb0db230e39502c3313f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘Streets on fire’: Political violence grips Israel for another night",
+   "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night",
+   "id": "0a0b6a8db8eb7b6a43b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi",
+   "id": "116a4c87e88c9755e5a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+   "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk",
+   "id": "2b0954a35ca55a1aeb2c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india",
+   "id": "c9607b5141a2c15ca84d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks",
+   "id": "fbd33f8522b139c984f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+   "url": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children",
+   "id": "65753ae0a18b13e2f870",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Police search Spain’s Vox party offices as part of EU probe into fraud",
+   "url": "https://www.aljazeera.com/news/2026/12/17/police-search-spains-vox-party-offices-as-part-of-eu-probe-into-fraud",
+   "id": "5958254924bfdf1839a7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
+   "url": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family",
+   "id": "b8edc306bbfe087c0907",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
+   "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly",
+   "id": "0ea7cd205771318568c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+   "url": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery",
+   "id": "7b99beef224b4d8aedd4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+   "url": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia",
+   "id": "79edbdf5f099ab48544c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "继续重仓线下业态，京东七鲜超市上海第四店开业",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ON2ZGdS1CVldwS1lhVHlrV0RBZ2NBeUFIRFVucERjaGN5dWp5ckdkNGhrWVNXS3JlRnNTemF3WWlYMnE3NU5YVFVGTGs2cGhKOHdQMGZSQWExbVUxeV9ERDNpRmJoc295WFk5ajgwSXEwSnVF",
+   "id": "87bb6e4f6616d22e0676",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "安东·尼尔曼：俄罗斯在迈阿密拿到了什么？",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Yamotc20teDRrbmxQLXBRYl96S19nTHBEWHFhcm1zU1NDbFhNVFJ1WFBraUdrTUp5VnFQTHRBYjltZ3RYT2lPbDFkLXBMVGx3MmEzRzQ1bjlSc2xYSTFvcE1QUzBSRTJrS1R2dw",
+   "id": "47361213abbafdceb311",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "从苏联宠儿到欧洲穷国，乌克兰经济到底发生了什么？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51OFgxREF6b3dTTVNqNHRHME0tOWw1NkpJSmg2cF95ZlAzTTMwM09ZOVM4QjVIRTgxQlJiVmg1THkzOU5jX3NTeXNXcnlaenJCcmJBR2pkeEs1QzlPUFc5WHhpaDk5UTlWNEFjQ0NiOGk5akk",
+   "id": "c0e30a00b41a8a074e36",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "为了十几架飞机，蹚对抗中国的浑水？本田可不愿意",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rOVgxcjI2dWtsQlFlWGlIS0ZiaHN3TG53UEJOcWVqLUxJbW5KdkYweEl3MkJubDl0QWtmcGFoS2dXcVZtTGNiRlRvaVJaNXcxZEVMVHVhQ2lscVltdWNhNzlKV2VtR0NZTXVDdi05ZWVwUXM",
+   "id": "26575caea7180a94945b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "释新闻｜菲律宾副总统莎拉·杜特尔特遭弹劾定罪：15张有罪票背后的家族站队",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34722903",
+   "id": "8b9372a862313dd85cb3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "菲律宾参议院弹劾法庭宣布莎拉罪名成立，立即免去副总统职务",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34722854",
+   "id": "c25f825764d68711b04f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "菲律宾副总统莎拉·杜特尔特被弹劾",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34722569",
+   "id": "68d93449c73715b98170",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
+   "url": "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
+   "id": "8968f9c0a0f9774a955c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UK PM Burnham sets out plan to replace House of Lords with an elected Senate",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs",
+   "id": "34fc31d24ebfd6fc4ed9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump vows to repeatedly veto Epstein files bill even though US Constitution says he can't",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYmE2VHdEWHB3b3laZXRMM1BHR25CY0hydmlxODdseWRMd2k2UWc0T2JvNHIxV2p1TllQN2tLNmthLXdYcGxkaHkwa3pEQUFNRi15M2s2d1B6cXgzOEF6Y1ZyY0o2cWE2S0NZaklKTEtvbUtHZ3ZxSkFncFExWHJvRDY3UDV6RGpJT3ZkVjBQYXhNRHphcnlrRTRsRDhMdzQzSDAxQjR2UVZ4UWpYWGE0WFRhd3hocnhSanV3Sg",
+   "id": "c980f5ba86b420c3229d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "TikTok fined record $2 billion by EU over harmful addictive designs",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB",
+   "id": "9538006dbe06bf365c6e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T03:13+08:00"
+}
