@@ -1,0 +1,79 @@
+{
+  "batch": "14188af6aeceeeeb7b1d",
+  "records": [
+    {
+      "id": "5c1989b844e4c59bf7f2",
+      "translation": "高市首相对自由开放的印度太平洋的愿景",
+      "topics": [
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "亚太与印太"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "94cc6fdf146cdcfbd847",
+      "translation": "CommonHealth 直播：重建对公共卫生的信任",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "c165aadc0de3760cc880",
+      "translation": "媒体吹风会：二十国集团领导人峰会前瞻",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "79196873bfce6d8117af",
+      "translation": "对14个贸易伙伴的新关税、先进芯片与中国，以及《全面与进步跨太平洋伙伴关系协定》扩员",
+      "topics": [
+        "国际贸易",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "亚太与印太"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "08b3fab3f63d915c44cf",
+      "translation": "CommonHealth 直播：重建对公共卫生的信任",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "391b0034560b62a43d05",
+      "translation": "抬高上限、拉低下限：人工智能驱动的网络威胁格局已发生跃变",
+      "topics": [
+        "科技治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
