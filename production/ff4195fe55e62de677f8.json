@@ -1,0 +1,70 @@
+{
+  "batch": "ff4195fe55e62de677f8",
+  "records": [
+    {
+      "id": "7edf745252e9d97b2d70",
+      "translation": "鲁韦希德：约旦沙漠中的中转据点",
+      "topics": [
+        "移民与难民"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "JO=Jordanian"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "79f03826f8a31feff8aa",
+      "translation": "11月3日之后的美国：与拉姆·伊曼纽尔对谈",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "f98a90c1ee3a9412e5b3",
+      "translation": "21世纪的技术与恐怖主义",
+      "topics": [
+        "科技治理",
+        "政治暴力与恐怖主义"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "66ad02827955dd8d1ec5",
+      "translation": "美中峰会外交与克制缺口",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "US=US",
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "9db4693fd70c5aec8aa6",
+      "status": "read",
+      "summary": "作者基于近期在叙利亚的访问，指出政治过渡虽在稳定局势与恢复对外联系方面取得进展，但经济困境、权力集中及与以色列的紧张关系仍可能削弱成果。文章建议欧洲把经济支持、推动包容性治理和外交斡旋结合起来，帮助巩固过渡。"
+    },
+    {
+      "id": "5ee2d349d28cacb49e6f",
+      "status": "read",
+      "summary": "作者讨论受制裁的卢克石油海外资产拟出售一案，指出美国政府既参与收购，又掌握制裁许可审批权；欧洲则因部分炼油厂和加油站位于境内而并非只能旁观。文章建议欧洲主动协调，避免资产交易损害欧洲能源安全或削弱对俄制裁。"
+    }
+  ]
+}
