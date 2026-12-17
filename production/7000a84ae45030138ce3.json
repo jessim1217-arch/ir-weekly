@@ -1,0 +1,79 @@
+{
+  "batch": "7000a84ae45030138ce3",
+  "records": [
+    {
+      "id": "7c0297070eca65fbd501",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "eaf6616c477105217c46",
+      "topics": [
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "南亚"
+      ],
+      "countries": [
+        "IN=India"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "f7b90f19e8f7587e79c8",
+      "topics": [
+        "劳工与就业",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "cf4ebf9827b72df0495a",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "962d9875dfcf9ba6ab52",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "2560e77c99a981f388d2",
+      "topics": [
+        "军事议题",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "TR=Turkey",
+        "GB=UK"
+      ],
+      "kind": 0
+    }
+  ]
+}
