@@ -1,0 +1,94 @@
+{
+  "batch": "4a0fc6b56d6af4d11db4",
+  "records": [
+    {
+      "id": "029ad5e01c51b22ce9f0",
+      "translation": "处于十字路口的以色列：加迪·艾森科特领导的政府将带来什么？",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "IL=Israel"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "54d5187b09fd2aef5f32",
+      "translation": "与俄罗斯脱钩：协调盟友对中俄勾连的应对",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "concepts": [
+        "联盟政治"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "0ea52df3d63c7ff49d85",
+      "translation": "核决策中的人工智能：为何需要基准评估",
+      "topics": [
+        "前沿科技治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "c7ba26829c06e2c34730",
+      "translation": "埃丽卡·施瓦茨主任对美国疾控中心的愿景",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "a7171261256b890d7d56",
+      "translation": "被遗忘的权利？朝鲜人权与美国第120届国会",
+      "topics": [
+        "人权与人道事务",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "KP=North",
+        "Korean"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "6bed61f3ddcde45575f8",
+      "translation": "联合国气候变化大会的失利是欧盟的机会",
+      "topics": [
+        "气候与环境",
+        "全球治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    }
+  ]
+}
