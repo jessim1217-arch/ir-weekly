@@ -1,0 +1,78 @@
+{
+  "batch": "ce12206029296f8c8e80",
+  "records": [
+    {
+      "id": "16956622fefbf1907afc",
+      "status": "read",
+      "summary": "作者从勒庞出席意大利兄弟党阿特雷尤政治节切入，认为梅洛尼与勒庞走近体现其在国内竞争与欧洲合作之间的务实权衡。他提醒不要把欧洲激进右翼视为统一阵营，建议主流政党保持与梅洛尼的务实合作，同时提出自身的欧洲议程。"
+    },
+    {
+      "id": "129d6e23ec3b36b920f8",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "85124cf3e23c9659aada",
+      "translation": "更多赤字：记录中国及其他经济体的产业政策支出竞赛",
+      "topics": [
+        "政治经济与产业",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "1d7009985231529fb905",
+      "translation": "两年之后：六张图看叙利亚转型",
+      "topics": [
+        "国内政治与公共政策",
+        "冲突与和平"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "SY=Syria"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "e74667e2f33cea3682bc",
+      "translation": "更多赤字：中国及其他经济体的产业政策支出竞赛",
+      "topics": [
+        "政治经济与产业",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "a244a8a7bd248234d282",
+      "translation": "贝鲁特的对峙：黎巴嫩的主权议程何去何从？",
+      "topics": [
+        "国内政治与公共政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "LB=Lebanon"
+      ],
+      "kind": 0
+    }
+  ]
+}
