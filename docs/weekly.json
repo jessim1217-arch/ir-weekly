@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-17T16:46+08:00",
+ "generatedBeijing": "2026-12-17T19:16+08:00",
  "start": "2026-12-11",
  "end": "2026-12-17",
  "firstIndexed": {
@@ -29,7 +29,7 @@
   "SWP"
  ],
  "manualSearchAll": 12,
- "missingTitlesAll": 325,
+ "missingTitlesAll": 194,
  "missingAcademicAnalysisAll": 127,
  "topics": {
   "cn": [],
@@ -88,23 +88,23 @@
   "news": [
    [
     "大国关系",
-    101
+    106
    ],
    [
     "冲突与和平",
-    82
-   ],
-   [
-    "军事议题",
-    80
-   ],
-   [
-    "国际安全",
-    77
+    105
    ],
    [
     "外交政策",
-    73
+    98
+   ],
+   [
+    "国际安全",
+    85
+   ],
+   [
+    "军事议题",
+    82
    ],
    [
     "前沿科技治理",
@@ -292,35 +292,38 @@
    "group": "news",
    "source": "央视网",
    "title": "2029年国际奥委会全会候选举办地提名公布",
-   "alternate": null,
+   "alternate": "Candidate Hosts Announced for the 2029 International Olympic Committee Session",
    "published": "2026-12-17",
    "indexed": "2026-12-17",
    "topics": [
-    "选举政治"
+    "国际组织"
    ],
    "url": "https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-   "alternate": null,
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "alternate": "机构称，叙利亚南部四名联合国维和人员死于以方袭击",
    "published": "2026-12-17",
    "indexed": "2026-12-17",
    "topics": [
-    "移民与难民"
+    "国际组织",
+    "冲突与和平",
+    "军事议题"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no"
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
   },
   {
    "group": "news",
    "source": "The Guardian",
    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-   "alternate": null,
+   "alternate": "英国外交官呼吁公布联合国关于阿联酋在苏丹内战中所扮演角色的报告",
    "published": "2026-12-17",
    "indexed": "2026-12-17",
    "topics": [
-    "国际安全",
+    "国际组织",
+    "外交政策",
     "冲突与和平"
    ],
    "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
@@ -329,47 +332,50 @@
    "group": "news",
    "source": "DW",
    "title": "Ukraine wants to boost mobilization despite war fatigue",
-   "alternate": null,
+   "alternate": "尽管厌战情绪蔓延，乌克兰仍希望加强动员",
    "published": "2026-12-17",
    "indexed": "2026-12-17",
    "topics": [
-    "国际安全",
-    "冲突与和平"
+    "冲突与和平",
+    "军事议题"
    ],
    "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
-   "alternate": null,
+   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "alternate": "以方袭击致叙利亚境内四名联合国维和人员死亡：目前已知情况",
    "published": "2026-12-17",
    "indexed": "2026-12-17",
    "topics": [
-    "金融与投资"
+    "国际组织",
+    "冲突与和平",
+    "军事议题"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president"
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
   },
   {
    "group": "news",
    "source": "澎湃新闻",
    "title": "以军误击联合国哨所致人死伤，以方披露初步调查结果",
-   "alternate": null,
+   "alternate": "Israeli Military Says It Mistakenly Struck a UN Post, Causing Casualties; Israel Releases Preliminary Findings",
    "published": "2026-12-17",
    "indexed": "2026-12-17",
    "topics": [
-    "国际组织"
+    "国际组织",
+    "冲突与和平"
    ],
    "url": "https://www.thepaper.cn/newsDetail_forward_34717123"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 58,
-  "firstIndexed": 58,
+  "total": 68,
+  "firstIndexed": 68,
   "published": 9,
   "failedPrefixes": [],
-  "pending": 1883
+  "pending": 1872
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 1838,

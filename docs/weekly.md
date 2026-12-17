@@ -41,20 +41,20 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。大国关系 101 条、冲突与和平 82 条、军事议题 80 条、国际安全 77 条、外交政策 73 条、前沿科技治理 53 条
+按发表日统计，议题可以重叠。大国关系 106 条、冲突与和平 105 条、外交政策 98 条、国际安全 85 条、军事议题 82 条、前沿科技治理 53 条
 
 - [2029年国际奥委会全会候选举办地提名公布](https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml) · 央视网 · 2026-12-17
-- [Minnesota seeks arrest of immigration agent charged over Alex Pretti's death](https://www.bbc.co.uk/news/articles/c8wy599yl94no) · BBC · 2026-12-17
-- [UK diplomats call for release of UN report on UAE’s role in Sudan civil war](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war) · The Guardian · 2026-12-17
-- [Ukraine wants to boost mobilization despite war fatigue](https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135) · DW · 2026-12-17
-- [Pope Leo raises concern over Gaza, West Bank in call with Israeli president](https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president) · Al Jazeera · 2026-12-17
+- [机构称，叙利亚南部四名联合国维和人员死于以方袭击](https://www.bbc.co.uk/news/articles/c6j9mkke711no) · BBC · 2026-12-17
+- [英国外交官呼吁公布联合国关于阿联酋在苏丹内战中所扮演角色的报告](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war) · The Guardian · 2026-12-17
+- [尽管厌战情绪蔓延，乌克兰仍希望加强动员](https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135) · DW · 2026-12-17
+- [以方袭击致叙利亚境内四名联合国维和人员死亡：目前已知情况](https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know) · Al Jazeera · 2026-12-17
 - [以军误击联合国哨所致人死伤，以方披露初步调查结果](https://www.thepaper.cn/newsDetail_forward_34717123) · 澎湃新闻 · 2026-12-17
 
 ## 学术书籍
 
-已核实 58 本，本周入库 58 本，按出版日计算本周出版 9 本。另有 1883 条候选书目待核。
+已核实 68 本，本周入库 68 本，按出版日计算本周出版 9 本。另有 1872 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-16，智库核对日 2026-12-17，新闻采集时间 2026-12-17 13:48。
-全库待补译题名 325 条，待分类学术和智库记录 127 条，仅可手动检索的外文期刊记录 12 条。
+全库待补译题名 194 条，待分类学术和智库记录 127 条，仅可手动检索的外文期刊记录 12 条。
