@@ -1,0 +1,86 @@
+{
+  "batch": "410f9911561d5fea71d3",
+  "records": [
+    {
+      "id": "cc744dd7ce8240b44cde",
+      "topics": [
+        "劳工与就业",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "2634b40476bc4e3678b4",
+      "topics": [
+        "历史与思想",
+        "法律与司法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "ed464599bed917f1c254",
+      "topics": [
+        "农业与粮食",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=United States"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "23cdee65a10326c84945",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "1ee4536947178b13ce79",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "中东"
+      ],
+      "countries": [
+        "UA=Ukraine",
+        "IR=Iran"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "da12b3755e663574df2f",
+      "topics": [
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
