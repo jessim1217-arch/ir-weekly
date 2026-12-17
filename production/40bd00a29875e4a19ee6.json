@@ -1,0 +1,70 @@
+{
+  "batch": "40bd00a29875e4a19ee6",
+  "records": [
+    {
+      "id": "20243d66d275af7c683a",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "7b4546272d87db64da25",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "069b1048f5adfa2154af",
+      "topics": [
+        "劳工与就业",
+        "人权与人道事务",
+        "国际贸易"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "KP=North Korean"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "30011d112c4930504c6d",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "253bb4cef26b6e9f7868",
+      "topics": [
+        "军事议题",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "94989c6ece2dbc2ab387",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
