@@ -1,0 +1,72 @@
+{
+  "batch": "dcbe7d861feba117e9e0",
+  "records": [
+    {
+      "id": "34ff973c7811b3166da6",
+      "topics": [
+        "科技治理",
+        "气候与环境",
+        "能源与资源"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "89f8867ae6a9d8373d71",
+      "topics": [
+        "前沿科技治理",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "949cc29da331dfa28a59",
+      "topics": [
+        "海洋治理",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=Beijing"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "35e5f2f509c718ef4d22",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "7e8046ec41449a3710e7",
+      "topics": [
+        "能源与资源",
+        "国际贸易",
+        "发展与援助"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
