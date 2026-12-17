@@ -1,0 +1,80 @@
+{
+  "batch": "8d7f37e6b611a77cd50f",
+  "records": [
+    {
+      "id": "bc7aedcc9f1067e40d65",
+      "translation": "评估约洛县“CARE 连接”项目：一项由第47号提案资助的司法分流计划",
+      "topics": [
+        "法律与司法",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "0d3aebbbaa903db64f1b",
+      "translation": "向成人医疗服务过渡的质量指标领域：一项加拿大在线改良德尔菲研究",
+      "topics": [
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "CA=Canadian"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "d29e88f4d6acfc7cedf7",
+      "translation": "医疗机构处理务实性临床试验潜在溢出效应的义务",
+      "topics": [
+        "公共卫生",
+        "法律与司法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "467d5c36d737626763cf",
+      "translation": "蒙大拿州《尝试权》法让患者自行承担费用与风险",
+      "topics": [
+        "公共卫生",
+        "法律与司法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "dc2db8ed36354bdfaf78",
+      "translation": "西莫娜·罗斯博士",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "21c762ab2945403dbc01",
+      "translation": "气候简报：重新思考保护生物多样性的关键系统",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
