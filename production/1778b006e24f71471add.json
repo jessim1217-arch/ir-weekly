@@ -1,0 +1,215 @@
+{
+  "batch": "1778b006e24f71471add",
+  "records": [
+    {
+      "id": "803a0a673c581d822232",
+      "translation": "Iran says four oil tankers exploded in the Strait of Hormuz and announces a “new phase” of transit controls",
+      "topics": [
+        "国际安全",
+        "国际法"
+      ]
+    },
+    {
+      "id": "2e0876491538237a627d",
+      "translation": "Japanese scholar: Government attempt to revise the Three Non-Nuclear Principles is wrong and dangerous",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "7702b37f6eb17235cdb3",
+      "translation": "Philippine capital region deploys more than 12,000 police ahead of verdict in Vice President Sara Duterte’s impeachment case",
+      "topics": []
+    },
+    {
+      "id": "f242819c74753dbdaaf1",
+      "translation": "Multiple-vehicle collision in Osaka, Japan, injures 11",
+      "topics": []
+    },
+    {
+      "id": "6670c15f1d081a3dbf75",
+      "translation": "“Spreading Blessings Around the World: Bringing Fu Culture to Indonesia” event held in Jakarta",
+      "topics": []
+    },
+    {
+      "id": "e744dfe6746eb38c4276",
+      "translation": "Japan’s ruling coalition remains divided in talks on the Three Non-Nuclear Principles",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "0f112c0644a9cc31429f",
+      "translation": "Why were stars much more massive in the early universe? Discovery of the most metal-poor galaxy yet offers clues",
+      "topics": []
+    },
+    {
+      "id": "8045fedfe73839078d1d",
+      "translation": "Japan’s military expansion targets private firms, raising concern over the growing military-industry-government-academia complex",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4bae7cd58088dde1e331",
+      "translation": "China–Cambodia musical exchange held in Phnom Penh, Cambodia",
+      "topics": []
+    },
+    {
+      "id": "80f0e26ad33195904594",
+      "translation": "Latest astronomy research: Modeling Earth through space-based observations may help find habitable Earth-like planets",
+      "topics": []
+    },
+    {
+      "id": "eeaadaa9361a8e16c175",
+      "translation": "Solar-powered public bathhouse built with assistance from Yunnan opens in Nepal",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9135d497172a8d49428c",
+      "translation": "Israeli shelling of UN facility kills four, Syria condemns escalation",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ffdde573c101a8d412d1",
+      "translation": "Cambodian prime minister expects Cambodia’s economy to grow 4.8% in 2027",
+      "topics": []
+    },
+    {
+      "id": "1646f9bbc006eec421e1",
+      "translation": "Russia and Ukraine hold record prisoner exchange involving 3,404 people; Trump’s son-in-law also attends",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "33a4fdbd8efe9e15c6ef",
+      "translation": "Nepal: Death toll from August mudslides exceeds 4,000",
+      "topics": []
+    },
+    {
+      "id": "5ceb723166a47445f3d7",
+      "translation": "Israeli military acknowledges “accidentally” hitting a UN outpost and causing casualties; Guterres responds",
+      "topics": [
+        "国际安全",
+        "国际组织",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8f2bd7570f62c5dc42e2",
+      "translation": "Fire at Serbian arms factory extinguished",
+      "topics": []
+    },
+    {
+      "id": "e82644fb8643ad6cfa82",
+      "translation": "Anti-Ballistic Missile Coalition meeting held in Paris",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "fd4edec3a39ff05fe434",
+      "translation": "UK November CPI rises 3.6% year on year; expectations of a central bank rate hike persist",
+      "topics": []
+    },
+    {
+      "id": "c5b6cda3876ce47725da",
+      "translation": "Russia and Ukraine exchange 2,004 military prisoners in two days",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "25684ae43e47208809d1",
+      "translation": "“Spreading Blessings Around the World: Bringing Fu Culture to Indonesia” cultural exchange held in Jakarta",
+      "topics": []
+    },
+    {
+      "id": "9f2fd88bbb3f88528250",
+      "translation": "Chinese medical team in São Tomé and Príncipe brings care to children on the islands",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "55c74f13bd112a1eadff",
+      "translation": "China–Laos youth public-service initiative sets off along China–Laos Railway",
+      "topics": []
+    },
+    {
+      "id": "92d75744393ed3904021",
+      "translation": "Wanghailou: A major country’s responsibilities reflected in global governance",
+      "topics": [
+        "全球治理"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "伊朗宣布霍尔木兹海峡通行管控进入新阶段",
+      "summary": "伊朗声称霍尔木兹海峡有油轮发生爆炸，并宣布将海峡通行管控推进至所谓新阶段。",
+      "topics": [
+        "国际安全",
+        "国际法"
+      ],
+      "ids": [
+        "803a0a673c581d822232"
+      ]
+    },
+    {
+      "name": "日本执政联盟就无核三原则仍有分歧",
+      "summary": "日本执政联盟就无核三原则继续磋商但仍有分歧，有日本学者批评政府试图修订原则。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "2e0876491538237a627d",
+        "e744dfe6746eb38c4276"
+      ]
+    },
+    {
+      "name": "叙利亚谴责联合国驻地遭袭",
+      "summary": "叙利亚谴责联合国驻地遭袭导致伤亡，以军称击中联合国哨所属意外，联合国秘书长古特雷斯作出回应。",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "9135d497172a8d49428c",
+        "5ceb723166a47445f3d7"
+      ]
+    },
+    {
+      "name": "俄乌进行大规模被俘人员交换",
+      "summary": "多条报道指俄乌交换被俘人员，但分别提及不同规模或统计时段，不能仅据题名合并人数。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "1646f9bbc006eec421e1",
+        "c5b6cda3876ce47725da"
+      ]
+    },
+    {
+      "name": "巴黎举行反弹道导弹联盟会议",
+      "summary": "反弹道导弹联盟在巴黎举行会议，报道题名未交代会议成果或与会方决定。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "e82644fb8643ad6cfa82"
+      ]
+    }
+  ]
+}
