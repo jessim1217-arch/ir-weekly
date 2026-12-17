@@ -1,0 +1,68 @@
+{
+  "batch": "a2dd48e0110804c343c5",
+  "records": [
+    {
+      "id": "15a69b428090cfaba60b",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "459b45e09ebbbe108e0b",
+      "topics": [
+        "公共卫生",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "5dfbda04f2e9f243abaa",
+      "topics": [
+        "公共卫生",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "21c253fcab1292a8243e",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "8250ddea9a95be5c9104",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "5185813a9f8781bae91e",
+      "topics": [
+        "国际安全",
+        "前沿科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
