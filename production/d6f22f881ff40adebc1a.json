@@ -1,0 +1,17 @@
+{
+  "batch": "d6f22f881ff40adebc1a",
+  "records": [
+    {
+      "id": "409d8f80378b60513039",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "4eb4080b9d48786d87e9",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "ecc1e6f7aaa79cb14188",
+      "status": "notArticle"
+    }
+  ]
+}
