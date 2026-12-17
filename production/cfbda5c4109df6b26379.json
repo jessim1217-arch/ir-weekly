@@ -1,0 +1,96 @@
+{
+  "batch": "cfbda5c4109df6b26379",
+  "records": [
+    {
+      "id": "4bd65831bb3cfd8bebd6",
+      "topics": [
+        "能源与资源",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=America"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "84fb2841a162fa771502",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "4fb8e73c02de66977df8",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "f528f13c4abe7ae03cd2",
+      "topics": [
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "IL=Israel"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "066400ae27929e7a1914",
+      "topics": [
+        "气候与环境",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚",
+        "欧洲"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7cee6623242d9532c483",
+      "topics": [
+        "气候与环境",
+        "国际组织"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "亚太与印太"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    }
+  ]
+}
