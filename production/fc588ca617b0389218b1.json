@@ -1,0 +1,149 @@
+{
+  "batch": "fc588ca617b0389218b1",
+  "records": [
+    {
+      "id": "8fa938d54284f42f448f",
+      "translation": "意大利家族企业贝雷塔迎来500周年",
+      "topics": []
+    },
+    {
+      "id": "362adc882fe359f11a25",
+      "translation": "Ghent University Sinologist: Traditional Chinese Wisdom Offers Lessons for International Cooperation",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "374c775064c02284407b",
+      "translation": "‘Ancient China in Cultural and Creative Products’ Exhibition Opens in Paris",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "84c2a5fae049dc961942",
+      "translation": "Xi Jinping Concludes His Participation in the 21st G20 Leaders’ Summit",
+      "topics": [
+        "全球治理",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "3c1afa88fa27d08a1544",
+      "translation": "First Look · A Moment | A Key Meeting Linking Past and Future",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "6c55192b12953efb790a",
+      "translation": "Russia and Ukraine Exchange More Than 1,000 Captives in Another Swap",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0b8ea35aa655ddd75180",
+      "translation": "Thailand Holds Funeral for Queen Mother Sirikit",
+      "topics": []
+    },
+    {
+      "id": "2052924f324361259144",
+      "translation": "EU Proposes Barring AI from Firing Staff and Keeping Personnel Decisions in Human Hands",
+      "topics": [
+        "前沿科技治理",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "ab12c37934cdd8814e63",
+      "translation": "肯尼亚：食用染有炭疽的河马肉后，5人死亡、数十人感染",
+      "topics": []
+    },
+    {
+      "id": "e801cfccddd035faf32b",
+      "translation": "特朗普在二十国集团峰会上给予习近平贵宾礼遇，但会晤后鲜有实质成果",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7da4219f100813d080e9",
+      "translation": "朝鲜再次向海上发射弹道导弹",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "fdd2db7e8d773f499185",
+      "translation": "数据证实：自动化程序已在互联网上占据主导",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "40b8255f265cb735d38a",
+      "translation": "推出“工作中的AI”",
+      "topics": []
+    },
+    {
+      "id": "f7c5b1b7a33b3baec557",
+      "translation": "面向人工智能升级企业基础设施",
+      "topics": []
+    },
+    {
+      "id": "7600b4ab67a07e0fcac3",
+      "translation": "在生活与工作中应用人工智能的指南",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "二十国集团峰会期间中美元首会晤",
+      "summary": "习近平结束二十国集团领导人峰会议程。有关报道将特朗普对习近平的礼遇与会晤缺少实质成果作对比，后者为报道判断。",
+      "topics": [
+        "全球治理",
+        "国际组织",
+        "大国关系"
+      ],
+      "ids": [
+        "84c2a5fae049dc961942",
+        "e801cfccddd035faf32b"
+      ]
+    },
+    {
+      "name": "俄乌再次交换被俘人员",
+      "summary": "报道说，俄罗斯和乌克兰再次交换被俘人员，合计超过一千人；人员交换并不表示双方已经同意停火。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "6c55192b12953efb790a"
+      ]
+    },
+    {
+      "name": "欧盟拟保留人事决定的人类控制",
+      "summary": "欧盟拟禁止由人工智能作出解雇决定，要求将相关人事决定权留给人类。该安排仍是提议，不是已生效规则。",
+      "topics": [
+        "前沿科技治理",
+        "区域一体化"
+      ],
+      "ids": [
+        "2052924f324361259144"
+      ]
+    },
+    {
+      "name": "朝鲜再次发射弹道导弹",
+      "summary": "朝鲜再次向海上发射弹道导弹；据报道，这是又一次发射，目前没有可以据此确认的其他情况。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "7da4219f100813d080e9"
+      ]
+    }
+  ]
+}
