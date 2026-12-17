@@ -1,0 +1,77 @@
+{
+  "batch": "0ec0fe2c4c1ee64b4b52",
+  "records": [
+    {
+      "id": "007d9fc1e6b080e7d7bb",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "cb124334b44b9fc9694f",
+      "topics": [
+        "科技治理",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "GB=UK"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "91602bea25f242db1ba0",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "5b13893d3e1784d9455d",
+      "topics": [
+        "科技治理",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "7e587aa18e2b7871569b",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "GB=Anglo",
+        "FR=French"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "bb55180c95cb48e2d792",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
