@@ -1,0 +1,90 @@
+{
+  "batch": "9012e8a8320ac2dd4274",
+  "records": [
+    {
+      "id": "b22c1708398e9094fd5d",
+      "topics": [
+        "科技治理",
+        "能源与资源",
+        "气候与环境"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "76430d477c18f4edbe42",
+      "topics": [
+        "外交政策",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "ac60fc843612cbf00768",
+      "topics": [
+        "外交政策",
+        "选举政治"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "ES=Spain"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "1d61425a93409c58b409",
+      "topics": [
+        "前沿科技治理",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "8e3aae16f9cea8365e71",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "fb95c50a13ca08c8e1f3",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚",
+        "东南亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    }
+  ]
+}
