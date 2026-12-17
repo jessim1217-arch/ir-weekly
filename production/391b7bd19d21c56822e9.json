@@ -1,0 +1,66 @@
+{
+  "batch": "391b7bd19d21c56822e9",
+  "records": [
+    {
+      "id": "88a46cce3bc49e930440",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/reclaiming-development-in-the-world-trading-system/878ACC60B1AFC4982359786CF759D5A5",
+      "date": "2026-12-02",
+      "edition": "在线出版",
+      "subjects": [
+        "国际政治经济学"
+      ],
+      "translation": "在世界贸易体系中重申发展：国际贸易法原理",
+      "summary": "本书第三版追问如何让发展重新成为国际贸易法的核心目标。作者结合世贸组织规则、争端解决机制和亚洲、非洲、拉美及最不发达国家的案例，考察市场开放与发展政策之间的张力，并讨论国家安全与产业发展议题给多边贸易体制改革带来的挑战。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "b202e00440c3172ba511",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/de/document/doi/10.1515/9783112221693/html",
+      "date": "2026-11-16",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "德国核问题：1955—1963年的国际史",
+      "summary": "这部论文集从多国视角考察西德核安全政策为何成为冷战早期的国际问题。各章把波恩的政策争论与英国、意大利、日本、以色列和巴西等国的反应或互动并置，呈现盟友如何在遏制共同威胁、安排安全保障与防止核扩散之间权衡。",
+      "basis": "出版社目录"
+    },
+    {
+      "id": "9ddd4afaeefd73e4259b",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63578",
+      "date": "2026-11-19",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "宪政民主与政治哲学：文选",
+      "summary": "文集收录汉斯·凯尔森于1920至1937年间发表的九篇此前未有英译的作品。选文从自由和平等出发讨论民主的正当性，并分析宪法、议会、政党、选举制度与政治代表如何容纳社会多元。编者导论把这些论争置于两次世界大战之间的政治背景中。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "c22615fc2d3bbae94b58",
+      "status": "unavailable"
+    },
+    {
+      "id": "d6f2f54dfe654f7ad997",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691245676/the-spirit-of-the-british-constitution-pdf",
+      "date": "2026-10-06",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "英国宪法的精神：从内战到《大改革法案》的议会改革",
+      "summary": "作者追溯十七世纪内战至1832年《大改革法案》之间的英国议会改革争论，考察不同政论家与政治人物如何借用宪法精神为各自方案辩护。各方都诉诸自由与传统，却对宪制如何运作、应采取何种改革有显著分歧，使恢复传统成为推动制度改变的一种论证。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "e4ef6d1c7a13662f8f57",
+      "status": "unavailable"
+    }
+  ]
+}
