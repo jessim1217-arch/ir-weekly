@@ -1,0 +1,77 @@
+{
+  "batch": "e6342b98615486f7f287",
+  "records": [
+    {
+      "id": "202e7236eb4fd868c9b7",
+      "status": "unavailable"
+    },
+    {
+      "id": "bed11e4c8778ce2f5675",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/corporate-war-profiteering-and-international-law/A2CD8C72A1A1F0227ACF8FEAC713EF18",
+      "date": "2026-12-02",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际政治经济学"
+      ],
+      "translation": "企业战争牟利与国际法",
+      "summary": "本书追问国际法如何塑造企业从战争中获利的条件。作者从国际政治经济与批判法律视角出发，借企业法律人格、跨国公司监管谈判和刚果民主共和国等案例，讨论不同法律制度如何维护企业权利，却难以追究其在战争经济中的责任，并审视现有问责框架的局限。",
+      "basis": "出版社目录"
+    },
+    {
+      "id": "1d1a57ba9b55ffd16241",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112231678/html",
+      "date": "2026-09-21",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际政治经济学"
+      ],
+      "translation": "全球化之翼：20世纪20年代至21世纪20年代商业航空史的新路径",
+      "summary": "这部论文集追问百年商业航空如何改变全球联系。研究涉及德国飞机进入拉美市场、阿根廷支线航空以及非洲航空货运等案例，将企业经营与帝国、外交和环境史结合，说明航空扩张在拉近各地距离的同时，也带来了新的不平等与环境代价。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "29d06ae6f51e4b9960c3",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63700",
+      "date": "2026-11-23",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "开放的议会：欧洲民主国家公众参与的现实",
+      "summary": "作者追问议会承诺开放后，哪些公众真正能够参与、又能产生多大影响。她比较21个欧洲议会，并深入考察奥地利和法国。研究发现，信息披露和参与渠道已形式化建立，但普通公众仍难以获取和理解信息，参与机会也更多惠及原本就接近权力的人。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "8aadc00776aac609f335",
+      "status": "verified",
+      "publisherPage": "https://cornellpress.cornell.edu/book/9781501789007/flying-brothers/",
+      "date": "2026-10-15",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "飞行兄弟：冷战时期东南亚从空战到外交",
+      "summary": "作者以泰国、菲律宾和台湾地区为比较对象，利用军事档案、外交记录和口述史，考察美国的技术援助与当地伙伴争取自主之间的张力。书中认为，援助能否形成较为持久的本地能力，不只取决于器材供给，也取决于当地的制度建设、专业教育和对合作条件的协商。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "edbb29e378960fc690f1",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691285528/an-american-problem-pdf",
+      "date": "2026-10-06",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "一个美国问题：美国如何建立《投票权法》，最高法院又如何将其削弱",
+      "summary": "本书追溯美国《投票权法》从1965年通过到保护机制逐步削弱的过程。作者通过回顾民权运动、国会立法及最高法院裁决，特别是2013年的谢尔比县诉霍尔德案，解释联邦如何一度抑制种族性投票限制，以及预先审查机制失效后，此类限制为何再度成为争议焦点。",
+      "basis": "出版社书介"
+    }
+  ]
+}
