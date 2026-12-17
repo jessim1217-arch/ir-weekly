@@ -1,0 +1,49 @@
+{
+  "batch": "19e887a526bd79685397",
+  "records": [
+    {
+      "id": "57e7095572f72656f54f",
+      "status": "unavailable"
+    },
+    {
+      "id": "2718699c056dbff5b211",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262053310/the-military-entertainment-complex/",
+      "date": "2026-07-14",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学",
+        "国际关系史"
+      ],
+      "translation": "军事娱乐复合体：奇穆伦加音乐与津巴布韦的非洲声音建构",
+      "summary": "本书以津巴布韦反殖民斗争与独立后的政治历史为背景，考察奇穆伦加音乐如何塑造国家。作者追溯战争中形成的歌曲、声音与表达方式，讨论它们怎样挑战白人定居者政权长期施加的文化压制，又怎样进入独立后的公共文化与政治。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "b55d514dc4f2b88b8904",
+      "status": "unavailable"
+    },
+    {
+      "id": "f53ce5a7887f85599383",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300291216/fugitive-religion/",
+      "date": "2026-06-16",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "逃逸的宗教：美国内战后的鬼舞与原住民抵抗",
+      "summary": "作者把鬼舞放在美国内战后重建时期原住民与黑人抵抗的历史中，考察原住民个人、家庭和社群怎样应对战争、流离失所与殖民压迫。本书认为，鬼舞不仅是宗教仪式，也帮助参与者维系社群和身份，并形成现代的族群自我意识。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "fea767e16e0aef79de2a",
+      "status": "unavailable"
+    },
+    {
+      "id": "bfc276c2c1c08dc38ba0",
+      "status": "forthcoming",
+      "date": "2027-02-03"
+    }
+  ]
+}
