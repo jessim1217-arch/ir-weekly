@@ -1,0 +1,89 @@
+{
+  "batch": "ab00a8150f6bbe212da8",
+  "records": [
+    {
+      "id": "3820c18e7f47d33b4918",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "俄罗斯与高加索"
+      ],
+      "countries": [
+        "GB=UK",
+        "RU=Russia",
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "f077ce830e64c75f5d46",
+      "topics": [
+        "外交政策",
+        "国际组织"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "俄罗斯与高加索"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "a0a487be38802436e414",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "9b5cde17d11b44a94ade",
+      "topics": [
+        "国际贸易",
+        "国际组织"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "5f8a0c51769ccdd2da9c",
+      "topics": [
+        "军事议题",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "JP=Japan"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "cb0fc17e87a89b913e3d",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
