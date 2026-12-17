@@ -1,0 +1,49 @@
+{
+  "batch": "b02b24422e2075b2202b",
+  "records": [
+    {
+      "id": "0ccce541c4b193070d0d",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "8b0d86e25ff4ad248573",
+      "status": "read",
+      "summary": "报告把未经授权转用人工智能模型能力视为美国人工智能生态面临的治理风险，强调保护模型权重不能涵盖所有风险。作者从国家安全和产业竞争角度主张，应把此类问题纳入政策讨论和企业防护。"
+    },
+    {
+      "id": "850f8254da3ecf1bf7e5",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "1c71f5964e641eb6c2a5",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "c9739cb87a603f77f22a",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "956e454f3d017de01f0d",
+      "status": "read",
+      "summary": "作者认为，伊朗战争暴露了中国与海湾阿拉伯国家经济互赖与安全诉求之间的落差。文章以地区访谈和能源贸易变化解释海湾国家对华态度的转变，并建议欧洲以战后外交、经济合作和能源韧性作有限补充。",
+      "topics": [
+        "大国关系",
+        "外交政策",
+        "能源与资源"
+      ],
+      "concepts": [
+        "对冲战略",
+        "经济相互依赖"
+      ],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "CN=China",
+        "IR=Iran"
+      ],
+      "kind": 0
+    }
+  ]
+}
