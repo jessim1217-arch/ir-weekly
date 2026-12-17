@@ -1,0 +1,88 @@
+{
+  "batch": "407c643a5dc7be14c5ca",
+  "records": [
+    {
+      "id": "62eb6d0fa4c04bc34c59",
+      "translation": "英国《国家网络行动计划》回顾过去：现在该展望未来了",
+      "topics": [
+        "科技治理",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "GB=UK"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "72b062bf26e781476afe",
+      "translation": "核不扩散与核查挑战：与总干事拉斐尔·马里亚诺·格罗西的对谈",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "b1e1449b88e13675a506",
+      "translation": "《走进非洲》第二季回顾",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "60281ee0a5c2aee6f9c0",
+      "translation": "俄罗斯争取全球南方｜关于作者",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "23d1644aea2750b45116",
+      "translation": "俄罗斯争取全球南方｜04 俄印关系：尽管有乌克兰问题，关系仍具延续性",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索",
+        "南亚"
+      ],
+      "countries": [
+        "RU=Russia",
+        "IN=India",
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7d039902a2b92cafb136",
+      "translation": "俄罗斯争取全球南方｜01 导言",
+      "topics": [
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "全球南方"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    }
+  ]
+}
