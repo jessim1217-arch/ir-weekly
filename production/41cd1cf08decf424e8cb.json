@@ -1,0 +1,70 @@
+{
+  "batch": "41cd1cf08decf424e8cb",
+  "records": [
+    {
+      "id": "6aea541488f9d3a6de72",
+      "translation": "信仰经济尚未发掘的力量",
+      "topics": [
+        "民族与宗教",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "feb8ea19e6d2e335757a",
+      "translation": "贝内特·弗里曼",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "8734219fa02d4f8850e2",
+      "translation": "欧洲防务：在初显势头与幻象之间",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "51ebc1f9391b0a27b2a3",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "05829a374d3a1eae958f",
+      "translation": "战略与国际研究中心媒体吹风会：前瞻二十国集团领导人峰会",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "d62be30962a342608401",
+      "translation": "抬高上限、降低门槛：人工智能驱动的网络威胁格局跃变已经到来",
+      "topics": [
+        "科技治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
