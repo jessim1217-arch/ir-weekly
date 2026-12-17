@@ -69,6 +69,22 @@ def jobfile(batch):
     if not re.fullmatch('[0-9a-f]{20}',batch):raise ValueError('Invalid batch')
     return ROOT/'jobs'/(batch+'.json')
 
+REPORT_LICENSE = r'https://creativecommons\.org/licenses/by(-nc)?/4.0/?'
+REPORT_FIELDS = {'reportTitle','reportReview'}
+
+def valid_title(title, alternate):
+    return isinstance(alternate,str) and titles.valid(alternate,bool(re.search('[一-龥]',title)))
+
+def licensed_report_abstract(v):
+    original=v.get('original')
+    return (isinstance(original,str) and bool(original.strip()) and
+            bool(re.fullmatch(REPORT_LICENSE, v.get('license') or '')))
+
+def official_report(u,r):
+    a=urlsplit(u)
+    return (a.scheme=='https' and r.get('basis')!='新闻索引' and
+            r.get('source') in sources and a.hostname==urlsplit(sources[r['source']][0]).hostname)
+
 def prepare():
     (ROOT/'jobs').mkdir(parents=True,exist_ok=True)
     write(ROOT/'vocab.json',dict(newsTopics=news.topics, topics=academic.topics,
@@ -80,7 +96,9 @@ def prepare():
         k=briefing.group(r)
         row=briefing.material(r,lang)
         todo=[]
-        if not names.get(u):todo.append('translation')
+        if k=='think':
+            if not valid_title(r['title'],names.get(u)):todo.append('reportTitle')
+        elif not names.get(u):todo.append('translation')
         if k=='news':
             if 'newsTopics' not in r:todo.append('topics')
             if r.get('eventChecked') is False or ('topics' in todo and not r.get('eventChecked')):todo.append('events')
@@ -93,14 +111,14 @@ def prepare():
                 if row.get('original')==src[u]:todo.append('abstractZh')
                 else:todo.append('privateTranslation')
             v=lang.get(u,{})
-            if (k=='think' and r['basis']!='新闻索引' and u not in src and not any(v.get(n) for n in
-                ['summary','original','zh','reportChecked']) and len(buckets['report'])<3 and
-                r['source'] in sources and urlsplit(u).hostname==urlsplit(sources[r['source']][0]).hostname):
-                todo.append('summary')
+            if (k=='think' and official_report(u,r) and not v.get('zh') and
+                v.get('reportStatus')!='notArticle' and v.get('reportReviewVersion')!=1 and
+                (licensed_report_abstract(v) or (u not in src and not v.get('summary')))):
+                todo.append('reportReview')
         if not todo:continue
         row.update(tasks=todo,date=briefing.published(r))
         row['id']=digest(row)
-        buckets['report' if 'summary' in todo else 'news' if k=='news' else 'academic'].append(row)
+        buckets['report' if REPORT_FIELDS.intersection(todo) else 'news' if k=='news' else 'academic'].append(row)
     buckets['book']=book_review.book_jobs(book_pending,active,digest)
     inbox['generated']=NOW.isoformat(timespec='minutes')
     for category,rows in buckets.items():
@@ -159,9 +177,12 @@ def add_translation(u,t,provider):
 def apply_field(x,y,f):
     u=x['url']
     r=index[u]
-    if f=='translation':
-        if names.get(u):return True
-        t=y.get(f)
+    if f in ('translation','reportTitle'):
+        if f=='reportTitle':
+            if x.get('group')!='think':return False
+            if valid_title(x['title'],names.get(u)):return True
+        elif names.get(u):return True
+        t=y.get('translation')
         if clean(t,2,800) and titles.valid(t,bool(re.search('[一-龥]',x['title']))):
             names[u]=t.strip()
             return True
@@ -174,6 +195,31 @@ def apply_field(x,y,f):
             r.update(newsTopics=y[f],newsProvider='Dot')
             news.topic_update(r)
             return True
+    if f=='reportReview':
+        if x.get('group')!='think' or not official_report(u,r):return False
+        v=lang.setdefault(u,{})
+        v['lastCheck']=NOW.isoformat(timespec='minutes')
+        if v.get('zh') or v.get('reportReviewVersion')==1:return True
+        status=y.get('status')
+        if status=='translatedAbstract':
+            a=x.get('original','')
+            t=y.get('abstractZh')
+            if not (licensed_report_abstract(v) and a==v['original'] and
+                    x.get('license')==v['license'] and zh(t,max(2,len(a)//9),len(a)*2+200)):
+                return False
+            v.update(zh=t,translator='Dot',checked=True)
+        elif status=='hasAbstract':
+            # Do not import source text or unlicensed translations from receipts.
+            if licensed_report_abstract(v):return False
+        elif status=='notArticle':
+            if licensed_report_abstract(v):return False
+        elif status=='read':
+            if u in src or v.get('original') or not zh(y.get('summary'),60,180):return False
+            if not v.get('summary'):v.update(summary=y['summary'],summaryProvider='Dot')
+        else:
+            return False
+        v.update(reportChecked=True,reportStatus=status,reportReviewVersion=1)
+        return True
     if f=='summary':
         v=lang.setdefault(u,{})
         v['lastCheck']=NOW.isoformat(timespec='minutes')
@@ -247,10 +293,16 @@ def merge():
                     missing.setdefault(u,[]).append('events')
     inbox['jobs']=keep
     pending=Counter(k for tasks in missing.values() for k in tasks)
-    if done or pending:
-        inbox['lastReview']=dict(time=NOW.isoformat(timespec='minutes'),accepted=dict(done),needsBackup=dict(pending))
+    paid={u:[f for f in fields if f not in REPORT_FIELDS] for u,fields in missing.items()}
+    paid={u:fields for u,fields in paid.items() if fields}
+    pending=Counter(f for fields in paid.values() for f in fields)
+    retry=Counter(f for fields in missing.values() for f in fields if f in REPORT_FIELDS)
+    if done or pending or retry:
+        inbox['lastReview']=dict(time=NOW.isoformat(timespec='minutes'),accepted=dict(done),
+                                 needsBackup=dict(pending))
+        if retry:inbox['lastReview']['needsDotRetry']=dict(retry)
     persist()
-    write(PLAN,missing)
+    write(PLAN,paid)
     print('Dot accepted',dict(done),'fallback fields',dict(pending),'waiting batches',len(keep))
     if os.getenv('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'],'a') as stream:

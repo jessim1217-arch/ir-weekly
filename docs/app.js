@@ -55,7 +55,7 @@ const sorted=records.slice().sort((a,b)=>b.when.localeCompare(a.when))
 function toggle(i){const u=records[i].url;saved.has(u)?saved.delete(u):saved.add(u);localStorage.setItem('ir-saved',JSON.stringify([...saved]));render()}
 async function openRecord(r){
  const v=r.ai
- modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div>'+studyInfo(r)+readOriginal(r)+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
+ modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(!v.zh&&!v.original&&v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div>'+studyInfo(r)+readOriginal(r)+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
  const el=$('#original')
  if(v.license)el.insertAdjacentHTML('afterend','<p><a href="'+link(v.license)+'" target="_blank" rel="noopener">原作许可 · '+(v.license.includes('/by-nc/')?'CC BY-NC':'CC BY')+' 4.0 ↗</a>　中文由 '+safe(v.translator||'Qwen')+' 翻译</p>')
  let original=v.original
@@ -73,7 +73,7 @@ async function openRecord(r){
    original=words.join(' ').trim()
   }catch{}
  }
- el.innerHTML=original?'<strong>作者摘要 · 原文</strong><p>'+safe(original)+'</p>':r.kind==='news'||v.summary?'':originalUrl(r)?'<p>暂未取得可展示的摘要，请查看原文。</p>':''
+ el.innerHTML=original?'<strong>作者摘要 · 原文</strong><p>'+safe(original)+'</p>':r.kind==='news'?'':v.reportStatus==='hasAbstract'&&originalUrl(r)?'<p>作者摘要请见原文链接。</p>':v.summary?'':originalUrl(r)?'<p>暂未取得可展示的摘要，请查看原文。</p>':''
 }
 const tabs=['全部','中文期刊','外文期刊','智库']
 function buttons(arr,k,fn){return arr.map((s,i)=>'<button class="'+(i===k?'on':'')+'" onclick="'+fn+'('+i+')">'+safe(s)+'</button>').join('')}

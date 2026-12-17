@@ -107,3 +107,66 @@ class DotTests(unittest.TestCase):
             self.assertEqual(self.r['newsProvider'],'Dot')
 
 
+
+    def report_fixture(self):
+        self.r.update(kind='think',source='Dot Test',basis='官网',study={'topicCheck':True})
+        mocked=patch.dict(p.sources,{'Dot Test':('https://test.invalid/feed',)})
+        mocked.start()
+        self.addCleanup(mocked.stop)
+
+    def test_report_author_abstract_is_preserved(self):
+        self.report_fixture()
+        original='This authorized abstract presents a policy analysis.'
+        license='https://creativecommons.org/licenses/by/4.0/'
+        p.lang[self.u]={'original':original,'license':license,'reportChecked':True}
+        x=self.job()
+        self.assertEqual(x['tasks'],['reportTitle','reportReview'])
+        self.assertEqual(x['original'],original)
+        self.assertEqual(self.merge(dict(records=[dict(self.answer,status='translatedAbstract',
+            abstractZh='这份获准翻译的摘要介绍了一项政策分析。',original='wrong')])),{})
+        self.assertEqual(p.names[self.u],'美国气候政策')
+        self.assertEqual(p.lang[self.u]['original'],original)
+        self.assertEqual(p.lang[self.u]['zh'],'这份获准翻译的摘要介绍了一项政策分析。')
+        self.assertEqual(p.lang[self.u]['license'],license)
+        p.prepare()
+        self.assertFalse(p.inbox['jobs'])
+
+    def test_report_abstract_without_permission_links_to_source(self):
+        self.report_fixture()
+        p.lang[self.u]={'reportChecked':True,'reportStatus':'hasAbstract'}
+        x=self.job()
+        self.assertNotIn('original',x)
+        y=dict(self.answer,status='hasAbstract',original='do not publish',abstractZh='不得发布')
+        self.assertEqual(self.merge(dict(records=[y])),{})
+        self.assertEqual(p.lang[self.u]['reportStatus'],'hasAbstract')
+        self.assertNotIn('original',p.lang[self.u])
+        self.assertNotIn('zh',p.lang[self.u])
+        p.prepare()
+        self.assertFalse(p.inbox['jobs'])
+
+    def test_report_public_article_without_abstract(self):
+        self.report_fixture()
+        self.job()
+        summary='这篇文章梳理美国气候政策的主要争论，区分联邦监管和地方政策的不同职责，并指出评价政策效果需要同时考虑排放数据、执行进度和政策覆盖范围。'
+        y=dict(self.answer,status='read',summary=summary)
+        self.assertGreaterEqual(len(summary),60)
+        self.assertEqual(self.merge(dict(records=[y])),{})
+        self.assertEqual(p.lang[self.u]['summary'],summary)
+        self.assertNotIn('original',p.lang[self.u])
+
+    def test_report_cannot_replace_original_with_summary(self):
+        self.report_fixture()
+        p.lang[self.u]={'original':'Existing source abstract.'}
+        x=self.job()
+        self.assertNotIn('original',x)
+        self.assertFalse(p.apply_field(x,{'status':'read','summary':'虚构的中文概述。'*10},'reportReview'))
+        self.assertNotIn('summary',p.lang[self.u])
+
+    def test_report_lookup_failure_only_retries_on_dot(self):
+        self.report_fixture()
+        self.job()
+        self.assertEqual(self.merge(dict(records=[{'id':self.answer['id'],'status':'unavailable'}])),{})
+        self.assertEqual(p.inbox['lastReview']['needsBackup'],{})
+        self.assertEqual(p.inbox['lastReview']['needsDotRetry'],{'reportTitle':1,'reportReview':1})
+        p.prepare()
+        self.assertEqual(len(p.inbox['jobs']),1)
