@@ -1,0 +1,29 @@
+{
+  "batch": "2202af03950559b90c19",
+  "records": [
+    {
+      "id": "85d8ee6e1dc1e4efb797",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "37f157a704be44ac2b0c",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "d04e8b1ad68afb138a16",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "9564c248021bc27ebb60",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "a80497dac7135f867ed7",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "fe3702cb810dc1417700",
+      "status": "hasAbstract"
+    }
+  ]
+}
