@@ -1,0 +1,79 @@
+{
+  "batch": "3865ebf2aa511a6f62b4",
+  "records": [
+    {
+      "id": "a3148c3076d859f1b044",
+      "status": "read",
+      "summary": "作者对照中波两国对图斯克访华的通报，指出华沙谈及乌克兰和贸易公平，而北京的通报未提乌克兰，突出双边与产业合作。她认为此次签署的协议未能推进更广泛的欧洲议程，建议欧盟协调对外沟通，并把未来合作与共同利益挂钩。"
+    },
+    {
+      "id": "ea5cf5e3cfdfc24627f5",
+      "translation": "黎巴嫩真主党解除武装：全政府应对路径",
+      "topics": [
+        "国际安全",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "LB=Lebanon"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "12215ba1422c4845a72d",
+      "translation": "外国对手正将人工智能和科技企业作为目标：是时候加强防护了",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "67daf93ee8fd319f2e77",
+      "translation": "自愿协议：重新启用《国防生产法》的一项工具",
+      "topics": [
+        "国内政治与公共政策",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "c9fc7046cf4b61b74917",
+      "translation": "索马里选举定于2027年举行，届时能如期举行吗？",
+      "topics": [
+        "选举政治"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "非洲"
+      ],
+      "countries": [
+        "SO=Somalia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "90b77b0a49a11628363a",
+      "translation": "中国与印度：与维贾伊·戈卡莱的对谈",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
