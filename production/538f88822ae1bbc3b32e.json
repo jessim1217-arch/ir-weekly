@@ -1,0 +1,220 @@
+{
+  "batch": "538f88822ae1bbc3b32e",
+  "records": [
+    {
+      "id": "e869d4c2f29e90270528",
+      "translation": "Thailand holds funeral for Queen Mother Sirikit",
+      "topics": []
+    },
+    {
+      "id": "2a36e56ec4ca2dfe2576",
+      "translation": "2026 China–Central and Eastern European Political Parties Dialogue held",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "df706db1b96b44f2200b",
+      "translation": "Global Perspectives: Working together to safeguard the Mekong River",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "956e0c80e2c804143fef",
+      "translation": "Central African president: Medical cooperation with China shows the friendship between the two countries",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "7e675749d96a0cd1927b",
+      "translation": "“We saw a China that is credible, lovable and respectable”",
+      "topics": []
+    },
+    {
+      "id": "026d6d41b7db7838d414",
+      "translation": "Setting a vision of shared prosperity to lead global energy cooperation",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "cc789bf4bf698385132a",
+      "translation": "EU proposes banning AI-led dismissals and keeping personnel decisions in human hands",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "a9b12f9b21301934f6bc",
+      "translation": "Russia and Ukraine again exchange more than a thousand prisoners",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f7e968601aa0b9fc4445",
+      "translation": "Mass sea turtle deaths reported in the central Philippines",
+      "topics": []
+    },
+    {
+      "id": "f579a5559dcf2a9e897c",
+      "translation": "Syria condemns Israeli attack on UN facilities in southern Syria",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b4fd9bac0d981cdaf895",
+      "translation": "Brazil, Mexico and Canada announce launch of trilateral cooperation on critical minerals and other areas",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "77d2623953c2afc1d29e",
+      "translation": "Beauty in Inner Mongolia: Riding through the snow",
+      "topics": []
+    },
+    {
+      "id": "81979a3b82cc9bf5c83d",
+      "translation": "Close-up: President Xi explains China’s proposal for shared prosperity in global energy",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "8ffac6eb0aadefbab61c",
+      "translation": "Macron hopes Russia–Ukraine holiday ceasefire becomes a lasting truce",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "4d9b38a796966f397740",
+      "translation": "Chinese disarmament ambassador calls for a multilateral, comprehensive and balanced strengthening of the Biological Weapons Convention",
+      "topics": [
+        "国际法",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "041913c1e9b8b49bbd0b",
+      "translation": "Security Council holds 11th straw poll in selection of next UN secretary-general",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "e234f3a7708c658164bb",
+      "translation": "Guterres praises China’s support for the UN and contribution to global energy transition",
+      "topics": [
+        "国际组织",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "a92dd598904b931ca88f",
+      "translation": "Japan’s opposition seeks to hold defense minister accountable as fatal bullying case in Self-Defense Forces escalates",
+      "topics": []
+    },
+    {
+      "id": "0475f6b71e22af329bfc",
+      "translation": "Open flames extinguished at Serbian arms factory after explosion",
+      "topics": []
+    },
+    {
+      "id": "e5345938624ed0b147c8",
+      "translation": "Israeli military says an errant shell caused UN peacekeeper casualties",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a168a27c88ce7383d6ad",
+      "translation": "特朗普否决爱泼斯坦档案法案",
+      "topics": []
+    },
+    {
+      "id": "6d29d2aec6351bc3d8f1",
+      "translation": "新公开的1999年通话档案显示，布莱尔曾积极寻求与普京建立关系",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4f96b9c6d6de56e1f016",
+      "translation": "澳大利亚版《单身汉》前明星承认掐勒妻子",
+      "topics": []
+    },
+    {
+      "id": "ed0ca74e134c680b6234",
+      "translation": "拉脱维亚一名保安因替俄罗斯从事间谍活动入狱",
+      "topics": [
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "欧盟拟保留人工人事决策权",
+      "summary": "据报道，欧盟拟禁止由人工智能决定裁员，要求最终的人事决定权仍由人掌握。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "cc789bf4bf698385132a"
+      ]
+    },
+    {
+      "name": "俄乌再次交换被俘人员",
+      "summary": "据报道，俄罗斯和乌克兰再次交换逾千名被俘人员；法方另对节日期间停火表达期待。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "a9b12f9b21301934f6bc",
+        "8ffac6eb0aadefbab61c"
+      ]
+    },
+    {
+      "name": "叙利亚谴责联合国设施遇袭",
+      "summary": "叙利亚谴责以色列袭击叙南部联合国设施；以军称是误击，并造成联合国维和人员伤亡。",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "f579a5559dcf2a9e897c",
+        "e5345938624ed0b147c8"
+      ]
+    },
+    {
+      "name": "巴西、墨西哥和加拿大启动三边合作",
+      "summary": "巴西、墨西哥和加拿大宣布启动三边合作，明确将关键矿产列为议题之一。",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "b4fd9bac0d981cdaf895"
+      ]
+    },
+    {
+      "name": "安理会继续遴选联合国秘书长",
+      "summary": "联合国安理会就下任秘书长人选举行第十一轮意向性投票，标题未提供投票结果。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "041913c1e9b8b49bbd0b"
+      ]
+    }
+  ]
+}
