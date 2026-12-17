@@ -6,7 +6,7 @@
 | 中文期刊 | 63 | 0 |
 | 外文期刊 | 246 | 24 |
 | 智库 | 128 | 130 |
-| 新闻 | 821 | 963 |
+| 新闻 | 876 | 1018 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -30,25 +30,25 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 28 条、冲突与和平 23 条、军事议题 18 条、科技治理 11 条、国内政治与公共政策 11 条、大国关系 8 条
+按发表日统计，议题可以重叠。国际安全 26 条、国内政治与公共政策 18 条、军事议题 16 条、冲突与和平 14 条、外交政策 13 条、科技治理 13 条
 
-- [2026年末美国家庭的粮食安全状况](https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXp4NVp4ZEdQd3Jpa0RjMjVtSmIySktiUUV4cFFjLS1ZYzVrVGQ1XzdnMlRfVU83b3l4THRWdzA0cmlKLTVqdk1ZVEc5alNXVndGalFmQ1VuaHQ1cUR2Z3lJM21YLUhYRVpRT0t5MWlHMTJhXzQ1WnpHSHRPUXcyQXFWbw) · CSIS · 2026-12-16
+- [为美国供电：规划、定价与合作伙伴关系](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFhLblBUdUk5aEVpcEtCWVJhaFZaSGVENE9zdldVOHc3X05rSEJPdGJoVUJUTVhEckZTRVpud3RWRUdrZFFld0RHUTRDTDRCYkZ1UHAxaTBTdTBuQnlPQjRDcDhmQW1jNXc2ZzJTd1M4S1FlZGVGcm1qU29ZanQwcmZSMDM) · CSIS · 2026-12-17
 - [希腊与土耳其的竞争早已不只是两国之间的事](https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGktYjM1aVctVGQ3c2NKZU01VWwtNklMM3ZBVlMtTGxoMVpYb1FuY0xaclhxVFVNUkhmVERlWXNPMGRaTmk0ZGppWkZoTjdxaW1lTmx5UG9hUFhfZy1PbjViREo0QXFYc2JOU3d3aGNYUW4zSkdWS2xpZUFndC1zNmtuZnJJTjI0dnpXcVJyNUptS3B4ZXN2dDh6OF9hZXJhbkRwTGpYV1VTWjEwRV9uQg) · Carnegie · 2026-12-16
 - [以人的速度开展认知防御](https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1Rrc20wZUNXY3BEQXFnMG5TNkNhVmNzVE9Rc3gzeGxROUNiVTFPWm15VHZhVjI5ODJoeWhDZ0J4NVc4aEltNVVuV1JnSFV4cS1GLV8tSndaeU8xUFNnTjJKRzBGekluX0dubUR5azRMSFVlT3p5QUlTdzY1WENodWxwMW5UbGVkdmc) · RAND · 2026-12-16
 - [当对冲失灵：伊朗战争如何削弱海湾国家与中国的关系](https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/) · ECFR · 2026-12-16
-- [关注非洲：尼日利亚的制度机构准备好举办一场可信的选举了吗？](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U) · Chatham House · 2026-12-16
 - [2026全球安全与创新峰会：回顾与思考](https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEw2NzJGMzg4QnVhRWVqY1NpcnhJVkkwSEdTTEh4VHFkZVFpRWU1UkF0YUlrRlFLUUF4el9OMnRrdE9pZFhKWFVVSTc1RkZfRXB2bS1QV3dPNDVNOXRCNFJWWjVyOVFobWlGckx4UVZRWXN4QmxZVUVQYnFoWjl0cVQwc04tWjQtdnpKUHdBaTVGNjZSc1lZWWNvb2RJOW1HOXNEWVFQQTh4Z2FHRlpV) · IISS · 2026-12-16
+- [英国《国家网络行动计划》能否应对这场全国性反思？](https://news.google.com/rss/articles/CBMiogFBVV95cUxNYktUdVAzZmhFMlEyc29VUDltUVFJNzVURlQ5ZDhJRkJtZWF3dWV6RFU4T1lZNFk2a2llbHBjVE1oeWYzZHhoQzUzckxiNkxsanl2MVVxM1ZHbGpMN1k3b1E2RzFKOXh3Vy1YMW11blN5VDk5NXVHeUhpT0dNd0RTbEVHWkVIbk8wWE84U2tlWl9MNlFiVDNOZ004VmRhU0FQeFE) · RUSI · 2026-12-16
 
 ## 新闻
 
-按发表日统计，议题可以重叠。冲突与和平 114 条、大国关系 107 条、外交政策 98 条、国际安全 93 条、军事议题 87 条、前沿科技治理 55 条
+按发表日统计，议题可以重叠。冲突与和平 138 条、外交政策 119 条、大国关系 114 条、国际安全 107 条、军事议题 92 条、前沿科技治理 56 条
 
-- [2029年国际奥委会全会候选举办地提名公布](https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml) · 央视网 · 2026-12-17
-- [机构称，叙利亚南部四名联合国维和人员死于以方袭击](https://www.bbc.co.uk/news/articles/c6j9mkke711no) · BBC · 2026-12-17
-- [英国外交官呼吁公布联合国关于阿联酋在苏丹内战中所扮演角色的报告](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war) · The Guardian · 2026-12-17
-- [尽管厌战情绪蔓延，乌克兰仍希望加强动员](https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135) · DW · 2026-12-17
-- [以方袭击致叙利亚境内四名联合国维和人员死亡：目前已知情况](https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know) · Al Jazeera · 2026-12-17
-- [以军误击联合国哨所致人死伤，以方披露初步调查结果](https://www.thepaper.cn/newsDetail_forward_34717123) · 澎湃新闻 · 2026-12-17
+- [普京表示将回应北约遏制 在受威胁方向部署兵力](https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml) · 中国新闻网 · 2026-12-18
+- [Five countries first to receive cash from UN loss and damage climate fund](https://www.bbc.co.uk/news/articles/c699eeg377vgo) · BBC · 2026-12-18
+- [Israel-Syria security deal in high demand, but details still unclear](https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898) · DW · 2026-12-18
+- [Iran attacks most tankers in single day since start of war](https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war) · Al Jazeera · 2026-12-18
+- [EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark](https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark) · TWZ · 2026-12-18
+- [EXCLUSIVE: US State Dept takes systems offline after 'potential security incident,' internal memo shows](https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA) · Reuters · 2026-12-18
 
 ## 学术书籍
 
@@ -56,5 +56,5 @@
 
 ## 数据状态
 
-期刊核对日 2026-12-16，智库核对日 2026-12-17，新闻采集时间 2026-12-17 23:37。
-全库待补译题名 343 条，待分类学术和智库记录 128 条，仅可手动检索的外文期刊记录 12 条。
+期刊核对日 2026-12-16，智库核对日 2026-12-17，新闻采集时间 2026-12-18 04:17。
+全库待补译题名 205 条，待分类学术和智库记录 2 条，仅可手动检索的外文期刊记录 12 条。
