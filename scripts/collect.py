@@ -17,6 +17,16 @@ def get(url):
  r=requests.get(url,timeout=16);r.raise_for_status();return r.content
 def tags(t,a=''):
  return [[k for k,p in g.items() if re.search(p,t if not i else t+' '+a,re.I)] for i,g in enumerate(rules)]
+CTA_TITLES=frozenset(('read more','learn more','continue reading','view more','see more','阅读全文','阅读更多','了解更多'))
+def is_cta(title):
+ return ' '.join(str(title or '').split()).strip(' .…:›»→。！；：!?').casefold() in CTA_TITLES
+def merge_entry(records,url,row):
+ if not row.get('title') or is_cta(row['title']):return
+ old=records.get(url)
+ if old is None:records[url]=dict(row,seen=day)
+ elif is_cta(old.get('title')):
+  seen=old.get('seen') or (old.get('date') if old.get('basis')=='收录日期' else None) or day
+  records[url]=dict(row,seen=seen)
 sources=json.loads(P('scripts/feeds.json').read_text(encoding='utf8'))
 def collect(pair):
  i,(s,(url,pattern))=pair
@@ -34,7 +44,7 @@ def collect(pair):
     t=' '.join((a.title if xml else a).get_text(' ',strip=True).split())
     u=urljoin(url,a.link.text if xml else a['href']).split('#')[0].split('?')[0]
     z=urlsplit(u)
-    if z.scheme not in ('http','https') or not z.hostname or not 9<=len(t)<=260 or 'contributor-guidelines' in u:continue
+    if z.scheme not in ('http','https') or not z.hostname or not 9<=len(t)<=260 or is_cta(t) or 'contributor-guidelines' in u:continue
     if fallback:
      if z.hostname!='news.google.com' or not a.source or host not in a.source.get('url',''):continue
     elif not re.search(pattern,z.path) or (not xml and z.hostname!=urlsplit(url).hostname and not (i==14 and z.hostname.endswith('.news.cn'))):continue
@@ -58,6 +68,6 @@ if __name__=='__main__':
  with ThreadPoolExecutor(4) as pool:
   for s,result in pool.map(collect,enumerate(list(sources.items())[:12])):
    old['status'][s]=[day,len(result)]
-   for u,r in result.items():records.setdefault(u,dict(r,seen=day))
+   for u,r in result.items():merge_entry(records,u,r)
  old['items']=sorted(records.values(),key=lambda r:r['date'],reverse=True)
  save('feeds','feeds',old)
