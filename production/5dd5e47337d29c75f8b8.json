@@ -1,0 +1,30 @@
+{
+  "batch": "5dd5e47337d29c75f8b8",
+  "records": [
+    {
+      "id": "31cf6bff879d01744c47",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "48dd466bfcaacfb031e2",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "12a30468700b940e1213",
+      "status": "read",
+      "summary": "文章按国别梳理2026年11月中国与南亚的关系。作者将中印边境摩擦与印度扩大区域合作并置，并比较中国在孟加拉国、斯里兰卡等地延续的基础设施参与，以及印度在尼泊尔援助中的作用。"
+    },
+    {
+      "id": "ee71be85cbc40d636600",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "47a612d8aac58b4f3b83",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "275724230edba37e10e2",
+      "status": "hasAbstract"
+    }
+  ]
+}
