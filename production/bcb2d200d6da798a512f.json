@@ -1,0 +1,30 @@
+{
+  "batch": "bcb2d200d6da798a512f",
+  "records": [
+    {
+      "id": "cee100bef97fad225bd2",
+      "status": "read",
+      "summary": "追踪器以经常账户盈余和赤字占全球产出的比例衡量失衡，并提供地区与国家分解。作者用这一指标回顾全球金融危机前的失衡、疫情后大宗商品价格冲击，以及部分进口商提前应对关税时出现的变化。"
+    },
+    {
+      "id": "8be237675d8520b82917",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "4df0702d1454a2f049f6",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "872f06ddaf6fbbdf70c5",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "fd4818c9646603bb636e",
+      "status": "hasAbstract"
+    },
+    {
+      "id": "9a0b43308740bddc91f4",
+      "status": "hasAbstract"
+    }
+  ]
+}
