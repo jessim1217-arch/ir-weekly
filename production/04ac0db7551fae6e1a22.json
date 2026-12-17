@@ -1,0 +1,225 @@
+{
+  "batch": "04ac0db7551fae6e1a22",
+  "records": [
+    {
+      "id": "3c0e1fc5d53ed3aace07",
+      "translation": "德国极右翼上台后首次采取行动，矛头指向公共电视台",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "22ddcc044216dcd02f6d",
+      "translation": "萨尔瓦多军队为何在海地打击帮派？",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "049026b07ac964111e5f",
+      "translation": "联合国称，以方袭击致两名维和人员在叙利亚南部死亡",
+      "topics": [
+        "国际安全",
+        "国际组织",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0604924b66cd68eb73b0",
+      "translation": "美国对古巴经济的接管已经开始",
+      "topics": [
+        "经济安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "8e8ac8d468ca22309792",
+      "translation": "极右翼活动人士汤米·罗宾逊骚扰记者后免于入狱",
+      "topics": []
+    },
+    {
+      "id": "22662dd8799039ff936f",
+      "translation": "哈马斯再度崛起",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e735b5f44944e9556235",
+      "translation": "联合国秘书长告别记者会上，因一名官员涉反犹争议而陷入被动",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "451ec0302117d88bd997",
+      "translation": "巴西原住民领袖拉奥尼安葬于亚马孙村落",
+      "topics": []
+    },
+    {
+      "id": "0d5eb3befcdfca6d37ae",
+      "translation": "一名策划杀害查尔斯三世的独狼式袭击者被判监禁20年",
+      "topics": []
+    },
+    {
+      "id": "514dbb4530178ed85031",
+      "translation": "教宗致电以色列总统，谈及加沙人道主义危机和定居者暴力",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "acfde6b939cc1815ce86",
+      "translation": "我的AI智能体开始预判我的需求，我感到害怕",
+      "topics": []
+    },
+    {
+      "id": "0ea4a512b90b68fccbe1",
+      "translation": "Ghent University Sinologist: Traditional Chinese Wisdom Offers Insights for International Cooperation",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "b946c11b836593523a86",
+      "translation": "Houthis Say Attack on Camp in Yemen Killed 13",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "55ab0805e887a0108941",
+      "translation": "International Watch: Behind the Manipulation of Public Opinion Lies a Dangerous Shift in Japan’s Security Policy",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3492b959b9b451aa7953",
+      "translation": "Japan Moves to Revise Its Three Security Documents; Multiple Parties Oppose Easing the Three Non-Nuclear Principles",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "28abd1670bedc4174f1a",
+      "translation": "Sanae Takaichi Draws Controversy at the G20 Summit: Six Bows Criticized as Performative, Her Demeanor Mocked by Japanese Internet Users",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c1d9a1c0f1cf8c94ae3d",
+      "translation": "South Korea’s November Employment Growth Hits a Five-Month Low",
+      "topics": []
+    },
+    {
+      "id": "5d0351490cc614b0b547",
+      "translation": "美国特使库什纳和威特科夫出席乌俄规模最大的战俘交换",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "36c302c1e43714f48313",
+      "translation": "法国国民联盟计划出席奥斯维辛幸存者纪念活动，引发批评",
+      "topics": []
+    },
+    {
+      "id": "b973448717cc32f4fafe",
+      "translation": "俄亥俄州前传教士因在海地性侵儿童被判监禁33年",
+      "topics": []
+    },
+    {
+      "id": "a5361e63b694cbcce0ee",
+      "translation": "肯尼亚五人食用感染炭疽的河马肉后死亡",
+      "topics": []
+    },
+    {
+      "id": "a46d3b316bd11ff5bf7a",
+      "translation": "高盛前银行家因贿赂加纳官员在美国被判监禁10年",
+      "topics": [
+        "国际法"
+      ]
+    },
+    {
+      "id": "ff0f02c2754611243c6b",
+      "translation": "卡加梅回击欧盟对卢旺达新任矿业部长的制裁",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "1133dccc1cefc4fe221d",
+      "translation": "美国移民执法人员因枪击亚历克斯·普雷蒂被控谋杀",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "联合国报告驻叙利亚维和人员遇袭",
+      "summary": "联合国称，以方袭击造成在叙利亚南部执行维和任务的两名人员死亡。",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "049026b07ac964111e5f"
+      ]
+    },
+    {
+      "name": "教宗与以色列总统通话谈及加沙危机",
+      "summary": "教宗在与以色列总统的通话中，提出加沙的人道主义危机以及定居者暴力问题。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "514dbb4530178ed85031"
+      ]
+    },
+    {
+      "name": "日本推进修订三份安保文件",
+      "summary": "日本推进修订三份安保文件，多方反对松动无核三原则；另有评论将其视为安保政策转向。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "55ab0805e887a0108941",
+        "3492b959b9b451aa7953"
+      ]
+    },
+    {
+      "name": "乌俄交换战俘，美国特使到场",
+      "summary": "美国特使库什纳与威特科夫出席了这次乌俄战俘交换；据报道，这是双方规模最大的一次战俘交换。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "5d0351490cc614b0b547"
+      ]
+    },
+    {
+      "name": "卢旺达总统回应欧盟制裁",
+      "summary": "欧盟对卢旺达新任矿业部长实施制裁，卢旺达总统卡加梅对此作出批评回应。",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ],
+      "ids": [
+        "ff0f02c2754611243c6b"
+      ]
+    }
+  ]
+}
