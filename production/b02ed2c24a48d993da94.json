@@ -1,0 +1,230 @@
+{
+  "batch": "b02ed2c24a48d993da94",
+  "records": [
+    {
+      "id": "9eac7d0af946fbdc4100",
+      "translation": "Vučić Reappointed Chair of the Serbian Progressive Party",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "d53fd33e1a40ceb03a28",
+      "translation": "Belgium’s Caretaker Government Starts Discussing a Constitutional Revision Declaration to Pave the Way for an Early Election",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "a72a5d0e1720041a02e9",
+      "translation": "Science Names AI’s Impact on Mathematical Research Its Top Breakthrough of the Year",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "41df1f9661d7d1e9d99f",
+      "translation": "和平委员会与开罗签约，将在埃及培训加沙新警察部队",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8828832e8b8cd9976aa5",
+      "translation": "“网络安全已进入混乱阶段”：一款AI工具如何加剧黑客活动",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "2e67a65466a583ad3842",
+      "translation": "西班牙一名社交媒体审核员的悲剧与家人争取公道的努力",
+      "topics": []
+    },
+    {
+      "id": "f76c51a204ae8645a40e",
+      "translation": "亚马逊对阵沃尔玛：争夺更快送货速度",
+      "topics": []
+    },
+    {
+      "id": "11138eb36ea8968fb334",
+      "translation": "“他的死依然萦绕在我脑海”：幸存者讲述尼日利亚族群袭击的恐怖经历",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e11ddc1430828e53af4b",
+      "translation": "相关言论在台湾引发强烈不满后，美方称中方引述特朗普不准确",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1d9314127fb10163c975",
+      "translation": "尽管资助决定逆转，德国由选择党执政的一州内妇女庇护所仍担忧前景",
+      "topics": []
+    },
+    {
+      "id": "516c06fbda18c765f944",
+      "translation": "两名伊朗男子因监视在英记者被判入狱",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f749954a214b767957fa",
+      "translation": "印度煤矿爆炸致42人死亡，有毒气体阻碍救援",
+      "topics": []
+    },
+    {
+      "id": "691e559462f70f0e2aae",
+      "translation": "欧洲极右翼运动势力上升，它们能否携手合作？",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "484b02fd0d08e91205af",
+      "translation": "路易吉·曼焦内因杀害美国医疗业高管即将被判刑：有何可预期？",
+      "topics": []
+    },
+    {
+      "id": "53aa8a374cc40713469a",
+      "translation": "美国军事压力加剧，古巴加强防御",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c5ca3dc8e8e7d81da219",
+      "translation": "罗马尼亚称挫败多起与俄罗斯有关的破坏企图",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5b46446bca9ecaf140b3",
+      "translation": "津巴布韦钻石业危机令工人领不到工资，家庭陷入困境",
+      "topics": []
+    },
+    {
+      "id": "73b25cfd9c70e8ef3154",
+      "translation": "纽约州少年司法法律如何适用于梁杰财案？",
+      "topics": []
+    },
+    {
+      "id": "b03b9c58c3d76772cfaf",
+      "translation": "阿根廷法院放宽对前总统基什内尔的居家监禁条件",
+      "topics": []
+    },
+    {
+      "id": "83d0fbfd60e04150057d",
+      "translation": "加拿大暗示多伦多枪击案与伊朗有关，但未提供多少细节",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8a022a7fcaf39f025a61",
+      "translation": "委内瑞拉的马杜罗援引主权豁免，寻求撤销美国指控",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "28e99e202d459876290a",
+      "translation": "委员会因资金数额疑遭“虚增”将安迪·奥格尔斯移交美国司法部",
+      "topics": []
+    },
+    {
+      "id": "829127a592841a3cdb40",
+      "translation": "埃及与和平委员会及加沙机构签署警务培训协议",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "41edb8d53b0281a1954c",
+      "translation": "伊朗战争直播：霍尔木兹海峡八艘油轮遇袭，创单日纪录",
+      "topics": [
+        "国际安全",
+        "国际贸易"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "埃及签署加沙警务培训协议",
+      "summary": "埃及与和平委员会等签署加沙警务培训协议，报道称培训将在埃及开展。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "41df1f9661d7d1e9d99f",
+        "829127a592841a3cdb40"
+      ]
+    },
+    {
+      "name": "美方称中方引述特朗普不准确",
+      "summary": "特朗普就台湾问题的言论引发争议，美方随后表示，中方对特朗普的引述不准确。",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ],
+      "ids": [
+        "e11ddc1430828e53af4b"
+      ]
+    },
+    {
+      "name": "古巴加强防御",
+      "summary": "报道指出，美国对古巴的军事压力有所增加，古巴方面正相应加强防御。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "53aa8a374cc40713469a"
+      ]
+    },
+    {
+      "name": "马杜罗寻求撤销美国指控",
+      "summary": "委内瑞拉的马杜罗以主权豁免为由寻求撤销美国方面提出的指控。",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ],
+      "ids": [
+        "8a022a7fcaf39f025a61"
+      ]
+    },
+    {
+      "name": "霍尔木兹海峡油轮遇袭",
+      "summary": "据半岛电视台报道，多艘油轮在霍尔木兹海峡遇袭，报道将此与伊朗战争联系起来。",
+      "topics": [
+        "国际安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "41edb8d53b0281a1954c"
+      ]
+    },
+    {
+      "name": "罗马尼亚称挫败多起破坏企图",
+      "summary": "罗马尼亚方面称已挫败多起破坏企图，并表示相关企图与俄罗斯有关。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "c5ca3dc8e8e7d81da219"
+      ]
+    }
+  ]
+}
