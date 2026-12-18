@@ -1,0 +1,107 @@
+{
+  "batch": "7cce639adfe9a54bbc40",
+  "records": [
+    {
+      "id": "b2041350192cafd9a997",
+      "translation": "2027年最大的经济风险",
+      "topics": [
+        "政治经济与产业",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "ac3ac37ee8ed15d59cec",
+      "translation": "美国外交关系协会报告称，俄乌战争、网络攻击和中东冲突是美国2027年最关注的安全问题",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "中东",
+        "北美"
+      ],
+      "countries": [
+        "US=U.S."
+      ],
+      "kind": 0,
+      "status": "read",
+      "summary": "美国外交关系协会介绍了其年度预防优先事项调查。六百多位外交政策专家对未来一年可能出现或升级的冲突情景及其对美国利益的影响作出评价。受访者最担心结束俄乌战争的外交努力失败，也关注关键基础设施面临的网络风险和中东冲突升级。该调查用于辅助确定预防优先事项，并不预测这些情景必然发生。"
+    },
+    {
+      "id": "922cebf745b2918e39cd",
+      "translation": "卓越教育者组织《来自课堂的声音》调查：2026年春季｜兰德公司",
+      "topics": [
+        "教育与文化"
+      ],
+      "concepts": [],
+      "methods": [
+        "问卷调查=Survey"
+      ],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "05ee32f13d327e68c0cc",
+      "translation": "俄罗斯的破坏活动：普京领导下的情报机构如何与北约对抗｜战略与国际问题研究中心",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "605613c554d930882b51",
+      "translation": "中国生物技术格局：新兴创新者仍与西方相互依存｜战略与国际问题研究中心",
+      "topics": [
+        "科技治理",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "69cf4d33062124351fa3",
+      "translation": "特朗普与李在明峰会：美韩同盟现状｜首都连线第149期，战略与国际问题研究中心",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美",
+        "东亚"
+      ],
+      "countries": [
+        "US=U.S.",
+        "KR=Korea"
+      ],
+      "kind": 1
+    }
+  ]
+}
