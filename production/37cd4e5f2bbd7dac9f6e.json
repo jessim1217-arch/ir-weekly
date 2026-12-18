@@ -1,0 +1,98 @@
+{
+  "batch": "37cd4e5f2bbd7dac9f6e",
+  "records": [
+    {
+      "id": "5071976bb45a4cfc3738",
+      "topics": [
+        "国际安全",
+        "国际秩序与战略"
+      ],
+      "kind": 0,
+      "regions": [
+        "亚洲"
+      ],
+      "countries": [
+        "CN=中国"
+      ],
+      "methods": [],
+      "concepts": []
+    },
+    {
+      "id": "3d23614d582308924449",
+      "topics": [
+        "前沿科技治理",
+        "国际秩序与战略"
+      ],
+      "kind": 0,
+      "regions": [],
+      "countries": [
+        "US=美",
+        "JP=日",
+        "RU=俄"
+      ],
+      "methods": [
+        "比较研究=比较"
+      ],
+      "concepts": []
+    },
+    {
+      "id": "60b6fb4f5bcb1f888937",
+      "topics": [
+        "前沿科技治理",
+        "经济安全"
+      ],
+      "kind": 0,
+      "regions": [],
+      "countries": [
+        "US=美国",
+        "CN=对华"
+      ],
+      "methods": [],
+      "concepts": []
+    },
+    {
+      "id": "c284ae372e644889b48c",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "大国关系"
+      ],
+      "kind": 0,
+      "regions": [],
+      "countries": [
+        "US=美",
+        "CN=中国"
+      ],
+      "methods": [],
+      "concepts": []
+    },
+    {
+      "id": "59fbe3c36f3c819534a8",
+      "topics": [
+        "能源与资源",
+        "外交政策"
+      ],
+      "kind": 0,
+      "regions": [
+        "亚太与印太"
+      ],
+      "countries": [
+        "JP=日本"
+      ],
+      "methods": [],
+      "concepts": []
+    },
+    {
+      "id": "79ef94982a331708d7ea",
+      "topics": [
+        "能源与资源",
+        "外交政策"
+      ],
+      "kind": 0,
+      "regions": [],
+      "countries": [],
+      "methods": [],
+      "concepts": []
+    }
+  ]
+}
