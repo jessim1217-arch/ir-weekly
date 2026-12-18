@@ -1,0 +1,57 @@
+{
+  "batch": "e681a7c53dfe047523fa",
+  "records": [
+    {
+      "status": "forthcoming",
+      "date": "2027-02-13",
+      "id": "0a9ecff77899d6c4bbb0"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/american-exceptionalism/F27E6FB9D743507EA55B62ED4AFAA015",
+      "date": "2026-11-26",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "美国例外主义？十五个民主国家的政治全国化与极化",
+      "summary": "作者结合十五个民主国家近十五万条全国及地方选举结果与民调，检验不同层级的投票是否越来越受全国党派偏好支配。多数国家的投票全国化长期处于较高水平，美国的特别之处在于这一变化发生得较晚。地方权力较大、地方认同较强的国家，全国化程度往往较低。",
+      "basis": "出版社摘要",
+      "id": "741647b02cb0b3305591"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63666",
+      "date": "2026-11-11",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "宪政民主陷入危机了吗？第二卷",
+      "summary": "这部论文集以美国、墨西哥、波兰、印度、日本等国家的案例重新审视宪政民主的退化。编者指出，第一卷所讨论的多种变化仍在持续，有些已经加剧，使短期政治动荡与制度性断裂更难区分。各章进一步考察法院、议会和选举等制度在压力下如何发挥作用，以及民主受损后如何修复。",
+      "basis": "出版社摘要",
+      "id": "7ec0ae9199dd2df50fd2"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691288864/die-your-own-death-pdf",
+      "date": "2026-09-01",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "直面自己的死亡：沃尔特·惠特曼的存在主义民主",
+      "summary": "杰克·特纳细读惠特曼的《草叶集》《鼓声集》和《民主的远景》，追问接纳生命有限性何以支持自由与平等。他指出，惠特曼虽然将不受死亡恐惧支配的人生视为民主的基础，却又诉诸国家荣耀与帝国扩张来追求集体不朽。这一矛盾暴露出其民主思想对原住民主权和黑人平等的忽视。",
+      "basis": "出版社书介",
+      "id": "0acec77de8ecffc0e2cd"
+    },
+    {
+      "status": "unavailable",
+      "id": "e00105ebeb94e640d7ce"
+    },
+    {
+      "status": "unavailable",
+      "id": "422dce5efac7017a2630"
+    }
+  ]
+}
