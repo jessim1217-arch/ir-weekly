@@ -1,0 +1,216 @@
+{
+  "batch": "55198e6d072038b9d5b5",
+  "records": [
+    {
+      "id": "2da4d382d51df35ab462",
+      "translation": "圣地最高天主教领袖访问加沙遭洪水淹没的营地",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "58532f6da6451f736d6b",
+      "translation": "一名被控入侵摩托罗拉系统的美国人乘飞机失踪，我们找到了飞机，也找到了他",
+      "topics": []
+    },
+    {
+      "id": "a96ede54a9e80d888dce",
+      "translation": "联邦当局为何关心人工智能研究人员的性生活？",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "78e11371c5d47280f234",
+      "translation": "Vučić Reelected Leader of the Serbian Progressive Party",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "67880d8781998fe5ea10",
+      "translation": "Maduro and His Wife Appear in U.S. Court Again in Prison Uniforms, Following Proceedings Through a Spanish Interpreter",
+      "topics": [
+        "国际法"
+      ]
+    },
+    {
+      "id": "f9a7d0c4b81f7105c6cb",
+      "translation": "Italian Scholar Says China Helps Developing Countries Build Independent Capacity for Scientific and Technological Innovation",
+      "topics": [
+        "发展与援助",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "180c67e96f4bc59940bf",
+      "translation": "Science Picks the Top Ten Scientific Breakthroughs of 2026, With the “AI Revolution in Mathematics” First",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "91c29dd64a0ccb567f31",
+      "translation": "Japanese Civic Groups Oppose Government Revisions to Three Security Documents to Expand Military Capabilities",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "8ed792b1615a91bf49fe",
+      "translation": "Informed Figures in Japan: Takaichi’s Government Is Trying to Steer the Country in the Wrong Direction",
+      "topics": []
+    },
+    {
+      "id": "81b2e1684261780a9725",
+      "translation": "Further Easing Under the Three Security Documents: Japan’s “Mask of Peace” Cannot Hide Its Expansionist Ambitions",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "20c16f663fa4b1d5958b",
+      "translation": "Zelenskyy Speaks With New Israeli Prime Minister and Invites Him to Visit Ukraine",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c9426e8025057724b36f",
+      "translation": "Openly Challenging the Postwar International Order: Japan Plans to Adopt Three Revised Security Documents Today",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c354d03ba6a239f7e215",
+      "translation": "Germany Reports Sharp Rise in Influenza Cases Recently",
+      "topics": []
+    },
+    {
+      "id": "7724261aff9077ab0d8c",
+      "translation": "Iran’s Foreign Minister: Iran and the U.S. Still Exchange Messages, but No Substantive Negotiations Yet",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c1612d5ce9a86359ef2a",
+      "translation": "Germany’s Ifo Business Climate Index Rises in December for the Eighth Consecutive Month",
+      "topics": []
+    },
+    {
+      "id": "7c47e4fff7db6fa3b084",
+      "translation": "Japan’s Core CPI Rises 2.6% Year on Year in November, the Largest Increase in a Year",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "0409485a0939a5264c21",
+      "translation": "Road Accident in Eastern Ghana Has Killed 18 People",
+      "topics": []
+    },
+    {
+      "id": "1355efe4117e8c959098",
+      "translation": "Security Council Pays Tribute to Outgoing UN Secretary-General Guterres",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "84ef0aadc7215a894449",
+      "translation": "Both Houses of U.S. Congress Override Trump’s Veto of Bill to Release More Epstein Case Files",
+      "topics": []
+    },
+    {
+      "id": "52494d64a2e1eb09cbf7",
+      "translation": "U.S. 30-Year Loan Rate Falls to 7.15%, the Lowest in Five Weeks",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "0b47580b0b8c210e9d24",
+      "translation": "France-Born Giant Panda Twins Huanlili and Yuandudu Depart for China",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b1c680b427204e3be6de",
+      "translation": "Russian Foreign Ministry: Japan Must Reconsider Its Russia Policy Through Concrete Action",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4861f81853f8721658c8",
+      "translation": "Brazil’s Central Bank Cuts Its 2027 Growth Forecast to 0.7%",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "7af20c020ea793a05505",
+      "translation": "Trump’s Veto Is Overridden",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "日本新版安保文件引发争议",
+      "summary": "据报道，日本拟通过修订后的安保三文件，日本部分民间团体反对借此扩大军备。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "91c29dd64a0ccb567f31",
+        "81b2e1684261780a9725",
+        "c9426e8025057724b36f"
+      ]
+    },
+    {
+      "name": "乌克兰总统邀请以色列总理访问",
+      "summary": "泽连斯基与以色列新任总理通电话，并邀请对方访问乌克兰；报道未说明对方是否接受。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "20c16f663fa4b1d5958b"
+      ]
+    },
+    {
+      "name": "伊朗称美伊仍交换信息",
+      "summary": "伊朗外长称，伊朗和美国仍在交换信息，但双方尚未展开实质性谈判。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "7724261aff9077ab0d8c"
+      ]
+    },
+    {
+      "name": "安理会向古特雷斯致敬",
+      "summary": "联合国安全理事会向即将卸任的联合国秘书长古特雷斯致敬。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "1355efe4117e8c959098"
+      ]
+    },
+    {
+      "name": "马杜罗夫妇再度出庭",
+      "summary": "马杜罗夫妇再次在美国出庭，并通过西班牙语翻译了解庭审过程。",
+      "topics": [
+        "国际法"
+      ],
+      "ids": [
+        "67880d8781998fe5ea10"
+      ]
+    }
+  ]
+}
