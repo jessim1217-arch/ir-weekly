@@ -1,0 +1,225 @@
+{
+  "batch": "117deab296f272cfb1fc",
+  "records": [
+    {
+      "id": "c66f79ae7b4193c18d8a",
+      "translation": "Japan’s Hiroshima City Adopts Resolution Calling for Upholding the Three Non-Nuclear Principles",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ab8c6e0e4bdd91fca06a",
+      "translation": "Red Tide Affects Nine Waters in Central and Eastern Philippines; Harvesting and Eating Shellfish and Small Shrimp Banned",
+      "topics": []
+    },
+    {
+      "id": "c504f4ad829d06618d1b",
+      "translation": "At the Last Minute, Trump Vetoes Epstein Files Transparency Bill, Setting Up Another Vote",
+      "topics": []
+    },
+    {
+      "id": "c34f95db31e614c9ebf5",
+      "translation": "Case Involving Over $200 Million: U.S. Police Recover Stolen Nvidia Chips and Arrest Two Indian Nationals Accused of Entering Illegally",
+      "topics": [
+        "经济安全"
+      ]
+    },
+    {
+      "id": "d874ed66988eee61c1b8",
+      "translation": "Death Toll in Indian Mine Disaster Rises to 33",
+      "topics": []
+    },
+    {
+      "id": "6f254e37e28fc888ad90",
+      "translation": "Malaysia’s Home Ministry: 61 Malaysia-Linked Drug Smuggling Cases Detected Abroad This Year",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c700f7d00cfedf7a3ecb",
+      "translation": "EU Launches 22nd Round of Sanctions Against Russia",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3bb4aad20744c31d1836",
+      "translation": "Philippine Vice President Sara Duterte Impeached and Permanently Barred from Public Office",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "5d52942c21a5adfbacc3",
+      "translation": "Malaysia Reports 386 New Dengue Cases in One Day",
+      "topics": []
+    },
+    {
+      "id": "a2c6042db0a3afa0b1f0",
+      "translation": "Philippine Central Bank Raises Rates for Fifth Straight Time, Taking Benchmark to 5.75%",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "c16921eaedb5d79f7b8a",
+      "translation": "Israeli Military Says It Killed the Son of a Hamas Political Bureau Member and a Naval Force Commander",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2a0e2fabb320313cd19c",
+      "translation": "Philippine Vice President Sara Duterte Impeached",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "4d23ff97d4a0e19cb186",
+      "translation": "Musk Weighs In Four Times on China",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "d3bf88db5176dbcfeec9",
+      "translation": "Global Insights: African Experts Say China’s Proposals Are Vital to Global Economic Growth",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "24df4e2f08ace27a433d",
+      "translation": "Oil Tanker Hit by Unidentified Projectile in Strait of Hormuz",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c1358ac17ad7761ac7e1",
+      "translation": "Japan’s Ruling Coalition Agrees on Draft Revisions to Three Security Documents",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "7a7b60d6a98978a1c9ca",
+      "translation": "Guterres Praises China’s Support for the UN and Contribution to the Global Energy Transition",
+      "topics": [
+        "国际组织",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "e400966b02e098a73301",
+      "translation": "Global Media Spotlight: “This Is an Unprecedented Milestone in China–U.S. Relations”",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "dd210f1adc27fcb69225",
+      "translation": "Six South Korean College Entrance Exam Cheaters Barred from Taking the Exam for Ten Years",
+      "topics": []
+    },
+    {
+      "id": "f7f8ea68cbd2359cc368",
+      "translation": "Cambodia Confirms Another Imported Mpox Case",
+      "topics": []
+    },
+    {
+      "id": "9bdfd11e4bcaa74b27a5",
+      "translation": "Delegation of Educators from Indonesia’s East Nusa Tenggara and Bali Provinces Visits the Center for Language Education and Cooperation",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9edef005772e86add8f8",
+      "translation": "South Korea’s Two Major Airlines Officially Merge",
+      "topics": []
+    },
+    {
+      "id": "e79671e3968ca67270a4",
+      "translation": "China Foundation for Peace and Development Launches Green and Sustainable Development Project in Cambodia",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "08b54979a382d73d5026",
+      "translation": "Report Forecasts Possible Year-End Recovery for French Economy but Continued Weakness in First Half of Next Year",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "广岛市要求坚持无核三原则",
+      "summary": "日本广岛市通过决议，要求政府坚持无核三原则；报道未说明政府是否会据此调整政策。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "c66f79ae7b4193c18d8a"
+      ]
+    },
+    {
+      "name": "欧盟推出对俄第22轮制裁",
+      "summary": "欧盟对俄罗斯发起第22轮制裁；该报道标题未说明具体制裁措施或各成员国的执行安排。",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ],
+      "ids": [
+        "c700f7d00cfedf7a3ecb"
+      ]
+    },
+    {
+      "name": "菲律宾副总统莎拉遭弹劾",
+      "summary": "多则报道指菲律宾副总统莎拉·杜特尔特遭弹劾，其中一则称她被永久取消担任公职的资格。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "3bb4aad20744c31d1836",
+        "2a0e2fabb320313cd19c"
+      ]
+    },
+    {
+      "name": "霍尔木兹海峡油轮遇袭",
+      "summary": "一艘油轮在霍尔木兹海峡遇袭；据报道，事发原因及责任方尚未得到确认。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "24df4e2f08ace27a433d"
+      ]
+    },
+    {
+      "name": "日本执政联盟同意安保文件修订草案",
+      "summary": "日本执政联盟就三份安保文件的修订草案达成一致；联盟内部达成一致不等于政府正式通过。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "c1358ac17ad7761ac7e1"
+      ]
+    },
+    {
+      "name": "古特雷斯肯定中国支持联合国与能源转型",
+      "summary": "联合国秘书长古特雷斯赞赏中国对联合国的支持，并肯定中国在推动全球能源转型方面的贡献。",
+      "topics": [
+        "国际组织",
+        "气候与环境"
+      ],
+      "ids": [
+        "7a7b60d6a98978a1c9ca"
+      ]
+    }
+  ]
+}
