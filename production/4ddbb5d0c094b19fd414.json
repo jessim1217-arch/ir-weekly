@@ -1,0 +1,82 @@
+{
+  "batch": "4ddbb5d0c094b19fd414",
+  "records": [
+    {
+      "id": "e8c668fafe24a1aaf3cf",
+      "translation": "空中力量－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "f254e567bffb24427ab4",
+      "translation": "英国广播公司世界新闻：俄罗斯核设施发生事故－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "503f8d605f4e22207dd5",
+      "translation": "乌克兰悄然启动实质性重建－战略与国际问题研究中心",
+      "topics": [
+        "发展与援助"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "2503f374418721ab0bda",
+      "translation": "重创世界的1873年科技泡沫－卡内基国际和平基金会",
+      "topics": [
+        "金融与投资",
+        "历史与思想"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "2f0ff314ed20aca92854",
+      "translation": "波罗的海三国能完全关闭与俄罗斯的边界吗？－卡内基国际和平基金会",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7172fd0201104122bede",
+      "translation": "人工智能与生物安全：管理风险、维护进步－兰德公司",
+      "topics": [
+        "前沿科技治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
