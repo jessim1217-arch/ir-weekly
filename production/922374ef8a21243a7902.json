@@ -1,0 +1,75 @@
+{
+  "batch": "922374ef8a21243a7902",
+  "records": [
+    {
+      "id": "294eb47df16868d63c4c",
+      "status": "excluded"
+    },
+    {
+      "id": "688a796dcedbe7d442af",
+      "status": "verified",
+      "date": "2026-11-28",
+      "edition": "在线出版",
+      "publisherPage": "https://www.cambridge.org/core/books/white-knuckling/0C38561A8CF731A474E8BDCB42918AFF",
+      "translation": "美国种族化政治经济中的勉力维持",
+      "summary": "作者把政治经济、美国政治发展与民族志研究结合起来，讨论制度性种族主义怎样经由政治过程形成并延续。她将普通美国人的生活经验放回经济制度与政治选择之中，借此解释种族化资源分配为何不能只用个人偏见理解。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "deeadec03a946c7cc927",
+      "status": "verified",
+      "date": "2026-11-10",
+      "edition": "在线出版",
+      "publisherPage": "https://academic.oup.com/book/63654",
+      "translation": "拉丁美洲政治：极简导论",
+      "summary": "作者通过墨西哥革命、智利民主崩溃等历史事件以及庇隆和查韦斯等政治人物，梳理拉美的民粹主义、总统制、独裁与民主。全书强调，制度规则反复变动与严重不平等并存，使理解民主的韧性与脆弱性尤为重要。",
+      "basis": "出版社摘要",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "74a4bb03288f92d24206",
+      "status": "verified",
+      "date": "2026-10-19",
+      "edition": "在线出版",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112238776/html",
+      "translation": "人性化城市战争的困境：城市军事行动的军事、政治与社会影响",
+      "summary": "作者考察近年来西方国家武装力量进入人口密集城市时面临的政治和道德压力。全书将公共舆论、大众传媒以及社会对伤亡的容忍度纳入讨论，分析军事目标与保护平民的承诺为何可能发生冲突，以及这些张力如何影响政策判断。",
+      "basis": "出版社书介",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ]
+    },
+    {
+      "id": "9091519f3b53946b8c8d",
+      "status": "verified",
+      "date": "2026-08-15",
+      "edition": "纸质出版",
+      "publisherPage": "https://cornellpress.cornell.edu/book/9781501787553/purges/",
+      "translation": "清洗：独裁者如何为生存而斗争",
+      "summary": "作者用跨国独裁政权精英清洗数据和案例解释统治者何时选择清洗。书中区分巩固权力、惩罚不忠及将民怨归咎于精英等动机，并指出时机至关重要：上台初期的清洗可能帮助整合权力，而执政已久者的清洗可能引发反弹。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "c76292291e74f54f244d",
+      "status": "verified",
+      "date": "2026-08-11",
+      "edition": "在线出版",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691284705/empires-nation-states-and-democracies-pdf",
+      "translation": "帝国、民族国家与民主政体：国际舞台上的制度",
+      "summary": "作者借助政治经济学比较帝国、民族国家与民主政体，考察内部制度如何塑造国家的对外行为。书中讨论三类政体在形成、扩张和维持秩序方面的不同逻辑，并以此理解当代帝国式行为、民主国家的安全处境及发展中国家的制度选择。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    }
+  ]
+}
