@@ -1,0 +1,250 @@
+{
+  "batch": "3f00071a74ccfbecb7c6",
+  "records": [
+    {
+      "id": "63006935bc6924d13205",
+      "translation": "英国敦促以色列同意恢复领事馆运作，作为重整外交关系的一环",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fbad050914c0f8bc2da3",
+      "translation": "德国拟大幅扩大情报机构权限",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a98d1051c6d587ceaeb9",
+      "translation": "尼日利亚24小时内第二次发生大范围停电",
+      "topics": []
+    },
+    {
+      "id": "766c816434a06c4c01f2",
+      "translation": "报道：华盛顿加强高层磋商，筹划可能对古巴采取军事行动",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "63d506281b283893b480",
+      "translation": "美国特使离开白俄罗斯后数小时内，卢卡申科威胁发射俄罗斯“榛树”导弹",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e35fb905ccc3e8310da1",
+      "translation": "反犹主义调查认定邦迪光明节枪击事件未暴露情报失误",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "48b735edc37fd6adc88e"
+    },
+    {
+      "id": "1ba388eb838cd3081689",
+      "translation": "Beauty in Inner Mongolia: The Warm Flavors of Inner Mongolia",
+      "topics": []
+    },
+    {
+      "id": "83cf66e3c7daacfdec44",
+      "translation": "西西里岛拟每月发放500欧元，挽留年轻人",
+      "topics": []
+    },
+    {
+      "id": "0858b7c78235c9ec34ae",
+      "translation": "迷失方向的商店：巴黎老牌百货BHV濒临倒闭",
+      "topics": []
+    },
+    {
+      "id": "21dce42d0e1939affb75",
+      "translation": "在美国的南非难民，在希望与遗憾之间",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "26e76a91aa365458215f",
+      "translation": "特朗普可能推动对古巴进行军事干预吗？",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "34bdf892bfe4913c9463",
+      "translation": "Controlling Shareholder Becomes a Repeat Offender as Breo Discloses Another 36 Million Yuan in Misappropriated Funds",
+      "topics": []
+    },
+    {
+      "id": "19dda55a04ff74a205d6",
+      "translation": "美国每周初请失业金人数降至逾57年来最低",
+      "topics": []
+    },
+    {
+      "id": "453196b5ab76f4333c95",
+      "translation": "欧盟制裁曾为小特朗普巴哈马婚礼出资的俄罗斯商人",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "1c92513eb5ea8b3cc8d8",
+      "translation": "莎拉·杜特尔特无缘2028年大选：菲律宾弹劾审判要点",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "6b36c6dcd0c1d4b6559e",
+      "translation": "中国官媒称，辽宁舰开展两个多月远海训练，创下纪录",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "da217492e7325e0c0ff9",
+      "translation": "Strategic Leadership: Key Moments in Interactions Between the Chinese and U.S. Presidents in 2026",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "aea806f8bba6129a4726",
+      "translation": "芬兰称俄罗斯情报机构将政府工作人员的Signal账号列为目标",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "2dbc34dfaa938469ba5f",
+      "translation": "国际刑事法院公开危害人类罪调查中对委内瑞拉官员的逮捕令",
+      "topics": [
+        "国际法",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "84bed19b140bb9219e73",
+      "translation": "阿根廷取消总统初选，有利于米莱争取连任",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "3e7a90e10c656573148b",
+      "translation": "刚果（金）暂停一家法语广播机构的运营，因其报道比利时对总统家属的相关调查",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0c8bacce3ee610f28aa8",
+      "translation": "2024–2025 Corporate Social Responsibility Report on Chinese Companies in Kenya Released",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b9d761e2f426af69bd06",
+      "translation": "Documentary: Moving Forward Together — Palms and the Land",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "英国敦促以色列同意恢复领事馆运作",
+      "summary": "据《纽约时报》报道，英国敦促以色列同意恢复领事馆运作，作为双方重整外交关系的一部分。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "63006935bc6924d13205"
+      ]
+    },
+    {
+      "name": "美媒报道美国讨论对古巴采取军事行动",
+      "summary": "福克斯新闻报道，华盛顿就可能的对古巴军事行动加强高层筹划；德国之声另讨论了干预的可能性。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "766c816434a06c4c01f2",
+        "26e76a91aa365458215f"
+      ]
+    },
+    {
+      "name": "卢卡申科发出军事威胁",
+      "summary": "福克斯新闻报道称，卢卡申科在美国特使离开白俄罗斯后发出军事威胁。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "63d506281b283893b480"
+      ]
+    },
+    {
+      "name": "欧盟制裁一名俄罗斯商人",
+      "summary": "路透社报道，欧盟制裁一名俄罗斯商人。报道称该商人曾为小特朗普在巴哈马的婚礼提供资金。",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ],
+      "ids": [
+        "453196b5ab76f4333c95"
+      ]
+    },
+    {
+      "name": "菲律宾弹劾审判影响杜特尔特参选",
+      "summary": "路透社梳理菲律宾弹劾审判要点，称莎拉·杜特尔特由此失去参加二〇二八年选举的资格。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "1c92513eb5ea8b3cc8d8"
+      ]
+    },
+    {
+      "name": "芬兰称政府工作人员通信账号遭针对",
+      "summary": "据美国广播公司报道，芬兰称俄罗斯情报机构将该国政府工作人员的通信账号列为目标。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "aea806f8bba6129a4726"
+      ]
+    },
+    {
+      "name": "国际刑事法院公开对委内瑞拉官员的逮捕令",
+      "summary": "国际刑事法院在一项危害人类罪调查中公开了对委内瑞拉官员的逮捕令。",
+      "topics": [
+        "国际法",
+        "国际组织"
+      ],
+      "ids": [
+        "2dbc34dfaa938469ba5f"
+      ]
+    },
+    {
+      "name": "刚果（金）暂停一家法语广播机构运营",
+      "summary": "据美国广播公司报道，刚果（金）因一家法语广播机构报道比利时对总统家属的调查而暂停其运营。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "3e7a90e10c656573148b"
+      ]
+    }
+  ]
+}
