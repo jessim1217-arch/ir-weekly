@@ -1,0 +1,100 @@
+{
+  "batch": "b7100c7a2ccb10fc03f3",
+  "records": [
+    {
+      "id": "5a623bfe8216180d53bd",
+      "translation": "国会能否帮助美国国家航空航天局应对阿耳忒弥斯计划的挑战？｜战略与国际问题研究中心",
+      "topics": [
+        "太空治理",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "2219e80f397ad4b41481",
+      "translation": "委内瑞拉公共债务迷局｜战略与国际问题研究中心",
+      "topics": [
+        "金融与投资",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [
+        "VE=Venezuelan"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "006a2c2bf1193ee98529",
+      "translation": "霍尔木兹海峡关闭对日本能源运输的影响｜战略与国际问题研究中心",
+      "topics": [
+        "能源与资源",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚",
+        "中东"
+      ],
+      "countries": [
+        "JP=Japan"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "d684550d786ddbb63112",
+      "translation": "与马克斯·泰格马克探讨如何评估前沿人工智能实验室的安全性｜战略与国际问题研究中心",
+      "topics": [
+        "前沿科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "6f4bbd1c699e94629efd",
+      "translation": "真主党与黎巴嫩国家对峙｜战略与国际问题研究中心",
+      "topics": [
+        "冲突与和平",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "LB=Lebanese"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "d52b5265c31680856be5",
+      "translation": "没有什么永恒：莎拉·杜特尔特被定罪与菲律宾政治的未来｜战略与国际问题研究中心",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "PH=Philippine"
+      ],
+      "kind": 0
+    }
+  ]
+}
