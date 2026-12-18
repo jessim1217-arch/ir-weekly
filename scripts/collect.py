@@ -20,9 +20,29 @@ def tags(t,a=''):
 CTA_TITLES=frozenset(('read more','learn more','continue reading','view more','see more','阅读全文','阅读更多','了解更多'))
 def is_cta(title):
  return ' '.join(str(title or '').split()).strip(' .…:›»→。！；：!?').casefold() in CTA_TITLES
+def report_key(row):
+ from article_links import normalized
+ label=row['title']
+ if row.get('basis')=='新闻索引':
+  label=label.rsplit(' - ',1)[0]
+ return normalized(label)
+
 def merge_entry(records,url,row):
  if not row.get('title') or is_cta(row['title']):return
  old=records.get(url)
+ if old is None and row.get('kind')=='think':
+  host=urlsplit(sources.get(row['source'],[''])[0]).hostname
+  if host and urlsplit(url).hostname==host and row.get('basis')!='新闻索引':
+   key=report_key(row)
+   matches=[item for item in records.values() if item.get('source')==row['source'] and
+            item.get('basis')=='新闻索引' and (item.get('directUrl')==url or
+            (not item.get('directUrl') and len(key)>=20 and report_key(item)==key))]
+   if len(matches)==1:
+    matches[0]['directUrl']=url
+    return
+  elif row.get('basis')=='新闻索引' and any(x.get('source')==row['source'] and
+      x.get('basis')!='新闻索引' and len(report_key(row))>=20 and report_key(x)==report_key(row)
+      for x in records.values()):return
  if old is None:records[url]=dict(row,seen=day)
  elif is_cta(old.get('title')):
   seen=old.get('seen') or (old.get('date') if old.get('basis')=='收录日期' else None) or day

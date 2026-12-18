@@ -26,9 +26,11 @@ function originalUrl(r){
 }
 function readOriginal(r){
  const url=originalUrl(r)
+ if(!url&&r.articleEntry&&/^https:\/\/bookshop\.iseas\.edu\.sg\/publication\/\d+#:~:text=/.test(r.articleEntry))
+  return '<a target="_blank" rel="noopener" href="'+link(r.articleEntry)+'">在出版社目录中定位本文 ↗</a><p class="method">点击对应题名旁的 see abstract 查看摘要。全文可能需要订阅。</p>'
  if(!url)
   return '<p class="method" role="status">无法直接链接到原文，请手动搜索</p>'
- return '<a target="_blank" rel="noopener" href="'+link(url)+'">阅读原文 ↗</a>'
+ return '<a target="_blank" rel="noopener" href="'+link(url)+'">'+(url.startsWith('https://news.google.com/')?'通过新闻索引访问':'阅读原文')+' ↗</a>'
 }
 function studyInfo(r){
  if(!r.study)return '<p>'+safe(r.labels.join(' · '))+'</p>'
@@ -46,6 +48,7 @@ for(const [i,r] of records.entries()){
  r.labels=r.study?[...new Set(r.study.dims.flat())]:r.kind==="news"?r.tags[0]:[...new Set([...r.tags[0],...(r.ai.topics||[]),...(r.ai.regions||[])])]
  const d=r.basis.match(/(\d{4})-(\d{1,2})-(\d{1,2})/)
  r.when=r.date||(d?d[1]+'-'+d[2].padStart(2,'0')+'-'+d[3].padStart(2,'0'):r.seen||r.month)
+ if(r.estimated&&r.month&&r.seen&&r.month<r.seen.slice(0,7))r.when=r.month
  r.dateLabel=r.cn&&r.issue?r.month.slice(0,4)+' 年第 '+r.issue+' 期':r.when
 }
 const cutoff=new Date(health.day+'T00:00:00Z')
@@ -83,9 +86,12 @@ function choose(i){
  }
  tab=i;limit=36;render()
 }
+function searchKey(value){
+ return value.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'')
+}
 function feedBase(type){
- const q=$('input').value.trim().toLowerCase()
- return sorted.filter(r=>(r.kind!=='news'||q||page==='saved'||scope===r.source)&&(page!=='saved'||saved.has(r.url))&&(!scope||(scope==='近七天'&&r.when>=week)||[r.month,r.source,...r.labels].includes(scope))&&(!q||[r.zhTitle,r.enTitle,r.author,r.source,...r.labels].join(' ').toLowerCase().includes(q))&&(!type||type===(r.kind?3:r.cn?1:2)&&r.kind!=='news'))
+ const q=searchKey($('input').value.trim().replace(/^doi\s*:\s*/i,''))
+ return sorted.filter(r=>(r.kind!=='news'||q||page==='saved'||scope===r.source)&&(page!=='saved'||saved.has(r.url))&&(!scope||(scope==='近七天'&&(q||r.when>=week))||[r.month,r.source,...r.labels].includes(scope))&&(!q||[r.zhTitle,r.enTitle,r.author,r.source,r.url,r.directUrl,...r.labels].some(v=>v&&searchKey(String(v)).includes(q)))&&(!type||type===(r.kind?3:r.cn?1:2)&&r.kind!=='news'))
 }
 function render(){
  const q=$('input').value.trim()

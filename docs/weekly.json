@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-18T20:18+08:00",
+ "generatedBeijing": "2026-12-18T21:50+08:00",
  "start": "2026-12-12",
  "end": "2026-12-18",
  "firstIndexed": {
-  "cn": 63,
+  "cn": 70,
   "en": 276,
   "think": 215,
-  "news": 816
+  "news": 1022
  },
  "published": {
   "cn": 0,
   "en": 54,
   "think": 190,
-  "news": 958
+  "news": 1164
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,14 +22,14 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-18 14:14",
+ "newsCheck": "2026-12-18 21:38",
  "thinkCheck": "2026-12-18",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
- "manualSearchAll": 12,
- "pendingTitles": 207,
- "missingTitlesAll": 207,
- "missingAcademicAnalysisAll": 119,
+ "manualSearchAll": 10,
+ "pendingTitles": 112,
+ "missingTitlesAll": 112,
+ "missingAcademicAnalysisAll": 126,
  "topics": {
   "cn": [],
   "en": [
@@ -86,28 +86,28 @@
   ],
   "news": [
    [
-    "外交政策",
-    150
-   ],
-   [
     "冲突与和平",
-    146
+    157
    ],
    [
-    "大国关系",
-    121
+    "外交政策",
+    153
    ],
    [
     "国际安全",
-    107
+    122
+   ],
+   [
+    "大国关系",
+    122
    ],
    [
     "军事议题",
-    84
+    103
    ],
    [
-    "国际组织",
-    57
+    "前沿科技治理",
+    64
    ]
   ]
  },
@@ -136,6 +136,16 @@
     "国内政治与公共政策"
    ],
    "url": "https://ncpssd.org/Literature/articleinfo?id=ZZXYJ2026005001&type=journalArticle&nav=1&langType=1"
+  },
+  {
+   "group": "cn",
+   "source": "东北亚论坛",
+   "title": "破解亚洲安全困境的中国方案：探索区域安全新模式",
+   "alternate": "China’s Approach to Resolving Asia’s Security Dilemma: Exploring a New Model of Regional Security",
+   "published": "",
+   "indexed": "2026-12-18",
+   "topics": [],
+   "url": "https://dbyl.cbpt.cnki.net/portal/journal/portal/client/paper/b263dbfbff008e87f86f9c7d88e0739e"
   },
   {
    "group": "en",
@@ -236,7 +246,7 @@
    "topics": [
     "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ24zRFUtaGkxRkY2QlIzMkdnWHdaaklaTmdFc0tfZVhWLXhHMnhIOVpSRnFIX1NZaU5xUnhjdEhHZmUwVzI5alBYVDVmN0Q4QkZoVm9zOTUwNVR2R2VGOEZfa0FZTDFXUWZ1cE52TnUxcEFkMFdjTzJrWHl3QzBhWjQ1V1ZHRjRTQWpydQ"
+   "url": "https://carnegieendowment.org/emissary/2026/12/migration-disasters-california-survey"
   },
   {
    "group": "think",
@@ -291,83 +301,77 @@
   },
   {
    "group": "news",
-   "source": "央视网",
-   "title": "2029年国际奥委会全会候选举办地提名公布",
-   "alternate": "Candidate Hosts Announced for the 2029 International Olympic Committee Session",
-   "published": "2026-12-17",
-   "indexed": "2026-12-17",
+   "source": "中国新闻网",
+   "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+   "alternate": "Putin Says Russia Will Respond to NATO Containment by Deploying Forces Where It Faces Threats",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
    "topics": [
-    "国际组织"
+    "国际组织",
+    "军事议题"
    ],
-   "url": "https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "alternate": "机构称，叙利亚南部四名联合国维和人员死于以方袭击",
-   "published": "2026-12-17",
-   "indexed": "2026-12-17",
+   "title": "Five countries first to receive cash from UN loss and damage climate fund",
+   "alternate": "五国率先获得联合国气候损失与损害基金的资金",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
    "topics": [
-    "国际组织",
-    "冲突与和平",
-    "军事议题"
+    "气候与环境"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
-  },
-  {
-   "group": "news",
-   "source": "The Guardian",
-   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-   "alternate": "英国外交官呼吁公布联合国关于阿联酋在苏丹内战中所扮演角色的报告",
-   "published": "2026-12-17",
-   "indexed": "2026-12-17",
-   "topics": [
-    "国际组织",
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Ukraine wants to boost mobilization despite war fatigue",
-   "alternate": "尽管厌战情绪蔓延，乌克兰仍希望加强动员",
-   "published": "2026-12-17",
-   "indexed": "2026-12-17",
+   "title": "Israel-Syria security deal in high demand, but details still unclear",
+   "alternate": "以色列与叙利亚亟需达成安全协议，但细节仍不明朗",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
    "topics": [
-    "冲突与和平",
-    "军事议题"
+    "国际安全"
    ],
-   "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135"
+   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-   "alternate": "以方袭击致叙利亚境内四名联合国维和人员死亡：目前已知情况",
-   "published": "2026-12-17",
-   "indexed": "2026-12-17",
+   "title": "Iran attacks most tankers in single day since start of war",
+   "alternate": "伊朗单日袭击油轮数创战争开始以来新高",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
    "topics": [
-    "国际组织",
-    "冲突与和平",
-    "军事议题"
+    "国际安全",
+    "冲突与和平"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
   },
   {
    "group": "news",
-   "source": "澎湃新闻",
-   "title": "以军误击联合国哨所致人死伤，以方披露初步调查结果",
-   "alternate": "Israeli Military Says It Mistakenly Struck a UN Post, Causing Casualties; Israel Releases Preliminary Findings",
-   "published": "2026-12-17",
-   "indexed": "2026-12-17",
+   "source": "TWZ",
+   "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
+   "alternate": "配备AIM-9X“响尾蛇”导弹的EA-18G“咆哮者”电子战机被发现带有击落无人机的战绩标记",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
    "topics": [
-    "国际组织",
-    "冲突与和平"
+    "军事议题"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34717123"
+   "url": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: US State Dept takes systems offline after 'potential security incident,' internal memo shows",
+   "alternate": "独家：内部备忘录显示，美国国务院在“潜在安全事件”后暂停部分系统运行",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
+   "topics": [
+    "国际安全"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA"
   }
  ],
  "books": {

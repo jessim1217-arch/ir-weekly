@@ -2,6 +2,33 @@ import datetime,unittest
 from unittest.mock import patch
 from article_links import match_issue,resolve_status,refresh_dois
 
+class IndexTests(unittest.TestCase):
+    def test_iseas_entry(self):
+        from article_links import issue_abstracts
+        issue='https://bookshop.iseas.edu.sg/publication/8006'
+        r=dict(url='old',title='Test policy',ref=issue,directUnavailable=True)
+        doc='<li><span class="me-2">1. Test policy, by A</span><div id="abstract-cid123">'+'text '*30+'</div><a href="/component/get/123">Download</a></li>'
+        issue_abstracts([r],issue,doc.replace('get/123','get/124'))
+        self.assertNotIn('directUrl',r)
+        self.assertTrue(r['articleEntry'].endswith('text=Test%20policy'))
+        issue_abstracts([r],issue,doc)
+        self.assertEqual(r['directUrl'],'https://bookshop.iseas.edu.sg/component/get/123')
+        self.assertNotIn('directUnavailable',r)
+
+    def test_index_upgrade(self):
+        from collect import merge_entry
+        from production import official_report
+        r=dict(kind='think',source='CSIS',title='An exact match for an indexed article',basis='发布日期')
+        old=dict(r,url='https://news.google.com/rss/x',basis='新闻索引',title=r['title']+' - CSIS')
+        records={old['url']:old}
+        target='https://www.csis.org/analysis/one'
+        self.assertFalse(official_report(old['url'],old))
+        merge_entry(records,target,dict(r,url=target))
+        self.assertEqual(len(records),1)
+        self.assertEqual(old['directUrl'],target)
+        self.assertTrue(official_report(old['url'],old))
+        self.assertFalse(official_report(old['url'],dict(old,directUrl='https://example.org/wrong')))
+
 class ArticleLinks(unittest.TestCase):
     def test_routes(self):
         self.assertTrue(resolve_status(302,'https://example.org/articles/12'))

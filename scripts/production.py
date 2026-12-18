@@ -84,8 +84,8 @@ def licensed_report_abstract(v):
             bool(re.fullmatch(REPORT_LICENSE, v.get('license') or '')))
 
 def official_report(u,r):
-    a=urlsplit(u)
-    return (a.scheme=='https' and r.get('basis')!='新闻索引' and
+    a=urlsplit(r.get('directUrl') or u)
+    return (a.scheme=='https' and (r.get('basis')!='新闻索引' or bool(r.get('directUrl'))) and
             r.get('source') in sources and a.hostname==urlsplit(sources[r['source']][0]).hostname)
 
 def prepare():
@@ -98,6 +98,8 @@ def prepare():
         if u in active:continue
         k=briefing.group(r)
         row=briefing.material(r,lang)
+        if k=='think' and r.get('directUrl') and official_report(u,r):
+            row['articleUrl']=r['directUrl']
         todo=[]
         if k=='think':
             if not valid_title(r['title'],names.get(u)):todo.append('reportTitle')

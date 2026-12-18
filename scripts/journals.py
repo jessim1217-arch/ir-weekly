@@ -132,13 +132,30 @@ def china(j,c):
   except (requests.RequestException,AttributeError):pass
  if c=='DBYL':
   u='https://dbyl.cbpt.cnki.net/portal/journal/portal/client/paper_list/type_benqi'
-  doc=B(get(u),'html.parser')
-  m=re.search(r'(20\d\d)\s*年?\s*(\d{1,2})\s*期',doc.get_text(' ',strip=True))
-  if not m:return 0
-  hits=doc.select('.paperBox')
-  for a in hits:
-   if a.h3 and a.h3.a and a.span and a.p:insert(j,urljoin(u,a.h3.a['href']),a.h3.text,a.span.text,m[1]+'-%02d'%(int(m[2])*2),'刊期估算',a.p.get_text(strip=True),m[2],True,u)
-  return len(hits)
+  count=0
+  visited=set()
+  for _ in range(7):
+   if u in visited:break
+   visited.add(u)
+   try:doc=B(get(u),'html.parser')
+   except requests.RequestException:
+    if not count:raise
+    break
+   m=re.search(r'(20\d\d)\s*年\s*(\d{1,2})\s*期',doc.get_text(' ',strip=True))
+   if not m or int(m[1])<max(2026,today.year-int(today.month<=3)) or not 1<=int(m[2])<=6:break
+   for a in doc.select('.paperBox'):
+    link=a.select_one('h3 a[href]')
+    if not link or not a.span or not a.span.text.strip() or not a.h3.text.strip() or a.h3.text.strip()==j:continue
+    target=urljoin(u,link['href'])
+    if not target.startswith('https://dbyl.cbpt.cnki.net/portal/journal/portal/client/paper/'):continue
+    insert(j,target,a.h3.text.strip(),a.span.text.strip(),m[1]+'-%02d'%(int(m[2])*2),'刊期估算',a.p.get_text(strip=True) if a.p else '',str(int(m[2])),True,u)
+    count+=1
+   prev=doc.select_one('a[href*="/listPrePaperOrNextPaper/last?"]')
+   if not prev or (int(m[2])==1 and (today.month>3 or int(m[1])==2026)):break
+   u=urljoin(u,prev['href'])
+   if urlsplit(u).hostname!='dbyl.cbpt.cnki.net' or urlsplit(u).scheme!='https':break
+   time.sleep(.6)
+  return count
  step=1 if i in [6,10,16,18] else 3 if i in [8,20] else 2
  count=0
  for offset in range(6 if c=='82131X' else 4):
@@ -176,7 +193,7 @@ if __name__=='__main__':
  from article_links import refresh_issues,refresh_dois,is_issue_page,issue_abstracts
  refresh_issues(rows,get)
  refresh_dois(rows,today)
- for link in {r['ref'] for r in rows if not r.get('hasAbstract') and is_issue_page(r.get('ref') or '')}:
+ for link in {r['ref'] for r in rows if (not r.get('hasAbstract') or r.get('directUnavailable')) and is_issue_page(r.get('ref') or '')}:
   try:new_text.update(issue_abstracts(rows,link,get(link)))
   except requests.RequestException:pass
  if os.getenv('IR_ARCHIVE_KEY'):

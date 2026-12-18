@@ -1,6 +1,6 @@
 """Check publisher routing without downloading article bodies."""
 import re,time,requests,unicodedata
-from urllib.parse import urljoin,urlsplit
+from urllib.parse import urljoin,urlsplit,quote
 from bs4 import BeautifulSoup
 from zlib import crc32
 
@@ -55,13 +55,20 @@ def issue_abstracts(rows,location,html):
         abstract=section.select_one('[id^="abstract-cid"]')
         if label and abstract:
             name=re.sub(r'^\d+\.\s*','',label.get_text(' ',strip=True)).split(', by')[0]
-            found.setdefault(normalized(name),[]).append(abstract.get_text(' ',strip=True))
+            pdf=section.select_one('a[href="/component/get/'+abstract['id'][12:]+'"]') if re.fullmatch(r'abstract-cid\d+',abstract['id']) else None
+            found.setdefault(normalized(name),[]).append((abstract.get_text(' ',strip=True),name,pdf))
     result={}
     for r in rows:
         if r.get('ref')!=location:continue
         candidates=found.get(normalized(r['title']),[])
-        if len(candidates)==1 and len(candidates[0])>80:
-            result[r['url']]=candidates[0]
+        if len(candidates)==1 and len(candidates[0][0])>80:
+            text,name,pdf=candidates[0]
+            if is_issue_page(location):
+                r['articleEntry']=location+'#:~:text='+quote(name,safe='').replace('-','%2D')
+                if pdf:
+                    r['directUrl']=urljoin(location,pdf['href'])
+                    r.pop('directUnavailable',None)
+            result[r['url']]=text
             r['hasAbstract']=True
     return result
 
