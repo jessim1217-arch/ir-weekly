@@ -1,0 +1,49 @@
+{
+  "batch": "26898e9afede0f4f0db5",
+  "records": [
+    {
+      "status": "unavailable",
+      "id": "cb319210c541e47bd31b"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262053587/owning-the-green-grid/",
+      "date": "2026-06-23",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "谁拥有绿色电网：可再生能源政策设计的政治经济学",
+      "summary": "本书追问电力系统的所有权如何影响地方可再生能源政策。作者研究美国七个州约四分之一世纪的政策制定过程，结合立法和监管文本、访谈与档案指出，投资者所有的电力企业并非总反对环境目标，但会推动政策按有利于股东的方式设计。",
+      "basis": "出版社书介",
+      "id": "d348239754d5a71efe17"
+    },
+    {
+      "status": "unavailable",
+      "id": "53fdb82d291105ba2dd2"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300278293/war-at-arms-length/",
+      "date": "2026-05-26",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "保持距离的战争：美国如何通过军事援助培养有成效的伙伴",
+      "summary": "本书考察美国在二十一世纪借助伙伴开展军事援助的政策，追问援助为何会在不同情境中产生不同结果。两位作者梳理相关经验，提出衡量合作前景应关注两个变量：美国与受援方在安全事务上的利益一致程度，以及受援方自身的制度能力。",
+      "basis": "出版社书介",
+      "id": "82e94936b74e08859356"
+    },
+    {
+      "status": "unavailable",
+      "id": "fb326785986d5ce81073"
+    },
+    {
+      "status": "excluded",
+      "id": "44f4c93f391fd8387ee2"
+    }
+  ]
+}
