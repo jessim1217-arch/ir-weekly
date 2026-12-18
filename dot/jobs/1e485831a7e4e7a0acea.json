@@ -1,0 +1,319 @@
+{
+ "batch": "1e485831a7e4e7a0acea",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04",
+   "id": "d69b5b256dc9b1a16305",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Facebook-owner Meta's legal challenge against UK media regulator fails",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUtsX0djN09DRHV3UHNuX2ZJRXFhYkZOOFUxUjZySDRuQnl1eDBDY2cxWG04RC1pNnh6TFJ5bExlaHgzTmtucl9PSUtsbVBaREtqeVc2d0N4VVRrYWhQaTU3eDZwU2VtT21nSzR2WG9GdTRUV2pfNjhEcDVyWTNaSnZBUDFKX29YU3VRSHR1NVR2SHNmNS1NMTluRQ",
+   "id": "ea0cd6b925092f26dde2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Japan's biggest postwar military buildup reaches factories and homes",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA",
+   "id": "862a658615f3fe3e56af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs",
+   "id": "ffb62429af52ff156432",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3l6ekwwQ3dfaXByd3g0R2NWOVdzQnhwYVR2aFJRak1RcE5HUmRYSmdmU0NwOEo4QjlJY2J4ZmFaLUY0bTFYVzZqZm5YUmE1ak5lWFVFcTFUdDR2SHNnRnhLU2czZjdhNGltQzJJZVpDWWJNdnc0WGMyTlpvbFUtdDBsRzQ3MzA4c0RWWmRHZExnbklJR182NDFkSk9yWlRHVmkwag",
+   "id": "83e243caf100aa96ec73",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF",
+   "id": "5b939245314ab60684ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Fourteen migrants, including children, drown off Italy's Lampedusa",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ",
+   "id": "1c9d4322f71203c1f360",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Micron shares slide as export curbs, weak China demand cloud outlook",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3",
+   "id": "3e97a2c4e839ebc22abd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran's economy is under siege, but resisting collapse",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv",
+   "id": "232535878c0d38499e70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ",
+   "id": "ab43053bb6c8c8d7890f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMG5HZ0xGb01SamxDYW1aR3dpb2l4LVZaRmJoQXI2aHNwc3EyOGtXdHkzcXRjNHg0ME41UmJKUXZ1WW52YjJDeHJfQnJfREJDM09fWTE2akZSbWFYUGpRMWdpbi1UbG1hWExPZzJhWk44Rlpud0NIc09kRWdtYzRSaHl6dnFxbXdsVks2aGxHcm96eS1HSi1sSlg1dDBidm5SQlg1SmlQUW41WTJRLUc1MG5EX3ctVlpoSjdoXzd2T3Z5LUhRRlFBWlMyWUhQQ0pC",
+   "id": "20b32b0c7577cd5b16cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Catalan separatist leader Puigdemont quits regional parliament",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDB2VDFURk81dU1fWTdaRkJNU21NdXkwSUdPTXA2LUFoQUFybDhfRC12Tm90RlFpNUFDd251ZnZIOHF0Nk42cTFJejhrU1VkVzAtLUtQaWdBay1ZYkJ2MTZpM1RxNnlORTFkZzZtN0VhNFk4bXNvdVhnOTNzS0xVRkdiVUNDcGFyQ3VpMEZvZU16dUY1RF83T1FlNXNYSUlsZWdueU11S1JZdjNqVFVaaQ",
+   "id": "186e5ab551d4303b485b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Morning Bid: When 87% margins aren't merry enough for Santa",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibHk4RUxFUmlZVEFsd0VUcG1TeXlfZjdNa0FsYU9UM2F2RzhialBtUWJsdnEyM2tuU3RRSk5vSlZHY3NHVmowZzg1UTM1OWJiMXlqRWd4NjVnSlR2ZDBTZ09vNXBlbkxKRVZ6cXZXWVBSa251SVZaOGlqSzRwOU0",
+   "id": "5fe1d9c0cfd48858d878",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US military says strike killed three in Caribbean",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ",
+   "id": "e6efbb0ab07c257beb70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR29QcnA0d3hGeEF4eWRRQndWWlhNRnlPUXI0QzM4cTUyQzdEc0c3czkzcTItV0g5QndTV0J2dmJHaUNiekNBLURjdFpSeElqdnB0UGh2dXNIQURBM2RCc0pzaEpwX21IbDZPa2ctZjNlbzhsYmVXNXJVeXNhMExFdnVjdjBzeG5jTVlkZ1AzRlRnVUlLRXZRSHZyUGNmUGJ3QUxKQUdoM3BJOWRPbzJOUzdtWDJXckhzR1lxSmJZRE9xSTdR",
+   "id": "a13ec2b503d1c438f99f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Turkey vows to protect trade interests over EU's 'Made in Europe' rules",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNWhaNFJna3E3d3drUkFlUVNXUHRId1p5RjRkMHBnU05NVDlDX09mTlVULU1Uc3VEaWd4TUxCOWZsbWtkWTFVSld5WHR1anloM3lSQXJvN3ptUndYNW8wNHZ2aTcwVm1zWW1RUjlIMlBzZTlaTXZNNUdWRW9oZWZiZk1zUGF6cjhvNlBPRGtFcUJfRHg4RlF2R2t6d1NWRUhpNnpzWi1MSkd6dUJQZW03YktxQkNIWTQ",
+   "id": "d10d1f4e4d63f5f40d63",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw",
+   "id": "ed886bbcd1f5b7262ce2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two air traffic controllers who left work before New York crash not fired, union says",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0E5SmluVHNLNjRsdGNCZ2tMMkRTcGdPejNUWXMyM09OaGwzakc3MGxmWGpjeFZRYm4wdVZGdk9RdXRBenJTTXM4eTMtOC1yNWtlQVhJRmtIUWRWcHZDVDUySzFVdl9VUmowOU0zNHY3VDBtQkxYcExDdWk3anp4VGpWOER3WjBvWnF3QlptT1hKX3FhYTJiamY2VnhTQjdiZ3JZX0NsMjdMa1hxeDE0SGcyRWR3b1NmbTVrTnRoR2lzZw",
+   "id": "b7ddef7058b77623294d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+   "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+   "id": "5fb7ab36d37206b357f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+   "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+   "id": "8ff6e0aafad937126d52",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Why Europe Struggles to Stop Russia’s Shadow War",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+   "id": "28374473cccf4649e323",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+   "id": "381250f8ad3ce5135e8b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+   "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+   "id": "7b55962fd5bc879067cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What to Know About the Air India Flight 171 Crash Investigation",
+   "url": "https://www.nytimes.com/2026/12/18/world/asia/air-india-plane-crash-investigation.html",
+   "id": "2438fdca90ade25c99ab",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-18T21:53+08:00"
+}

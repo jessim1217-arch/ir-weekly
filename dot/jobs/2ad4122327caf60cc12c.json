@@ -1,0 +1,319 @@
+{
+ "batch": "2ad4122327caf60cc12c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本政府通过新版“安保三文件”",
+   "url": "https://www.news.cn/world/20261218/5c66719cc3bf4da5994ef86ec5fe7d0a/c.html",
+   "id": "1c319c0f02caa8a5da2c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国防部被曝正筹划对古巴的军事行动",
+   "url": "https://www.news.cn/world/20261218/a4c2d78b375b446eb579341cb9b6a085/c.html",
+   "id": "60c2e3ce1e2130c0f676",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄称克里米亚大桥遭袭 交通中断",
+   "url": "https://www.news.cn/world/20261218/4516d9bfdb604b349e808c49d8062b1c/c.html",
+   "id": "331062c881ebffe6b8e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+   "id": "54b0faf22075ea8e688e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "German states back commission to assess possible AfD ban",
+   "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+   "id": "a128f73654957d47cb05",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno",
+   "id": "25df491eadea2bc75e79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po",
+   "id": "7b9dccbef47ad27f88e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo",
+   "id": "3d12b60cbbd95fba2799",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo",
+   "id": "8b08f8b91cabefe5ed44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Eight people die as floods hit Tanzania's main city",
+   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo",
+   "id": "4c86b4adbe93cbe6364e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro",
+   "id": "383c11c1b88ecf3b1bd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo",
+   "id": "4ebf3669ac0ff43c5119",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+   "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o",
+   "id": "f73220d2d4e09b80c3d0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+   "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+   "id": "65574422ec746e0f3471",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+   "id": "55916dd1074331a0ceb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
+   "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+   "id": "13efbaf5217ff47dc648",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+   "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+   "id": "9899b4c8d85bd40f07a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Are Serbia and the EU turning a new page?",
+   "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129",
+   "id": "15d1bea4e82d6ca56d13",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Why UN's search for a new leader has proven to be so difficult",
+   "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026",
+   "id": "9d804f4be43715d14336",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "A reset of diplomatic ties between the EU and the AES?",
+   "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-aes/a-80230135",
+   "id": "9d4ab8d5f73eab5019f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "US Congress overrides Trump's veto of Epstein files bill",
+   "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955",
+   "id": "cc29a263ef7ff6245d02",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+   "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield",
+   "id": "979e096c38827d816c8c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+   "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade",
+   "id": "e1e40fbccba198a2596c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
+   "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon",
+   "id": "f343e568cfb2f137bce6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-18T21:53+08:00"
+}

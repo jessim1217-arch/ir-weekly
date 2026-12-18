@@ -1,0 +1,319 @@
+{
+ "batch": "d53255b7e4cd98e51e68",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "千岛群岛发生7.0级地震",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751382.shtml",
+   "id": "eaabb31cedd11bc6ffcf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本北海道突发7.2级地震",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751360.shtml",
+   "id": "a7f91f1e097ac6b58919",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "总台记者观察丨新版“安保三文件”暴露日本政府摆脱战后军事束缚企图",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751358.shtml",
+   "id": "6b6b96cacb011449dbf8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本通过新版“安保三文件” 民众在首相官邸前集会抗议",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751356.shtml",
+   "id": "c8f369fdba8d3592fab9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本北海道发生7.2级地震",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751349.shtml",
+   "id": "b3dfa30b0966cd230945",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "英国计划大改BBC收费模式：所有家庭都要缴费，失明人士减半",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751320.shtml",
+   "id": "0e5f67cfb4af297d72f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国移民72年来首现负增长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751307.shtml",
+   "id": "d9731ed466cef33fc2da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "军国主义“独轮车”，注定翻车｜新漫评",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751146.shtml",
+   "id": "9223d819bc68b6ee6fcc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "纽约地铁两名青少年涉持刀抢劫被起诉 特朗普称纽约、芝加哥和洛杉矶面临“犯罪浪潮”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751165.shtml",
+   "id": "1ce2b4ba3d7c4b7fa86a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本“再军事化”历史镜鉴：进击的“专守防卫”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751081.shtml",
+   "id": "fdb7911f206afdad839a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本各界人士：高市政府推进军事扩张 加剧地区紧张局势",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751070.shtml",
+   "id": "2273c7decfdcdea6e023",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国学者：中国电动汽车源于高效创新 欧洲应借鉴而非设置壁垒",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751038.shtml",
+   "id": "4891a036487223233f5c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本蓄意给核政策松绑留后路 是何居心？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751058.shtml",
+   "id": "854ecfdc4b7cc63ef5e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国常驻联合国副代表遭特朗普解雇",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751042.shtml",
+   "id": "e0aa208f04456bebf36a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "南京大屠杀2026东京证言集会举行，日本有识之士呼吁——“正视历史是日本避免重蹈覆辙的第一步”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751064.shtml",
+   "id": "1df5d5f25e3e448751da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "一意孤行修订日本“安保三文件”，高市政府“图穷匕见”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751026.shtml",
+   "id": "13a20598e69f32cdd2e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本通过新版“安保三文件” 民众集会抗议",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751019.shtml",
+   "id": "f970e22a419e1ec68212",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "莎拉·杜特尔特回应遭弹劾：已接受裁决，未游说参议员寻求支持、未屈从政客意志",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750983.shtml",
+   "id": "49cfe2110862cd7f3281",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本民众在首相官邸前举行抗议集会 反对修订“安保三文件”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750961.shtml",
+   "id": "7c962fc20178e8e2dea1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "Follow Xi·邻距离｜“持续拓展中沙关系的广度和深度”",
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40854035.html",
+   "id": "99a35dab2b96ad7a6286",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "人民网记者在迈阿密街头体验无人驾驶出租车",
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40854030.html",
+   "id": "6c58b9b851c5d7c7973b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | “聚焦BBNJ秘书处选址”：“厦门方案”，用国际规则保障公海公平",
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40854007.html",
+   "id": "db38288a70524826d1fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "西窗 | G20峰会闭幕，中国如何用务实行动回答全球治理之问？",
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40853976.html",
+   "id": "65c72e32b9db06fc8e05",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | “聚焦BBNJ秘书处选址”：“比智方案”的三重错位",
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40853961.html",
+   "id": "5c01a98241c63fd6d6e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-18T21:53+08:00"
+}

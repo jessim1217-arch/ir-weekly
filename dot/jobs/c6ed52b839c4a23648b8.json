@@ -1,0 +1,319 @@
+{
+ "batch": "c6ed52b839c4a23648b8",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+   "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and",
+   "id": "f81cbe4d58410e994d9b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
+   "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides",
+   "id": "c36f4b7c898648a810ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
+   "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar",
+   "id": "48d36222e6a9af4ea242",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade",
+   "id": "126eb6b6d43c20c2e8db",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+   "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+   "id": "bc931a9b6fb4c863dd91",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘I want my brother back’: Families of missing Indian coal miners despair",
+   "url": "https://www.aljazeera.com/news/2026/12/18/i-want-my-brother-back-families-of-missing-indian-coal-miners-despair",
+   "id": "cd8dc6b5c86b06afe808",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next",
+   "id": "191c4ddb40a70b82d753",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Right-wing pro-Netanyahu protests turn violent; Israel arrests 11",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent",
+   "id": "dd4b3e4e7b58f8215a35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says",
+   "id": "bf1c9d78b80a72f5bf5f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What is the EU Civil Protection Mechanism activated for Serbia’s blast?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/what-is-the-eu-civil-protection-mechanism-activated-for-serbias-blast",
+   "id": "563bdc152ae7b5e9ef4c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄罗斯明年将在远东军演，日本担忧：或包括南千岛群岛",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11Y3hFZUt5R093TlZBSkhxOVF5T2dXaG9vWE9kWW9WbmhmMGRwRU1iWU5mNE1FbGMwN2dOS3RHekozNkZuaG90Z2NwZHBaT1VOa3lUM3M3Nk12TnN3ZDlXOVo1dVRfR0MzSU81czdNeGVZNHc",
+   "id": "a52e036d5e0201c8095a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "4项专利均不侵权，飞利浦为何还能向中企索赔上亿元？",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xUnJKd05CUmtLMjR2R1NNVVRGV2RZYlRuNS11QVViRE9TVUdBVmtRYmkxU2JWSnRUWGYzRzFJUmd1YlZDaEVOc2lPN01DWDBxVnVIN21UMHdUZ2d0VnYyN2R3S3lFcHpvdFZEZQ",
+   "id": "e807e5b83c567c99eff2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "微信回应“安卓版本可被攻破”：已全量修复",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NeGFma3AtZnltWWxBbWZ5NlRGYnNfaWR5bEt0X0hrY0NVVFVPUzZEQ0lnUWNXampTMC1OTDJTYWtYS2ZNb0NHRzJBUDhwWXdXd3JzMTBxMXMzeWR4cTF3ZkxfLS1MUQ",
+   "id": "b5f40e2ced627db979de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "米尔斯海默&格伦·迪森：乌克兰想当“永久前线国”，还是以反西方姿态走出战争？",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kaklUX1JfRTI3a29teUlXck9uQ01IX2t4b2ZUd2pSaW1TOGlJY2t6U1dzUHNaRXFOZEVpWWtOU0JIT3B6MnJKNzBQTDJxbW1ESDdEa25ZTER2eHdIWlFSckpZV0I5SkpoMkE",
+   "id": "c6cf83f627578e41f174",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "日本通过新版“安保三文件”！外交部回应",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EMEttOVdMc3B5bDVnODR5dVd4Rnc2dnplTTFDM2hjNnVqRF9GRE1LbkNHdEdocFFhRlBYMU9pcXdBYzNzLUtBczhFSkhuaEg5bVZNZi1Sc3RxaFFkMGdJd0tDd1J1R3diWExsWjlYWU9KOE0",
+   "id": "5ed8be162eb04631bba2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本北海道以东海域发生7.2级地震，预计不会造成海啸灾害",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34733487",
+   "id": "2b17e7247e6ce3de95a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "新闻蒸馏器｜日本通过新版“安保三文件”，哪些政策延续、哪些变化？",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34732646",
+   "id": "d1cf70156761722d06e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "谁该为配送员负责？纽约立法监管亚马逊模式，系美国首次",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34728902",
+   "id": "28bc2243712255c6d4dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "新华社：联合国秘书长遴选“难产”，怎么办？",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34731899",
+   "id": "ca8c4f3f4ff5f439ab56",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "鞭子、电击枪、竹刀：日本自卫队员私训遭虐致死，小泉进次郎被问责",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34731465",
+   "id": "7816cdd924393a87825c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "全球第五次大规模珊瑚白化危机或将来袭，大堡礁全境面临严重威胁",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34730382",
+   "id": "7b518c986c77523843a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国移民72年来首现负增长",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34731044",
+   "id": "6011e87655b4e6e8f0dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本通过新版“安保三文件”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34731062",
+   "id": "c2b9518824ab4dea4031",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "German upper house supports review that could lead to AfD ban",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzRsTGdkZXdYSnRlaVlwUWVLVVUzTnJLRTVnanBCdzRhWWZSQlJ6ekZUbWdLbVR5YV9oeklZR2EweWxnMVNZaEV0dHpLcHpZNnFXand0YlppMDR6b2RPVDRCaUJhcXEyQzgzeG5wc1lTVmJleXhjbW9xVmN0ZzM2aUlBUklEVnh4YTZySFEzWmtBXzFDa3Z6bHJRYXU3VG5NSVdtcFoyNGFtV29TTEhCWA",
+   "id": "5fffad04a3a3654ce282",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-18T21:53+08:00"
+}
