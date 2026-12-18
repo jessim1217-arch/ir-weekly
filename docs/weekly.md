@@ -42,14 +42,14 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。冲突与和平 157 条、外交政策 153 条、国际安全 122 条、大国关系 122 条、军事议题 103 条、前沿科技治理 64 条
+按发表日统计，议题可以重叠。外交政策 198 条、冲突与和平 167 条、国际安全 139 条、大国关系 131 条、军事议题 98 条、国际组织 67 条
 
 - [普京表示将回应北约遏制 在受威胁方向部署兵力](https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml) · 中国新闻网 · 2026-12-18
-- [五国率先获得联合国气候损失与损害基金的资金](https://www.bbc.co.uk/news/articles/c699eeg377vgo) · BBC · 2026-12-18
+- [日本有识之士批评：高市政府试图将日本引向错误发展方向](https://news.cctv.com/2026/12/18/ARTIul0Ez6tV30zpHbNmCilw261218.shtml) · 央视网 · 2026-12-18
+- [卢特尼克在激烈听证会上拒绝为英伟达芯片走私担责，面临辞职呼声](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o) · BBC · 2026-12-18
+- [国际刑事法院寻求逮捕两名涉嫌危害人类罪的委内瑞拉官员](https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela) · The Guardian · 2026-12-18
 - [以色列与叙利亚亟需达成安全协议，但细节仍不明朗](https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898) · DW · 2026-12-18
 - [伊朗单日袭击油轮数创战争开始以来新高](https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war) · Al Jazeera · 2026-12-18
-- [配备AIM-9X“响尾蛇”导弹的EA-18G“咆哮者”电子战机被发现带有击落无人机的战绩标记](https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark) · TWZ · 2026-12-18
-- [独家：内部备忘录显示，美国国务院在“潜在安全事件”后暂停部分系统运行](https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA) · Reuters · 2026-12-18
 
 ## 学术书籍
 

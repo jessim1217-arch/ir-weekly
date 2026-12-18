@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-18T21:53+08:00",
+ "generatedBeijing": "2026-12-18T22:24+08:00",
  "start": "2026-12-12",
  "end": "2026-12-18",
  "firstIndexed": {
@@ -86,28 +86,28 @@
   ],
   "news": [
    [
-    "冲突与和平",
-    157
+    "外交政策",
+    198
    ],
    [
-    "外交政策",
-    153
+    "冲突与和平",
+    167
    ],
    [
     "国际安全",
-    122
+    139
    ],
    [
     "大国关系",
-    122
+    131
    ],
    [
     "军事议题",
-    103
+    98
    ],
    [
-    "前沿科技治理",
-    64
+    "国际组织",
+    67
    ]
   ]
  },
@@ -307,22 +307,48 @@
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
-    "国际组织",
-    "军事议题"
+    "国际安全",
+    "大国关系"
    ],
    "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml"
   },
   {
    "group": "news",
-   "source": "BBC",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "alternate": "五国率先获得联合国气候损失与损害基金的资金",
+   "source": "央视网",
+   "title": "日本有识之士批评：高市政府试图将日本引向错误发展方向",
+   "alternate": "Japanese Public Figures Criticize the Takaichi Government for Trying to Lead Japan in the Wrong Direction",
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
-    "气候与环境"
+    "外交政策"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
+   "url": "https://news.cctv.com/2026/12/18/ARTIul0Ez6tV30zpHbNmCilw261218.shtml"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "alternate": "卢特尼克在激烈听证会上拒绝为英伟达芯片走私担责，面临辞职呼声",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
+   "topics": [
+    "经济安全",
+    "科技治理"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+   "alternate": "国际刑事法院寻求逮捕两名涉嫌危害人类罪的委内瑞拉官员",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
+   "topics": [
+    "国际组织",
+    "国际法"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
   },
   {
    "group": "news",
@@ -332,7 +358,8 @@
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
-    "国际安全"
+    "国际安全",
+    "外交政策"
    ],
    "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898"
   },
@@ -348,30 +375,6 @@
     "冲突与和平"
    ],
    "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
-  },
-  {
-   "group": "news",
-   "source": "TWZ",
-   "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
-   "alternate": "配备AIM-9X“响尾蛇”导弹的EA-18G“咆哮者”电子战机被发现带有击落无人机的战绩标记",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
-   "topics": [
-    "军事议题"
-   ],
-   "url": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark"
-  },
-  {
-   "group": "news",
-   "source": "Reuters",
-   "title": "EXCLUSIVE: US State Dept takes systems offline after 'potential security incident,' internal memo shows",
-   "alternate": "独家：内部备忘录显示，美国国务院在“潜在安全事件”后暂停部分系统运行",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
-   "topics": [
-    "国际安全"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA"
   }
  ],
  "books": {
