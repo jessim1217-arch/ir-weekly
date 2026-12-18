@@ -1,0 +1,100 @@
+{
+  "batch": "818c36a874f1a97dc90d",
+  "records": [
+    {
+      "id": "ee6df6f5468031e4c5c1",
+      "translation": "恢复霍尔木兹海峡通航有可借鉴的先例",
+      "topics": [
+        "海洋治理",
+        "国际法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [],
+      "kind": 3,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "e05e8e630fef5292afaf",
+      "translation": "取代霍尔木兹海峡的航行自由制度",
+      "topics": [
+        "海洋治理",
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [],
+      "kind": 3,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "4ca124c0b2e114cddeb2",
+      "translation": "仅开放霍尔木兹海峡还不够",
+      "topics": [
+        "海洋治理",
+        "能源与资源"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [],
+      "kind": 3,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "646179095b690cb1b13b",
+      "translation": "霍尔木兹海峡正在考验美国海上力量",
+      "topics": [
+        "国际安全",
+        "海洋治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东",
+        "北美"
+      ],
+      "countries": [
+        "US=US"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "9928be6626138b6f9d5d",
+      "translation": "2027年最值得关注的冲突",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "161dffbe9af16266bd65",
+      "translation": "专家解读2026年迈阿密二十国集团峰会",
+      "topics": [
+        "全球治理",
+        "国际组织"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2,
+      "status": "hasAbstract"
+    }
+  ]
+}
