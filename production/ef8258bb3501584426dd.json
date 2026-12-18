@@ -1,0 +1,101 @@
+{
+  "batch": "ef8258bb3501584426dd",
+  "records": [
+    {
+      "id": "774db0a7120492915d5b",
+      "translation": "东南亚最新动态：二十国集团领导人峰会上的印度尼西亚、新加坡和越南｜战略与国际问题研究中心",
+      "topics": [
+        "外交政策",
+        "全球治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "ID=Indonesia",
+        "SG=Singapore",
+        "VN=Vietnam"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "8fb7ce9c436398c9b777",
+      "translation": "五分之一加州居民预计会因极端天气搬家｜卡内基国际和平基金会",
+      "topics": [
+        "气候与环境",
+        "移民与难民"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "49074fba3720f7e55c3e",
+      "translation": "政治与政策：加州与得州的民意趋同｜卡内基国际和平基金会",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "c94b8608f4d521384d3a",
+      "translation": "朝鲜下一位独裁者可能是一名少女｜卡内基国际和平基金会",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "KP=North Korea"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "a8802c4a7b0d03038b42",
+      "translation": "西方文坛谴责人工智能写书，俄罗斯出版商却欣然接受｜卡内基国际和平基金会",
+      "topics": [
+        "科技治理",
+        "教育与文化"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索"
+      ],
+      "countries": [
+        "RU=Russian"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "bad6ac8f10bb36502aec",
+      "translation": "如何保障欧洲的重新武装计划｜卡内基国际和平基金会",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    }
+  ]
+}
