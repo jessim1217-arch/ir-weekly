@@ -1,0 +1,100 @@
+{
+  "batch": "717a3987e5fbd89bef9b",
+  "records": [
+    {
+      "id": "a0b6e0fc1179eee132a8",
+      "translation": "会员读书会：拉娜·福鲁哈尔《海变：北极圈的新大博弈》｜英国皇家国际事务研究所",
+      "topics": [
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北极"
+      ],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "f1ee32fdc18b1c95227a",
+      "translation": "通往2028年：美国、英国与欧洲的跨大西洋同盟前景如何？｜英国皇家国际事务研究所",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美",
+        "欧洲"
+      ],
+      "countries": [
+        "US=America",
+        "GB=UK"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "5a4e662d9e45284f113e",
+      "translation": "似曾相识：法国会再次退出北约一体化军事指挥体系吗？｜国际战略研究所",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "FR=France"
+      ],
+      "kind": 1
+    },
+    {
+      "id": "131623437f53c1ae5ba8",
+      "translation": "欧洲的印太防务参与：忙碌的一年与2027年的观察重点｜国际战略研究所",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "亚太与印太"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "1f4aabfeb8be7417ec55",
+      "translation": "轨道精确纵深打击：欧洲威慑的新领域？｜国际战略研究所",
+      "topics": [
+        "太空治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "0ed5cc192fff15183bdc",
+      "translation": "国际战略研究所2026年麦纳麦对话青年领袖计划",
+      "topics": [
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
