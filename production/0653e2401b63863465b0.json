@@ -1,0 +1,65 @@
+{
+  "batch": "0653e2401b63863465b0",
+  "records": [
+    {
+      "id": "598d6cb24e511810dc2c",
+      "status": "verified",
+      "date": "2026-11-19",
+      "edition": "在线出版",
+      "publisherPage": "https://www.cambridge.org/core/books/american-song-and-struggle-from-world-war-ii-to-maga/50A460100CED6CE653D3F1838D5D8976",
+      "translation": "从第二次世界大战到“让美国再次伟大”的美国歌曲与抗争：一部文化史",
+      "summary": "作者把歌曲作为理解美国政治抗争的史料，追踪从二战到特朗普主义兴起期间不同音乐类型对战争、种族歧视、性别不平等及气候危机的回应。书中通过歌曲的创作与传播，呈现社会冲突如何进入公共表达并留下可追索的历史线索。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "a6bef1617a831d988db0",
+      "status": "verified",
+      "date": "2026-11-02",
+      "edition": "在线出版",
+      "publisherPage": "https://academic.oup.com/book/63619",
+      "translation": "批判性算法素养：从日常知识到自下而上的治理",
+      "summary": "作者从女性主义认识论与科技研究出发，探讨用户如何在使用平台时认识算法。全书将理解算法运作机制与理解其在具体社群中的意义区分开来，说明知识来自不同社会环境，并讨论普通人凭借这种知识参与平台治理的可能性。",
+      "basis": "出版社摘要",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "dbf48c19fc3ebba1f23b",
+      "status": "verified",
+      "date": "2026-11-16",
+      "edition": "在线出版",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112220535/html",
+      "translation": "军事女性气质：伊拉克战争自传中的美国女兵",
+      "summary": "作者以美国女兵有关伊拉克战争的自传为材料，研究这些作品怎样书写军人身份与女性气质。全书着眼于叙事中的性别期待、参战者的自我理解与美国战争文化之间的关系，指出个人经历如何为理解战争与帝国的文化表达提供材料。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "609fbde4980c2e004007",
+      "status": "unavailable"
+    },
+    {
+      "id": "4b0063bba433a012760f",
+      "status": "verified",
+      "date": "2026-07-14",
+      "edition": "在线出版",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691286204/defending-democracy-in-the-european-parliament-pdf",
+      "translation": "欧洲议会如何捍卫民主：一场制度剧",
+      "summary": "作者通过制度民族志观察欧洲议会内部的极右翼政党及其遭遇的制度回应。书中指出，欧盟层面的议会空间不仅是限制极右翼的场所，也曾给部分政党提供试验政治策略和培育领导者的平台，因而民主防卫与政党成长可能同时发生。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "f38f6716bc098d87db9c",
+      "status": "unavailable"
+    }
+  ]
+}
