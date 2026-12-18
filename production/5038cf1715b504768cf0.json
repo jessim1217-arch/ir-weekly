@@ -1,0 +1,79 @@
+{
+  "batch": "5038cf1715b504768cf0",
+  "records": [
+    {
+      "id": "43a1f2fd33076276e63b",
+      "translation": "乌克兰－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "e968d126d70564dca279",
+      "translation": "土耳其—非洲峰会推迟，为何事关利比亚之外？－德国国际与安全事务研究所",
+      "topics": [
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "非洲"
+      ],
+      "countries": [
+        "TR=Turkey",
+        "LY=Libya"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "40415826538ac6d9e766",
+      "translation": "基尔·贾尔斯－查塔姆研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "be5cbf08ad1a74075b6b",
+      "translation": "格雷瓜尔·鲁斯－查塔姆研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "70ed556124d680721289",
+      "translation": "美国和以色列打击后伊朗导弹和无人机能力的前景－国际战略研究所",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "IR=Iranian",
+        "US=US",
+        "IL=Israeli"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "083650f6fb577733dd89",
+      "translation": "弗拉基米尔·克鲁利－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
