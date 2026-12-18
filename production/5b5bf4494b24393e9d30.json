@@ -1,0 +1,138 @@
+{
+  "batch": "5b5bf4494b24393e9d30",
+  "records": [
+    {
+      "id": "ee5c22be0f135abf1083",
+      "translation": "澳大利亚调查发现，程序缺陷使邦迪袭击者得以取得枪支",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c22a5dbbdcc6f6b1b36f",
+      "translation": "走进巨像生物科学公司复活灭绝物种的计划",
+      "topics": []
+    },
+    {
+      "id": "bc0646bf10924eec7520",
+      "translation": "巨像生物科学公司称已重现灭绝的恐狼，实际发生了什么？",
+      "topics": []
+    },
+    {
+      "id": "92bc28e84b7f52936eca",
+      "translation": "台湾再接收3架延迟交付的美制战斗机",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "475aefff8da82da1c287",
+      "translation": "德国召集欧洲及地区国家讨论海上安全",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "62e9a2d49035922ecc3d",
+      "translation": "数字解读：意大利如何管理2080亿美元疫情复苏资金",
+      "topics": [
+        "金融与投资",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "169d40d22dc99ef985ba",
+      "translation": "马里军方称救出18名遭武装团体绑架的中国矿业工作人员",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5172bd36a3c4d6796193",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "60edb9b91b871cac31fe",
+      "translation": "普京概述俄罗斯军队现代化计划，并誓言实现对乌战争目标",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6e73bdce079ffa0e638f",
+      "translation": "专家称，拥有最高机密许可的人工智能研究人员可以有多重伴侣关系",
+      "topics": []
+    },
+    {
+      "id": "fa70926f18ff5338bab1",
+      "translation": "《沙丘3》里沙虫如何穿行厄拉科斯沙漠：背后的物理学",
+      "topics": []
+    },
+    {
+      "id": "0e313ec53601e3b0ae4a",
+      "translation": "一家核聚变公司将其发电厂设计送交同行评审",
+      "topics": []
+    },
+    {
+      "id": "17ba85f8ba9f6a23fa01",
+      "translation": "人们为何并不总是支持长寿研究？",
+      "topics": []
+    },
+    {
+      "id": "f10b332c712317942f93",
+      "translation": "数据中心开发热潮背后惊人的甲烷数据",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "838f9084c56184c352d1",
+      "translation": "Blogger Posts Screenshot of One-Million-Yuan Donation but Gives Just 0.1 Yuan; Account No Longer Visible and Gansu Red Cross Says It Has Notified Police",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "德国主办海上安全讨论",
+      "summary": "据报道，德国召集欧洲及地区国家讨论海上安全。报道标题没有交代会议是否形成正式安排。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "475aefff8da82da1c287"
+      ]
+    },
+    {
+      "name": "马里军方称救出中国矿业工作人员",
+      "summary": "马里军方表示，已救出十八名遭武装团体绑架的中国矿业工作人员；这是马里军方公布的消息。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "169d40d22dc99ef985ba"
+      ]
+    },
+    {
+      "name": "普京公布俄军现代化政策方向",
+      "summary": "俄罗斯总统普京概述军队现代化计划，并重申实现对乌战争目标；相关表述为俄方立场。",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "冲突与和平"
+      ],
+      "ids": [
+        "60edb9b91b871cac31fe"
+      ]
+    }
+  ]
+}
