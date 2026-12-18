@@ -1,0 +1,104 @@
+{
+  "batch": "b980062e65e4f4c8d2b6",
+  "records": [
+    {
+      "id": "9095e645b5c23d5c0e10",
+      "translation": "随机对照试验与人类能力增益研究：前沿人工智能治理中的方法挑战与实用方案｜兰德公司",
+      "topics": [
+        "前沿科技治理",
+        "国际关系学科与方法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "4481c70c5f893eb63c92",
+      "translation": "美国非裔成年人的睡眠健康（2015—2025年）：一项范围综述｜兰德公司",
+      "topics": [
+        "公共卫生",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [
+        "文献综述与元分析=Scoping Review"
+      ],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=United States"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "ec9cdfe4138deb600240",
+      "translation": "描绘人工智能在科研中的应用图景｜兰德公司",
+      "topics": [
+        "科技治理",
+        "教育与文化"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "06f1f601bdc7160512b2",
+      "translation": "电话响起之前：欧盟为何应该重启塞尔维亚与科索沃对话",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "RS=Serbia"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "4295257e16a7d764c21a",
+      "translation": "拥抱与鹰嘴豆泥：欧洲的和平建设模式为何未能有效支持巴勒斯坦公民社会",
+      "topics": [
+        "冲突与和平",
+        "人权与人道事务"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "中东"
+      ],
+      "countries": [
+        "PS=Palestinian"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "ce7cb98539f91cf72804",
+      "translation": "地区局势将如何影响利比亚政治进程？｜英国皇家国际事务研究所",
+      "topics": [
+        "国内政治与公共政策",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "非洲"
+      ],
+      "countries": [
+        "LY=Libya"
+      ],
+      "kind": 1
+    }
+  ]
+}
