@@ -1,0 +1,68 @@
+{
+  "batch": "e7a45610068b2a320e90",
+  "records": [
+    {
+      "status": "unavailable",
+      "id": "15cab69c04e9a17aa49f"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111603179/html",
+      "date": "2026-11-30",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系史"
+      ],
+      "translation": "中国文化大革命时期的竞技体育治理：追求毛主义体育的不堪承受之荣耀",
+      "summary": "本书追踪中国文化大革命时期的竞技体育治理，将体育组织的变动、运动员的经历与中国重新进入国际体育舞台的过程联系起来。作者以具体人物和事件说明，对外体育成就与国内制度动荡并存，仅从国际比赛成绩看这一时期，会忽略政治运动给体育从业者带来的创伤。",
+      "basis": "出版社书介",
+      "id": "ac9e37775a1b87bc1e5a"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/trust-in-crisis/CD0157EFCBB523A7A907DF0D5F632FF3",
+      "date": "2026-11-28",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "信任陷入危机？信任、怀疑与不信任如何塑造民主治理",
+      "summary": "本书追问政治信任是否普遍陷入危机，以及信任如何影响政府和社会应对重大冲击。作者结合跨国调查、焦点小组和调查实验，以新冠疫情等事件为背景，区分信任、怀疑与不信任，考察它们各自的成因及其对公民行为与民主治理的后果。",
+      "basis": "出版社书介",
+      "id": "4d0e576a4ca4dfbc3ea1"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63672",
+      "date": "2026-11-16",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "威权庇护：独裁者如何利用难民政策",
+      "summary": "本书以苏丹、埃塞俄比亚、乌干达和卢旺达自二十世纪六十年代以来的政策为例，解释为何某些威权统治者愿意接纳并融入难民。作者认为，较低的选举压力与获取外部资金、国际合法性等维持统治的机会，共同塑造了接纳政策；国际秩序变化则改变了这些政策的收益。",
+      "basis": "出版社摘要",
+      "id": "7f55c61dbc6681220fb0"
+    },
+    {
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691284927/governing-growth-pdf",
+      "date": "2026-09-22",
+      "edition": "在线出版",
+      "subjects": [
+        "国际政治经济学",
+        "政治学"
+      ],
+      "translation": "治理增长：战后资本主义与民主的转型",
+      "summary": "本书用欧美民主国家战后约八十年的经验，解释不同增长模式如何形成并演变。作者将经济现代化、自由化和知识驱动增长分为三个阶段，指出公共政策与企业策略共同塑造增长模式，而各时期的政治代表机制决定哪些社会群体更能影响政策，两种机制相互作用。",
+      "basis": "出版社书介",
+      "id": "9015949f3da67650a055"
+    },
+    {
+      "status": "unavailable",
+      "id": "8799be4811387811ca31"
+    }
+  ]
+}
