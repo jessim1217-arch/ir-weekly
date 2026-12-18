@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-19T03:12+08:00",
+ "generatedBeijing": "2026-12-19T04:49+08:00",
  "start": "2026-12-13",
  "end": "2026-12-19",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
   "think": 215,
-  "news": 1022
+  "news": 1131
  },
  "published": {
   "cn": 0,
   "en": 51,
   "think": 186,
-  "news": 1148
+  "news": 1257
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -27,35 +27,35 @@
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 10,
- "pendingTitles": 170,
- "missingTitlesAll": 170,
- "missingAcademicAnalysisAll": 126,
+ "pendingTitles": 61,
+ "missingTitlesAll": 61,
+ "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [
    [
     "外交政策",
-    8
-   ],
-   [
-    "冲突与和平",
-    7
+    9
    ],
    [
     "国际安全",
-    7
+    9
    ],
    [
     "气候与环境",
-    6
+    7
    ],
    [
-    "区域一体化",
-    4
+    "国际组织",
+    5
    ],
    [
-    "国际贸易",
-    3
+    "冲突与和平",
+    5
+   ],
+   [
+    "全球治理",
+    5
    ]
   ],
   "think": [
@@ -64,50 +64,50 @@
     35
    ],
    [
-    "冲突与和平",
-    24
+    "国内政治与公共政策",
+    26
    ],
    [
     "军事议题",
+    22
+   ],
+   [
+    "外交政策",
     21
    ],
    [
     "科技治理",
-    17
+    19
    ],
    [
-    "国内政治与公共政策",
+    "冲突与和平",
     16
-   ],
-   [
-    "外交政策",
-    13
    ]
   ],
   "news": [
    [
     "外交政策",
-    198
+    213
    ],
    [
     "冲突与和平",
-    165
+    180
    ],
    [
     "国际安全",
-    139
+    164
    ],
    [
     "大国关系",
-    130
+    131
    ],
    [
     "军事议题",
-    92
+    111
    ],
    [
     "国际组织",
-    67
+    76
    ]
   ]
  },
@@ -144,84 +144,101 @@
    "alternate": "China’s Approach to Resolving Asia’s Security Dilemma: Exploring a New Model of Regional Security",
    "published": "",
    "indexed": "2026-12-18",
-   "topics": [],
+   "topics": [
+    "国际安全",
+    "国际秩序与战略"
+   ],
    "url": "https://dbyl.cbpt.cnki.net/portal/journal/portal/client/paper/b263dbfbff008e87f86f9c7d88e0739e"
   },
   {
    "group": "en",
-   "source": "Millennium-Journal of International Studies",
-   "title": "Hindu Nationalism, Eco-Anxiety, and the Imminent End of the Ganges",
-   "alternate": "印度教民族主义、生态焦虑与恒河的迫近终结",
-   "published": "2026-12-15",
-   "indexed": null,
-   "topics": [
-    "气候与环境",
-    "民族与宗教"
-   ],
-   "url": "https://doi.org/10.1177/03058298261499123"
-  },
-  {
-   "group": "en",
    "source": "JCMS-Journal of Common Market Studies",
-   "title": "Small States and the Politics of Institutional Choice: Voting Rules in the Common Agricultural Policy",
-   "alternate": "小国与制度选择的政治：共同农业政策中的投票规则",
-   "published": "2026-12-15",
-   "indexed": null,
+   "title": "The State and Its People: Assessing Individual Freedoms and Collective Responsibilities in EU Emigration Countries",
+   "alternate": "国家与人民：评估欧盟人口迁出国的个人自由与集体责任",
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
    "topics": [
-    "国际贸易"
+    "移民与难民",
+    "社会与不平等"
    ],
-   "url": "https://doi.org/10.1111/jcms.70207"
+   "url": "https://doi.org/10.1111/jcms.70206"
   },
   {
    "group": "en",
-   "source": "British Journal of Politics & International Relations",
-   "title": "Vulnerable ‘womenandchildren’ and suffering men: Gendered representations of refugee vulnerability in UK parliamentary debates",
-   "alternate": "弱势的“妇女儿童”与受苦的男性：英国议会辩论中难民脆弱性的性别化表征",
-   "published": "2026-12-15",
-   "indexed": null,
+   "source": "Review of International Studies",
+   "title": "District 9 and the politics of migration: From Agamben to Arendt",
+   "alternate": "《第九区》与移民政治：从阿甘本到阿伦特",
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
    "topics": [
-    "移民与难民"
+    "移民与难民",
+    "社会与不平等"
    ],
-   "url": "https://doi.org/10.1177/13691481261513255"
+   "url": "https://doi.org/10.1017/s0260210526102563"
   },
   {
    "group": "en",
-   "source": "Global Studies Quarterly",
-   "title": "Human Protection in Climate Security: Communities of Practices in the EU, NATO, and OSCE",
-   "alternate": "气候安全语境下的人员保护：欧盟、北约与欧安组织中的实践共同体",
-   "published": "2026-12-15",
-   "indexed": "2026-12-16",
+   "source": "Global Policy",
+   "title": "Global Environmental Crises Threaten Human Well‐Being and Prosperity: Deprioritizing the Environment Isn't ‘Pragmatic’ or ‘Realistic’",
+   "alternate": "全球环境危机威胁人类福祉与繁荣：降低环境议题的优先级既不“务实”也不“现实”",
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
    "topics": [
     "气候与环境",
-    "国际安全",
-    "国际组织"
+    "全球治理"
    ],
-   "url": "https://doi.org/10.1093/isagsq/ksag164"
-  },
-  {
-   "group": "en",
-   "source": "World Trade Review",
-   "title": "Accession Duration to the WTO: The Content of Commitments, Democracy, and Economic Size",
-   "alternate": "加入世界贸易组织的时长：承诺内容、民主制度与经济体量",
-   "published": "2026-12-14",
-   "indexed": null,
-   "topics": [
-    "国际贸易",
-    "国际组织"
-   ],
-   "url": "https://doi.org/10.1017/s1474745626101736"
+   "url": "https://doi.org/10.1111/1758-5899.70264"
   },
   {
    "group": "en",
    "source": "Cooperation and Conflict",
-   "title": "Fear, anxiety, and inclusivity: Kashmiri identities during disaster and conflict",
-   "alternate": "恐惧、焦虑与包容性：灾难与冲突中的克什米尔身份认同",
-   "published": "2026-12-13",
-   "indexed": null,
+   "title": "At peace? An exploration of the reasoning behind the construals of peaceful relations",
+   "alternate": "处于和平之中？探究人们如何推断何为和平关系",
+   "published": "2026-12-16",
+   "indexed": "2026-12-18",
    "topics": [
-    "冲突与和平"
+    "冲突与和平",
+    "民族与宗教"
    ],
-   "url": "https://doi.org/10.1177/00108367261515027"
+   "url": "https://doi.org/10.1177/00108367261515023"
+  },
+  {
+   "group": "en",
+   "source": "Politics",
+   "title": "Radical right populists in the room: Formal and informal strategies against gender + equality in the Council of the European Union",
+   "alternate": "激进右翼民粹主义者入场：欧盟理事会内部反对“性别＋”平等的正式与非正式策略",
+   "published": "2026-12-16",
+   "indexed": "2026-12-18",
+   "topics": [
+    "性别政治",
+    "区域一体化"
+   ],
+   "url": "https://doi.org/10.1177/02633957261515034"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Northern Irish policing and the “sticky” police-craft of COIN",
+   "alternate": "北爱尔兰警务与难以摆脱的反叛乱警务技艺",
+   "published": "2026-12-16",
+   "indexed": "2026-12-18",
+   "topics": [
+    "国际安全",
+    "历史与思想"
+   ],
+   "url": "https://doi.org/10.1093/secdia/xhag029"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Educators for Excellence Voices from the Classroom Survey, Spring 2026 - RAND",
+   "alternate": "“追求卓越的教育工作者”组织2026年春季“课堂之声”调查",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
+   "topics": [
+    "教育与文化"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOakI2dXkzU2ZKaDBNNkpSWXlkSlF4T2l6TkJLRzlLZ2wzWThGemJQbDhURFl5VjMzR3JXaUNyUG55Q04yTm51YnF6VWN0QU9QSFgwLW8zZnJROWZYenVQVnpUMGFDMWZ2dEFiWkJmZlA1bnctbWhPN01vVlpaZU04dnB5eXFVTHR2d0hQSy1Nb3pwN1ROYV95UGJJck9wX3pvbnIwYnN5TEhOejVGVEkzc3QwQnlXc2tPMGFLbnUyVm1UcXhSeF9zb3hhMU94Yllra2laRzRoeFNXc3diYk11UjZoYnYxZDhiTTBUZmF2TWxZSmZ4Snc"
   },
   {
    "group": "think",
@@ -244,22 +261,10 @@
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
-    "冲突与和平"
+    "气候与环境",
+    "移民与难民"
    ],
    "url": "https://carnegieendowment.org/emissary/2026/12/migration-disasters-california-survey"
-  },
-  {
-   "group": "think",
-   "source": "RAND",
-   "title": "RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance - RAND",
-   "alternate": "随机对照试验与人类能力提升研究：前沿人工智能治理的方法挑战与实践方案",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "科技治理",
-    "前沿科技治理"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RlBpS0VmMXZYN0U4WE4yZ1plc3B0SWY0SnBPaVRvYV9kSk9CM29WeWpuR242ZWRwbnh2RklHWFhWd1VXdDFQS2VGQ2NsaXpMSlFiNUJCcVI4RUxZSEROU3EtNmt5cFNMM1VaaA"
   },
   {
    "group": "think",
@@ -269,7 +274,8 @@
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
-    "区域一体化"
+    "外交政策",
+    "冲突与和平"
    ],
    "url": "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/"
   },
@@ -281,113 +287,111 @@
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
-    "国际安全"
+    "国际安全",
+    "外交政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZYU25sMS1zODVMaWcxRWNEbmV5dVJ5X2t3OHVpdG9jeXlQYkhvRko1by0zNEphdWE3Z0JsMDduSk0tSVo0U2x1bHBkRDZrOTA5UV9JUGFVaTFnd1MxOVc5RTdiNDVVV3d5VWF1YUNTaWNBbGV0T2NPcG9PMnAwQ2lWOWMtVHhHNjZweGNLSEJPXzQzc3FZWFVDT2hfdlNCaVo2QUxaTFNCaGhQMUw4NWpwUXhaUHBYMnd0MTdKaG5fdw"
   },
   {
    "group": "think",
    "source": "IISS",
-   "title": "Déjà vu: will France quit NATO’s integrated military command again? - The International Institute for Strategic Studies",
-   "alternate": "似曾相识：法国会再次退出北约一体化军事指挥体系吗？",
+   "title": "Europe’s Indo-Pacific defence engagement: a busy year and what to look out for in 2027 - The International Institute for Strategic Studies",
+   "alternate": "欧洲在印太地区的防务参与：忙碌的一年与2027年值得关注的动向",
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
     "国际安全",
-    "国际组织",
-    "军事议题"
+    "外交政策"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE"
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1FReTJldTZvOUZtYzhGV1UtMmRKWHVmdXY4Nll0TEE0ckhmMGktdW9nakljYUJrcGRxR19DRHBQNVpRZ2xEX1FmVnYyU1BiT3lmc3VYeXpzcmo3QTVrZ0JsYjFRSGhwRHN2dThGSlFXQWRuZmZOSXFqekgyOEFDQmkybjdrcl9TTnZhb0g4X2R4a3NaSWJGMktsLU5NUGVxMkQ0WEtYZmhYaW1vTXF2ZVotSFVXQjliZlBBWHloaUpOOTZuZ20yRExWdUx2R1p0cDcxcEtybnpnVHJGTmFz"
   },
   {
    "group": "news",
    "source": "中国新闻网",
-   "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
-   "alternate": "Putin Says Russia Will Respond to NATO Containment by Deploying Forces Where It Faces Threats",
+   "title": "总台记者观察丨新版“安保三文件”暴露日本政府摆脱战后军事束缚企图",
+   "alternate": "CMG Reporter’s View: Revised Three Security Documents Reveal Japan’s Bid to Shed Postwar Military Constraints",
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
     "国际安全",
-    "大国关系"
+    "军事议题"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751358.shtml"
   },
   {
    "group": "news",
-   "source": "央视网",
-   "title": "日本有识之士批评：高市政府试图将日本引向错误发展方向",
-   "alternate": "Japanese Public Figures Criticize the Takaichi Government for Trying to Lead Japan in the Wrong Direction",
+   "source": "人民网",
+   "title": "Follow Xi·邻距离｜“持续拓展中沙关系的广度和深度”",
+   "alternate": "Follow Xi Up Close: “Continue Expanding the Breadth and Depth of China–Saudi Relations”",
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
     "外交政策"
    ],
-   "url": "https://news.cctv.com/2026/12/18/ARTIul0Ez6tV30zpHbNmCilw261218.shtml"
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40854035.html"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本政府通过新版“安保三文件”",
+   "alternate": "Japan’s Government Adopts the Revised Three Security Documents",
+   "published": "2026-12-18",
+   "indexed": "2026-12-18",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "url": "https://www.news.cn/world/20261218/5c66719cc3bf4da5994ef86ec5fe7d0a/c.html"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "alternate": "卢特尼克在激烈听证会上拒绝为英伟达芯片走私担责，面临辞职呼声",
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "alternate": "克里米亚俄方任命官员称，乌克兰袭击俄罗斯通往克里米亚的大桥",
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
-    "经济安全",
-    "科技治理"
+    "冲突与和平"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
   },
   {
    "group": "news",
    "source": "The Guardian",
-   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-   "alternate": "国际刑事法院寻求逮捕两名涉嫌危害人类罪的委内瑞拉官员",
+   "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+   "alternate": "日本公布创纪录国防开支，并要求民众为冲突做好准备",
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
-    "国际组织",
-    "国际法"
+    "国际安全",
+    "军事议题"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
+   "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Israel-Syria security deal in high demand, but details still unclear",
-   "alternate": "以色列与叙利亚亟需达成安全协议，但细节仍不明朗",
+   "title": "Are Serbia and the EU turning a new page?",
+   "alternate": "塞尔维亚与欧盟关系是否正翻开新篇章？",
    "published": "2026-12-18",
    "indexed": "2026-12-18",
    "topics": [
-    "国际安全",
     "外交政策"
    ],
-   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Iran attacks most tankers in single day since start of war",
-   "alternate": "伊朗单日袭击油轮数创战争开始以来新高",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
-   "topics": [
-    "国际安全",
-    "冲突与和平"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
+   "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 77,
-  "firstIndexed": 77,
+  "total": 87,
+  "firstIndexed": 87,
   "published": 7,
   "failedPrefixes": [],
-  "pending": 1861
+  "pending": 1849
  },
  "abstractQueueAtLastCheckpoint": {
-  "total": 1838,
-  "translated": 1838,
-  "updated": "2026-12-16T08:46:25Z"
+  "total": 1855,
+  "translated": 1852,
+  "updated": "2026-12-18T20:49:12Z"
  }
 }

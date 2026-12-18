@@ -6,7 +6,7 @@
 | 中文期刊 | 70 | 0 |
 | 外文期刊 | 276 | 51 |
 | 智库 | 215 | 186 |
-| 新闻 | 1022 | 1148 |
+| 新闻 | 1131 | 1257 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -20,42 +20,42 @@
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。外交政策 8 条、冲突与和平 7 条、国际安全 7 条、气候与环境 6 条、区域一体化 4 条、国际贸易 3 条
+按发表日统计，议题可以重叠。外交政策 9 条、国际安全 9 条、气候与环境 7 条、国际组织 5 条、冲突与和平 5 条、全球治理 5 条
 
-- [印度教民族主义、生态焦虑与恒河的迫近终结](https://doi.org/10.1177/03058298261499123) · Millennium-Journal of International Studies · 2026-12-15
-- [小国与制度选择的政治：共同农业政策中的投票规则](https://doi.org/10.1111/jcms.70207) · JCMS-Journal of Common Market Studies · 2026-12-15
-- [弱势的“妇女儿童”与受苦的男性：英国议会辩论中难民脆弱性的性别化表征](https://doi.org/10.1177/13691481261513255) · British Journal of Politics & International Relations · 2026-12-15
-- [气候安全语境下的人员保护：欧盟、北约与欧安组织中的实践共同体](https://doi.org/10.1093/isagsq/ksag164) · Global Studies Quarterly · 2026-12-15
-- [加入世界贸易组织的时长：承诺内容、民主制度与经济体量](https://doi.org/10.1017/s1474745626101736) · World Trade Review · 2026-12-14
-- [恐惧、焦虑与包容性：灾难与冲突中的克什米尔身份认同](https://doi.org/10.1177/00108367261515027) · Cooperation and Conflict · 2026-12-13
+- [国家与人民：评估欧盟人口迁出国的个人自由与集体责任](https://doi.org/10.1111/jcms.70206) · JCMS-Journal of Common Market Studies · 2026-12-17
+- [《第九区》与移民政治：从阿甘本到阿伦特](https://doi.org/10.1017/s0260210526102563) · Review of International Studies · 2026-12-17
+- [全球环境危机威胁人类福祉与繁荣：降低环境议题的优先级既不“务实”也不“现实”](https://doi.org/10.1111/1758-5899.70264) · Global Policy · 2026-12-17
+- [处于和平之中？探究人们如何推断何为和平关系](https://doi.org/10.1177/00108367261515023) · Cooperation and Conflict · 2026-12-16
+- [激进右翼民粹主义者入场：欧盟理事会内部反对“性别＋”平等的正式与非正式策略](https://doi.org/10.1177/02633957261515034) · Politics · 2026-12-16
+- [北爱尔兰警务与难以摆脱的反叛乱警务技艺](https://doi.org/10.1093/secdia/xhag029) · Security Dialogue · 2026-12-16
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 35 条、冲突与和平 24 条、军事议题 21 条、科技治理 17 条、国内政治与公共政策 16 条、外交政策 13 条
+按发表日统计，议题可以重叠。国际安全 35 条、国内政治与公共政策 26 条、军事议题 22 条、外交政策 21 条、科技治理 19 条、冲突与和平 16 条
 
+- [“追求卓越的教育工作者”组织2026年春季“课堂之声”调查](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOakI2dXkzU2ZKaDBNNkpSWXlkSlF4T2l6TkJLRzlLZ2wzWThGemJQbDhURFl5VjMzR3JXaUNyUG55Q04yTm51YnF6VWN0QU9QSFgwLW8zZnJROWZYenVQVnpUMGFDMWZ2dEFiWkJmZlA1bnctbWhPN01vVlpaZU04dnB5eXFVTHR2d0hQSy1Nb3pwN1ROYV95UGJJck9wX3pvbnIwYnN5TEhOejVGVEkzc3QwQnlXc2tPMGFLbnUyVm1UcXhSeF9zb3hhMU94Yllra2laRzRoeFNXc3diYk11UjZoYnYxZDhiTTBUZmF2TWxZSmZ4Snc) · RAND · 2026-12-18
 - [为美国供电：规划、定价与合作伙伴关系](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFhLblBUdUk5aEVpcEtCWVJhaFZaSGVENE9zdldVOHc3X05rSEJPdGJoVUJUTVhEckZTRVpud3RWRUdrZFFld0RHUTRDTDRCYkZ1UHAxaTBTdTBuQnlPQjRDcDhmQW1jNXc2ZzJTd1M4S1FlZGVGcm1qU29ZanQwcmZSMDM) · CSIS · 2026-12-17
 - [五分之一的加州居民预计将因极端天气搬家](https://carnegieendowment.org/emissary/2026/12/migration-disasters-california-survey) · Carnegie · 2026-12-17
-- [随机对照试验与人类能力提升研究：前沿人工智能治理的方法挑战与实践方案](https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RlBpS0VmMXZYN0U4WE4yZ1plc3B0SWY0SnBPaVRvYV9kSk9CM29WeWpuR242ZWRwbnh2RklHWFhWd1VXdDFQS2VGQ2NsaXpMSlFiNUJCcVI4RUxZSEROU3EtNmt5cFNMM1VaaA) · RAND · 2026-12-17
 - [电话响起之前：欧盟为何应重启塞尔维亚与科索沃的对话](https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/) · ECFR · 2026-12-17
 - [通往2028年之路：美国、英国与欧洲的跨大西洋联盟前景如何？](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZYU25sMS1zODVMaWcxRWNEbmV5dVJ5X2t3OHVpdG9jeXlQYkhvRko1by0zNEphdWE3Z0JsMDduSk0tSVo0U2x1bHBkRDZrOTA5UV9JUGFVaTFnd1MxOVc5RTdiNDVVV3d5VWF1YUNTaWNBbGV0T2NPcG9PMnAwQ2lWOWMtVHhHNjZweGNLSEJPXzQzc3FZWFVDT2hfdlNCaVo2QUxaTFNCaGhQMUw4NWpwUXhaUHBYMnd0MTdKaG5fdw) · Chatham House · 2026-12-17
-- [似曾相识：法国会再次退出北约一体化军事指挥体系吗？](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE) · IISS · 2026-12-17
+- [欧洲在印太地区的防务参与：忙碌的一年与2027年值得关注的动向](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1FReTJldTZvOUZtYzhGV1UtMmRKWHVmdXY4Nll0TEE0ckhmMGktdW9nakljYUJrcGRxR19DRHBQNVpRZ2xEX1FmVnYyU1BiT3lmc3VYeXpzcmo3QTVrZ0JsYjFRSGhwRHN2dThGSlFXQWRuZmZOSXFqekgyOEFDQmkybjdrcl9TTnZhb0g4X2R4a3NaSWJGMktsLU5NUGVxMkQ0WEtYZmhYaW1vTXF2ZVotSFVXQjliZlBBWHloaUpOOTZuZ20yRExWdUx2R1p0cDcxcEtybnpnVHJGTmFz) · IISS · 2026-12-17
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 198 条、冲突与和平 165 条、国际安全 139 条、大国关系 130 条、军事议题 92 条、国际组织 67 条
+按发表日统计，议题可以重叠。外交政策 213 条、冲突与和平 180 条、国际安全 164 条、大国关系 131 条、军事议题 111 条、国际组织 76 条
 
-- [普京表示将回应北约遏制 在受威胁方向部署兵力](https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml) · 中国新闻网 · 2026-12-18
-- [日本有识之士批评：高市政府试图将日本引向错误发展方向](https://news.cctv.com/2026/12/18/ARTIul0Ez6tV30zpHbNmCilw261218.shtml) · 央视网 · 2026-12-18
-- [卢特尼克在激烈听证会上拒绝为英伟达芯片走私担责，面临辞职呼声](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o) · BBC · 2026-12-18
-- [国际刑事法院寻求逮捕两名涉嫌危害人类罪的委内瑞拉官员](https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela) · The Guardian · 2026-12-18
-- [以色列与叙利亚亟需达成安全协议，但细节仍不明朗](https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898) · DW · 2026-12-18
-- [伊朗单日袭击油轮数创战争开始以来新高](https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war) · Al Jazeera · 2026-12-18
+- [总台记者观察丨新版“安保三文件”暴露日本政府摆脱战后军事束缚企图](https://www.chinanews.com.cn/gj/2026/12-18/10751358.shtml) · 中国新闻网 · 2026-12-18
+- [Follow Xi·邻距离｜“持续拓展中沙关系的广度和深度”](https://world.people.com.cn/n1/2026/1218/c1002-40854035.html) · 人民网 · 2026-12-18
+- [日本政府通过新版“安保三文件”](https://www.news.cn/world/20261218/5c66719cc3bf4da5994ef86ec5fe7d0a/c.html) · 新华网 · 2026-12-18
+- [克里米亚俄方任命官员称，乌克兰袭击俄罗斯通往克里米亚的大桥](https://www.bbc.co.uk/news/articles/cvglrr7804rro) · BBC · 2026-12-18
+- [日本公布创纪录国防开支，并要求民众为冲突做好准备](https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict) · The Guardian · 2026-12-18
+- [塞尔维亚与欧盟关系是否正翻开新篇章？](https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129) · DW · 2026-12-18
 
 ## 学术书籍
 
-已核实 77 本，本周入库 77 本，按出版日计算本周出版 7 本。另有 1861 条候选书目待核。
+已核实 87 本，本周入库 87 本，按出版日计算本周出版 7 本。另有 1849 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-18，新闻采集时间 2026-12-19 02:39。
-全库待补译题名 170 条，待分类学术和智库记录 126 条，仅可手动检索的外文期刊记录 10 条。
+全库待补译题名 61 条，待分类学术和智库记录 0 条，仅可手动检索的外文期刊记录 10 条。
