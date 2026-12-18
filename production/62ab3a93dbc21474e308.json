@@ -1,0 +1,86 @@
+{
+  "batch": "62ab3a93dbc21474e308",
+  "records": [
+    {
+      "id": "1abbf3864c06725bb365",
+      "translation": "物价上涨推动了2026年全球抗议活动｜卡内基国际和平基金会",
+      "topics": [
+        "国内政治与公共政策",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "全球与跨区域"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "ed4325fbbd21f6355c5b",
+      "translation": "防扩散动态：2026年12月17日｜卡内基国际和平基金会",
+      "topics": [
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "5a0a2578183d6697ec80",
+      "translation": "门诊姑息治疗中感到被倾听和理解：一项前瞻性队列研究｜兰德公司",
+      "topics": [
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "1b4e409b2bae3cf707cd",
+      "translation": "青少年的睡眠时长与日间嗜睡｜兰德公司",
+      "topics": [
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "05d8952ae4b2e79a3b3b",
+      "translation": "辅导与学生支持调查：2026年春季｜兰德公司",
+      "topics": [
+        "教育与文化"
+      ],
+      "concepts": [],
+      "methods": [
+        "问卷调查=Survey"
+      ],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "0146172272e82735ef0e",
+      "translation": "美国枪支拥有情况｜兰德公司",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=United States"
+      ],
+      "kind": 0
+    }
+  ]
+}
