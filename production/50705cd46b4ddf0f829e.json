@@ -1,0 +1,105 @@
+{
+  "batch": "50705cd46b4ddf0f829e",
+  "records": [
+    {
+      "id": "2a54f8bbd1f7cefbe818",
+      "topics": [
+        "经济安全",
+        "前沿科技治理"
+      ],
+      "kind": 0,
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "JP=Japan"
+      ],
+      "methods": [],
+      "concepts": [],
+      "translation": "夹在交火之间：双重胁迫与日本在半导体和5G领域的应对"
+    },
+    {
+      "id": "8e0dbb04151f7ec897ff",
+      "topics": [
+        "移民与难民",
+        "社会与不平等"
+      ],
+      "kind": 0,
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "LT=Lithuania",
+        "PT=Portugal",
+        "RO=Romania"
+      ],
+      "methods": [
+        "文本分析=an analysis of newspaper articles"
+      ],
+      "concepts": [],
+      "translation": "国家及其人民：评估欧盟人口外流国家的个人自由与集体责任",
+      "abstractZh": "移民并不只是个人行使离开一国的自由，还涉及对留在原籍国的共同体的影响。本文考察原籍国社会如何看待大规模移民，从而讨论彼此竞争的国家与公民关系观。从自由主义与共和主义公民身份视角出发，本文分析报刊文章，考察人口外流如何影响人口、民主与医疗等国家核心领域中的公民权利和义务。媒体资料覆盖立陶宛、葡萄牙和罗马尼亚三个出现人口流失的欧盟国家，为期二十年（2002—2022年）。分析显示，自由主义公民身份观占主导：公民有权要求集体物品，但这些物品的供给不再要求个人向共同体负责。共和主义逆流补充了这种观点，要求个人在共同体中承担更多责任。本文认为，这一逆流反映出对留在国内者的公民身份价值的担忧。"
+    },
+    {
+      "id": "f493440cd2a75d687258",
+      "topics": [
+        "区域一体化",
+        "发展与援助"
+      ],
+      "kind": 0,
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "UA=Ukraine"
+      ],
+      "methods": [],
+      "concepts": [],
+      "translation": "欧洲安全行动计划与乌克兰工具设立中的跨领域学习：欧盟金融援助一体化由“失败中前进”走向“成功中前进”？"
+    },
+    {
+      "id": "e7a8d9da48cec5b47e6b",
+      "topics": [
+        "全球治理",
+        "国际组织"
+      ],
+      "kind": 2,
+      "regions": [],
+      "countries": [],
+      "methods": [],
+      "concepts": [],
+      "translation": "全球治理不受约束？衡量国际组织活动的范围"
+    },
+    {
+      "id": "aa8c61fe31f2155f5f05",
+      "topics": [
+        "气候与环境",
+        "冲突与和平"
+      ],
+      "kind": 2,
+      "regions": [],
+      "countries": [],
+      "methods": [],
+      "concepts": [],
+      "translation": "气候危机与战争的正义性"
+    },
+    {
+      "id": "085c0689eebade07e3f0",
+      "topics": [
+        "传播与舆论",
+        "发展与援助"
+      ],
+      "kind": 0,
+      "regions": [
+        "大洋洲"
+      ],
+      "countries": [
+        "US=US",
+        "AU=Australia"
+      ],
+      "methods": [],
+      "concepts": [],
+      "translation": "美国削减媒体资金之后：澳大利亚在支持太平洋新闻生态方面能发挥什么作用？"
+    }
+  ]
+}
