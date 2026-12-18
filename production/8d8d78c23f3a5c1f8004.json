@@ -1,0 +1,40 @@
+{
+  "batch": "8d8d78c23f3a5c1f8004",
+  "records": [
+    {
+      "id": "fcec9d7a41b935358b01",
+      "translation": "明确委托目标：借鉴协商民主原则增强民主空间－兰德公司",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "496ba1fb752115fece34",
+      "translation": "全球冲突对供应链保险市场的影响－兰德公司",
+      "topics": [
+        "金融与投资",
+        "冲突与和平"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "eac643df0b4681d3881b",
+      "translation": "《生存：全球政治与战略》2026年12月—2027年1月号－国际战略研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
