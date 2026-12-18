@@ -1,0 +1,103 @@
+{
+  "batch": "453e209dae24ec7e96e2",
+  "records": [
+    {
+      "id": "1902b69ba5a029de92f3",
+      "topics": [
+        "外交政策",
+        "教育与文化"
+      ],
+      "kind": 0,
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "methods": [
+        "案例研究=case study"
+      ],
+      "concepts": [],
+      "translation": "中国新型文化外交在东南亚的发展：以《黑神话：悟空》为例"
+    },
+    {
+      "id": "41881aacfbdece4adbbf",
+      "topics": [
+        "传播与舆论"
+      ],
+      "kind": 2,
+      "regions": [],
+      "countries": [],
+      "methods": [],
+      "concepts": [],
+      "translation": "编剧陷阱：数字叙事与战略幻觉"
+    },
+    {
+      "id": "f9690486e56b731ff10b",
+      "topics": [
+        "国际法",
+        "人权与人道事务"
+      ],
+      "kind": 0,
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "MM=Myanmar"
+      ],
+      "methods": [
+        "案例研究=case study"
+      ],
+      "concepts": [],
+      "translation": "为冲突相关性暴力幸存者获得赔偿铺路：第三国的国际合作义务与涉加害者资产的另作他用（缅甸案例研究）"
+    },
+    {
+      "id": "b15831fc2ef793b3e6b9",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "kind": 0,
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "TH=Thailand"
+      ],
+      "methods": [],
+      "concepts": [],
+      "translation": "现在谈还是以后谈：结束泰国最南部的分离主义叛乱别无他途"
+    },
+    {
+      "id": "666e6fb5a59dffd2de11",
+      "topics": [
+        "全球治理",
+        "气候与环境"
+      ],
+      "kind": 2,
+      "regions": [],
+      "countries": [],
+      "methods": [],
+      "concepts": [],
+      "translation": "变革性专业知识的政治：IPCC和IPBES如何在相互竞争的知识授权实践间周旋"
+    },
+    {
+      "id": "e4fbe9a5720121dbd695",
+      "topics": [
+        "移民与难民",
+        "社会与不平等"
+      ],
+      "kind": 0,
+      "regions": [
+        "非洲"
+      ],
+      "countries": [
+        "ZA=South Africa"
+      ],
+      "methods": [],
+      "concepts": [],
+      "translation": "《第九区》与移民政治：从阿甘本到阿伦特",
+      "abstractZh": "近年来，借助流行文化探讨全球政治问题日益常见。本文沿循这一传统，把电影《第九区》（2009年）作为对国际移民诸多问题的叙事呈现加以考察。学者研究这部以种族隔离结束后的南非为背景的影片时，主要关注种族问题。本文的着眼点不是种族，而是移民政治，从而对影片及其政治意涵提出新的解读。片中外星来访者被隔离在一家营利性企业管理的大型营地中，这使我们借鉴乔治奥·阿甘本在《神圣人》中提出的营地生命政治。我们借阿甘本考察营地中新自由主义身体所处的困境，外星人受到的剥削体现了这一点。不过，我们并未止步于把外星人或难民视为受新自由主义权力支配的悲观解读，而在结尾转向汉娜·阿伦特的著作，探讨政治能动性的可能。"
+    }
+  ]
+}
