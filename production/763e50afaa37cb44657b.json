@@ -1,0 +1,84 @@
+{
+  "batch": "763e50afaa37cb44657b",
+  "records": [
+    {
+      "id": "1d4e62a7ba286d978c04",
+      "translation": "卡雷尔·弗兰科·瓦兰西博士－德国国际与安全事务研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "2f18bdb89d241f37f0bd",
+      "translation": "巴格达正在重新界定伊拉克的权力平衡吗？－查塔姆研究所",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "IQ=Iraq"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "8ddea5307bb15439e4ca",
+      "translation": "北极星：加拿大新的外交政策与情报战略－战略与国际问题研究中心",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "CA=Canada"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "14ad13dbd4e5c83c0c53",
+      "translation": "特朗普之后的美国外交政策｜报告摘要－查塔姆研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "f1588ecbe47d552cd69a",
+      "translation": "在争夺性环境下增强澳大利亚国防保障能力－战略与国际问题研究中心",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "AU=Australia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "e596b90da8909dec285e",
+      "translation": "将二氧化碳移除纳入欧盟排放交易体系－德国国际与安全事务研究所",
+      "topics": [
+        "气候与环境",
+        "区域一体化"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    }
+  ]
+}
