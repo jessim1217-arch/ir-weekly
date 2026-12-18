@@ -1,0 +1,319 @@
+{
+ "batch": "55198e6d072038b9d5b5",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Holy Land’s top Catholic leader visits flooded camps in Gaza",
+   "url": "https://abcnews.com/International/wireStory/holy-lands-top-catholic-leader-visits-flooded-camps-139011680",
+   "id": "2da4d382d51df35ab462",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+   "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+   "id": "58532f6da6451f736d6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+   "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+   "id": "a96ede54a9e80d888dce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "武契奇重新当选塞尔维亚前进党主席",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750917.shtml",
+   "id": "78e11371c5d47280f234",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马杜罗夫妇在美国再出庭：身穿囚服，通过西班牙语翻译跟进庭审",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750929.shtml",
+   "id": "67880d8781998fe5ea10",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "意大利学者：中国助力发展中国家提升自主科创能力",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750840.shtml",
+   "id": "f9a7d0c4b81f7105c6cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "《科学》评出2026年度十大科学突破 “数学领域的人工智能革命”居首",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750926.shtml",
+   "id": "180c67e96f4bc59940bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本民间团体反对政府修订“安保三文件”扩张军备",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750867.shtml",
+   "id": "91c29dd64a0ccb567f31",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本有识之士：高市政府试图将国家引向错误发展方向",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750864.shtml",
+   "id": "8ed792b1615a91bf49fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“安保三文件”再松绑，日本“和平假面”难掩扩张野心",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750860.shtml",
+   "id": "81b2e1684261780a9725",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "泽连斯基与以色列新任总理通话，邀请其访问乌克兰",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750900.shtml",
+   "id": "20c16f663fa4b1d5958b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "公然挑战二战后国际秩序 日本拟今日通过新版“安保三文件”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750846.shtml",
+   "id": "c9426e8025057724b36f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "德国近期报告流感病例数大幅增加",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750879.shtml",
+   "id": "c354d03ba6a239f7e215",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗外长：伊美仍保持信息交换 但尚无实质性谈判",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750871.shtml",
+   "id": "7724261aff9077ab0d8c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "德国12月IFO商业景气指数连续第八个月回升",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750847.shtml",
+   "id": "c1612d5ce9a86359ef2a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本11月核心CPI同比上涨2.6% 为一年来最大涨幅",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750868.shtml",
+   "id": "7c47e4fff7db6fa3b084",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "加纳东部发生交通事故已致18人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750791.shtml",
+   "id": "0409485a0939a5264c21",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "安理会致敬即将卸任的联合国秘书长古特雷斯",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750805.shtml",
+   "id": "1355efe4117e8c959098",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml",
+   "id": "84ef0aadc7215a894449",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国30年期贷款利率降至7.15% 为5周来最低值",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml",
+   "id": "52494d64a2e1eb09cbf7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国出生大熊猫双胞胎“欢黎黎”和“圆嘟嘟”启程回国",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750766.shtml",
+   "id": "0b47580b0b8c210e9d24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄外交部：日方须以实际行动重新审视对俄政策",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750763.shtml",
+   "id": "b1c680b427204e3be6de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴西央行下调2027年经济增长预期至0.7%",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750761.shtml",
+   "id": "4861f81853f8721658c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普的否决被否决了",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750774.shtml",
+   "id": "7af20c020ea793a05505",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

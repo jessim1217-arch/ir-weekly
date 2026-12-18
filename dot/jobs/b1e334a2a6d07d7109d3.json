@@ -1,0 +1,150 @@
+{
+ "batch": "b1e334a2a6d07d7109d3",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧洲央行上调三大关键利率25个基点",
+   "url": "https://www.news.cn/world/20261217/e6c1ec0f714a482fb27f8d41e7078734/c.html",
+   "id": "ef0dd4576cbcf484bde8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "习近平主席的G20峰会时间",
+   "url": "https://www.news.cn/world/20261217/53561eebffec4b9287cb9a7e68f53f75/c.html",
+   "id": "afb4ea06d932fc64e536",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：2026年是中俄关系砥砺前行、开拓进取的一年",
+   "url": "https://www.news.cn/world/20261217/1a6599f2a8194d72926b1a71313ff7da/c.html",
+   "id": "2e01a72ad66904f75f96",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本民间团体反对政府修订“安保三文件”扩张军备",
+   "url": "https://www.news.cn/world/20261217/b9578c97004b48639a3dcf6b1add2bf3/c.html",
+   "id": "c68d8fc78f29c3d037cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧盟通过第22轮对俄制裁",
+   "url": "https://www.news.cn/world/20261217/219c8052784441f9a94ce13f2b0c6d45/c.html",
+   "id": "3f2e9df43e707cf62137",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄方：采取一切措施保护加里宁格勒",
+   "url": "https://www.news.cn/world/20261217/fa96a87979f4418abffad55c13598e3e/c.html",
+   "id": "42bc4e5da2bf7abfaa74",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "列国鉴丨巴橄榄种植户频遭袭 巴以民众冲突加剧",
+   "url": "https://www.news.cn/world/20261217/041f88321af243ee83f4ca41e55b98b9/c.html",
+   "id": "780699250c69bd394968",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "教师收礼明令禁止，家长为何仍热衷送礼？",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLOUk1OWtOVC01SGpJeXJvWTcwNjBycTlEUjJBNnNZNHNGRjBINFVyY3kxamlaWW9BOVp3Y1RueUd5M3hYWjVCYlU1OE5fcF9UWTFIQUJndl9tY2VpMThXOXRia3FTdw",
+   "id": "10976fa84c52d5fa7fbd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国那么乱，为什么还是世界第一？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EVnhaZWJZdFM0eTZlVW0xcDhxcXFVSXYzYUZWWUlEV2hJZVFwd3d0OFlLN0ZybEd2cFRmMWNCdE5XWllNY3luNUFxY0pZblpBdWsxd3hlQXVmeXAtWTZyTzFtUUNNZUpOSHhOSE9HY3U1RW8",
+   "id": "09b056b5543ba838a280",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普G20表态“愿向中国出口更多芯片”，背后是美国内部另一场更复杂的冲突",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNGlHS1dXb2J3NldEblpNRzlnQkU5eWdELUpPa3VzRzZ6Q21CRlNSSm1NU2tsUGNJM05lU1JJWURVeWxuYWNwci1QdG96V0JLYy1PX0I5eV9Qby0tRWZSbEhTQTR5aVR3WHdPMkl5aUtYYUtpT1dFQW1UY3ZDeEMzdQ",
+   "id": "7bf8402ce413d6449494",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "为了十几架飞机，就跟自卫队蹚对抗中国的浑水？本田可不愿意",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUZuM2FBTnFOdnJJU1M5eGQ1elM0YTB3dkdkVk05ZFQ1NDI1V2hkSXFPUVJxdGZTeGhHaDBjelJzXzBGLXNrZlowbllmTUNqM01PWFBPYVU3c3dDS1duTDNobG1rWExoS2pIdDVoLXAxbVlLZkQxOXllRWZUMHZaMHYtWQ",
+   "id": "e955ef58d3f9ac2f50b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

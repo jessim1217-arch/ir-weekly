@@ -1,0 +1,87 @@
+{
+ "batch": "848eb99d0f7c77b45e8c",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Cooperation and Conflict",
+   "title": "At peace? An exploration of the reasoning behind the construals of peaceful relations",
+   "url": "https://doi.org/10.1177/00108367261515023",
+   "id": "64ca3962470387ca34ea",
+   "original": "Intergroup dynamics are influenced by how group members think about and define the status of intergroup relations. Accordingly, construals of peaceful relations have been considered a constitutive element of relational peace. This study adds to peace research by focusing on individuals’ perceptions of different groups being ‘at peace’ with one another. We investigate the construals of peaceful intergroup relations and the reasoning behind beliefs that intergroup relations are peaceful. Based on a thematic analysis of 51 semi-structured interviews on (peaceful) interreligious relations conducted in Togo and Sierra Leone, we inductively develop a theoretical framework to explain what factors inform construals of peaceful intergroup relations. Our analysis highlights that construals of intergroup relations are shaped by communal norms about behaviors and attitudes determining the level of peacefulness of intergroup relations, such as positive (indirect) intergroup contact, respect, and acknowledged rights. Construals of peaceful relations are further strengthened by peace-promoting behavior like engagement for peace, conflict prevention, and resolution, as well as peace-promoting attitudes like inclusive religious ideas and recognized commonalities. Overall, the findings offer insights into which peacebuilding tools could help reinforce perceptions that different groups in society are at peace.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Julia Köbrich, Koffi A. Adaba, Tobias H. Stark, Borja Martinović",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "Politics",
+   "title": "Radical right populists in the room: Formal and informal strategies against gender + equality in the Council of the European Union",
+   "url": "https://doi.org/10.1177/02633957261515034",
+   "id": "a697b34d4d0746ad8ca9",
+   "original": "This article examines how radical right populist governments oppose gender + equality within the Council of the European Union. Drawing on voting data, a new dataset of national ‘gender statements’, Agence Europe news briefs from 2009 to 2024 and semi-structured interviews, it identifies the formal and informal strategies through which radical right populist governments deploy ideological opposition in a consensus-oriented institution. These governments mobilise a broad repertoire, including votes and abstentions, the repetitive and standardised filing of gender statements and the systematic contestation of agreed language. These instruments and practices do not resort to ‘unpolitics’ by nature, but they acquire an unpolitical dimension when their systematic use challenges the procedural, diplomatic and social norms through which disagreement is ordinarily managed in the Council. The analysis also reveals variation among radical right populist governments, shaped by their domestic political position and relationship with European integration. The article underlines how instruments and norms designed to accommodate disagreement can be repurposed as resources for contestation of European Union values from within the decision-making system.",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Laurie Beaudonnet, Sophie Jacquot",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Transnational infrastructure projects and derisking in the Black Sea–Caspian region",
+   "url": "https://doi.org/10.1080/13563467.2026.2773450",
+   "id": "9a19f37581c58356c361",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "The attention economy and economic beliefs: Father Coughlin’s economic discourse and the great depression",
+   "url": "https://doi.org/10.1080/13563467.2026.2778684",
+   "id": "d7e542d772987fd12d50",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "Transformative Futures: How to Become-Otherwise, and Make Sense of the Broken Worlds?",
+   "url": "https://doi.org/10.1080/17502977.2026.2755716",
+   "id": "1c8f68d7dd6fab2cb095",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "From Jihad to Moral Governance: Transforming Bangsamoro Self-Determination",
+   "url": "https://doi.org/10.1080/17502977.2026.2745088",
+   "id": "5d74b3129e78993fb70d",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-15"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

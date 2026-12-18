@@ -1,0 +1,319 @@
+{
+ "batch": "b02ed2c24a48d993da94",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "武契奇重任塞尔维亚前进党主席",
+   "url": "https://www.news.cn/world/20261218/efc2011c717d4735a943c9fea5d5b514/c.html",
+   "id": "9eac7d0af946fbdc4100",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "为提前大选铺路 比利时看守政府开始讨论修宪声明",
+   "url": "https://www.news.cn/world/20261218/cb93806877f746eab47e2211271fee33/c.html",
+   "id": "d53fd33e1a40ceb03a28",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+   "url": "https://www.news.cn/world/20261218/f230536269144d16a12d200bb308a95d/c.html",
+   "id": "a72a5d0e1720041a02e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+   "id": "41df1f9661d7d1e9d99f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+   "id": "8828832e8b8cd9976aa5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+   "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+   "id": "2e67a65466a583ad3842",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+   "id": "f76c51a204ae8645a40e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
+   "id": "11138eb36ea8968fb334",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+   "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+   "id": "e11ddc1430828e53af4b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+   "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+   "id": "1d9314127fb10163c975",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Two Iranian men jailed for spying on UK-based journalists",
+   "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+   "id": "516c06fbda18c765f944",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+   "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+   "id": "f749954a214b767957fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Europe’s far-right movements are gaining power. Can they work together?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/europes-far-right-movements-are-gaining-power-can-they-work-together",
+   "id": "691e559462f70f0e2aae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect",
+   "id": "484b02fd0d08e91205af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba strengthens defences as US military pressure mounts",
+   "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+   "id": "53aa8a374cc40713469a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+   "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts",
+   "id": "c5ca3dc8e8e7d81da219",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+   "url": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling",
+   "id": "5b46446bca9ecaf140b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How do New York’s juvenile justice laws apply to the case of Jacky Liang?",
+   "url": "https://www.aljazeera.com/news/2026/12/18/how-do-new-yorks-juvenile-justice-laws-apply-to-the-case-of-jacky-liang",
+   "id": "73b25cfd9c70e8ef3154",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Argentinian court eases house arrest conditions for ex-President Kirchner",
+   "url": "https://www.aljazeera.com/news/2026/12/18/argentinian-court-eases-house-arrest-conditions-for-ex-president-kirchner",
+   "id": "b03b9c58c3d76772cfaf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+   "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details",
+   "id": "83d0fbfd60e04150057d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+   "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity",
+   "id": "8a022a7fcaf39f025a61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+   "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds",
+   "id": "28e99e202d459876290a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+   "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training",
+   "id": "829127a592841a3cdb40",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+   "id": "41edb8d53b0281a1954c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

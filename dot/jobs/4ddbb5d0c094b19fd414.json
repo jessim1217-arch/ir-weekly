@@ -1,0 +1,79 @@
+{
+ "batch": "4ddbb5d0c094b19fd414",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Air Power - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qbDJfRmdrQmwyZmhVZHdxYkJqTERQYVd2RWhNN3VJTEFxUXpsQ1JYdWgzaWk5MUtxemp3eFhGSWtNTUwyS2pib1lHdzRGV0Q5LTBOVnU4MlJHZ3dFTXdOc2FZYTJibURMRXc",
+   "id": "e8c668fafe24a1aaf3cf",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "BBC World: Accident at Russia Nuclear Facility - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS2s3dnp3aGxldkd6WldkeERPdUhST3pxMzZIZllGNDE3eG9DMUF2VWlDTVZNbFB4Qm1FaW1OUnhFTDdjelJsM3Rja3VkNEo2N3RLZy01N2ZhWTBUMUtpN2o3dkZvaGY2MGM1dmdIRGI4LTBfbUp4SzJKeUhhYmREQWJxVHFIaFZtSndfOHdPUEItMnZab0VJ",
+   "id": "f254e567bffb24427ab4",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-05"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Ukraine’s Quiet Start to Real Reconstruction - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04RHRLWHJKV2hGTFBKT1c4cFBTT00yWjhjTjBSR2hWcGFVTGlITW96RGtES0dqSWpKWFY1Q1Q1R0pDVFE0aU5IbDBDWEVDbS0tSDhpVWRzYjNITWhyd0lzZ0RqTzNNdEJyVUNqQUJoMXBlR1JpNnJEdU53",
+   "id": "503f8d605f4e22207dd5",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "The 1873 Tech Bubble That Broke the World - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFNYVFM2aDFHZ1lCVmE1ZnMtWmVaVzBEN0h1cDhVTzRCMThZYjJwdzhkR1NiT0N5OEh5anVtWlRpZE5xMHlWaFlhbWI1eTFYa2FnVnlRdEFrWlZ2WDRnM2lsZHRKRzN2YjY5S0ZBRTRwMUZ4bGpXbHh2c3Y2RjZ3bVdodU9GNGIwTWp2WUdwTGlzVDN1M3JYS3hVQlRhNXg5",
+   "id": "2503f374418721ab0bda",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Could the Baltic States Close Their Borders With Russia Entirely? - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkNzQnd0eFB6QjV6Q3JaWnZGMGlZNHdEM0oxR0tjNmJKSHBvd1RSZlo0MXd6bGVxYklENzJGZFdvdktRZlEyMHdaTTllR19PeU5raGVUUUxxbWI3TkIxY2ZLc0JYRnRZMTJxYXFoQW8zUnZORzduemdnUk9QWWF1QnFwRVE3Y0hyZnV5SjhzMk02TGN2VmJXZ0dMMkY1Zw",
+   "id": "2f0ff314ed20aca92854",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "AI and Biosecurity: Managing Risks, Preserving Progress - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8weWlNT05fV3RmbVBnbW4ya2JGSjNHZnBVdjQ5Q2lhRHQtMzFFck9RUnB2aXF0czdMcC1NUzJnLS1oeGpRekRBcTZLbkdkQWhodDduVlZmM2FWejViRGF6dFhuNFk",
+   "id": "7172fd0201104122bede",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-04"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

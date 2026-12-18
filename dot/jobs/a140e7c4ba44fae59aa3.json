@@ -1,0 +1,96 @@
+{
+ "batch": "a140e7c4ba44fae59aa3",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "Pax Transactionalis: Does Trump Theorise from the Ruins?",
+   "url": "https://doi.org/10.1080/17502977.2026.2755710",
+   "id": "7b5398f478591bc9b021",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "British Journal of Politics & International Relations",
+   "title": "US–China conflict, International Relations theory and Psychology",
+   "url": "https://doi.org/10.1177/13691481261513252",
+   "id": "f503ec173067ebb8549e",
+   "original": "International Relations theory has much light to shed on the US–China relationship and the conditions when armed interstate conflict between Washington and Beijing in a number of theatres may be more or less likely to emerge and escalate. This article specifically focuses on the potential of political psychology in illuminating these dynamics. It seeks to orient the field to the psychological dimensions of the US–China competition by identifying the key psychological mechanisms that researchers and policymakers should consider when assessing how the relationship may erupt, escalate and evolve over time. Specifically, the article examines framing effects, first impressions, and overconfidence, as well as leader-level modifiers of gender and age. Situating these mechanisms in the broader political psychology literature, the article examines how each may influence the US–China conflict and specifies the observable implications. It also proposes pathways for future research by proposing a range of hypotheses associated with these mechanisms, setting a conceptual agenda for deeper engagement with the psychological underpinnings of a potential great power conflict.",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Michael D. Cohen, Maria Rost Rublee",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Northern Irish policing and the “sticky” police-craft of COIN",
+   "url": "https://doi.org/10.1093/secdia/xhag029",
+   "id": "1a58da999bef5939c221",
+   "original": "Abstract\nNorthern Ireland has played a disproportionately significant role in the global shaping of counterinsurgency (COIN) policing given its size and population. In this paper, we progress beyond spatial accounts of its global appeal to more closely examine its neglected temporal dynamics. That cultures and conditions of policing past possess residual legacy effects is widely accepted. What is less well interrogated is what it is that makes more coercive and dubious policing approaches stick, what makes them spread, what makes them so difficult to shift. It is towards this defining stickiness of COIN policing that this paper directs attention. Focussing upon the Northern Irish experience, we develop a new conceptual and organizational framework to unpack the components and mechanics of COIN policing’s sticky repertoires. As COIN policing is increasingly mainstreamed globally and embedded within policing practices, the Northern Irish case furnishes important cautionary lessons. Not only regarding the limitations of reforms but also regarding COIN policing’s persistent entrenchment, re-constitutive capacities and global appeal. The stickiness of COIN policing in Northern Ireland provided new insights into how its logics can continue to shape policing futures.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Conor O’Reilly, Graham Ellison",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Lawless order? Regulations, illegalism, and security guardianship in Delhi",
+   "url": "https://doi.org/10.1093/secdia/xhag024",
+   "id": "40351605fc38ed0da46c",
+   "tasks": [
+    "translation",
+    "study",
+    "privateTranslation"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Humane rearmament in the age of killer robots",
+   "url": "https://doi.org/10.1093/secdia/xhag022",
+   "id": "e37377eaa059657f3e8b",
+   "original": "Abstract\nHow can we better understand the humanitarian efforts to regulate autonomous weapons? Because of their resemblance to former attempts at proscribing inhumane weapons, existing accounts often present them as a more challenging, if also more regressive form of humanitarian disarmament. However, the article argues, the connotation of disarmament obscures a distinctive feature in the current advocacy of major humanitarian actors, including the International Committee of the Red Cross and the Campaign to Stop Killer Robots. Humanitarian conceptions and voices underlie not only the calls for a ban on some autonomous weapons, but also forward-looking requirements and recommendations focused on maintaining meaningful human control on the design, development, and use of other emerging weapons systems. Against this background, this article proposes the notion of humane rearmament to improve our understanding of both these explicit prescriptions on states about how to rearm with purportedly more ethical weapons, and the reorientation in the humanitarian approach to governing the means of war wherein it is inscribed. Drawing on the conducting of ethnographic research methods and documentary analysis of the United Nations-based proceedings on lethal autonomous weapon systems, and intertwining the humanitarian disarmament literature with critical scholarship on the wider humanitarian project, the argument challenges the triumphant, standard narrative about how humanitarianism constrains war. Rather, it demonstrates how its imperative to act in the face of, and acquiescence to pragmatically navigate, an inexorable future of war enables and contributes to moralizing rearmament.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Ivar Vargas",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Women, climate, and security: a critical analysis of Global North approaches to the gender–climate–security nexus",
+   "url": "https://doi.org/10.1093/secdia/xhag027",
+   "id": "4a25ebd03ce2b1385f50",
+   "original": "Abstract\nThe rise of climate security as an emerging field of research and policy development presents an opportunity for governments, organizations, and the academy to incorporate gender considerations into the field nearly from conception. To date, most work on the intersection of gender and climate security has adopted a human security approach and focused heavily on the connections between gender, development, and climate change in Global South contexts. This paper explores the limitations of a human security approach to the gender–climate–security nexus and suggests that an ecological security approach is better suited to understanding the links between gender and climate security in Global North contexts. It examines key NATO climate security policy documents and NATO allies' National Action Plans on Women, Peace and Security to illustrate how gender is currently incorporated into institutional climate security planning. Applying immanent critique to this selection, this analysis concludes that the human security lens through which these policies are developed leaves significant gaps in conceptualizing the security risks of climate change for Global North women and girls. Developing a feminist ecological security approach, a selection of possible avenues for research and policy development in Global North contexts is suggested.",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Aly Tkachenko",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

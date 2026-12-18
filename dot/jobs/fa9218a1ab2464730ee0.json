@@ -1,0 +1,319 @@
+{
+ "batch": "fa9218a1ab2464730ee0",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US House votes to approve Chinese car ban, sends to Trump",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ",
+   "id": "79fdeef716296a3e4c16",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US appeals court overturns $525 million patent verdict against Amazon",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN",
+   "id": "4ebfa9f0be4edee4d732",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump fires deputy UN envoy after reports of friction at US mission",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnNBUVp3dUdNX1F2X2ZsQkVhZEJiUG5SY29TNTNnMnQyQUpSS3hkYmFKS3NGVlhoUGxqMkhUQzFUZmNaWVJIV0xJT0VxNkxJUmhva2NoWTRyLWpMY1JlZ0R2WFJ0UXBVZGE2cGN3ckk3N3VaX3puQnNtV1hKeHFVbU90NEYtN1J2ckFzNGxHWFIyXzJZLTI5MmFaaHJGRVR1ZkYwbXBn",
+   "id": "b1548abc9682e26a8c84",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "The UK wants to abolish the House of Lords after 700 years. Here’s what that means",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdzBDQ1pLZTZLSHJhZTdTME95TUhSSDljRG9lLVpubVdlUUI4SDhfMmxERGZvbTktcDYzYWN1NWN2UmxNMmNEeklvdFdON20zMlZPdk1sV2Fwem1oUDJrTkZHNDJzNXZxQUJXZkJWcVNJR0lDaUhRdGJPano0c2RFVUNkX3BubldTOEVya3lwV0ZXRWVGS3J3Vzh6R2pXdw",
+   "id": "a8367489dc002c845bd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "ICC Unseals Arrest Warrants for Two Top Venezuelan Security Officials",
+   "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html",
+   "id": "608874b7069ccc06d3ba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+   "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+   "id": "c8103ba1d36e078e8f3c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+   "id": "2ff4f936913fc659c476",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+   "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+   "id": "086bf8f86000a0affff9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+   "url": "https://www.foxnews.com/world/irans-push-africa-triggers-stark-us-sanctions-warning-3-nations",
+   "id": "aa78fa20ba0628736c01",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
+   "url": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
+   "id": "bbe56d20c5cea08d4f44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Romania says it foiled Russian sabotage plots targeting its defense and energy sectors",
+   "url": "https://abcnews.com/International/wireStory/romania-foiled-russian-sabotage-plots-targeting-defense-energy-139017453",
+   "id": "c4b7a9868d5aa3b31d38",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Hungarian lawmakers question jailed Orbán-era central bank chief over alleged fraud",
+   "url": "https://abcnews.com/International/wireStory/hungarian-lawmakers-question-jailed-orbn-era-central-bank-139011933",
+   "id": "87f01de6d8c1aaade9ab",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Rwanda eyes January deal to take migrants rejected by 5 EU countries",
+   "url": "https://abcnews.com/International/wireStory/rwanda-eyes-january-deal-migrants-rejected-5-eu-139007290",
+   "id": "cbd00e23c3b349cc8132",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "2 Iranian spies sentenced to prison in UK for targeting London-based journalists",
+   "url": "https://abcnews.com/International/wireStory/2-iranian-spies-sentenced-prison-uk-targeting-london-139014755",
+   "id": "e5eb88a3a3f284210aa9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A Paris trial targets French businessman over alleged Africa campaign corruption for port deals",
+   "url": "https://abcnews.com/International/wireStory/paris-trial-targets-french-businessman-alleged-africa-campaign-139013481",
+   "id": "c98074cbe5c63413d4a5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Macron honors Holocaust survivor Ginette Kolinka, urges France to fight antisemitism",
+   "url": "https://abcnews.com/International/wireStory/macron-honors-holocaust-survivor-ginette-kolinka-urges-france-139005692",
+   "id": "6ad65ecd816bb647c4fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+   "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+   "id": "e0317188ba6d01d053c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+   "id": "8f600ce7518e5a221cd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+   "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+   "id": "fcc81361a959dde1bdcb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "id": "9a1e44099da06ce573ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYjVyamFLVkdZenlpMDlsa0hoRnJJNS1DQ2RKYXh4OEFTVkRWNUlaaDBaUXkzX2F1WHU2b1l1TkhRbWZVMWdVdG9uZFhfVDZwM00tT2xwOENKWUtlUnV3RnE1dk9Xa2QtNnVWQ0VQbkhwcHlHbGhFV3YxSEwyT0N3UF8xR2prR1FKVDZWVUZhUUo1eWk2OHU3OEJ1VdIBoAFBVV95cUxQMmREUF9ZaGlfbkU3cE1hU3I2V3FOWDVxRzJmNDRWWmhZSHZwV3NsSzNQQ1ZiZ3k2d25JeDBsSE1PMGlmTVpKdl9RbWk1eHo3Y0lwLW04WkF5TVlGSmlmUVRCMzN4MkNCTWl0dFVtZzhBWWE0bTdVVWYwWm9lc1podnB2eTh4STBZM2xQSGw1X2ptVkZIeGxrWWdoODFNOUN2",
+   "id": "96d241b0f3099fa530ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "武契奇当选塞尔维亚前进党新任主席",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750755.shtml",
+   "id": "10eaac61692a3cebb793",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美参众两院压倒性多数推翻特朗普的否决，涉爱泼斯坦案法案正式生效，特朗普回应",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750750.shtml",
+   "id": "fa44ab7ac3448e8fdd12",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "普京宣布：俄控制乌军多个重要防御枢纽",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750736.shtml",
+   "id": "c767bdd589b7a5e6a0fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

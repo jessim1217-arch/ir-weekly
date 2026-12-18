@@ -1,0 +1,84 @@
+{
+ "batch": "50705cd46b4ddf0f829e",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Contemporary Security Policy",
+   "title": "Caught in the crossfire: D ual coercion and Japan’s responses in semiconductors and 5G",
+   "url": "https://doi.org/10.1080/13523260.2026.2775858",
+   "id": "2a54f8bbd1f7cefbe818",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "JCMS-Journal of Common Market Studies",
+   "title": "The State and Its People: Assessing Individual Freedoms and Collective Responsibilities in EU Emigration Countries",
+   "url": "https://doi.org/10.1111/jcms.70206",
+   "id": "8e0dbb04151f7ec897ff",
+   "original": "Abstract\nEmigration is not only about individuals exercising their freedom to leave a country but also about its effects on the community left behind. By asking how societies in countries of origin view mass emigration, the article engages with competing conceptions of state‐citizen relations. From the perspective of liberal and republican citizenship, an analysis of newspaper articles examines perceptions of the impact of emigration on citizens' rights and duties in core areas of statehood, including demography, democracy and healthcare. The media data comprise 20 years (2002–2022) from European Union countries that experienced population drain: Lithuania, Portugal and Romania. The analysis reveals the dominance of liberal citizenship: citizens rightfully demand collective goods, but their provision is liberated from individual responsibility to the community. A republican counter‐current complements this perspective and demands more individual responsibility in the community. The article interprets the counter‐current as a fear for the value of citizenship for those who remain in the country.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Christof Roos, Felix Syrovatka, Anna‐Christine Görg, Mindaugas Kuklys",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "JCMS-Journal of Common Market Studies",
+   "title": "Cross‐Domain Learning in the Establishment of SAFE and the Ukraine Facility: From ‘Failing Forward’ to ‘Succeeding Forward’ in EU Financial Assistance Integration?",
+   "url": "https://doi.org/10.1111/jcms.70210",
+   "id": "f493440cd2a75d687258",
+   "tasks": [
+    "translation",
+    "study",
+    "privateTranslation"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Organizations",
+   "title": "Global governance unbound? Measuring the scope of IO activities",
+   "url": "https://doi.org/10.1007/s11558-026-09661-3",
+   "id": "e7a8d9da48cec5b47e6b",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Security Studies",
+   "title": "Climate Crisis and the Justice of Wars",
+   "url": "https://doi.org/10.1080/09636412.2026.2706020",
+   "id": "aa8c61fe31f2155f5f05",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "After US media funding cuts: what is the role for Australia in supporting news ecosystems in the Pacific?",
+   "url": "https://doi.org/10.1080/10357718.2026.2780195",
+   "id": "085c0689eebade07e3f0",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

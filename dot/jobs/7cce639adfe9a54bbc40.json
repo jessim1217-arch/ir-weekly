@@ -1,0 +1,81 @@
+{
+ "batch": "7cce639adfe9a54bbc40",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "The Biggest Economic Risks of 2027",
+   "url": "https://www.cfr.org/articles/the-biggest-economic-risks-of-2027",
+   "id": "b2041350192cafd9a997",
+   "tasks": [
+    "reportTitle",
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Russia-Ukraine War, Cyberattacks, and Middle East Conflict Are Top U.S. Security Concerns for 2027, CFR Report Finds",
+   "url": "https://www.cfr.org/articles/russia-ukraine-war-cyberattacks-and-middle-east-conflict-are-top-u-s-security-concerns-for-2027-cfr-report-finds",
+   "id": "ac3ac37ee8ed15d59cec",
+   "tasks": [
+    "reportTitle",
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Educators for Excellence Voices from the Classroom Survey, Spring 2026 - RAND",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOakI2dXkzU2ZKaDBNNkpSWXlkSlF4T2l6TkJLRzlLZ2wzWThGemJQbDhURFl5VjMzR3JXaUNyUG55Q04yTm51YnF6VWN0QU9QSFgwLW8zZnJROWZYenVQVnpUMGFDMWZ2dEFiWkJmZlA1bnctbWhPN01vVlpaZU04dnB5eXFVTHR2d0hQSy1Nb3pwN1ROYV95UGJJck9wX3pvbnIwYnN5TEhOejVGVEkzc3QwQnlXc2tPMGFLbnUyVm1UcXhSeF9zb3hhMU94Yllra2laRzRoeFNXc3diYk11UjZoYnYxZDhiTTBUZmF2TWxZSmZ4Snc",
+   "id": "922cebf745b2918e39cd",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw",
+   "id": "05ee32f13d327e68c0cc",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "China's Biotech Landscape: An Emergent Innovator Still Interdependent with the West - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVJjQjR1dWpvVVJzZFM2cXdXRzhsMElkcjg0cVFEQ1NYc1BzWmlHSlNXTXVsYUpULVE2eVltSkx0SFM2UDBRZExoWWNoVHZEaVBrcklWTkE2S3BzSW9qeUxRN2NyNnFUUVVfQ3Byd2V5czRTU3pSSEVwS1pTWUVZdjdJWHdBbV9YbUVvRkRaU0Vqc0gwc1pmX2RjSDdicUNFTDlzRDA0UlIyMDZWaFVMV1F3",
+   "id": "605613c554d930882b51",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Trump-Lee Summit: State of the U.S.-Korea Alliance | The Capital Cable #149 - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWJMN2xqN3c1bzlYZjNZVmJ5ZGlzSXZJZjZhRndjYW5KSWQ0U000Y0hxYXFaMVBPUVh2ZUlRZjhhQWxYNzlUTlRBeGs1cWZfcEt2Nm1HSDZlajgtd05YeVVDRE5YcktGc0NhdGVSRGpIUF9DbXQwc3YyWlZVRkxwaUt5YVlSQXlwZFctMGtQRQ",
+   "id": "69cf4d33062124351fa3",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

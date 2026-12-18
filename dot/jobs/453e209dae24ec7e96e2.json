@@ -1,0 +1,84 @@
+{
+ "batch": "453e209dae24ec7e96e2",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "The development of China’s new cultural diplomacy in Southeast Asia: a case study of Black Myth: Wukong",
+   "url": "https://doi.org/10.1080/10357718.2026.2775924",
+   "id": "1902b69ba5a029de92f3",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "The scriptwriting trap: digital narratives and strategic illusions",
+   "url": "https://doi.org/10.1080/10357718.2026.2778749",
+   "id": "41881aacfbdece4adbbf",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Paving the way towards reparations for conflict-related sexual violence survivors: third States’ international cooperation duties and the repurposing of perpetrator-linked assets (Myanmar case study)",
+   "url": "https://doi.org/10.1080/10357718.2026.2768312",
+   "id": "f9690486e56b731ff10b",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Negotiate now or later: there is no alternative to ending the separatist insurgency in Thailand’s Deep South",
+   "url": "https://doi.org/10.1080/10357718.2026.2777828",
+   "id": "b15831fc2ef793b3e6b9",
+   "tasks": [
+    "translation",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "The politics of transformative expertise: How the IPCC and IPBES navigate between competing practices of knowledge authorization",
+   "url": "https://doi.org/10.1017/s0260210526102538",
+   "id": "666e6fb5a59dffd2de11",
+   "tasks": [
+    "translation",
+    "study",
+    "privateTranslation"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "District 9 and the politics of migration: From Agamben to Arendt",
+   "url": "https://doi.org/10.1017/s0260210526102563",
+   "id": "e4fbe9a5720121dbd695",
+   "original": "Abstract\n\n                    The use of popular culture to explore questions of global politics has become more common in recent years. This paper follows that tradition, interrogating the film\n                    District 9\n                    (2009) as a narrative depiction of the many issues surrounding international migration. When scholars have assessed this film, set in a post-apartheid South Africa, they have focused largely on questions around race. Our focus in this paper starts not with race but with the politics of migration, which provides an original reading of the film and its political implications. The fact that the film depicts alien visitors who are quarantined in a large camp run by a for-profit corporation leads us to draw on Giorgio Agamben’s work,\n                    Homo Sacer\n                    , where he develops a biopolitics of the camp. We use Agamben to explore the dilemma of the neoliberal body within the camp, demonstrated by the exploitation of the aliens. Rather than remain with a pessimistic reading of the alien/refugee as subject to the powers of neoliberalism, however, we conclude by turning to the potential for political agency through the work of Hannah Arendt.\n                  ",
+   "license": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Anthony F. Lang, William Vlcek",
+   "tasks": [
+    "translation",
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

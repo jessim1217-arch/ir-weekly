@@ -1,0 +1,81 @@
+{
+ "batch": "b980062e65e4f4c8d2b6",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance - RAND",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RlBpS0VmMXZYN0U4WE4yZ1plc3B0SWY0SnBPaVRvYV9kSk9CM29WeWpuR242ZWRwbnh2RklHWFhWd1VXdDFQS2VGQ2NsaXpMSlFiNUJCcVI4RUxZSEROU3EtNmt5cFNMM1VaaA",
+   "id": "9095e645b5c23d5c0e10",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Sleep Health Among Black Adults in the United States (2015-2025): A Scoping Review - RAND",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwNmJscTA5c0xiTkhVOTFsVTh3MVk1QlJkTXlhb1Q0MlBBZ0d3di1IVHhmcUdWMjd6aFA1NXNhMzIwLUtuVVBQQVA2Q0xfODRWNXZQRTlDLUQySWo3ZndsNm52WkpwLURvZUZHRA",
+   "id": "4481c70c5f893eb63c92",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Mapping the terrain of AI in research - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWeDRIdm9oQkxXb1Rnckhva01tOWZDVXBJbGo4NE5fUU84Z3NCeG5peWd3emk4c3BkMUFuejE2WENMZkk0UWpHT3pxUzlqTk1Pc0F5WGxMeFBsM0FxX1dvYjMxOWlUNkRo",
+   "id": "ec9cdfe4138deb600240",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue",
+   "url": "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/",
+   "id": "06f1f601bdc7160512b2",
+   "tasks": [
+    "reportTitle",
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Hugs and hummus: Why Europe’s peacebuilding model is failing Palestinian civil society",
+   "url": "https://ecfr.eu/article/hugs-and-hummus-why-europes-peacebuilding-model-is-failing-palestinian-civil-society/",
+   "id": "4295257e16a7d764c21a",
+   "tasks": [
+    "reportTitle",
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "Chatham House",
+   "title": "How will regional dynamics impact Libya’s political process? - Chatham House",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGhVaGU0OTctUkV1MjBxZFczQ3hvRmFwU0IwQ2UxYWFzY3hFWUdONjBHMnZDRGlER1RjSnF0b3pHdFpBQ1pXLWhoT0VhZ1Z2MmdjdU5zZlN5SEdKVFJYR2Jldml2YWp1cmZ0R1dJQW9LcFRTVDliNFp2d2tqWExmTkJUVzRuYmFqbHlsUFFKWnZGSWN6WDh6VHhoQXF1LUt0XzBQczNPV1daLWdFUHU5cVVaQQ",
+   "id": "ce7cb98539f91cf72804",
+   "tasks": [
+    "reportTitle",
+    "study"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}

@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-18T07:04+08:00",
+ "generatedBeijing": "2026-12-18T16:40+08:00",
  "start": "2026-12-12",
  "end": "2026-12-18",
  "firstIndexed": {
   "cn": 63,
-  "en": 246,
-  "think": 128,
-  "news": 876
+  "en": 276,
+  "think": 215,
+  "news": 1023
  },
  "published": {
   "cn": 0,
-  "en": 24,
-  "think": 130,
-  "news": 1018
+  "en": 54,
+  "think": 190,
+  "news": 1165
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -21,94 +21,92 @@
   "think": 308,
   "news": 160
  },
- "journalCheck": "2026-12-16",
- "newsCheck": "2026-12-18 04:17",
- "thinkCheck": "2026-12-17",
+ "journalCheck": "2026-12-18",
+ "newsCheck": "2026-12-18 14:14",
+ "thinkCheck": "2026-12-18",
  "zeroOrFailedJournals": [],
- "zeroOrFailedFeeds": [
-  "SWP"
- ],
+ "zeroOrFailedFeeds": [],
  "manualSearchAll": 12,
- "missingTitlesAll": 205,
- "missingAcademicAnalysisAll": 2,
+ "missingTitlesAll": 469,
+ "missingAcademicAnalysisAll": 119,
  "topics": {
   "cn": [],
   "en": [
    [
     "外交政策",
+    9
+   ],
+   [
+    "冲突与和平",
     8
+   ],
+   [
+    "国际安全",
+    7
+   ],
+   [
+    "气候与环境",
+    6
+   ],
+   [
+    "区域一体化",
+    5
    ],
    [
     "国际组织",
     4
-   ],
-   [
-    "国际安全",
-    4
-   ],
-   [
-    "气候与环境",
-    3
-   ],
-   [
-    "国际秩序与战略",
-    3
-   ],
-   [
-    "军事议题",
-    3
    ]
   ],
   "think": [
    [
     "国际安全",
-    26
+    36
+   ],
+   [
+    "冲突与和平",
+    25
+   ],
+   [
+    "军事议题",
+    21
    ],
    [
     "国内政治与公共政策",
     18
    ],
    [
-    "军事议题",
-    16
-   ],
-   [
-    "冲突与和平",
-    14
+    "科技治理",
+    17
    ],
    [
     "外交政策",
-    13
-   ],
-   [
-    "科技治理",
     13
    ]
   ],
   "news": [
    [
     "冲突与和平",
-    138
+    148
    ],
    [
     "外交政策",
-    119
-   ],
-   [
-    "大国关系",
-    114
+    122
    ],
    [
     "国际安全",
-    107
+    115
+   ],
+   [
+    "大国关系",
+    115
    ],
    [
     "军事议题",
-    92
+    104
    ],
    [
     "前沿科技治理",
-    56
+    62
    ]
   ]
  },
@@ -230,67 +228,65 @@
   {
    "group": "think",
    "source": "Carnegie",
-   "title": "Greek-Turkish Rivalry Is No Longer Just About Greece and Türkiye - Carnegie Endowment for International Peace",
-   "alternate": "希腊与土耳其的竞争早已不只是两国之间的事",
-   "published": "2026-12-16",
-   "indexed": "2026-12-17",
+   "title": "One in Five Californians Expect to Move Due to Extreme Weather - Carnegie Endowment for International Peace",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
    "topics": [
-    "国际安全",
-    "大国关系"
+    "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGktYjM1aVctVGQ3c2NKZU01VWwtNklMM3ZBVlMtTGxoMVpYb1FuY0xaclhxVFVNUkhmVERlWXNPMGRaTmk0ZGppWkZoTjdxaW1lTmx5UG9hUFhfZy1PbjViREo0QXFYc2JOU3d3aGNYUW4zSkdWS2xpZUFndC1zNmtuZnJJTjI0dnpXcVJyNUptS3B4ZXN2dDh6OF9hZXJhbkRwTGpYV1VTWjEwRV9uQg"
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ24zRFUtaGkxRkY2QlIzMkdnWHdaaklaTmdFc0tfZVhWLXhHMnhIOVpSRnFIX1NZaU5xUnhjdEhHZmUwVzI5alBYVDVmN0Q4QkZoVm9zOTUwNVR2R2VGOEZfa0FZTDFXUWZ1cE52TnUxcEFkMFdjTzJrWHl3QzBhWjQ1V1ZHRjRTQWpydQ"
   },
   {
    "group": "think",
    "source": "RAND",
-   "title": "Cognitive Defense at Human Speed - RAND",
-   "alternate": "以人的速度开展认知防御",
-   "published": "2026-12-16",
-   "indexed": "2026-12-17",
+   "title": "RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance - RAND",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
    "topics": [
-    "国际安全"
+    "科技治理",
+    "前沿科技治理"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1Rrc20wZUNXY3BEQXFnMG5TNkNhVmNzVE9Rc3gzeGxROUNiVTFPWm15VHZhVjI5ODJoeWhDZ0J4NVc4aEltNVVuV1JnSFV4cS1GLV8tSndaeU8xUFNnTjJKRzBGekluX0dubUR5azRMSFVlT3p5QUlTdzY1WENodWxwMW5UbGVkdmc"
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RlBpS0VmMXZYN0U4WE4yZ1plc3B0SWY0SnBPaVRvYV9kSk9CM29WeWpuR242ZWRwbnh2RklHWFhWd1VXdDFQS2VGQ2NsaXpMSlFiNUJCcVI4RUxZSEROU3EtNmt5cFNMM1VaaA"
   },
   {
    "group": "think",
    "source": "ECFR",
-   "title": "When hedging fails: How the Iran war weakened Gulf states’ ties with China",
-   "alternate": "当对冲失灵：伊朗战争如何削弱海湾国家与中国的关系",
-   "published": "2026-12-16",
-   "indexed": "2026-12-17",
+   "title": "Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
    "topics": [
-    "大国关系",
-    "外交政策",
-    "能源与资源"
+    "区域一体化"
    ],
-   "url": "https://ecfr.eu/article/when-hedging-fails-how-the-iran-war-weakened-gulf-states-ties-with-china/"
+   "url": "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/"
+  },
+  {
+   "group": "think",
+   "source": "Chatham House",
+   "title": "The Road to 2028: America, the UK and Europe – what does the future hold for the Transatlantic Alliance? - Chatham House",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
+   "topics": [
+    "国际安全"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZYU25sMS1zODVMaWcxRWNEbmV5dVJ5X2t3OHVpdG9jeXlQYkhvRko1by0zNEphdWE3Z0JsMDduSk0tSVo0U2x1bHBkRDZrOTA5UV9JUGFVaTFnd1MxOVc5RTdiNDVVV3d5VWF1YUNTaWNBbGV0T2NPcG9PMnAwQ2lWOWMtVHhHNjZweGNLSEJPXzQzc3FZWFVDT2hfdlNCaVo2QUxaTFNCaGhQMUw4NWpwUXhaUHBYMnd0MTdKaG5fdw"
   },
   {
    "group": "think",
    "source": "IISS",
-   "title": "Global Security and Innovation Summit 2026: Reflections - The International Institute for Strategic Studies",
-   "alternate": "2026全球安全与创新峰会：回顾与思考",
-   "published": "2026-12-16",
-   "indexed": "2026-12-17",
+   "title": "Déjà vu: will France quit NATO’s integrated military command again? - The International Institute for Strategic Studies",
+   "alternate": null,
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
    "topics": [
     "国际安全",
-    "前沿科技治理"
+    "国际组织",
+    "军事议题"
    ],
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcEw2NzJGMzg4QnVhRWVqY1NpcnhJVkkwSEdTTEh4VHFkZVFpRWU1UkF0YUlrRlFLUUF4el9OMnRrdE9pZFhKWFVVSTc1RkZfRXB2bS1QV3dPNDVNOXRCNFJWWjVyOVFobWlGckx4UVZRWXN4QmxZVUVQYnFoWjl0cVQwc04tWjQtdnpKUHdBaTVGNjZSc1lZWWNvb2RJOW1HOXNEWVFQQTh4Z2FHRlpV"
-  },
-  {
-   "group": "think",
-   "source": "RUSI",
-   "title": "Does the UK National Cyber Action Plan Meet the ‘National Reckoning’? - Royal United Services Institute (RUSI)",
-   "alternate": "英国《国家网络行动计划》能否应对这场全国性反思？",
-   "published": "2026-12-16",
-   "indexed": "2026-12-17",
-   "topics": [
-    "科技治理",
-    "国内政治与公共政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYktUdVAzZmhFMlEyc29VUDltUVFJNzVURlQ5ZDhJRkJtZWF3dWV6RFU4T1lZNFk2a2llbHBjVE1oeWYzZHhoQzUzckxiNkxsanl2MVVxM1ZHbGpMN1k3b1E2RzFKOXh3Vy1YMW11blN5VDk5NXVHeUhpT0dNd0RTbEVHWkVIbk8wWE84U2tlWl9MNlFiVDNOZ004VmRhU0FQeFE"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE"
   },
   {
    "group": "news",

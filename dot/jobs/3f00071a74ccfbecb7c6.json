@@ -1,0 +1,317 @@
+{
+ "batch": "3f00071a74ccfbecb7c6",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+   "id": "63006935bc6924d13205",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+   "id": "fbad050914c0f8bc2da3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+   "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+   "id": "a98d1051c6d587ceaeb9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+   "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+   "id": "766c816434a06c4c01f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
+   "url": "https://www.foxnews.com/world/lukashenko-threatens-fire-russian-oreshnik-missile-hours-us-envoys-belarus-exit",
+   "id": "63d506281b283893b480",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+   "url": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
+   "id": "e35fb905ccc3e8310da1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
+   "url": "https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
+   "id": "48b735edc37fd6adc88e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美在内蒙古｜热乎内蒙古味儿",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853241.html",
+   "id": "1ba388eb838cd3081689",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Sicily to offer €500 a month to stop young people leaving",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
+   "id": "83cf66e3c7daacfdec44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+   "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+   "id": "0858b7c78235c9ec34ae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "South African refugees in US live between hope and regret",
+   "url": "https://www.dw.com/en/south-african-refugees-in-us-live-between-hope-and-regret/a-80247126",
+   "id": "21dce42d0e1939affb75",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Could Trump push for military intervention in Cuba?",
+   "url": "https://www.dw.com/en/could-trump-push-for-military-intervention-in-cuba/a-80242821",
+   "id": "26e76a91aa365458215f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "实控人成惯犯，倍轻松再曝3600万资金被占用",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZU0x3WUJ4SF9Wam9rdEVHQ0lNNF95SEFGTVZVQkdCOFd5dHJqTFZwMUloWHVRX3J1dXJDbzg5eDRqVm9IbUJsLWFleHd3MFRfaWIya2lIZHBsY0dkTFdmRFEyMWk",
+   "id": "34bdf892bfe4913c9463",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US weekly jobless claims lowest in more than 57 years",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXNUUWtWVVpKYmtsVmlGRklJbVVVQzV3Qm04a3hEX2xYUnBHV09ud0drTGJrcXpuWGhjXzY2bEpRbExNUHJBQ3hLSXdOX3FtLVRiNTNVdzNzcnlRczJCMUJiaUctMExQRHMtdFRuMVBhZGN4OXJuY3F3QVFxZm1Sc0lQMGRMRHozXzFpVFAtLVJ2VE90RHMxSmRpZw",
+   "id": "19dda55a04ff74a205d6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y",
+   "id": "453196b5ab76f4333c95",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sara Duterte out of 2028 race: Takeaways from Philippines impeachment trial",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTEh2S3BHcUsyemtiWGVVWklUd1ZrNzVZel9pNzBFRkpMeDFyV3hIMUFWaTVWNEJndU0wS1BYaGRsMkM3LUVMNmNZUmJCLXlnRHhQTTI4X2dCcXlYS0lRZDhIb2FCZDhXM3NaNFBVVzFXWFlHUXo2ckFGSkR0VS1fVWxXTkFNVEN0aldUN2VZWmhzdm4wTHBnRndPNlRScGZSMXVRN3BLT2xKRC1DM1ByTF93b3VKbTF1a1ZwcmhB",
+   "id": "1c92513eb5ea8b3cc8d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China's Liaoning aircraft carrier sets record with over two months of far-sea training, state media reports",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMm41WV8wNDZyeERjaHV5SGFybU9oQWdlSmZqdWhoLUVXVHZMVXFHNkxFMXo4cnRydGRrWHpNQlM2VTI4T3lTNlV4cGw2OEtRNzg3czJWUXphWUNjdkZKR25mTDhfTW1jUGlfcEpiSGdhWXJJUUxEZzBpUzFKS0RTOFUzNzRoYkZSYVI0YVlHYzAtNnEzUW4wSEhFM3QwM1NRRkRGaVFvN1Qxd1hjUnUwVEN6LU1acEMyTXlsQjFn",
+   "id": "6b36c6dcd0c1d4b6559e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "战略引领，2026年中美元首互动的重要时刻",
+   "url": "https://www.news.cn/world/20261217/981c8322fa58404db62e7a1585eac1c1/c.html",
+   "id": "da217492e7325e0c0ff9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Finland says Russian intelligence targeted government workers’ Signal accounts",
+   "url": "https://abcnews.com/International/wireStory/finland-russian-intelligence-targeted-government-workers-signal-accounts-139000921",
+   "id": "aea806f8bba6129a4726",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "ICC unseals arrest warrants for Venezuelan officials in crimes against humanity probe",
+   "url": "https://abcnews.com/International/wireStory/icc-unseals-arrest-warrants-2-venezuelan-officials-crimes-138999903",
+   "id": "2dbc34dfaa938469ba5f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Argentina scraps presidential primaries, boosting Milei's reelection bid",
+   "url": "https://abcnews.com/International/wireStory/argentina-scraps-presidential-primaries-boosting-mileis-reelection-bid-138986054",
+   "id": "84bed19b140bb9219e73",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Congo suspends French-language broadcaster over report on Belgian probe involving president’s family",
+   "url": "https://abcnews.com/International/wireStory/congo-suspends-french-language-broadcaster-report-belgian-probe-138985636",
+   "id": "3e7a90e10c656573148b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "《2024-2025年肯尼亚中资企业社会责任报告》发布",
+   "url": "https://world.people.com.cn/n1/2026/1217/c1002-40853362.html",
+   "id": "0c8bacce3ee610f28aa8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "纪录片《同心而行丨掌心与土地》",
+   "url": "https://www.news.cn/world/20261217/31551184840b472cb20f867e6b2a4d58/c.html",
+   "id": "b9d761e2f426af69bd06",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T16:40+08:00"
+}
