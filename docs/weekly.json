@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-18T18:48+08:00",
+ "generatedBeijing": "2026-12-18T20:16+08:00",
  "start": "2026-12-12",
  "end": "2026-12-18",
  "firstIndexed": {
   "cn": 63,
   "en": 276,
   "think": 215,
-  "news": 1023
+  "news": 816
  },
  "published": {
   "cn": 0,
   "en": 54,
   "think": 190,
-  "news": 1165
+  "news": 958
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -27,7 +27,8 @@
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 12,
- "missingTitlesAll": 324,
+ "pendingTitles": 207,
+ "missingTitlesAll": 207,
  "missingAcademicAnalysisAll": 119,
  "topics": {
   "cn": [],
@@ -85,28 +86,28 @@
   ],
   "news": [
    [
-    "冲突与和平",
-    157
-   ],
-   [
     "外交政策",
-    153
+    150
    ],
    [
-    "国际安全",
-    122
+    "冲突与和平",
+    146
    ],
    [
     "大国关系",
-    122
+    121
+   ],
+   [
+    "国际安全",
+    107
    ],
    [
     "军事议题",
-    103
+    84
    ],
    [
-    "前沿科技治理",
-    64
+    "国际组织",
+    57
    ]
   ]
  },
@@ -229,7 +230,7 @@
    "group": "think",
    "source": "Carnegie",
    "title": "One in Five Californians Expect to Move Due to Extreme Weather - Carnegie Endowment for International Peace",
-   "alternate": null,
+   "alternate": "五分之一的加州居民预计将因极端天气搬家",
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
@@ -241,7 +242,7 @@
    "group": "think",
    "source": "RAND",
    "title": "RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance - RAND",
-   "alternate": null,
+   "alternate": "随机对照试验与人类能力提升研究：前沿人工智能治理的方法挑战与实践方案",
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
@@ -254,7 +255,7 @@
    "group": "think",
    "source": "ECFR",
    "title": "Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue",
-   "alternate": null,
+   "alternate": "电话响起之前：欧盟为何应重启塞尔维亚与科索沃的对话",
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
@@ -266,7 +267,7 @@
    "group": "think",
    "source": "Chatham House",
    "title": "The Road to 2028: America, the UK and Europe – what does the future hold for the Transatlantic Alliance? - Chatham House",
-   "alternate": null,
+   "alternate": "通往2028年之路：美国、英国与欧洲的跨大西洋联盟前景如何？",
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
@@ -278,7 +279,7 @@
    "group": "think",
    "source": "IISS",
    "title": "Déjà vu: will France quit NATO’s integrated military command again? - The International Institute for Strategic Studies",
-   "alternate": null,
+   "alternate": "似曾相识：法国会再次退出北约一体化军事指挥体系吗？",
    "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
@@ -290,77 +291,83 @@
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
-   "alternate": null,
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "source": "央视网",
+   "title": "2029年国际奥委会全会候选举办地提名公布",
+   "alternate": "Candidate Hosts Announced for the 2029 International Olympic Committee Session",
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
-    "国际组织",
-    "军事议题"
+    "国际组织"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml"
+   "url": "https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "alternate": null,
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "alternate": "机构称，叙利亚南部四名联合国维和人员死于以方袭击",
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
-    "气候与环境"
+    "国际组织",
+    "冲突与和平",
+    "军事议题"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "alternate": "英国外交官呼吁公布联合国关于阿联酋在苏丹内战中所扮演角色的报告",
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
+   "topics": [
+    "国际组织",
+    "外交政策",
+    "冲突与和平"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Israel-Syria security deal in high demand, but details still unclear",
-   "alternate": null,
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "title": "Ukraine wants to boost mobilization despite war fatigue",
+   "alternate": "尽管厌战情绪蔓延，乌克兰仍希望加强动员",
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
-    "国际安全"
+    "冲突与和平",
+    "军事议题"
    ],
-   "url": "https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898"
+   "url": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Iran attacks most tankers in single day since start of war",
-   "alternate": null,
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+   "alternate": "以方袭击致叙利亚境内四名联合国维和人员死亡：目前已知情况",
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
-    "国际安全",
-    "冲突与和平"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
-  },
-  {
-   "group": "news",
-   "source": "TWZ",
-   "title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
-   "alternate": null,
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
-   "topics": [
+    "国际组织",
+    "冲突与和平",
     "军事议题"
    ],
-   "url": "https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark"
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
   },
   {
    "group": "news",
-   "source": "Reuters",
-   "title": "EXCLUSIVE: US State Dept takes systems offline after 'potential security incident,' internal memo shows",
-   "alternate": null,
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "source": "澎湃新闻",
+   "title": "以军误击联合国哨所致人死伤，以方披露初步调查结果",
+   "alternate": "Israeli Military Says It Mistakenly Struck a UN Post, Causing Casualties; Israel Releases Preliminary Findings",
+   "published": "2026-12-17",
+   "indexed": "2026-12-17",
    "topics": [
-    "国际安全"
+    "国际组织",
+    "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34717123"
   }
  ],
  "books": {

@@ -35,6 +35,8 @@ def build():
     now=dt.datetime.now(TZ)
     start=str(now.date()-dt.timedelta(days=6))
     end=str(now.date())
+    queue=BASE/'dot/pending-titles.json'
+    waiting=sum(map(len,json.loads(queue.read_bytes()).values())) if queue.exists() else 0
     papers=load('year-data')
     feeds=load('feeds')
     items=papers+feeds['items']
@@ -52,7 +54,8 @@ def build():
            'zeroOrFailedJournals':[s for s,n in health['counts'].items() if n<=0],
            'zeroOrFailedFeeds':[s for s,v in feeds['status'].items() if v[1]<=0],
            'manualSearchAll':sum(bool(r.get('directUnavailable')) for r in papers),
-           'missingTitlesAll':sum(not titles.get(r['url']) for r in items),
+           'pendingTitles':waiting,
+           'missingTitlesAll':waiting+sum(not titles.get(r['url']) for r in items),
            'missingAcademicAnalysisAll':sum(not r.get('study') for r in items if group(r)!='news'),
            'topics':{},'reading':[]}
     bookfile=DOCS/'books.js'

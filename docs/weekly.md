@@ -6,7 +6,7 @@
 | 中文期刊 | 63 | 0 |
 | 外文期刊 | 276 | 54 |
 | 智库 | 215 | 190 |
-| 新闻 | 1023 | 1165 |
+| 新闻 | 816 | 958 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -33,22 +33,22 @@
 按发表日统计，议题可以重叠。国际安全 36 条、冲突与和平 25 条、军事议题 21 条、国内政治与公共政策 18 条、科技治理 17 条、外交政策 13 条
 
 - [为美国供电：规划、定价与合作伙伴关系](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFhLblBUdUk5aEVpcEtCWVJhaFZaSGVENE9zdldVOHc3X05rSEJPdGJoVUJUTVhEckZTRVpud3RWRUdrZFFld0RHUTRDTDRCYkZ1UHAxaTBTdTBuQnlPQjRDcDhmQW1jNXc2ZzJTd1M4S1FlZGVGcm1qU29ZanQwcmZSMDM) · CSIS · 2026-12-17
-- [One in Five Californians Expect to Move Due to Extreme Weather - Carnegie Endowment for International Peace](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ24zRFUtaGkxRkY2QlIzMkdnWHdaaklaTmdFc0tfZVhWLXhHMnhIOVpSRnFIX1NZaU5xUnhjdEhHZmUwVzI5alBYVDVmN0Q4QkZoVm9zOTUwNVR2R2VGOEZfa0FZTDFXUWZ1cE52TnUxcEFkMFdjTzJrWHl3QzBhWjQ1V1ZHRjRTQWpydQ) · Carnegie · 2026-12-17
-- [RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance - RAND](https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RlBpS0VmMXZYN0U4WE4yZ1plc3B0SWY0SnBPaVRvYV9kSk9CM29WeWpuR242ZWRwbnh2RklHWFhWd1VXdDFQS2VGQ2NsaXpMSlFiNUJCcVI4RUxZSEROU3EtNmt5cFNMM1VaaA) · RAND · 2026-12-17
-- [Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue](https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/) · ECFR · 2026-12-17
-- [The Road to 2028: America, the UK and Europe – what does the future hold for the Transatlantic Alliance? - Chatham House](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZYU25sMS1zODVMaWcxRWNEbmV5dVJ5X2t3OHVpdG9jeXlQYkhvRko1by0zNEphdWE3Z0JsMDduSk0tSVo0U2x1bHBkRDZrOTA5UV9JUGFVaTFnd1MxOVc5RTdiNDVVV3d5VWF1YUNTaWNBbGV0T2NPcG9PMnAwQ2lWOWMtVHhHNjZweGNLSEJPXzQzc3FZWFVDT2hfdlNCaVo2QUxaTFNCaGhQMUw4NWpwUXhaUHBYMnd0MTdKaG5fdw) · Chatham House · 2026-12-17
-- [Déjà vu: will France quit NATO’s integrated military command again? - The International Institute for Strategic Studies](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE) · IISS · 2026-12-17
+- [五分之一的加州居民预计将因极端天气搬家](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ24zRFUtaGkxRkY2QlIzMkdnWHdaaklaTmdFc0tfZVhWLXhHMnhIOVpSRnFIX1NZaU5xUnhjdEhHZmUwVzI5alBYVDVmN0Q4QkZoVm9zOTUwNVR2R2VGOEZfa0FZTDFXUWZ1cE52TnUxcEFkMFdjTzJrWHl3QzBhWjQ1V1ZHRjRTQWpydQ) · Carnegie · 2026-12-17
+- [随机对照试验与人类能力提升研究：前沿人工智能治理的方法挑战与实践方案](https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RlBpS0VmMXZYN0U4WE4yZ1plc3B0SWY0SnBPaVRvYV9kSk9CM29WeWpuR242ZWRwbnh2RklHWFhWd1VXdDFQS2VGQ2NsaXpMSlFiNUJCcVI4RUxZSEROU3EtNmt5cFNMM1VaaA) · RAND · 2026-12-17
+- [电话响起之前：欧盟为何应重启塞尔维亚与科索沃的对话](https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/) · ECFR · 2026-12-17
+- [通往2028年之路：美国、英国与欧洲的跨大西洋联盟前景如何？](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZYU25sMS1zODVMaWcxRWNEbmV5dVJ5X2t3OHVpdG9jeXlQYkhvRko1by0zNEphdWE3Z0JsMDduSk0tSVo0U2x1bHBkRDZrOTA5UV9JUGFVaTFnd1MxOVc5RTdiNDVVV3d5VWF1YUNTaWNBbGV0T2NPcG9PMnAwQ2lWOWMtVHhHNjZweGNLSEJPXzQzc3FZWFVDT2hfdlNCaVo2QUxaTFNCaGhQMUw4NWpwUXhaUHBYMnd0MTdKaG5fdw) · Chatham House · 2026-12-17
+- [似曾相识：法国会再次退出北约一体化军事指挥体系吗？](https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE) · IISS · 2026-12-17
 
 ## 新闻
 
-按发表日统计，议题可以重叠。冲突与和平 157 条、外交政策 153 条、国际安全 122 条、大国关系 122 条、军事议题 103 条、前沿科技治理 64 条
+按发表日统计，议题可以重叠。外交政策 150 条、冲突与和平 146 条、大国关系 121 条、国际安全 107 条、军事议题 84 条、国际组织 57 条
 
-- [普京表示将回应北约遏制 在受威胁方向部署兵力](https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml) · 中国新闻网 · 2026-12-18
-- [Five countries first to receive cash from UN loss and damage climate fund](https://www.bbc.co.uk/news/articles/c699eeg377vgo) · BBC · 2026-12-18
-- [Israel-Syria security deal in high demand, but details still unclear](https://www.dw.com/en/israel-syria-security-deal-in-high-demand-but-details-still-unclear/a-80256898) · DW · 2026-12-18
-- [Iran attacks most tankers in single day since start of war](https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war) · Al Jazeera · 2026-12-18
-- [EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark](https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark) · TWZ · 2026-12-18
-- [EXCLUSIVE: US State Dept takes systems offline after 'potential security incident,' internal memo shows](https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA) · Reuters · 2026-12-18
+- [2029年国际奥委会全会候选举办地提名公布](https://news.cctv.com/2026/12/17/ARTI1M08yXwHtRoEyENID77j261217.shtml) · 央视网 · 2026-12-17
+- [机构称，叙利亚南部四名联合国维和人员死于以方袭击](https://www.bbc.co.uk/news/articles/c6j9mkke711no) · BBC · 2026-12-17
+- [英国外交官呼吁公布联合国关于阿联酋在苏丹内战中所扮演角色的报告](https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war) · The Guardian · 2026-12-17
+- [尽管厌战情绪蔓延，乌克兰仍希望加强动员](https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135) · DW · 2026-12-17
+- [以方袭击致叙利亚境内四名联合国维和人员死亡：目前已知情况](https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know) · Al Jazeera · 2026-12-17
+- [以军误击联合国哨所致人死伤，以方披露初步调查结果](https://www.thepaper.cn/newsDetail_forward_34717123) · 澎湃新闻 · 2026-12-17
 
 ## 学术书籍
 
@@ -57,4 +57,4 @@
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-18，新闻采集时间 2026-12-18 14:14。
-全库待补译题名 324 条，待分类学术和智库记录 119 条，仅可手动检索的外文期刊记录 12 条。
+全库待补译题名 207 条，待分类学术和智库记录 119 条，仅可手动检索的外文期刊记录 12 条。

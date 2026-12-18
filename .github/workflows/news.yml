@@ -26,6 +26,7 @@ jobs:
           git config user.name 'IR Weekly'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python -m pip install requests beautifulsoup4 lxml
+      - run: python scripts/title_gate.py restore
       - name: Reserve independent provider budgets
         id: hold
         if: github.event_name == 'workflow_dispatch' && vars.IR_AI_MODE == 'legacy'
@@ -60,6 +61,7 @@ jobs:
       - name: Publish news and settle usage
         if: (github.event_name == 'schedule' && success()) || (github.event_name == 'workflow_dispatch' && always() && (steps.hold.outcome == 'success' || vars.IR_AI_MODE != 'legacy'))
         run: |
-          git add docs
+          python scripts/title_gate.py stage
+          git add docs dot/pending-titles.json
           git add -u -- .
           git diff --cached --quiet || (git commit -m 'Update news, event digests and translations' && git push)

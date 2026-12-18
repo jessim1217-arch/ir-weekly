@@ -31,11 +31,13 @@ jobs:
         env:
           ARCHIVE: ${{ secrets.IR_ARCHIVE_KEY }}
         run: |
+          python scripts/title_gate.py restore
           python scripts/collect.py
           if [[ "$(date -u +%u)" == 5 || "${{ inputs.mode }}" == weekly ]]; then
             IR_ARCHIVE_KEY="$ARCHIVE" python scripts/journals.py
            fi
-          git add docs scripts/source.bin
+          python scripts/title_gate.py stage
+          git add docs scripts/source.bin dot/pending-titles.json
           git diff --cached --quiet || (git commit -m 'Refresh public indexes' && git push)
       - name: Reserve budget
         id: reserve

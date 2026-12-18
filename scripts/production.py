@@ -16,6 +16,7 @@ import deepseek_news as ds
 import news
 import qwen
 import titles
+import title_gate
 from archive_ir import pack, unpack
 from collect import load, save, day, sources, B, requests, urlsplit
 
@@ -43,6 +44,7 @@ def state():
     global papers, feeds, lang, names, src, translated, prior, index, inbox
     papers = load('year-data', [])
     feeds = load('feeds', {})
+    title_gate.restore(papers, feeds)
     lang = load('language', {})
     names = load('titles', {})
     src = unpack('scripts/source.bin')
@@ -54,6 +56,7 @@ def state():
 def persist():
     if book_db is not None:
         book_review.release(book_db,book_pending)
+    title_gate.stage(papers, feeds, names)
     save('year-data','yearData',papers)
     save('feeds','feeds',feeds)
     titles.save(names)
@@ -73,7 +76,7 @@ REPORT_LICENSE = r'https://creativecommons\.org/licenses/by(-nc)?/4.0/?'
 REPORT_FIELDS = {'reportTitle','reportReview'}
 
 def valid_title(title, alternate):
-    return isinstance(alternate,str) and titles.valid(alternate,bool(re.search('[一-龥]',title)))
+    return title_gate.valid(title, alternate)
 
 def licensed_report_abstract(v):
     original=v.get('original')
@@ -98,7 +101,7 @@ def prepare():
         todo=[]
         if k=='think':
             if not valid_title(r['title'],names.get(u)):todo.append('reportTitle')
-        elif not names.get(u):todo.append('translation')
+        elif not valid_title(r["title"],names.get(u)):todo.append('translation')
         if k=='news':
             if 'newsTopics' not in r:todo.append('topics')
             if r.get('eventChecked') is False or ('topics' in todo and not r.get('eventChecked')):todo.append('events')
@@ -116,19 +119,32 @@ def prepare():
                 (licensed_report_abstract(v) or (u not in src and not v.get('summary')))):
                 todo.append('reportReview')
         if not todo:continue
+        # Prioritize the title in its own lightweight pass for held articles.
+        if k!='news' and todo[0] in ('translation','reportTitle') and r.get('_awaitTitle'):
+            todo=todo[:1]
+            row.pop('original',None)
         row.update(tasks=todo,date=briefing.published(r))
         row['id']=digest(row)
         buckets['report' if REPORT_FIELDS.intersection(todo) else 'news' if k=='news' else 'academic'].append(row)
     buckets['book']=book_review.book_jobs(book_pending,active,digest)
     inbox['generated']=NOW.isoformat(timespec='minutes')
-    for category,rows in buckets.items():
-        n=24 if category=='news' else 6
+    def quick(x):
+        return x.get('tasks') in (['translation'],['reportTitle'])
+    batches=[]
+    for category,group in buckets.items():
+        batches.append((category,[x for x in group if quick(x)],18))
+        batches.append((category,[x for x in group if not quick(x)],24 if category=='news' else 6))
+    for category,rows,n in batches:
         for i in range(0,len(rows),n):
             body=dict(category=category,records=rows[i:i+n],created=inbox['generated'])
             batch=digest(body)
             write(jobfile(batch),dict(batch=batch,**body))
             inbox['jobs'].append(dict(batch=batch,category=category,count=len(body['records']),
                file=jobfile(batch).as_posix(),deadline=deadline(NOW)))
+    def priority(job):
+        batch_rows=json.loads(jobfile(job['batch']).read_bytes())['records']
+        return (not all(map(quick,batch_rows)), job['deadline'])
+    inbox['jobs'].sort(key=priority)
     write(INBOX,inbox)
     print('Dot queue',len(inbox['jobs']),'batches',sum(j['count'] for j in inbox['jobs']),'records')
 
@@ -181,9 +197,9 @@ def apply_field(x,y,f):
         if f=='reportTitle':
             if x.get('group')!='think':return False
             if valid_title(x['title'],names.get(u)):return True
-        elif names.get(u):return True
+        elif valid_title(x["title"],names.get(u)):return True
         t=y.get('translation')
-        if clean(t,2,800) and titles.valid(t,bool(re.search('[一-龥]',x['title']))):
+        if clean(t,2,800) and valid_title(x["title"],t):
             names[u]=t.strip()
             return True
     if f=='study':return bool(r.get('study')) or add_study(r,x,y)
@@ -338,7 +354,7 @@ def backup_mt(plan,client):
             if f not in MT:continue
             try:
                 if f=='bookTitle':book_review.fallback(book_pending,u,f,client,zh)
-                if f=='translation' and not names.get(u):
+                if f=='translation' and not valid_title(index[u]['title'],names.get(u)):
                     title=index[u]['title']
                     t=client.ask(title,target='English' if re.search('[一-龥]',title) else 'Chinese')
                     apply_field(index[u],{'translation':t},f)

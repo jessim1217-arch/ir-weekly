@@ -30,6 +30,36 @@ class DotTests(unittest.TestCase):
         with patch.object(p,'receipt',return_value=answer),patch.dict(p.os.environ,{'GITHUB_OUTPUT':''}):
             p.merge()
         return json.loads(p.PLAN.read_bytes())
+    def test_title_gate_roundtrip(self):
+        gate=p.title_gate
+        self.report_fixture()
+        items=[self.r]
+        with patch.object(gate,'QUEUE',p.ROOT/'held.json'):
+            feeds={'items':items}
+            gate.stage([],feeds,{self.u:'译名待补'})
+            self.assertFalse(items)
+            gate.restore([],feeds)
+            gate.restore([],feeds)
+            self.assertEqual(len(items),1)
+            p.index[self.u]=items[0]
+            x=self.job()
+            self.assertEqual(x['tasks'],['reportTitle'])
+            self.merge(dict(records=[self.answer]))
+            gate.stage([],feeds,p.names)
+            self.assertEqual(items[0]['url'],self.u)
+            self.assertNotIn('_awaitTitle',items[0])
+            p.prepare()
+            j=p.inbox['jobs'][0]
+            self.assertEqual(json.loads(p.jobfile(j['batch']).read_bytes())['records'][0]['tasks'],['reportReview'])
+
+    def test_title_direction(self):
+        valid=p.title_gate.valid
+        self.assertTrue(valid('Lost in translation','在翻译中迷失'))
+        self.assertFalse(valid('US policy','US policy'))
+        self.assertFalse(valid('US policy','译名待补'))
+        self.assertFalse(valid('美国政策','美国政策研究'))
+        self.assertTrue(valid('美国政策','US policy'))
+
     def test_complete(self):
         self.job()
         self.assertEqual(self.merge(dict(records=[self.answer],events=[])),{})
