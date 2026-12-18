@@ -1,0 +1,47 @@
+{
+  "batch": "b3afbb077ddeffb58f3c",
+  "records": [
+    {
+      "id": "cf257f30a8200c4a6cc4",
+      "status": "unavailable"
+    },
+    {
+      "id": "dc0a45ef388eadbc59c2",
+      "status": "verified",
+      "date": "2026-05-19",
+      "edition": "纸质出版",
+      "publisherPage": "https://mitpress.mit.edu/9780262053525/private-power-and-democracys-decline/",
+      "translation": "私人权力与民主衰落：如何让资本主义支持民主",
+      "summary": "作者以美国为主要分析对象，追问技术变化为何使市场竞争不足以消除垄断。书中认为，市场优势可能长期集中并转化为政治不平等，削弱民主制度；作者据此审视市场规则和公共政策应如何限制私人权力。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "09eec0b6c6f580dd3023",
+      "status": "unavailable"
+    },
+    {
+      "id": "3aca1a598b6292d865e0",
+      "status": "verified",
+      "date": "2026-04-28",
+      "edition": "纸质出版",
+      "publisherPage": "https://yalebooks.co.uk/book/9780300279528/we-have-come-to-be-destroyed/",
+      "translation": "我们来此是为了被摧毁：在冷战时期的英国长大",
+      "summary": "作者从儿童和青少年的视角重读英国冷战史。她把战后人们对独立、负责的成年公民的期待与针对未成年人的严格规训对照，考察儿童如何被视为脆弱或偏离常规，以及这种观念怎样影响他们表达意见和参与公共生活。",
+      "basis": "出版社书介",
+      "subjects": [
+        "政治学"
+      ]
+    },
+    {
+      "id": "97aa1805f153abf8cd75",
+      "status": "unavailable"
+    },
+    {
+      "id": "366d11ca6b32ef6f5d17",
+      "status": "excluded"
+    }
+  ]
+}
