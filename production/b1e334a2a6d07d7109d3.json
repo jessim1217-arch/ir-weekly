@@ -1,0 +1,143 @@
+{
+  "batch": "b1e334a2a6d07d7109d3",
+  "records": [
+    {
+      "id": "ef0dd4576cbcf484bde8",
+      "translation": "European Central Bank Raises Its Three Key Interest Rates by 25 Basis Points",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "afb4ea06d932fc64e536",
+      "translation": "President Xi Jinping’s Time at the G20 Summit",
+      "topics": [
+        "全球治理",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "2e01a72ad66904f75f96",
+      "translation": "Foreign Ministry: 2026 Was a Year of Perseverance and Progress for China–Russia Relations",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "c68d8fc78f29c3d037cb",
+      "translation": "Japanese Civic Groups Oppose Government Revisions to the Three Security Documents and the Expansion of Armaments",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "3f2e9df43e707cf62137",
+      "translation": "EU Adopts 22nd Round of Sanctions Against Russia",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "42bc4e5da2bf7abfaa74",
+      "translation": "Russia Says It Will Take All Measures to Protect Kaliningrad",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "780699250c69bd394968",
+      "translation": "Country Watch: Palestinian Olive Growers Face Repeated Attacks as Clashes Between Palestinians and Israelis Intensify",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "10976fa84c52d5fa7fbd",
+      "translation": "Teachers Are Explicitly Barred From Accepting Gifts. Why Are Parents Still So Eager to Give Them?",
+      "topics": []
+    },
+    {
+      "id": "09b056b5543ba838a280",
+      "translation": "With So Much Turmoil in America, Why Is It Still Number One in the World?",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "7bf8402ce413d6449494",
+      "translation": "Trump Says at the G20 He Is Willing to Export More Chips to China. Behind That Statement Is Another, More Complex Conflict Within the United States",
+      "topics": [
+        "大国关系",
+        "国际贸易",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "e955ef58d3f9ac2f50b2",
+      "translation": "Wade Into a Confrontation With China Alongside Japan’s Self-Defense Forces Over a Dozen or So Planes? Honda Would Rather Not",
+      "topics": [
+        "大国关系",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "欧洲央行上调三项关键利率",
+      "summary": "据新华社报道，欧洲中央银行将三项关键利率分别上调二十五个基点。",
+      "topics": [
+        "金融与投资"
+      ],
+      "ids": [
+        "ef0dd4576cbcf484bde8"
+      ]
+    },
+    {
+      "name": "日本民间团体反对修订安保三文件",
+      "summary": "日本民间团体反对政府修订三份安全保障文件，并对扩张军备的方向表达异议。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "c68d8fc78f29c3d037cb"
+      ]
+    },
+    {
+      "name": "欧盟通过对俄第22轮制裁",
+      "summary": "欧盟通过针对俄罗斯的第22轮制裁。报道标题未列出本轮制裁的具体执行安排。",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ],
+      "ids": [
+        "3f2e9df43e707cf62137"
+      ]
+    },
+    {
+      "name": "俄方称将采取措施保护加里宁格勒",
+      "summary": "俄方表示将采取一切措施保护加里宁格勒，报道标题未披露俄方拟采取的具体措施。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "42bc4e5da2bf7abfaa74"
+      ]
+    },
+    {
+      "name": "特朗普就对华芯片出口表态",
+      "summary": "据观察者网报道，特朗普在二十国集团峰会上表示愿向中国出口更多芯片；表态不等于政策已调整。",
+      "topics": [
+        "大国关系",
+        "国际贸易",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "7bf8402ce413d6449494"
+      ]
+    }
+  ]
+}
