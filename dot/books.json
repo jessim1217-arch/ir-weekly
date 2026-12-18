@@ -130,23 +130,6 @@
   "attempts": 1,
   "retry": "2026-12-24"
  },
- "10.1515/9783111603179": {
-  "doi": "10.1515/9783111603179",
-  "isbn": [
-   "9783111598802",
-   "9783111603179",
-   "9783111603919"
-  ],
-  "source": "De Gruyter",
-  "title": "Elite Sport Governance of China during the Cultural Revolution: The Unbearable Glory of Pursuing Maoist Sport",
-  "author": "Y. Andrew Hao, Jörg Krieger",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-30",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111603179/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9783112287057": {
   "doi": "10.1515/9783112287057",
   "isbn": [
@@ -162,41 +145,10 @@
   ],
   "date": "2026-11-27",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112287057/html",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009389266": {
-  "doi": "10.1017/9781009389266",
-  "isbn": [
-   "9781009389266",
-   "9781009389259",
-   "9781009389211"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Trust in Crisis?: How Trust, Mistrust and Distrust Shape Democratic Governance",
-  "author": "Will Jennings, Daniel Devine, Viktor Valgarðsson, Jennifer Gaskell, Gerry Stoker",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-28",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009389266/type/book",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009687461": {
-  "doi": "10.1017/9781009687461",
-  "isbn": [
-   "9781009687461",
-   "9781009687423",
-   "9781009687447"
-  ],
-  "source": "Cambridge University Press",
-  "title": "American Exceptionalism?: Nationalization and Polarization in Fifteen Democracies",
-  "author": "Frederik Hjorth, Daniel J. Hopkins, Gall Olle Sigler",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-26",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009687461/type/element",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-02-13",
+  "status": "forthcoming"
  },
  "10.4324/9781003746744": {
   "doi": "10.4324/9781003746744",
@@ -300,7 +252,9 @@
   ],
   "date": "2026-12-10",
   "url": "https://www.taylorfrancis.com/books/9781003711889",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25"
  },
  "10.4324/9781042048083": {
   "doi": "10.4324/9781042048083",
@@ -345,7 +299,10 @@
   ],
   "date": "2026-12-09",
   "url": "https://www.taylorfrancis.com/books/9781042054077",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25",
+  "status": "excluded"
  },
  "10.4324/9781042050109": {
   "doi": "10.4324/9781042050109",
@@ -931,22 +888,6 @@
   "attempts": 1,
   "retry": "2026-12-23"
  },
- "10.1515/9780691284927": {
-  "doi": "10.1515/9780691284927",
-  "isbn": [
-   "9780691284927"
-  ],
-  "source": "Princeton University Press",
-  "title": "Governing Growth: The Postwar Transformations of Capitalism and Democracy",
-  "author": "Peter A. Hall",
-  "subjects": [
-   "国际关系史",
-   "政治学"
-  ],
-  "date": "2026-09-22",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9783110715491": {
   "doi": "10.1515/9783110715491",
   "isbn": [
@@ -1049,21 +990,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112245262/html",
   "seen": "2026-12-16"
  },
- "10.1515/9780691288864": {
-  "doi": "10.1515/9780691288864",
-  "isbn": [
-   "9780691288864"
-  ],
-  "source": "Princeton University Press",
-  "title": "Die Your Own Death: Walt Whitman’s Existential Democracy",
-  "author": "Jack Turner",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-01",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9783689243180": {
   "doi": "10.1515/9783689243180",
   "isbn": [
@@ -1110,7 +1036,9 @@
   ],
   "date": "2026-08-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25"
  },
  "10.1515/9781501788437": {
   "doi": "10.1515/9781501788437",
@@ -1125,7 +1053,9 @@
   ],
   "date": "2026-08-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25"
  },
  "10.1515/9781501787423": {
   "doi": "10.1515/9781501787423",
@@ -1202,7 +1132,9 @@
   ],
   "date": "2026-07-28",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25"
  },
  "10.1515/9781503647190": {
   "doi": "10.1515/9781503647190",
@@ -1217,7 +1149,9 @@
   ],
   "date": "2026-07-21",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25"
  },
  "10.1515/9783111380889": {
   "doi": "10.1515/9783111380889",
@@ -8616,38 +8550,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780197926505.001.0001": {
-  "doi": "10.1093/9780197926505.001.0001",
-  "isbn": [
-   "9780197926482",
-   "9780197926505"
-  ],
-  "source": "Oxford University Press",
-  "title": "Authoritarian Sanctuaries: How Dictators Use Refugee Policy",
-  "author": "Alexander Betts, Julia Schweers",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-16",
-  "url": "https://academic.oup.com/book/63672",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197830352.001.0001": {
-  "doi": "10.1093/9780197830352.001.0001",
-  "isbn": [
-   "9780197830352",
-   "9780197830314"
-  ],
-  "source": "Oxford University Press",
-  "title": "Constitutional Democracy in Crisis? II",
-  "author": "Mark A Graber, Mark Tushnet, Sanford Levinson, Antonia Baraggia",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-11",
-  "url": "https://academic.oup.com/book/63666",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197796832.001.0001": {
   "doi": "10.1093/9780197796832.001.0001",
   "isbn": [
@@ -13030,7 +12932,9 @@
   ],
   "date": "2026-06-23",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25"
  },
  "10.7312/etem21999": {
   "doi": "10.7312/etem21999",
@@ -13412,7 +13316,9 @@
   ],
   "date": "2026-04-21",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-25"
  },
  "10.4159/9780674303850": {
   "doi": "10.4159/9780674303850",
@@ -13552,21 +13458,6 @@
   "attempts": 1,
   "retry": "2026-12-23",
   "status": "excluded"
- },
- "10.12987/9780300291865": {
-  "doi": "10.12987/9780300291865",
-  "isbn": [
-   "9780300291865"
-  ],
-  "source": "Yale University Press",
-  "title": "War at Arm's Length: How America Can Build Effective Partners Through Military Assistance",
-  "author": "Richard Bennet, Alexander Noyes",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-05-26",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/9780300292589": {
   "doi": "10.12987/9780300292589",
@@ -13777,21 +13668,6 @@
   ],
   "date": "2025-01-16",
   "url": "",
-  "seen": "2026-12-16"
- },
- "10.7551/mitpress/16093.001.0001": {
-  "doi": "10.7551/mitpress/16093.001.0001",
-  "isbn": [
-   "9780262053594"
-  ],
-  "source": "The MIT Press",
-  "title": "Owning the Green Grid: The Political Economy of Renewable Energy Policy Design",
-  "author": "Joshua A. Basseches",
-  "subjects": [
-   "国际政治经济学"
-  ],
-  "date": "2026-06-23",
-  "url": "https://direct.mit.edu/books/book/6162/Owning-the-Green-GridThe-Political-Economy-of",
   "seen": "2026-12-16"
  },
  "10.7551/mitpress/16009.001.0001": {

@@ -1,76 +1,6 @@
 {
  "jobs": [
   {
-   "batch": "117deab296f272cfb1fc",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/117deab296f272cfb1fc.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "8a1dc844736661e29397",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/8a1dc844736661e29397.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "b6e2b610cfeb94ee6ae2",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/b6e2b610cfeb94ee6ae2.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "c18c1381bde2bd577203",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/c18c1381bde2bd577203.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "b002008a6d7a05e27bd2",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/b002008a6d7a05e27bd2.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "0e23bc71b3b35727ac01",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/0e23bc71b3b35727ac01.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "2ade75b7a9654ad294e5",
-   "category": "news",
-   "count": 5,
-   "file": "dot/jobs/2ade75b7a9654ad294e5.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "e7a45610068b2a320e90",
-   "category": "book",
-   "count": 6,
-   "file": "dot/jobs/e7a45610068b2a320e90.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "26898e9afede0f4f0db5",
-   "category": "book",
-   "count": 6,
-   "file": "dot/jobs/26898e9afede0f4f0db5.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
-   "batch": "e681a7c53dfe047523fa",
-   "category": "book",
-   "count": 6,
-   "file": "dot/jobs/e681a7c53dfe047523fa.json",
-   "deadline": "2026-12-18T14:30+08:00"
-  },
-  {
    "batch": "50705cd46b4ddf0f829e",
    "category": "academic",
    "count": 6,
@@ -283,18 +213,16 @@
  ],
  "generated": "2026-12-18T16:40+08:00",
  "lastReview": {
-  "time": "2026-12-18T04:47+08:00",
+  "time": "2026-12-18T18:48+08:00",
   "accepted": {
-   "study": 126,
-   "translation": 134,
-   "topics": 135,
-   "eventReviews": 135,
-   "reportReview": 89,
-   "reportTitle": 59
+   "translation": 145,
+   "topics": 149,
+   "eventReviews": 149,
+   "bookDeferred": 9,
+   "book": 9
   },
   "needsBackup": {
-   "translation": 1,
-   "study": 1
+   "translation": 4
   }
  }
 }
