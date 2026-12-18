@@ -1,0 +1,35 @@
+{
+  "batch": "d8f4a86c30f6b78ddce6",
+  "records": [
+    {
+      "id": "23bb4f57e6da2366dd28",
+      "topics": [
+        "科技治理",
+        "人权与人道事务",
+        "传播与舆论"
+      ],
+      "kind": 2,
+      "regions": [],
+      "countries": [],
+      "methods": [],
+      "concepts": []
+    },
+    {
+      "id": "52b842da2e4dc11bc6e4",
+      "topics": [
+        "人权与人道事务",
+        "外交政策"
+      ],
+      "kind": 0,
+      "regions": [
+        "东亚",
+        "北美"
+      ],
+      "countries": [
+        "KP=North Korean"
+      ],
+      "methods": [],
+      "concepts": []
+    }
+  ]
+}
