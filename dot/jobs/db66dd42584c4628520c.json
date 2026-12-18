@@ -1,0 +1,137 @@
+{
+ "batch": "db66dd42584c4628520c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Death toll from Serbia's explosives factory blasts rises to 16",
+   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-rises-16-139038536",
+   "id": "92541469bf5b5f18320a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Prague shoppers snap up 'imperfect' Christmas trees from Czech forests",
+   "url": "https://abcnews.com/International/wireStory/prague-shoppers-snap-imperfect-christmas-trees-czech-forests-139037431",
+   "id": "e017add68b6780485678",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
+   "url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
+   "id": "ea8622c4ed26fec2ac73",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Germany approves sweeping intelligence overhaul",
+   "url": "https://abcnews.com/International/wireStory/germany-approves-sweeping-intelligence-overhaul-amid-rising-russian-139035014",
+   "id": "6b2aff58e1a8fc5be5f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Japan adopts security strategy calling for record spending and more military buildup",
+   "url": "https://abcnews.com/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
+   "id": "cafc7557607274d3702b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Magnitude 7.2 quake shakes Japan",
+   "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+   "id": "a8fe348bc5be31f1e987",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
+   "url": "https://abcnews.com/International/wireStory/14-migrants-dead-after-dinghy-strikes-rocks-off-139031633",
+   "id": "7fea2ca41d29c27215e2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+   "url": "https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258",
+   "id": "b85f79556c0c1e094fbd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Le Pen's possible path to power in France includes tough choices for her personally. Here's why",
+   "url": "https://abcnews.com/International/wireStory/le-pens-path-power-france-includes-tough-choices-139030161",
+   "id": "055d25dbf198d47c5f5a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Factory blasts come as third major disaster in 4 years in Serbia",
+   "url": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
+   "id": "03d1c9be84ea5d36bbfa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-19T03:12+08:00"
+}

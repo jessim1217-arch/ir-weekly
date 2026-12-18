@@ -1,0 +1,319 @@
+{
+ "batch": "104cc3af01dc8eba9c66",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "千岛群岛发生7.0级地震 国家海洋预报台：不会对我国沿岸造成影响",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751399.shtml",
+   "id": "868ba4cdf70deb04b06a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美在内蒙古｜长城握黄河，一湾阅古今",
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40853986.html",
+   "id": "7667f92f71d23c38b82e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美在内蒙古｜草原之上 算力奔流",
+   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40853984.html",
+   "id": "2a7f75c6269fa540603e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Justin Timberlake tells documentary he was abused as a toddler",
+   "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o",
+   "id": "436d3cd2659b776c43cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US man who faced nine execution dates told by judge he can walk free from court",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno",
+   "id": "24658841ee586feabedc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "German states appoint working group to examine possible AfD ban",
+   "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+   "id": "e8303ea2ef9086ef7a6c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "China warns Japan to 'stop crossing the line' on Taiwan",
+   "url": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067",
+   "id": "1aea39dd81d7dab7b02c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "What Sara Duterte's ouster means for Philippine politics",
+   "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201",
+   "id": "50153e756b7fe2103e67",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "A reset of diplomatic ties between the EU and the Sahel?",
+   "url": "https://www.dw.com/en/a-reset-of-diplomatic-ties-between-the-eu-and-the-sahel/a-80230135",
+   "id": "6fadd8b9d8df46bee99a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+   "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+   "id": "fc44767296ec796ef633",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Boat sinks off Italy’s Lampedusa killing at least 15 migrants",
+   "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+   "id": "af5e5c39570c1e1cb1d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far",
+   "id": "d2f65be931ff1c4602e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+   "id": "a3cf163ce432cbe8d8aa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34734555",
+   "id": "b91356380e972362d333",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "俄方批评日本新版安保文件，称将对其全面评估",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34734487",
+   "id": "4d08294062d4f63102de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "千岛群岛发生7.0级地震",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34733641",
+   "id": "ca88a737c035de64b700",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Rule of law key for advancing Ukraine's EU membership talks, commissioner says",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMW9WUHhWWDFSa0N0MXBQN2xfRnZ0X2pGcWpVeFpCQ09uYmxTNmh5VUhDSmVFOTlTRWg1SVFlNE95OS1vdXh0aFNKWkRMNWdYY1N5S3NqLUt3OUhfb3V1RnNJZkV4M2pvck9KM3Vvdm1teWloM2xIQktVZE5keUFMZ0FvMjhmZWJkT0MxN0dtU21BSUtZODB4bWFXR1V6YWVSeXp0Y0ZHX09Nb2QxTUpfUA",
+   "id": "3d357089d7baa06a75fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iraqi leader visits militia stronghold after ordering fighters to disarm",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA",
+   "id": "dfce4d9d476d44e437cd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China unconditionally approves Mercedes-Benz's new China JV",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1kcnJWajdnNWVxM0tNS05SOUJpLUhSNjRDMHhDYTA5VnQ2WmdBSkNTSVJyS0c3Z3luUllPSlpGUVdqbjVibXFITkhGeURnT0s5WXFMczl3TC1PUGZ1ZUJORTI2TmxaUERQVUdlT1lLTDV6aUl3QS0yZGozZDNOQ281SUtFbWdET2c0bnRnT3Z2M3pfWG9PV1prak1OUHNtUjlfZ1BRR0RhUQ",
+   "id": "bc684d4652159518a574",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Canada to commit $250 billion in India investments under trade deal, minister says",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE",
+   "id": "8b01fbfdab3c90a3a9fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India weighs $3.6 billion plan to get airlines buy locally made smaller jets",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlM3TlduTWIwRUFvN0VxUkRvX3E4eXpmdnBLcjJ0UGpkdmFFNnVROWxQZFpRLVJybjVtWlJyOWtYM2E4QVJISlh1T2UycEFoeGRoNThaYVFwazBGNGowS0ZBQkZDSHY3TFQyRWw1WVpEREk0dm53bGQ1T2trV0xYN3VGX3JKa3ZUa2ItclgzOUlkN2tVbGpPLVEwTmpzLVEwMDlVNzdHOWU0ZTRndF9MbF9hdThvRmFIZklj",
+   "id": "b74baa32473fe8723cf6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcnVlN1NqY0E5N1F2ZkpDQ19IYWxMdVFpTmNXRmJwMGpjWkt5c3dOTDRRWUZubGdKUURScmRlMi0zNlI4b3ZfTXk2MjMzQWJEUTJ1WVNNMDRwSlZUanhXVWplT3pvd0ROUnVhSGVzdXMxZ2lmMFJmbGV1Qk1PRVpxYlZlc3JFOVdHUHk2VEh3bHNNMzdNVk5oUExyT3pXZnhtbDNHajBCMlY4UE9ZMy1kQkF6b0NMMXdqSGc4a1Z4Q1JhM0ZK",
+   "id": "2ccf46e3a68480fc4fb1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "‘Torture is the norm:' Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
+   "url": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
+   "id": "75a8216453456a5f95e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Christmas markets are a security ‘fortress,’ attendees can’t help fear for safety: European Parliament member",
+   "url": "https://www.foxnews.com/world/christmas-markets-security-fortress-attendees-cant-help-fear-safety-european-parliament-member",
+   "id": "edaf5e441bf76103eb99",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-19T03:12+08:00"
+}

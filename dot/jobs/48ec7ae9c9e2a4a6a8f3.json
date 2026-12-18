@@ -1,0 +1,18 @@
+{
+ "batch": "48ec7ae9c9e2a4a6a8f3",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "- MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SY2VBUjZDX0pOenpBVmwzbTFBeTdHZkJVMEk3X0U1a0tfX0JNSElpWUJxVm82S1o3SmlwcmhPZjR3WEdtOUJvQk9jYkdOX2M",
+   "id": "b3733b1b1ea07706718c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-19T03:12+08:00"
+}
