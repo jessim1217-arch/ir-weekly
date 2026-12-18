@@ -304,6 +304,475 @@
    "seen": "2026-12-19"
   },
   {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884",
+   "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing",
+   "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "移民与难民"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un",
+   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+   "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people",
+   "title": "Serbia raises death toll from arms factory explosions to 16 people",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm",
+   "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera",
+   "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wU2hJSTlEUmJ4eGctOWotSThsSVJ5azZpdHg1dm1PMFNZOEtudGx1WXJVN1hDQ2hDdlBXTmFZLWVhRTZEZFFxUnprNUJKVGhVLTJ0NnhTQl84Nnp1WVp3cDVOdjdwVDJDUDMxeDF2aDBGN28",
+   "title": "外交部：日本妄图摆脱所谓“战后束缚”，各方必须高度警惕",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "外交政策"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nMU9WZkM1bktwUDliNUtPVkxZUVZ3TGpiSDI5UXJHek5uTDh6YXNzRV9sczdlbG43ZGZwZEZZLWRtdk1sNU1oSTR1ZXVJeHBKaDNnYUY4RXhMYUE5dXpwVg",
+   "title": "2026年中国篮球名人堂公布：巴特尔、1984奥运女篮等入选",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34736541",
+   "title": "美国众议院民主党领袖公布新一届国会议程",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34736500",
+   "title": "法国政府连续化解多项不信任动议，两项重要预算法案终获通过",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34736038",
+   "title": "八国外长发表联合声明，呼吁防止海湾地区局势进一步升级",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34735667",
+   "title": "大量日本民众举行集会反对通过新版“安保三文件”",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "TWZ",
+   "url": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+   "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "TWZ",
+   "url": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+   "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3",
+   "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "移民与难民"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM",
+   "title": "Trump administration blacklists Megaspeed unit",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw",
+   "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw",
+   "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNrNzlHcEtNczNLTklYNzl6SmRGZFNheEc1SnUyZHZmVDFSLTlMRksxYmI2UDVEUWM1clBBWlVvUzlMbWM5NF9CaFM0T1hwdmFRUXpfTUJ5UnV6d3FTTmEzOEdkVFhSYVVqVEFrVXR1SXlUcERHV0xUeUZrRDNwODhQdGplclRBdlN3dUtsaHBYVndaVFlfd3VwYnFMYTZIRUx3ZkR2Yl9GSnpCQ2lXY1ZYTmhkM2dy",
+   "title": "Portugal fast-tracks entry of skilled migrants, investors as labour shortages bite",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "移民与难民"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjhDaEhuMkc5UjY0UXE3WGRJcEpid0VsaWZCTWpBRVhZTTBPeXJlWlRpM3FCeFRINGNtdVk0cmN1cFhnQnllbS1UT01GVlduWENtMkh6RnZLTDhUV1lRSDdLM0NYQ1gzYTdidEM2YS1sOTN2RWpISkJyblB0bnpSU3B1RnVDZW5PMWhBLWZYcGlLaEZvb0prcGZVSml0NWtoOXBr",
+   "title": "Ukraine's Zelenskiy says he'll keep pressing US for more support",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+   "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+   "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
+   "title": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF",
    "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
@@ -960,6 +1429,53 @@
    "kind": "news",
    "tags": [
     [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RX1VnWnNfSVFEZ1ktSWZZU09icFF0dmJyX1hPX1FIWGRWX01IbkVMWHhmYi1qcnFoZlFWdG1mUjF2dm9BbWMybVIxN2Z4cnpPV1dlbDg3RFZabml6N3c4ZEROejM",
+   "title": "英伟达千亿收购承诺“保持开放”，1800万开发者信吗？",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GTDdoR3UtRl9QWFNua0pEVjBZbUhTTXptRkRDVGRGekRnOEJQcVBncmRVbkpHRHVTUEZPLWN6R1Zld3hPR09WeUszZ0hGZ2NkR1V4blE0Tmc0M3BxRHUxNTluMVI",
+   "title": "字节不想打价格战",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-19"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ",
+   "title": "Libya faces import-financing squeeze after US suspends central bank transfers",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
     [],
     []
    ],
