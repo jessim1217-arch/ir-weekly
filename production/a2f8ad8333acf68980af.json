@@ -1,0 +1,72 @@
+{
+  "batch": "a2f8ad8333acf68980af",
+  "records": [
+    {
+      "id": "a64f43b9762bcf5fcf76",
+      "translation": "在亚太地区推进太空发展与主权－国际战略研究所",
+      "topics": [
+        "太空治理",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "亚太与印太"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "ab9a741377b25dbb272c",
+      "translation": "英国皇家联合军种研究所与大西洋理事会云主权网络研讨会－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "887a58c991e8ecb22fb0",
+      "translation": "中东－卡内基国际和平基金会",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "eff90fbbfb3704f53cc2",
+      "translation": "以色列－卡内基国际和平基金会",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "a54ccfc5d7bf7427cc7d",
+      "translation": "监管收紧，枪支致死人数下降。如今规则放宽，死亡人数会再度上升吗？－兰德公司",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "f64b8c3bede960d843bf",
+      "translation": "首页－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
