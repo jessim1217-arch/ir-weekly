@@ -1,0 +1,87 @@
+{
+  "batch": "8c5c3adcf2b093018d3d",
+  "records": [
+    {
+      "id": "48126c534070370a517e",
+      "translation": "会议赞助－查塔姆研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "b1bedd5eb083c1e41fee",
+      "translation": "美国在中亚的新政策方向－国际战略研究所",
+      "topics": [
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中亚"
+      ],
+      "countries": [
+        "US=US"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "c0fc36a18c906710750e",
+      "translation": "欧洲与国防太空能力－法国国际关系研究所",
+      "topics": [
+        "太空治理",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "3cd316cd58e95688598f",
+      "translation": "韩国与中国在黄海的相遇次数增加－亚洲海事透明倡议",
+      "topics": [
+        "海洋治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "KR=Korea",
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "4541be2fb3c4452a9e41",
+      "translation": "阿片类药物使用障碍之外：用于疼痛及其他适应证的丁丙诺啡处方趋势与患者特征－兰德公司",
+      "topics": [
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "13208338b9834febbabe",
+      "translation": "大学科研安全政策需要证据，而非刻板描绘－英国皇家联合军种研究所",
+      "topics": [
+        "教育与文化",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
