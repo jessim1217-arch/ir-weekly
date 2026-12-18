@@ -1,0 +1,107 @@
+{
+ "batch": "922374ef8a21243a7902",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781042052530",
+   "source": "Routledge",
+   "title": "The Transition to Democracy: 1867-1914",
+   "author": "O. F. Christie",
+   "isbn": [
+    "9781042052530"
+   ],
+   "registered": "2026-12-09",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781042052530",
+   "tasks": [
+    "book"
+   ],
+   "id": "294eb47df16868d63c4c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009839457",
+   "source": "Cambridge University Press",
+   "title": "White Knuckling: Holding On in America's Racialized Political Economy",
+   "author": "Tess Wise",
+   "isbn": [
+    "9781009839457",
+    "9781009839426",
+    "9781009839433"
+   ],
+   "registered": "2026-11-19",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009839457/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "688a796dcedbe7d442af"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197796832.001.0001",
+   "source": "Oxford University Press",
+   "title": "Latin American Politics: A Very Short Introduction",
+   "author": "James Loxton",
+   "isbn": [
+    "9780197796832"
+   ],
+   "registered": "2026-11-10",
+   "publisherPage": "https://academic.oup.com/book/63654",
+   "tasks": [
+    "book"
+   ],
+   "id": "deeadec03a946c7cc927"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112238776",
+   "source": "De Gruyter",
+   "title": "The Dilemma of Humanised Urban Warfare: Military, Political, and Societal Implications of Urban Operations",
+   "author": "Neugebauer Jonas",
+   "isbn": [
+    "9783112238769",
+    "9783112238776",
+    "9783112238783"
+   ],
+   "registered": "2026-10-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112238776/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "74a4bb03288f92d24206"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787577",
+   "source": "Cornell University Press",
+   "title": "Purges: How Dictators Fight to Survive",
+   "author": "Edward Goldring",
+   "isbn": [
+    "9781501787577"
+   ],
+   "registered": "2026-08-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "9091519f3b53946b8c8d"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691284705",
+   "source": "Princeton University Press",
+   "title": "Empires, Nation-States, and Democracies: Institutions in the International Arena",
+   "author": "Gerard Roland",
+   "isbn": [
+    "9780691284705"
+   ],
+   "registered": "2026-08-11",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "c76292291e74f54f244d"
+  }
+ ],
+ "created": "2026-12-18T20:18+08:00"
+}

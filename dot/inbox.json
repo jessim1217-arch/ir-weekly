@@ -1,6 +1,13 @@
 {
  "jobs": [
   {
+   "batch": "c1e84337fa1e0be067c6",
+   "category": "news",
+   "count": 4,
+   "file": "dot/jobs/c1e84337fa1e0be067c6.json",
+   "deadline": "2026-12-19T02:30+08:00"
+  },
+  {
    "batch": "50705cd46b4ddf0f829e",
    "category": "academic",
    "count": 6,
@@ -209,9 +216,30 @@
    "count": 3,
    "file": "dot/jobs/8d8d78c23f3a5c1f8004.json",
    "deadline": "2026-12-19T02:30+08:00"
+  },
+  {
+   "batch": "922374ef8a21243a7902",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/922374ef8a21243a7902.json",
+   "deadline": "2026-12-19T02:30+08:00"
+  },
+  {
+   "batch": "b3afbb077ddeffb58f3c",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/b3afbb077ddeffb58f3c.json",
+   "deadline": "2026-12-19T02:30+08:00"
+  },
+  {
+   "batch": "0653e2401b63863465b0",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/0653e2401b63863465b0.json",
+   "deadline": "2026-12-19T02:30+08:00"
   }
  ],
- "generated": "2026-12-18T16:40+08:00",
+ "generated": "2026-12-18T20:18+08:00",
  "lastReview": {
   "time": "2026-12-18T18:48+08:00",
   "accepted": {

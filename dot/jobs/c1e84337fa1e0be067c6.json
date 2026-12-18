@@ -1,0 +1,51 @@
+{
+ "batch": "c1e84337fa1e0be067c6",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+   "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+   "id": "ce5d21cc7214ad232588",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
+   "url": "https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
+   "id": "8cc9bab83934a430943b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+   "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+   "id": "5d541daf1d911ce7d02d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "- MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SY2VBUjZDX0pOenpBVmwzbTFBeTdHZkJVMEk3X0U1a0tfX0JNSElpWUJxVm82S1o3SmlwcmhPZjR3WEdtOUJvQk9jYkdOX2M",
+   "id": "b3733b1b1ea07706718c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-18T20:18+08:00"
+}

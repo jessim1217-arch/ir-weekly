@@ -1,0 +1,108 @@
+{
+ "batch": "0653e2401b63863465b0",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009296649",
+   "source": "Cambridge University Press",
+   "title": "American Song and Struggle from World War II to MAGA: A Cultural History",
+   "author": "Will Kaufman",
+   "isbn": [
+    "9781009296649",
+    "9781009296632",
+    "9781009296595"
+   ],
+   "registered": "2026-11-19",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009296649/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "598d6cb24e511810dc2c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197809112.001.0001",
+   "source": "Oxford University Press",
+   "title": "Critical Algorithmic Literacy: From Everyday Knowledge to Bottom-Up Governance",
+   "author": "Kelley Cotter",
+   "isbn": [
+    "9780197809112",
+    "9780197809075"
+   ],
+   "registered": "2026-11-02",
+   "publisherPage": "https://academic.oup.com/book/63619",
+   "tasks": [
+    "book"
+   ],
+   "id": "a6bef1617a831d988db0"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112220535",
+   "source": "De Gruyter",
+   "title": "Military Femininities: American Female Soldiers in Iraq War Autobiographies",
+   "author": "Mareike Spychala",
+   "isbn": [
+    "9783119146692",
+    "9783112220535",
+    "9783112220559"
+   ],
+   "registered": "2026-10-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112220535/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "dbf48c19fc3ebba1f23b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787423",
+   "source": "Cornell University Press",
+   "title": "Frontiers of Need: American Humanitarianism and the Nigerian Civil War",
+   "author": "Brian McNeil",
+   "isbn": [
+    "9781501787423"
+   ],
+   "registered": "2026-08-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "609fbde4980c2e004007"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691286204",
+   "source": "Princeton University Press",
+   "title": "Defending Democracy in the European Parliament: An Institutional Drama",
+   "author": "Christin Tonne",
+   "isbn": [
+    "9780691286204"
+   ],
+   "registered": "2026-07-14",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "4b0063bba433a012760f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503646841",
+   "source": "Stanford University Press",
+   "title": "Purist Pursuits: Language, Global Ideas, and the Creation of Western Armenian in the Ottoman Empire",
+   "author": "Jennifer Manoukian",
+   "isbn": [
+    "9781503646841"
+   ],
+   "registered": "2026-06-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "f38f6716bc098d87db9c"
+  }
+ ],
+ "created": "2026-12-18T20:18+08:00"
+}
