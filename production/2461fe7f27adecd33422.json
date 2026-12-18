@@ -1,0 +1,71 @@
+{
+  "batch": "2461fe7f27adecd33422",
+  "records": [
+    {
+      "id": "d4c3e763126d866c596e",
+      "translation": "丹妮尔·特伦巴思－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "94eb9f659a8517003833",
+      "translation": "2027年皇家联合军种研究所拉丁美洲安全会议－英国皇家联合军种研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "bf264d19a1c987dd800a",
+      "translation": "网络部队的效用－英国皇家联合军种研究所",
+      "topics": [
+        "军事议题",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "c1ebb121cd13657230e6",
+      "translation": "菲利普·施奈德－德国国际与安全事务研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "836dca2fa7eb6e7668fa",
+      "translation": "检索出版物－法国国际关系研究所",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "b6da3da84e7e2216fd26",
+      "translation": "州和地方教育政策中的毕业后路径：参军－兰德公司",
+      "topics": [
+        "教育与文化",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
