@@ -1,0 +1,225 @@
+{
+  "batch": "1f43b00272af3cc00677",
+  "records": [
+    {
+      "id": "8cccc824328608e09342",
+      "translation": "Hungarian Edition of A History of Literary Exchanges Between China and the World: China and Central and Eastern Europe Released in Budapest",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cbc0b37d230fdbbb8668",
+      "translation": "First Confucius Classroom in Indonesia’s Yogyakarta Special Region Inaugurated",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "50a57492a7edbb7f726a",
+      "translation": "COSCO Shipping’s Port of Piraeus Holds Open Day",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "62d8823e9e9f925faf7b",
+      "translation": "Overseas Chinese in Serbia Reach Out to Those Affected by Explosion",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "248c3448b1e4d7aed8a0",
+      "translation": "Discussing Global Governance and Pursuing Development Cooperation Together",
+      "topics": [
+        "全球治理",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "77f1d2dae1defd57868a",
+      "translation": "Argentina’s Economy Contracts for Two Consecutive Quarters",
+      "topics": []
+    },
+    {
+      "id": "dc4b9e53cfeb7c06fbb9",
+      "translation": "Philippine Vice President Sara Duterte Impeached",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "7d9a4792c23faef42b6d",
+      "translation": "Chinese Food Becomes Part of Everyday Life Around the World",
+      "topics": []
+    },
+    {
+      "id": "2c79d7f9bb8c3ffbb01b",
+      "translation": "“Turning the Consensus Reached by the Two Heads of State Into Action”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "82384bbff7f05ba1e8d0",
+      "translation": "Seeing the Pulse of Today’s China Through the World’s Viewfinder",
+      "topics": []
+    },
+    {
+      "id": "a5680309af913daa34a2",
+      "translation": "China-Aided Brightness Action Project Launched in Guinea-Bissau",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "36d6d0c0f1e86d5e5b65",
+      "translation": "China Council for the Promotion of International Trade Organizes Business Delegation to Egypt",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "18a736535822d18d39dc",
+      "translation": "“Facing History Is Japan’s First Step Toward Avoiding the Mistakes of the Past”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8ecedc02eee4130edd99",
+      "translation": "Japan’s Opposition Holds Defense Minister to Account Over Death of Self-Defense Force Member",
+      "topics": []
+    },
+    {
+      "id": "6155b25a6ee818cabf18",
+      "translation": "Just One Week After Taking Office, Israel’s New Government Approves Settlement Expansion",
+      "topics": [
+        "冲突与和平",
+        "国际法"
+      ]
+    },
+    {
+      "id": "247656a3138891948956",
+      "translation": "Kenya Accelerates Its Initiative to Plant 15 Billion Trees",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "07071d32342aed02ebbd",
+      "translation": "EU and India Sign Free Trade Agreement",
+      "topics": [
+        "国际贸易",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "22641e621c263c4b8259",
+      "translation": "U.S. State Department Takes Some Systems Offline Due to “Potential Security Incident”",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "d16d491b8ff30a5824d7",
+      "translation": "Nature Looks Ahead to 2027: From AI Tackling Tough Problems to Personalized Vaccines",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "35c3ce4ce76295f88312",
+      "translation": "Interview: “Japan Must Have the Courage to Accept Historical Facts,” Says Former Japanese Prime Minister Yukio Hatoyama",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ca7681414b47765ce5cc",
+      "translation": "France-Born Giant Panda Twins Huanlili and Yuandudu Set Off for China",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d8db8d91dc2d18f9a9f4",
+      "translation": "Lukashenko Says the West Is Trying to Open a “Second Front” in Russia’s Kaliningrad Region",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "9235b8208d9dce795731",
+      "translation": "Security Council Pays Tribute to Outgoing UN Secretary-General Guterres",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "7fe448c513eedd45b970",
+      "translation": "Israeli Media: Israel and Germany Sign Defense Deal Worth About $5 Billion",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中国对几内亚比绍援助项目启动",
+      "summary": "中方援助几内亚比绍的“光明行”项目启动，报道标题未说明项目实施的具体进度。",
+      "topics": [
+        "发展与援助"
+      ],
+      "ids": [
+        "a5680309af913daa34a2"
+      ]
+    },
+    {
+      "name": "以色列新政府批准扩建定居点",
+      "summary": "据报道，以色列新政府上台仅一周即批准扩建定居点，标题没有说明施工时间。",
+      "topics": [
+        "冲突与和平",
+        "国际法"
+      ],
+      "ids": [
+        "6155b25a6ee818cabf18"
+      ]
+    },
+    {
+      "name": "欧盟与印度签署自贸协定",
+      "summary": "欧盟和印度签署自由贸易协定；报道所指为签署，并未说明协定何时生效。",
+      "topics": [
+        "国际贸易",
+        "区域一体化"
+      ],
+      "ids": [
+        "07071d32342aed02ebbd"
+      ]
+    },
+    {
+      "name": "联合国安理会向古特雷斯致敬",
+      "summary": "联合国安全理事会向即将卸任的联合国秘书长古特雷斯致敬。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "9235b8208d9dce795731"
+      ]
+    },
+    {
+      "name": "以媒称以德签署防务交易",
+      "summary": "以色列媒体报道称，以色列与德国签署一项价值约五十亿美元的防务交易。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "7fe448c513eedd45b970"
+      ]
+    }
+  ]
+}
