@@ -1,0 +1,58 @@
+{
+  "batch": "fb47578ad757614a7d92",
+  "records": [
+    {
+      "id": "3cdafeb19426f8807dc8",
+      "status": "unavailable"
+    },
+    {
+      "id": "5023ca4b4f75f652e7b4",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300292022/leaning-seaward/",
+      "date": "2026-05-05",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "转向海洋：作为海洋大国的日本",
+      "summary": "格雷什从经济、产业和安全多个领域考察日本如何在二十一世纪重塑海洋实力，以及这些投入如何服务于日本的印太战略。作者认为，日本在印太地区积累的海洋能力和影响力关系到区域乃至国际稳定；中国崛起、人口老龄化和气候变化也让日本的经验对其他工业化国家具有参考价值。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "76b36f2fb445b3d87910",
+      "status": "unavailable"
+    },
+    {
+      "id": "179824a8a4332bc11aa8",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262051972/electric-life/",
+      "date": "2026-03-17",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "电力生活：公用事业监管与争取能源民主的斗争",
+      "summary": "妮基·卢克以亚特兰大为例，追踪电力消费增长与城市发展中的种族不平等如何交织，并考察投资者所有的公用事业垄断以及州监管机构的制度安排。作者指出，当代关于电费负担、污染和公正转型的动员，延续了当地民权、劳工与环境运动争取公平服务的传统。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a99bc73b3f998fcaa687",
+      "status": "unavailable"
+    },
+    {
+      "id": "35aeec2c275d64b23c21",
+      "status": "verified",
+      "publisherPage": "https://www.routledge.com/The-Armed-Conflict-Survey-2026/The-International-Institute-for-Strategic-Studies-IISS/p/book/9781041550679",
+      "date": "2026-12-15",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "2026年武装冲突调查",
+      "summary": "国际战略研究所汇总了二〇二五年七月至二〇二六年六月全球活跃武装冲突的资料，结合区域分析讨论冲突驱动因素及调停前景。本卷以全球相关性指标比较冲突的地缘政治影响、人道后果与强度，并观察新的调停参与方如何改变各地区的和平进程。",
+      "basis": "出版社书介"
+    }
+  ]
+}
