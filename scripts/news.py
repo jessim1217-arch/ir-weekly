@@ -44,6 +44,8 @@ def item(s,url,t,date,basis,channel='',*,lookback=3):
   t=re.sub(r' - (AP News|Reuters|观察者网|The Paper|ThePaper.cn)$','',t)
  elif not origin(url,s):return
  url=url.split('#')[0].split('?')[0]
+ # Ignore this exact malformed Google News entry; other publisher URLs remain eligible.
+ if url=="https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SY2VBUjZDX0pOenpBVmwzbTFBeTdHZkJVMEk3X0U1a0tfX0JNSElpWUJxVm82S1o3SmlwcmhPZjR3WEdtOUJvQk9jYkdOX2M":return
  if not urlsplit(url).path.strip('/') or re.search(r'/column/|/video/|/videos/|/sports/|/galleries/|/podcast/',url,re.I):return
  if '风闻' in t or '全球速报_最新' in t:return
  r=dict(source=s,url=url,title=t,month=date[:7],date=date,basis=basis,kind='news',tags=tags(t))

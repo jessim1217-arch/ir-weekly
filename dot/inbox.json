@@ -1,13 +1,6 @@
 {
  "jobs": [
   {
-   "batch": "48ec7ae9c9e2a4a6a8f3",
-   "category": "news",
-   "count": 1,
-   "file": "dot/jobs/48ec7ae9c9e2a4a6a8f3.json",
-   "deadline": "2026-12-19T14:30+08:00"
-  },
-  {
    "batch": "cc86888cb847a9f29093",
    "category": "news",
    "count": 24,
