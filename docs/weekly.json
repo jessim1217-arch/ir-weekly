@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-19T16:25+08:00",
+ "generatedBeijing": "2026-12-19T18:20+08:00",
  "start": "2026-12-13",
  "end": "2026-12-19",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
   "think": 215,
-  "news": 1131
+  "news": 1188
  },
  "published": {
   "cn": 0,
   "en": 51,
   "think": 186,
-  "news": 1257
+  "news": 1314
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -36,8 +36,8 @@
   "Ifri"
  ],
  "manualSearchAll": 10,
- "pendingTitles": 191,
- "missingTitlesAll": 191,
+ "pendingTitles": 134,
+ "missingTitlesAll": 134,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
@@ -96,15 +96,15 @@
   "news": [
    [
     "外交政策",
-    213
+    222
    ],
    [
     "冲突与和平",
-    180
+    191
    ],
    [
     "国际安全",
-    164
+    174
    ],
    [
     "大国关系",
@@ -112,11 +112,11 @@
    ],
    [
     "军事议题",
-    111
+    114
    ],
    [
     "国际组织",
-    76
+    79
    ]
   ]
  },
@@ -317,77 +317,79 @@
   {
    "group": "news",
    "source": "中国新闻网",
-   "title": "总台记者观察丨新版“安保三文件”暴露日本政府摆脱战后军事束缚企图",
-   "alternate": "CMG Reporter’s View: Revised Three Security Documents Reveal Japan’s Bid to Shed Postwar Military Constraints",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
+   "alternate": "South Korea strongly protests Japan's claims to Dokdo in its revised security documents",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
    "topics": [
     "国际安全",
-    "军事议题"
-   ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751358.shtml"
-  },
-  {
-   "group": "news",
-   "source": "人民网",
-   "title": "Follow Xi·邻距离｜“持续拓展中沙关系的广度和深度”",
-   "alternate": "Follow Xi Up Close: “Continue Expanding the Breadth and Depth of China–Saudi Relations”",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
-   "topics": [
     "外交政策"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1218/c1002-40854035.html"
-  },
-  {
-   "group": "news",
-   "source": "新华网",
-   "title": "日本政府通过新版“安保三文件”",
-   "alternate": "Japan’s Government Adopts the Revised Three Security Documents",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://www.news.cn/world/20261218/5c66719cc3bf4da5994ef86ec5fe7d0a/c.html"
-  },
-  {
-   "group": "news",
-   "source": "BBC",
-   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-   "alternate": "克里米亚俄方任命官员称，乌克兰袭击俄罗斯通往克里米亚的大桥",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
-   "topics": [
-    "冲突与和平"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml"
   },
   {
    "group": "news",
    "source": "The Guardian",
-   "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-   "alternate": "日本公布创纪录国防开支，并要求民众为冲突做好准备",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "title": "Miliband warns US against renewing hostilities against Iran",
+   "alternate": "米利班德警告美国不要重启对伊朗的敌对行动",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
    "topics": [
-    "国际安全",
-    "军事议题"
+    "外交政策",
+    "冲突与和平"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
+   "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Are Serbia and the EU turning a new page?",
-   "alternate": "塞尔维亚与欧盟关系是否正翻开新篇章？",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+   "alternate": "俄乌和伊朗战事持续，德国呼吁保障海上航线安全",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
    "topics": [
-    "外交政策"
+    "国际安全",
+    "冲突与和平"
    ],
-   "url": "https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129"
+   "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+   "alternate": "艾森科特：以色列军队将在加沙驻留‘很长一段时间’",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
+   "topics": [
+    "冲突与和平",
+    "军事议题"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Turkey wants to dispose of Russian S-400s, defence minister says",
+   "alternate": "土耳其国防部长称，土方希望处置俄制S-400系统",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+   "alternate": "德国各州投票决定研究取缔极右翼德国选择党的可能性",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
+   "topics": [
+    "选举政治"
+   ],
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
   }
  ],
  "books": {

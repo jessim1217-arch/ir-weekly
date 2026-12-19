@@ -6,7 +6,7 @@
 | 中文期刊 | 70 | 0 |
 | 外文期刊 | 276 | 51 |
 | 智库 | 215 | 186 |
-| 新闻 | 1131 | 1257 |
+| 新闻 | 1188 | 1314 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -42,14 +42,14 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 213 条、冲突与和平 180 条、国际安全 164 条、大国关系 131 条、军事议题 111 条、国际组织 76 条
+按发表日统计，议题可以重叠。外交政策 222 条、冲突与和平 191 条、国际安全 174 条、大国关系 131 条、军事议题 114 条、国际组织 79 条
 
-- [总台记者观察丨新版“安保三文件”暴露日本政府摆脱战后军事束缚企图](https://www.chinanews.com.cn/gj/2026/12-18/10751358.shtml) · 中国新闻网 · 2026-12-18
-- [Follow Xi·邻距离｜“持续拓展中沙关系的广度和深度”](https://world.people.com.cn/n1/2026/1218/c1002-40854035.html) · 人民网 · 2026-12-18
-- [日本政府通过新版“安保三文件”](https://www.news.cn/world/20261218/5c66719cc3bf4da5994ef86ec5fe7d0a/c.html) · 新华网 · 2026-12-18
-- [克里米亚俄方任命官员称，乌克兰袭击俄罗斯通往克里米亚的大桥](https://www.bbc.co.uk/news/articles/cvglrr7804rro) · BBC · 2026-12-18
-- [日本公布创纪录国防开支，并要求民众为冲突做好准备](https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict) · The Guardian · 2026-12-18
-- [塞尔维亚与欧盟关系是否正翻开新篇章？](https://www.dw.com/en/are-serbia-and-the-eu-turning-a-new-page/a-80261129) · DW · 2026-12-18
+- [韩国强烈抗议日本新版安保文件有关独岛主张](https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml) · 中国新闻网 · 2026-12-19
+- [米利班德警告美国不要重启对伊朗的敌对行动](https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran) · The Guardian · 2026-12-19
+- [俄乌和伊朗战事持续，德国呼吁保障海上航线安全](https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783) · DW · 2026-12-19
+- [艾森科特：以色列军队将在加沙驻留‘很长一段时间’](https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot) · Al Jazeera · 2026-12-19
+- [土耳其国防部长称，土方希望处置俄制S-400系统](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn) · Reuters · 2026-12-19
+- [德国各州投票决定研究取缔极右翼德国选择党的可能性](https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html) · The New York Times · 2026-12-19
 
 ## 学术书籍
 
@@ -58,4 +58,4 @@
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-19，新闻采集时间 2026-12-19 15:28。
-全库待补译题名 191 条，待分类学术和智库记录 0 条，仅可手动检索的外文期刊记录 10 条。
+全库待补译题名 134 条，待分类学术和智库记录 0 条，仅可手动检索的外文期刊记录 10 条。
