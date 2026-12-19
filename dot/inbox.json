@@ -15,27 +15,6 @@
    "deadline": "2026-12-20T02:30+08:00"
   },
   {
-   "batch": "cc86888cb847a9f29093",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/cc86888cb847a9f29093.json",
-   "deadline": "2026-12-19T14:30+08:00"
-  },
-  {
-   "batch": "104cc3af01dc8eba9c66",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/104cc3af01dc8eba9c66.json",
-   "deadline": "2026-12-19T14:30+08:00"
-  },
-  {
-   "batch": "db66dd42584c4628520c",
-   "category": "news",
-   "count": 10,
-   "file": "dot/jobs/db66dd42584c4628520c.json",
-   "deadline": "2026-12-19T14:30+08:00"
-  },
-  {
    "batch": "1e5eaf7da424ab488571",
    "category": "academic",
    "count": 3,
@@ -129,21 +108,14 @@
  ],
  "generated": "2026-12-19T16:25+08:00",
  "lastReview": {
-  "time": "2026-12-19T04:49+08:00",
+  "time": "2026-12-19T18:20+08:00",
   "accepted": {
-   "translation": 139,
-   "study": 126,
-   "abstractZh": 14,
-   "reportTitle": 87,
-   "reportReview": 62,
-   "bookDeferred": 8,
-   "book": 10,
-   "topics": 111,
-   "eventReviews": 111
+   "translation": 57,
+   "topics": 58,
+   "eventReviews": 58
   },
   "needsBackup": {
-   "privateTranslation": 3,
-   "translation": 2
+   "translation": 1
   }
  }
 }
