@@ -1,0 +1,76 @@
+{
+  "batch": "dd4032d16ad360a2a242",
+  "records": [
+    {
+      "id": "1abbe1932408851f6413",
+      "status": "excluded"
+    },
+    {
+      "id": "30a5be10145eaf564367",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/representation-from-below/3209C7776927716FB9B2385EC9B85A9B",
+      "date": "2026-11-13",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "自下而上的代表：印度女性政治权力的基层根源",
+      "summary": "本书追问印度女性如何从地方政治进入政党的核心议程。作者结合田野调查、问卷和自然实验，发现基层女性干部组建妇女组织并招募成员，提升了政党动员女性选民的能力。随着女性选民的影响上升，政党精英调整政策，并为女性进入更高层级职位打开通道。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "206f136b4793d1404e7b",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111711782/html",
+      "date": "2026-10-19",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系"
+      ],
+      "translation": "全球政治中的神圣文化",
+      "summary": "这部论文集以六大洲十国的案例考察宗教与文化话语如何转化为政治权力。各章围绕原住民性、身份和包容展开，说明政治行动者如何借共同信念塑造制度、争取支持或为运动建立正当性，也比较这类话语何时促成联合、何时加深分裂。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "8f6c80f2aa85c6f9f6c2",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63606",
+      "date": "2026-10-30",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "公平投票方法：化解阿罗定理所揭示的难题与其他悖论",
+      "summary": "作者考察三个及以上选项下投票程序为何会出现循环、或选出不能反映偏好的结果。本书从阿罗定理及其条件出发，借助投票的几何分析解释这些现象，并提出一种使用较简便的决策方法，旨在规避包括阿罗定理所揭示的若干困难，而非宣称所有规则都能做到公平。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "6a09c3690c50ad58cb38",
+      "status": "verified",
+      "publisherPage": "https://cornellpress.cornell.edu/book/9781501788338/reds-revolutions-and-rebellions/",
+      "date": "2026-07-15",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "红色力量、革命与反叛：中国、古巴和越南如何改变游击战争",
+      "summary": "本书把中国、古巴和越南的革命经验置于全球冷战与去殖民化的历史中，比较三地关于革命的政治思想，并追踪它们如何影响全球南方的武装运动。作者认为，左翼革命理念逐渐成为跨国抵抗的共同语言，其影响并未随冷战结束而消失。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "2455afaec892203afcf4",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/hardcover/9780691277196/why-china-needs-democracy",
+      "date": "2026-06-02",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "中国为什么需要民主",
+      "summary": "本书追问在中国的制度条件下，宪政民主是否仍有现实意义。作者把对中国政治制度的分析与民主和威权体制的经验研究结合起来，质疑有限的权力分享能否约束国家对个人的支配，并主张应从较长的历史时段评估宪政民主的可行性，而非仅以短期政治条件判断。",
+      "basis": "出版社书介"
+    }
+  ]
+}
