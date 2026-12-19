@@ -1,0 +1,319 @@
+{
+ "batch": "9e93633eb6fb0eaf5de3",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+   "id": "f941fb2490cc96e1c92b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Sudan war still world's largest humanitarian crisis",
+   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413",
+   "id": "84977cfda0a6392965cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up",
+   "id": "833197709728973d0331",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34744769",
+   "id": "b26d0c06a6b70b3da04d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34744459",
+   "id": "24d93a603af0a07adcdc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
+   "url": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
+   "id": "fe846d20dd04ad631955",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw",
+   "id": "ef7b9221e86f7528d461",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "id": "2410a39b95aa0d23879d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+   "id": "7c500a7c0fca3d5ee261",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+   "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+   "id": "19841f68044333059a3c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "url": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309",
+   "id": "2cf33447261cce2307f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+   "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+   "id": "787bb6639fd9ca86fe30",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+   "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
+   "id": "a569bd6549e32fcd6856",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "一边喊缺钱 一边扩舰队：日本打的什么算盘？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751787.shtml",
+   "id": "c1cbad69064eb3f8d58d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "大量日本民众举行集会反对通过新版“安保三文件”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751785.shtml",
+   "id": "44bb4c1f467dd962fc6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本推动在菲律宾建“神风特攻队”纪念设施 以“和平”之名美化侵略",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751779.shtml",
+   "id": "274df7618e175446ab30",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "高市政府公关预算暴增引发日本舆论批评",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751776.shtml",
+   "id": "4d2f06dd5f5881a311fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "第十二届国家传播战略高峰论坛在京举行 《寰球民意指数（2026）》报告正式发布",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751765.shtml",
+   "id": "c18936739fa87217ff63",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "西班牙媒体从海外“中国热”看中国软实力提升",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751763.shtml",
+   "id": "18338dea48b4c628a273",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "第三届中俄中小企业投资发展论坛在莫斯科举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751734.shtml",
+   "id": "cf7692a0447f8d8522bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "G20多位领导人发帖晒与习近平互动细节，海外网友称“跟着高兴”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751714.shtml",
+   "id": "f15a02bb82703052fb3e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本将建大型军事基地 扩军野心嵌入地方经济产业链条",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751700.shtml",
+   "id": "5a3719ea4fcbd2bcc73d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "大幅修改“安保三文件”，推动引进核动力潜艇，东京再轰“历史倒车”油门",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751696.shtml",
+   "id": "8569d91f7b18e8daa5cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本通过新版“安保三文件” 专家称将影响亚洲安全格局",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751689.shtml",
+   "id": "255f136fa2af6802c5e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-20T02:41+08:00"
+}

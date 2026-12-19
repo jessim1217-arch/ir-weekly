@@ -1,0 +1,267 @@
+{
+ "batch": "1243e010eed85cfdb1d2",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶续征反倾销税",
+   "url": "https://world.people.com.cn/n1/2026/1219/c1002-40854329.html",
+   "id": "6f4d58b0550278e1c37f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "微视频｜勇立潮头共扬帆",
+   "url": "https://www.news.cn/world/20261219/409602f60a5e48b4a1e1c695a7715618/c.html",
+   "id": "f713eb09a8eb9306cd33",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+   "id": "995f43d47b4dbd6e66a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+   "id": "8558a983c9f68e27ba50",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo",
+   "id": "e15920d725a470c334cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+   "id": "f1c3e446ad9c9e6b91c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+   "id": "3f2926667674a0747b0e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+   "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others",
+   "id": "46b3dcee0ba0d036f506",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "警惕！“核潜艇只是一步，日本谋求重获开战能力”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tMUoyNldYTUV6VmVOcnVudnNEYnFtUlNyMDU5UDRJSERlN1BfWndGVUFYRzNxQ1JDOU1SNDFRQUlVVFdlVEI5djRaRUtKN1ducHhEV0lTeWVaS0lpNjdONHRudjR2dFhHbHRjaUlBQTBEbm8",
+   "id": "e37e84c641741cdfd47b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄军总参谋长警告：北约一个月内可在俄边境屯兵30万",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZmhydU5vNUFuMXVuQ093VDJ5YVhnTXVLMjMyOEluNUVRdWVZOEZPYldSOWFRRWF1NDNjdjM0dndwT0VaVXpacllMVkRranpvM2ZxNFV6QURBenZJWnAyMEFpcWlLNWQ2N0laWVRhby1PeU0",
+   "id": "44cc61ebf8349adb4c2b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄罗斯一军方医院发生火灾，致7名军人死亡",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kMVhXWGhqTm0wVUVmTHhibS0wZnRJLVRPdFBla0FKeG5IMXRGMXlUWHRVQi1SNEtIWjZyaXctdGZIMHdaYzZxbS1pNHVWdGIxa0FXS0ZsVFpSV1BrT0tUNnNONHU5amEtLWVlZmVPTmUyMEU",
+   "id": "f279aab8c478c8798cd4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "以总理放话：只给哈马斯4个月",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44a1pGbWJIcHpTdDZXSHJsQkRRb0JuWHRmTnh4LVZsbUlDcjVhOXdiS0ttRFl3b21kREZ1S05PdGVTR2FlVzFvWmktUFNfNlUtR1hFay01S2Z1ZW5xZ0dtMVBXMEI2MGFiZkthRlNRd25ZczA",
+   "id": "552d309e87320bd310de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "扎卢日内辞职，“或为参选乌克兰总统布局”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRjZielRMUF9KM09rZ2FkeEhCbTFUTW1UUE5fU3ZxQVh5cEFOZUhPMzU4OVVTelFRTkZ6eElsRDZ0ZDB3RTR5VDNFQ2dmT2pLdFFxTTliTjFoMnVzNjV2Y0huQ19YNmhuNEdzNTBncTktSE0",
+   "id": "6d5ebd8048f4bd7f65ba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw",
+   "id": "57df12d0efd4fd7c136d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh",
+   "id": "2dfea4beb186c83042a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o",
+   "id": "f64dc19c2e22b1cfee24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN",
+   "id": "42f593c44e20b9610e9b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw",
+   "id": "d14fcdd24bed4f28c95a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "India coal mine death toll rises to 50, eight still missing",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3",
+   "id": "6af6727158df7109cbeb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Taiwan to investigate companies named in new US tech blacklist",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ",
+   "id": "f5e783af1f149ded7949",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-20T02:41+08:00"
+}

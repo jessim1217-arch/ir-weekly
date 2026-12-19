@@ -1,12 +1,12 @@
 # IR Weekly · 最近七天
-2026-12-13 至 2026-12-19（北京时间）
+2026-12-14 至 2026-12-20（北京时间）
 
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
 | 中文期刊 | 70 | 0 |
-| 外文期刊 | 276 | 51 |
-| 智库 | 215 | 186 |
-| 新闻 | 1188 | 1314 |
+| 外文期刊 | 276 | 47 |
+| 智库 | 215 | 183 |
+| 新闻 | 1188 | 1292 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -20,7 +20,7 @@
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。外交政策 9 条、国际安全 9 条、气候与环境 7 条、国际组织 5 条、冲突与和平 5 条、全球治理 5 条
+按发表日统计，议题可以重叠。国际安全 9 条、气候与环境 7 条、外交政策 6 条、全球治理 5 条、国内政治与公共政策 5 条、国际组织 4 条
 
 - [国家与人民：评估欧盟人口迁出国的个人自由与集体责任](https://doi.org/10.1111/jcms.70206) · JCMS-Journal of Common Market Studies · 2026-12-17
 - [《第九区》与移民政治：从阿甘本到阿伦特](https://doi.org/10.1017/s0260210526102563) · Review of International Studies · 2026-12-17
@@ -31,7 +31,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 35 条、国内政治与公共政策 26 条、军事议题 22 条、外交政策 21 条、科技治理 19 条、冲突与和平 16 条
+按发表日统计，议题可以重叠。国际安全 35 条、国内政治与公共政策 25 条、外交政策 21 条、军事议题 21 条、科技治理 19 条、冲突与和平 15 条
 
 - [“追求卓越的教育工作者”组织2026年春季“课堂之声”调查](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOakI2dXkzU2ZKaDBNNkpSWXlkSlF4T2l6TkJLRzlLZ2wzWThGemJQbDhURFl5VjMzR3JXaUNyUG55Q04yTm51YnF6VWN0QU9QSFgwLW8zZnJROWZYenVQVnpUMGFDMWZ2dEFiWkJmZlA1bnctbWhPN01vVlpaZU04dnB5eXFVTHR2d0hQSy1Nb3pwN1ROYV95UGJJck9wX3pvbnIwYnN5TEhOejVGVEkzc3QwQnlXc2tPMGFLbnUyVm1UcXhSeF9zb3hhMU94Yllra2laRzRoeFNXc3diYk11UjZoYnYxZDhiTTBUZmF2TWxZSmZ4Snc) · RAND · 2026-12-18
 - [为美国供电：规划、定价与合作伙伴关系](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFhLblBUdUk5aEVpcEtCWVJhaFZaSGVENE9zdldVOHc3X05rSEJPdGJoVUJUTVhEckZTRVpud3RWRUdrZFFld0RHUTRDTDRCYkZ1UHAxaTBTdTBuQnlPQjRDcDhmQW1jNXc2ZzJTd1M4S1FlZGVGcm1qU29ZanQwcmZSMDM) · CSIS · 2026-12-17
@@ -42,7 +42,7 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 222 条、冲突与和平 191 条、国际安全 174 条、大国关系 131 条、军事议题 114 条、国际组织 79 条
+按发表日统计，议题可以重叠。外交政策 222 条、冲突与和平 188 条、国际安全 174 条、大国关系 131 条、军事议题 112 条、国际组织 79 条
 
 - [韩国强烈抗议日本新版安保文件有关独岛主张](https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml) · 中国新闻网 · 2026-12-19
 - [米利班德警告美国不要重启对伊朗的敌对行动](https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran) · The Guardian · 2026-12-19
@@ -53,9 +53,9 @@
 
 ## 学术书籍
 
-已核实 87 本，本周入库 87 本，按出版日计算本周出版 7 本。另有 1849 条候选书目待核。
+已核实 87 本，本周入库 87 本，按出版日计算本周出版 6 本。另有 1849 条候选书目待核。
 
 ## 数据状态
 
-期刊核对日 2026-12-18，智库核对日 2026-12-19，新闻采集时间 2026-12-19 15:28。
-全库待补译题名 134 条，待分类学术和智库记录 0 条，仅可手动检索的外文期刊记录 10 条。
+期刊核对日 2026-12-18，智库核对日 2026-12-19，新闻采集时间 2026-12-20 02:07。
+全库待补译题名 226 条，待分类学术和智库记录 0 条，仅可手动检索的外文期刊记录 10 条。

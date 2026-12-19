@@ -1,0 +1,18 @@
+{
+ "batch": "061a965a3c839483ad33",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+   "url": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+   "id": "e85755ed4482351170cd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-20T02:41+08:00"
+}

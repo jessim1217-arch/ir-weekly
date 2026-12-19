@@ -1,7 +1,7 @@
 {
- "generatedBeijing": "2026-12-19T21:35+08:00",
- "start": "2026-12-13",
- "end": "2026-12-19",
+ "generatedBeijing": "2026-12-20T02:41+08:00",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
@@ -10,9 +10,9 @@
  },
  "published": {
   "cn": 0,
-  "en": 51,
-  "think": 186,
-  "news": 1314
+  "en": 47,
+  "think": 183,
+  "news": 1292
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-19 15:28",
+ "newsCheck": "2026-12-20 02:07",
  "thinkCheck": "2026-12-19",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [
@@ -36,16 +36,12 @@
   "Ifri"
  ],
  "manualSearchAll": 10,
- "pendingTitles": 134,
- "missingTitlesAll": 134,
+ "pendingTitles": 226,
+ "missingTitlesAll": 226,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [
-   [
-    "外交政策",
-    9
-   ],
    [
     "国际安全",
     9
@@ -55,16 +51,20 @@
     7
    ],
    [
-    "国际组织",
-    5
-   ],
-   [
-    "冲突与和平",
-    5
+    "外交政策",
+    6
    ],
    [
     "全球治理",
     5
+   ],
+   [
+    "国内政治与公共政策",
+    5
+   ],
+   [
+    "国际组织",
+    4
    ]
   ],
   "think": [
@@ -74,14 +74,14 @@
    ],
    [
     "国内政治与公共政策",
-    26
-   ],
-   [
-    "军事议题",
-    22
+    25
    ],
    [
     "外交政策",
+    21
+   ],
+   [
+    "军事议题",
     21
    ],
    [
@@ -90,7 +90,7 @@
    ],
    [
     "冲突与和平",
-    16
+    15
    ]
   ],
   "news": [
@@ -100,7 +100,7 @@
    ],
    [
     "冲突与和平",
-    191
+    188
    ],
    [
     "国际安全",
@@ -112,7 +112,7 @@
    ],
    [
     "军事议题",
-    114
+    112
    ],
    [
     "国际组织",
@@ -396,7 +396,7 @@
   "checked": "2026-12-16",
   "total": 87,
   "firstIndexed": 87,
-  "published": 7,
+  "published": 6,
   "failedPrefixes": [],
   "pending": 1849
  },

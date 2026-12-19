@@ -1,0 +1,319 @@
+{
+ "batch": "eb31fedeeda0ecbb302a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“日本防卫省盯上了硫磺岛：计划建设战斗机据点”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xNlVkWkNWNmJKelF4NG1OYkdsbnBNWVZ4UXRWVEV6eGJZQkRaLVlzOEIyZmZKeFBxYnQtclhyNFBMY3ZVbGVodkNsM016ejNaTXZqSThLeTRsVEgzUFFVU04tYzYyWXVDSHRHX1l6VDR6ZHc",
+   "id": "2d1c2ed7d73d88bfe87e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本各界持续发声批评新“安保三文件”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34742699",
+   "id": "5eeae3f6d497c2e35023",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "联合国新秘书长遴选“难产”，安理会已初步决定代理秘书长人选",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34741604",
+   "id": "101bb56efed5946d2f48",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "未来一周日本发生8级或8级以上大地震概率提高，中领馆提醒",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34741308",
+   "id": "9dca672503331f6e6837",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw",
+   "id": "e814ba4c36e3b0612d71",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw",
+   "id": "0b540d1bfa67cec2893e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "India watchdog proposes social media curbs, not ban, for children",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE",
+   "id": "8b6889fd224f4df08fef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw",
+   "id": "fca76327d1e3f0d7cb32",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB",
+   "id": "565f3639dde889559346",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran investigates shooting that killed four at Friday prayers",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZG5kUTg5VU5iNTE0X3pQd2ZVUHdHaExnTXNqREx2YkV0eTdtajRieWk2Y3E0YUZISWN4X2NVcFdHMmhkVUVsaVJCdzhfOVYtWmo5U2Rib1o3QWNCVzlDVE1RdjVnLUVLbHlfY1M3QWc1NHRFZDN5ZTJNU2I5cUY0ZHdCMXBveTl3ODBYZDFwaEFyLVlFdjJqQjA2aTNqQkZiU3YtbUxKSUltbmhtWTdMNW01VQ",
+   "id": "dd04036045aafefc6d7b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US Treasury lifts sanctions on six companies and nine tankers",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E",
+   "id": "d953cac4b360b060d9d0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Fire contained at a major aviation and defense company in eastern France",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelktamlkb292UnNCbDhHUnR0bzFPVXFJeDBZWW03dEdWWE5WYWpRclpFWWVZQktzbExTTlQwbVdGemRRdzBXVjUyMVloS3VRQnZxa3g4aXFaRnFKX2dHWFZCanhmZW5WTWNKWGl2bW8xbGQyODN3aVNzcXh1dmN0VUlxTGh3VlBmUG1NQ3I0c0VmdHlfNmpNaXJqb016UWx1aFl6NnZR",
+   "id": "b997f62d0dd61e22cd98",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUYybFRJUzg0RTVVaTQ4QlpzRl9RTnRNejZYLUNjeDRoVTN2ZmRqUVFSTGNhODVFVlNpVWJyQ3RyUF9MbHVPalFpcHpsZkNhUkxPQkxrQzVTRl94cUpuYzhuSU4xYlp1dUtMQzk3U0tfNjlrWDBoMHlGazZSS1dpbHZCWUpDLTZ4VDlJUWdXRWdQdEVQTnBZ",
+   "id": "f8e6512a95cda1199dcd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Short Story",
+   "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+   "id": "f399fb8d015b63edd9ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Canadian Books We Loved in 2026",
+   "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+   "id": "14dd7c626f69c6f75aa3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global",
+   "url": "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
+   "id": "40674e5bde0935abb645",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "When the lights go out: How Finland trains its citizens to survive days without power",
+   "url": "https://www.foxnews.com/world/lights-go-out-finland-trains-citizens-survive-days-without-power",
+   "id": "5ae3bc76e7b961fa73a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Desperate Cubans look to Trump to topple communist regime as US military pressure grows",
+   "url": "https://www.foxnews.com/world/desperate-cubans-look-trump-topple-communist-regime-us-military-pressure-grows",
+   "id": "b5300233c795d93f24f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
+   "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+   "id": "b711e63f857df1b92e5c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "China cancels 'Dune: Part Three' premiere and some screenings",
+   "url": "https://abcnews.com/International/wireStory/china-cancels-dune-part-premiere-screenings-139057289",
+   "id": "63bd4f58f1cc657f5a37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "id": "722a677ac9ef0c7c7985",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+   "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+   "id": "ef8fcfef907ea69346a5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Student Subscription",
+   "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxPcERxM21FTlFLYTA5VXB3OGtLLTdWTjh4MGtBOVptQWdwRFduaDJmXzl5Z2wxZWEwMDNRQzNsb2ttcTRRMEM5VzJ1NzZkbUhnLW14NzBuUGx5QS15VlJhS3ZROTZhdnVBMW92OTdpcDRKeU1NMGZaRGtIcGw5cUJWeGVrZkM5Wm5DWl8yUEo4MTQtTWVkMXhmOVVGNkxlZFlqaEdyMzhUSDBPUjFsc2NXWFlGUVZZNTFsdUJJeDBhNjVkVzVKYko0T3V4Z2x4cVZndG0ydUZTNDdnQmp2Y0VhTllQWjM4TGRyeW8yR0NEVHRNU01JWHpPcWdnZkROQm54Q0VqUjlsU0l5d2dhNVVsVWxzSUstUlpfNTlfa0NLYmRDRVJRczhCTEc5dDA2THVuUXRVNDlYT2oyNk5QVXRuRE16MUVRZjVUZ1RrVnJWU2FMYnFlR3Fpai1GM1JZekxCOVFmYTBNNXd5ZjhlYTIycDZyNi1EQzBYYjJyV0VOZTcwSlE1cDJUX2ptT2RKSElhaHA4YUNWZVBrRnJuNEktN2RfdkFsMFlRWkhJbVhqcjhHYTNsSDZGclBTUU1ONnpnOVo3MTRudWN3VkRIYXNrOWNWNmxucm0tTjdxb1JNbTBjRUlKN0VGY0puRjk2Tzlvb0VCRG9WR2ZGZw",
+   "id": "7643159736c64b12df2d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "7名军人在俄军方医院火灾中死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
+   "id": "75a7abbf9fef60e1cc59",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-20T02:41+08:00"
+}
