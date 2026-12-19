@@ -1,0 +1,85 @@
+{
+ "batch": "13356b10cf436d5013dd",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "国合署：为发展中国家融入智能时代发展注入中国动力",
+   "url": "https://www.news.cn/world/20261218/4f1828582d9447619b2d306b6067a65e/c.html",
+   "id": "8788b79a680d949cf74f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "热点问答丨伊朗寻求打破海上封锁 美伊对峙会否升级",
+   "url": "https://www.news.cn/world/20261218/94ca9a3cac2347d48c91b69b3667f350/c.html",
+   "id": "37933117c305ea51b8df",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以色列总理称以军将在加沙保持“最强有力的部署”",
+   "url": "https://www.news.cn/world/20261218/713d24f7ab154b5dbba1e89fadf4b8dd/c.html",
+   "id": "5473eef0da43b0f72d40",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sara Duterte's ouster removes frontrunner from Philippine 2028 presidential race, but family remains a force",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2lTYUdqaFhnV0p5cE02b3ZiakpDcGxzRm5ud0ZvY05zWlkwOEM3c3dETm91Ti1JOElILWtBZFhsVGNwTDJuWXdtRnUza2huVVpoYWIxdDF0THpPTWVRQWF4SjZmUlB1Rzh4Q0c2RWJDZXRVTWROU3Nua0RQemJncm42RjFjVEUwSjlHVEJ0VHBQTjBCdGlDWGwwRGdKRUhlU1RtZVlHLU1VeWFiRHZzem1fZ0EwbmRxelZ2TkktekVqMzVUOFp4LQ",
+   "id": "ca42cd52d217f095ba3c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "- MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vOVBVLTdyN2ZjcXluX3g4TlR1VlZnSDBYdlozdTNkVHFyeXF1MVZpemliTmExdzMxUFJNWWNfU0Q5YjJCYmVXTUkxUmE4SEE",
+   "id": "70dc225988c6e42b087b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "欧盟同意全面开启乌克兰入盟谈判，此前匈牙利是主要反对方",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CN3dHSE9mbWtwWHRPYmZaTl9Za09GSjFhZ0VJUG5KX1VxUTRHcXFWZ3IxcEw0ejZXSWdBLVl1NFZtSGxoLTBab3hPWWh0TDU4a1Q0ZHE5eVh6bHd5RHJxaXZIbVN2Z1RzMzdNRkNYOHlscVE",
+   "id": "e3fdcc7f3416741578fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}

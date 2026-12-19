@@ -1,0 +1,319 @@
+{
+ "batch": "1404c03d268959640de9",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+   "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest",
+   "id": "495653780350c7348c44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "宁德时代起诉五角大楼：被列“中国军事企业清单”，称遭美企终止合作",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81YVRidE52Ul9ZWXRhOWJUVm1OemFnNi1DR21ua3pwa0U1aHRzU0R1WkZ2bndmR3R2aGJIWVlqQTJ4aWl2SWlLMkNScHB0SExLWXZpbnRGVE9vOGYwZnJmM2xR",
+   "id": "f500d34080c7ebc81ea2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "男子患尿毒症去透析却遇大雪封山，2名干部和专车去接",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wODh1eDdDRGYwdnBMbEpjYV84VTI1RlBfbUdEN2lwTlRyVFhtLXhBREJhT0NKeFFRY21MOC1YRkQySXRXYWZlcW5jcnRqaUdrSXZ5NW9pc1pLbGw4RVBDUmxkYnAyeG1ZeDhEOTB3WHpGdw",
+   "id": "6c02f5be5821e84099e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "梁杰财告别仪式在纽约举行：州长市长到场，警方疏导人流",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34740045",
+   "id": "5962ce51cbc8b7bbc1df",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "“一杀成名”的路易吉获刑逾35年：“我陷入邪恶逻辑，别把我当英雄”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34739324",
+   "id": "0690170eadadd8008297",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+   "url": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+   "id": "3f135d21250fbfb24436",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw",
+   "id": "6e646ef1625e83fa920a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia accuses Ukraine of Black Sea escalation",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjN1OGlNQktwY3hxZGJDUnJMX18taDU1ZVRIcHBoTjFDMDFVM1BCMlJTQk55QXktdzAtNmJCaGlKQTNlczlFR3lfS3NONnRUOHRiMXJfV1VqNjZlcEQwQWNlX000UGFJTy1VclQ1YXRVVnlUWUNRMm5MM3pXV1hxdWd3Z094VER0WUZMZlJn",
+   "id": "c499f783fb75a5a6ed81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o",
+   "id": "df985a1c316038466024",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR",
+   "id": "b315551ac9949e74622a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c",
+   "id": "c30a8f2dede9f32794ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+   "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "id": "fa1391e7f26095d7e032",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+   "id": "30a60a31b82ae018d7d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+   "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+   "id": "8cef38e03b7151a0a2da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russian drones have turned a Ukrainian city into a kill zone",
+   "url": "https://abcnews.com/International/wireStory/russian-drones-turned-ukrainian-city-kill-zone-remaining-139056250",
+   "id": "4ba7b4be2cbf39f14cf8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "英伟达千亿收购承诺“保持开放”，1800万开发者信吗？",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RX1VnWnNfSVFEZ1ktSWZZU09icFF0dmJyX1hPX1FIWGRWX01IbkVMWHhmYi1qcnFoZlFWdG1mUjF2dm9BbWMybVIxN2Z4cnpPV1dlbDg3RFZabml6N3c4ZEROejM",
+   "id": "070b78cff72607d092dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "字节不想打价格战",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GTDdoR3UtRl9QWFNua0pEVjBZbUhTTXptRkRDVGRGekRnOEJQcVBncmRVbkpHRHVTUEZPLWN6R1Zld3hPR09WeUszZ0hGZ2NkR1V4blE0Tmc0M3BxRHUxNTluMVI",
+   "id": "0b9a6cae85cea561d7f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Libya faces import-financing squeeze after US suspends central bank transfers",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQjg5Z3dGWW5rVFhRRFB2SUtWU2dSb2tiNllWNms0bTZHbGVlYjQzXy1YWm5UUE0tT3A5UDJiNkEtMDlOclJZYUtxQUtWdzNpWHZaRWpWRmM1TUVFbm1hSjNSOVB5YmQ5ak0zVElBQXFzcGpKYlBfMWdXc0o4bzVFVldVWW1BRjNyRFpwdHRIYlEzTW9ZY2VSSjd0elV5b200STU1bzN6UURGaDJJTEdVaDdMMWdrc3pIbnJFcWhndEtuTGpQ",
+   "id": "0784d4edd8a375da94bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本前首相鸠山由纪夫：军费扩张暴露日本外交不自信",
+   "url": "https://www.news.cn/world/20261218/160e6ba2f79f4fe3bb3eb59f56da848e/c.html",
+   "id": "492216819305be6bbb20",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "拉加德答新华社记者：三次加息后，欧洲经济走向何方",
+   "url": "https://www.news.cn/world/20261218/6948c834f6ca4d92a2554eef66603f60/c.html",
+   "id": "d5460f0e41e67c37959c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国外教丹尼斯的中国情缘",
+   "url": "https://www.news.cn/world/20261218/487c98668f374850a6bead8e9c1c4064/c.html",
+   "id": "1abfbb5b76fbb0160b8b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新“安保三文件”出炉 日本扩军备武威胁世界",
+   "url": "https://www.news.cn/world/20261218/b0c095b9ddc244b8ac96428ecbe004e9/c.html",
+   "id": "5bd92aae5eb9432b4a60",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部发言人就日本政府通过新版“安保三文件”答记者问",
+   "url": "https://www.news.cn/world/20261218/b4c5b9cfe8914b8eb7ac2fcb50a234b2/c.html",
+   "id": "a16ca313daa7468d9c16",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄方批评日本新版安保文件 称将对其全面评估",
+   "url": "https://www.news.cn/world/20261218/ebc1620721e34e18bdc187bcee0ef4c5/c.html",
+   "id": "d415009d0d6d02daa9ba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}

@@ -1,0 +1,103 @@
+{
+ "batch": "fb47578ad757614a7d92",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503646599",
+   "source": "Stanford University Press",
+   "title": "The Difference Place Makes: Peacebuilding and Bosnia’s Arizona Market",
+   "author": "Adam Moore",
+   "isbn": [
+    "9781503646599"
+   ],
+   "registered": "2026-05-19",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "3cdafeb19426f8807dc8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300292022",
+   "source": "Yale University Press",
+   "title": "Leaning Seaward: Japan as a Maritime Great Power",
+   "author": "Geoffrey F. Gresh",
+   "isbn": [
+    "9780300292022"
+   ],
+   "registered": "2026-05-05",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "5023ca4b4f75f652e7b4"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/odin20268",
+   "source": "Columbia University Press",
+   "title": "Treachery and Diplomacy: The Shadow Politics of US-Africa Relations",
+   "author": "Sobukwe Odinga",
+   "isbn": [
+    "9780231566391"
+   ],
+   "registered": "2026-04-21",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "76b36f2fb445b3d87910"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7551/mitpress/15841.001.0001",
+   "source": "The MIT Press",
+   "title": "Electric Life: Utility Regulation and the Fight for Energy Democracy",
+   "author": "Nikki Luke",
+   "isbn": [
+    "9780262051989"
+   ],
+   "registered": "2026-03-17",
+   "publisherPage": "https://direct.mit.edu/books/book/6106/Electric-LifeUtility-Regulation-and-the-Fight-for",
+   "tasks": [
+    "book"
+   ],
+   "id": "179824a8a4332bc11aa8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674303836",
+   "source": "Harvard University Press",
+   "title": "The Rise and Fall of Rational Control: The History of Modern Political Philosophy",
+   "author": "Harvey Claflin Mansfield",
+   "isbn": [
+    "9780674303836"
+   ],
+   "registered": "2026-01-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "a99bc73b3f998fcaa687"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781042062096",
+   "source": "Routledge",
+   "title": "The Armed Conflict Survey 2026",
+   "author": "The International Institute for St",
+   "isbn": [
+    "9781042062096"
+   ],
+   "registered": "2026-12-08",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781042062096",
+   "tasks": [
+    "book"
+   ],
+   "id": "35aeec2c275d64b23c21"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}

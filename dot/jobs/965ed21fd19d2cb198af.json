@@ -1,0 +1,319 @@
+{
+ "batch": "965ed21fd19d2cb198af",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw",
+   "id": "fa85b59168465590ce0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Portugal fast-tracks entry of skilled migrants, investors as labour shortages bite",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNrNzlHcEtNczNLTklYNzl6SmRGZFNheEc1SnUyZHZmVDFSLTlMRksxYmI2UDVEUWM1clBBWlVvUzlMbWM5NF9CaFM0T1hwdmFRUXpfTUJ5UnV6d3FTTmEzOEdkVFhSYVVqVEFrVXR1SXlUcERHV0xUeUZrRDNwODhQdGplclRBdlN3dUtsaHBYVndaVFlfd3VwYnFMYTZIRUx3ZkR2Yl9GSnpCQ2lXY1ZYTmhkM2dy",
+   "id": "386d6dbcdd221d11294c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine's Zelenskiy says he'll keep pressing US for more support",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjhDaEhuMkc5UjY0UXE3WGRJcEpid0VsaWZCTWpBRVhZTTBPeXJlWlRpM3FCeFRINGNtdVk0cmN1cFhnQnllbS1UT01GVlduWENtMkh6RnZLTDhUV1lRSDdLM0NYQ1gzYTdidEM2YS1sOTN2RWpISkJyblB0bnpSU3B1RnVDZW5PMWhBLWZYcGlLaEZvb0prcGZVSml0NWtoOXBr",
+   "id": "763b357c4fec9351ee4c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+   "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+   "id": "7b057500d6f8f199b9ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+   "id": "2c65c3a393ebff7b5732",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
+   "url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
+   "id": "481016a5bc61d9698fbf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "9200公里护栏难挡牛羊 哈萨克斯坦列车前11个月撞上动物762次",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751457.shtml",
+   "id": "fb1156f3ac6483d867d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml",
+   "id": "037b486a09c471649454",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "朝鲜劳动党第九届中央委员会第三次扩大全会召开 金正恩主持",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751463.shtml",
+   "id": "5d3a4041a0ff560d1940",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾前副总统莎拉：尚未考虑2028年总统选举",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751450.shtml",
+   "id": "35225abb886d9d1f8f60",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美参议院通过约1.4万亿美元农业法案",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751451.shtml",
+   "id": "212637aea6497f482194",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "欧盟追加340万欧元援助应对非洲埃博拉疫情",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751452.shtml",
+   "id": "071523bd0a0f019234d9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+   "id": "e8d3e3dc5e89e4902c5a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴外长：美国政府执意给古巴人民制造苦难",
+   "url": "https://www.news.cn/world/20261219/aaf8b2811aca46b8a6260a385843a63e/c.html",
+   "id": "8d7cb227d236a4ca1cbc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国潮玩品牌泡泡玛特美国首家旗舰店在纽约揭幕",
+   "url": "https://www.news.cn/world/20261219/0fb3cfa02e26499283d446b17187cb1b/c.html",
+   "id": "92af86ecce4f73b30c48",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "习近平主席出席二十国集团领导人迈阿密峰会纪实",
+   "url": "https://www.news.cn/world/20261219/f0142778e02540f6968e9704ecd4910e/c.html",
+   "id": "77fa29c0fd122eaa60af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡",
+   "url": "https://news.cctv.com/2026/12/19/ARTIqDZhWkv4DVeJYu0qtD41261219.shtml",
+   "id": "63d5bb73fad475def8ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+   "id": "4e051701e741410a5c39",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+   "id": "8b34d1043b34ccb87abe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+   "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o",
+   "id": "74b629330a220001f57e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+   "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
+   "id": "acb659dfd3c1403ab76a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "A little boy's thank you letter takes this Indian film to Oscars",
+   "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
+   "id": "be8e26e7482d786c1bd8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+   "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+   "id": "0787aab42d8cfc118fc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+   "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21",
+   "id": "d3d833b89b4b68de3778",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}

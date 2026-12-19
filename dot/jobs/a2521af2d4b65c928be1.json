@@ -1,0 +1,108 @@
+{
+ "batch": "a2521af2d4b65c928be1",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009743211",
+   "source": "Cambridge University Press",
+   "title": "Two Faces of Fascism: Attitudinal Dimensions and their Electoral Resonance in Contemporary Italy and France",
+   "author": "Carlos Meléndez, Lisa Zanotti",
+   "isbn": [
+    "9781009743211",
+    "9781009743228",
+    "9781009743204"
+   ],
+   "registered": "2026-11-10",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009743211/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "7407fc60c2e5b24dbbfb"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112256503",
+   "source": "De Gruyter",
+   "title": "Contested Commoditization: The British–South African Second-Hand Military Clothing Trade, c. 1870–1910",
+   "author": "Agnes Piekacz",
+   "isbn": [
+    "9783112256497",
+    "9783112256503",
+    "9783112256510"
+   ],
+   "registered": "2026-10-19",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112256503/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "6f2ee94e1568557c36f3"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780197679579.001.0001",
+   "source": "Oxford University Press",
+   "title": "Unequal Contagion: Citizenship, Democracy, and the Politics of COVID-19 in India",
+   "author": "Gabrielle Kruks-Wisner, Poulami Roychowdhury",
+   "isbn": [
+    "9780197679579",
+    "9780197679616"
+   ],
+   "registered": "2026-10-22",
+   "publisherPage": "https://academic.oup.com/book/63436",
+   "tasks": [
+    "book"
+   ],
+   "id": "46178ffb91fe30429dca"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787904",
+   "source": "Cornell University Press",
+   "title": "The Unorthodox: Soviet Protestants in Cold War Ukraine and Russia",
+   "author": "Miriam Dobson",
+   "isbn": [
+    "9781501787904"
+   ],
+   "registered": "2026-07-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b922e5cb8b7b954b7636"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691278261",
+   "source": "Princeton University Press",
+   "title": "On Poetry, Culture, and Democracy",
+   "author": "Robert Pinsky",
+   "isbn": [
+    "9780691278261"
+   ],
+   "registered": "2026-05-26",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "4b2dfaaa122fe2f0968a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503646469",
+   "source": "Stanford University Press",
+   "title": "Security Through Cooperation: Space, Nuclear Weapons, and US-Russia Relations after the Cold War",
+   "author": "Rose Gottemoeller",
+   "isbn": [
+    "9781503646469"
+   ],
+   "registered": "2026-04-28",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b50c1fac2d2974b9bed4"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "36b7112930665f4f430d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+   "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson",
+   "id": "7d6c08fcdbdc62224ee7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+   "id": "8624a05b43cb9021d347",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Drones hit three ships off Romania, leaving one captain missing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing",
+   "id": "c09146102673d7fa2ae3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "南京企业蹭国家公祭日，配文“1937年的南京没有甜品店”，被罚万元",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRZnR3eUpyYUVoVE15LW9YcE5MUkI4Z0paSks2VlV0Qy1UcUdoeEdncXlBN3BBbkVQSE0xOHFlQm5sbzVBQXNJNkpPbmJCcUNhekpydjhCTFNzQ1dsNmswVE1Help5bU5OOHpwNFg3cEhsampNMWc",
+   "id": "9396b75d6a4e8601fb0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "鲁比奥不接电话了？乌方急辩：无稽之谈！",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlRiRzRocUU1OWJiRjdrSmZoSDB5eDV6RG1VWmdpTFd0MWNWVFZLX1c4Z01nNGZmLUh1SUJQVDlHMlQ4akc2YXNfTXBZQ1E5Y2lBZFkxcW12LXNpUVFqR2NlSUhfNGd4c2FZaTBRclRldG5XcDA4T1NOOEZ5blRFWW5VRQ",
+   "id": "be9e8c72045bf996681e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以媒称艾森科特将给哈马斯四个月时间解除武装",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34737247",
+   "id": "1d5110e7f2a5fc31dfb3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美联邦法院判处医保巨头高管被害案凶手35年零5个月监禁",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34737467",
+   "id": "5346bca264da14ba14cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+   "url": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
+   "id": "a8b179e7fb6222959dc1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nvidia board consulted US national security officials before Huang's return",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA",
+   "id": "ba037165cdb6c5aeaaa7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump threatens to pull troops from South Korea unless Seoul pays more",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s",
+   "id": "17af9795a69156d82ad8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says a meeting with North Korean leader will be arranged next year",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ",
+   "id": "a7cb365f9a5e8bee13d7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "France passes 2027 budget, Macron's last, ahead of presidential vote",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw",
+   "id": "8205c3ab1df5b0c1eb8a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw",
+   "id": "113c3aab6614f79ed786",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw",
+   "id": "c25f26903b9f85d3af55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EU gives conditional clearance to Boston Scientific's takeover of Penumbra",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNTg1ZlZWTGdhYVhMNWYwSXhSZU9VY1JvUDRza0N2MkhHVTBXcVBTdGpLbGRMbWJzN2lSUkFrX2VkWHNmZnJKdmY4R3JLOE1kMWZ2MmpjUTk3VnR3eXB1Wk9TUF9oeEoxZ20xWjlUSHJKc3dlTjJ6YjBYa0U3RDdMU0o5S295WXAwTXR4TUdiUHdQQnp6LTl6cHFHcEN1dmdxSHZMYmJNcDZYb2FPTVE",
+   "id": "de553373e986bf224db7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
+   "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
+   "id": "59b9ac1c308ac5ca5114",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+   "url": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+   "id": "fb4d8ddec0abe3e6389d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Hundreds in Gambia mark International Migrants Day",
+   "url": "https://abcnews.com/International/wireStory/hundreds-gambia-mark-international-migrants-day-honoring-africans-139051184",
+   "id": "c9187a451afd7bf0ea9b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
+   "url": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
+   "id": "f570648fd288a5ce565d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "抛弃战后和平承诺，日本新版“安保三文件”为新型军国主义招魂",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751573.shtml",
+   "id": "54066b85e86186ee94da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本通过新版“安保三文件” 扩军野心绑架地区和平",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751537.shtml",
+   "id": "eac8e205cd410091f752",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴西将再赴华发行人民币债券",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751529.shtml",
+   "id": "ffd7b1e3b455626b208d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本前首相鸠山由纪夫：军费扩张暴露日本外交不自信",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751503.shtml",
+   "id": "af2fef6c751a5738ce6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以政府计划给哈马斯设定四个月解除武装期限",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751504.shtml",
+   "id": "7258269953b772545fb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}

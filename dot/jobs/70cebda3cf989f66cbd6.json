@@ -1,0 +1,319 @@
+{
+ "batch": "70cebda3cf989f66cbd6",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
+   "id": "3d1fcc0b972c61f85d50",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
+   "id": "22d2e6bc3981b1be8279",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
+   "id": "27ae6bd3d24c6d0db9e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
+   "id": "7f85872dacf7662e3097",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+   "id": "c159988cf2abb8e3617d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+   "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884",
+   "id": "b6758d51af7aa8020370",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing",
+   "id": "0448a30014d9f65ee2a0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+   "id": "86dcc1cd8b5fae6fc0f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un",
+   "id": "87856fe77fbf519a6547",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal",
+   "id": "71e086f53d7cc893ab51",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Serbia raises death toll from arms factory explosions to 16 people",
+   "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people",
+   "id": "b9ba9a4d0640bb452ddd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+   "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm",
+   "id": "ec35aa2a064b44637b84",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera",
+   "id": "afb08f41289deb878497",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "外交部：日本妄图摆脱所谓“战后束缚”，各方必须高度警惕",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wU2hJSTlEUmJ4eGctOWotSThsSVJ5azZpdHg1dm1PMFNZOEtudGx1WXJVN1hDQ2hDdlBXTmFZLWVhRTZEZFFxUnprNUJKVGhVLTJ0NnhTQl84Nnp1WVp3cDVOdjdwVDJDUDMxeDF2aDBGN28",
+   "id": "6d2e7cf4f2045983de38",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "2026年中国篮球名人堂公布：巴特尔、1984奥运女篮等入选",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nMU9WZkM1bktwUDliNUtPVkxZUVZ3TGpiSDI5UXJHek5uTDh6YXNzRV9sczdlbG43ZGZwZEZZLWRtdk1sNU1oSTR1ZXVJeHBKaDNnYUY4RXhMYUE5dXpwVg",
+   "id": "02cddbdc9291f0d9ff54",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国众议院民主党领袖公布新一届国会议程",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34736541",
+   "id": "ffdeecf49d4cc93f12a5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "法国政府连续化解多项不信任动议，两项重要预算法案终获通过",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34736500",
+   "id": "34979e87dcb7cd252877",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "八国外长发表联合声明，呼吁防止海湾地区局势进一步升级",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34736038",
+   "id": "602a056fb25f6ad0ba0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "大量日本民众举行集会反对通过新版“安保三文件”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34735667",
+   "id": "b80b380e9be6ebc468d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+   "url": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+   "id": "258b60438d94c2c72df4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+   "url": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan",
+   "id": "4c438d9876572f3913c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkE2ZEg1dVlXdGt0eGNaNmNZcjlPNDA3cHVhTmJ5ajV2Zk1lSTRuVU5HdGNDaGVQWWpMSFVoUVU4VnhSWWJxWE81MXJ6LWowX2NSY1J2cWtxZGtDeUJNeENsN1duSHJBeW9wZlBMVU9MaGREbFc1VFpWaUlWa1Q4QzhfX0FsZVZpMkV3amthdTBPZWZwelpwS1BIWi1neU0tZTdfQ08wbWFReWNDMDFyT1V3",
+   "id": "67beed1909f58eaf8d1e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump administration blacklists Megaspeed unit",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM",
+   "id": "ff2951c5fb0b18347dc2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw",
+   "id": "e6af893d7163ce4f071c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}

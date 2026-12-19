@@ -1,0 +1,62 @@
+{
+ "batch": "d49f02139d1907de9a6d",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "Brookings",
+   "title": "Japan’s bold new national security and defense strategies",
+   "url": "https://www.brookings.edu/articles/japans-bold-new-national-security-and-defense-strategies/",
+   "id": "9f13190cae2dcd265c6e",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "2026: A Year on a Knife’s Edge",
+   "url": "https://www.cfr.org/articles/2026-a-year-on-a-knifes-edge",
+   "id": "f609c31910efedbda81b",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
+   "url": "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/",
+   "id": "f484c2336320db15a73c",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Old story, new characters: The struggle to strengthen Iraq’s central government",
+   "url": "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/",
+   "id": "65343f6116f27708a545",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China",
+   "url": "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/",
+   "id": "3e388f810617e7e1057f",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-19T16:25+08:00"
+}
