@@ -1,0 +1,56 @@
+{
+  "batch": "a2521af2d4b65c928be1",
+  "records": [
+    {
+      "id": "7407fc60c2e5b24dbbfb",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/abs/two-faces-of-fascism/C8F2D363689EA06E286F6775A7A5428E",
+      "date": "2026-11-10",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "法西斯主义的两副面孔：当代意大利和法国的态度维度及其选举回响",
+      "summary": "这部比较研究利用意大利二〇二二年和法国二〇二四年的选前调查，区分对法西斯主义的情感或象征认同与对其政治效用的评价。作者据此分析这些态度各自如何关联选举选择，并说明争议历史的集体记忆可以通过不止一种方式影响当代政治。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "6f2ee94e1568557c36f3",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112256503/html",
+      "date": "2026-10-19",
+      "edition": "在线出版",
+      "subjects": [
+        "国际政治经济学"
+      ],
+      "translation": "争议中的商品化：约1870至1910年的英国与南非二手军服贸易",
+      "summary": "本书借助英国、南非和印度的档案考察二手军服如何从英国生产环节流向南非市场。作者把消费实践、军服的象征意义、殖民卫生争论和关税分类放在同一条商品链中，指出旧衣物的商品身份并非既定，而是在交易和监管中反复协商形成。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "46178ffb91fe30429dca",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63436",
+      "date": "2026-10-22",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "不平等的传染：印度新冠疫情中的公民身份、民主与政治",
+      "summary": "这部论文集通过调查和民族志等方法，比较印度各邦与地方在封控、医疗服务和福利供给方面的差异。各章发现，看似普遍适用的防疫政策往往加重弱势群体的生计和照护风险，而地方政府能力、公民动员和社会组织与政府的联系，有时能够减轻这种冲击。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "b922e5cb8b7b954b7636",
+      "status": "unavailable"
+    },
+    {
+      "id": "4b2dfaaa122fe2f0968a",
+      "status": "excluded"
+    },
+    {
+      "id": "b50c1fac2d2974b9bed4",
+      "status": "unavailable"
+    }
+  ]
+}
