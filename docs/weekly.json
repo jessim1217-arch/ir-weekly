@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-20T02:41+08:00",
+ "generatedBeijing": "2026-12-20T03:57+08:00",
  "start": "2026-12-14",
  "end": "2026-12-20",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
-  "think": 215,
-  "news": 1188
+  "think": 220,
+  "news": 1312
  },
  "published": {
   "cn": 0,
   "en": 47,
-  "think": 183,
-  "news": 1292
+  "think": 186,
+  "news": 1416
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -36,9 +36,9 @@
   "Ifri"
  ],
  "manualSearchAll": 10,
- "pendingTitles": 226,
- "missingTitlesAll": 226,
- "missingAcademicAnalysisAll": 0,
+ "pendingTitles": 97,
+ "missingTitlesAll": 97,
+ "missingAcademicAnalysisAll": 5,
  "topics": {
   "cn": [],
   "en": [
@@ -77,11 +77,11 @@
     25
    ],
    [
-    "外交政策",
-    21
+    "军事议题",
+    22
    ],
    [
-    "军事议题",
+    "外交政策",
     21
    ],
    [
@@ -96,27 +96,27 @@
   "news": [
    [
     "外交政策",
-    222
+    253
    ],
    [
     "冲突与和平",
-    188
+    208
    ],
    [
     "国际安全",
-    174
+    207
    ],
    [
     "大国关系",
-    131
+    136
    ],
    [
     "军事议题",
-    112
+    134
    ],
    [
     "国际组织",
-    79
+    87
    ]
   ]
  },
@@ -316,89 +316,90 @@
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "韩国强烈抗议日本新版安保文件有关独岛主张",
-   "alternate": "South Korea strongly protests Japan's claims to Dokdo in its revised security documents",
+   "source": "BBC",
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "alternate": "联合国维和人员将在未来一年内分阶段撤出黎巴嫩",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
+   "topics": [
+    "国际组织",
+    "冲突与和平"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+   "alternate": "据报道，因涉达赖喇嘛言论，《沙丘3》在中国的首批放映被取消",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
+   "topics": [
+    "外交政策"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+   "alternate": "联合国：数万人逃离苏丹冲突，乍得援助需求上升",
+   "published": "2026-12-19",
+   "indexed": "2026-12-19",
+   "topics": [
+    "发展与援助",
+    "冲突与和平",
+    "移民与难民"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "外交部：日本妄图摆脱所谓“战后束缚”，各方必须高度警惕",
+   "alternate": "Foreign Ministry: Japan is attempting to shed so-called ‘postwar constraints,’ and all parties must remain highly vigilant",
    "published": "2026-12-19",
    "indexed": "2026-12-19",
    "topics": [
     "国际安全",
     "外交政策"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml"
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wU2hJSTlEUmJ4eGctOWotSThsSVJ5azZpdHg1dm1PMFNZOEtudGx1WXJVN1hDQ2hDdlBXTmFZLWVhRTZEZFFxUnprNUJKVGhVLTJ0NnhTQl84Nnp1WVp3cDVOdjdwVDJDUDMxeDF2aDBGN28"
   },
   {
    "group": "news",
-   "source": "The Guardian",
-   "title": "Miliband warns US against renewing hostilities against Iran",
-   "alternate": "米利班德警告美国不要重启对伊朗的敌对行动",
+   "source": "澎湃新闻",
+   "title": "八国外长发表联合声明，呼吁防止海湾地区局势进一步升级",
+   "alternate": "Foreign ministers of eight countries issue joint statement urging against further escalation in the Gulf",
    "published": "2026-12-19",
    "indexed": "2026-12-19",
    "topics": [
     "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34736038"
   },
   {
    "group": "news",
-   "source": "DW",
-   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-   "alternate": "俄乌和伊朗战事持续，德国呼吁保障海上航线安全",
+   "source": "TWZ",
+   "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
+   "alternate": "德国向美国海军出售新型护卫舰的竞标方案扩展，纳入坦帕造船厂计划",
    "published": "2026-12-19",
    "indexed": "2026-12-19",
    "topics": [
-    "国际安全",
-    "冲突与和平"
-   ],
-   "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-   "alternate": "艾森科特：以色列军队将在加沙驻留‘很长一段时间’",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
-   "topics": [
-    "冲突与和平",
+    "国际贸易",
     "军事议题"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
-  },
-  {
-   "group": "news",
-   "source": "Reuters",
-   "title": "Turkey wants to dispose of Russian S-400s, defence minister says",
-   "alternate": "土耳其国防部长称，土方希望处置俄制S-400系统",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn"
-  },
-  {
-   "group": "news",
-   "source": "The New York Times",
-   "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-   "alternate": "德国各州投票决定研究取缔极右翼德国选择党的可能性",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
-   "topics": [
-    "选举政治"
-   ],
-   "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
+   "url": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 87,
-  "firstIndexed": 87,
-  "published": 6,
+  "total": 98,
+  "firstIndexed": 98,
+  "published": 7,
   "failedPrefixes": [],
-  "pending": 1849
+  "pending": 1836
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 1855,

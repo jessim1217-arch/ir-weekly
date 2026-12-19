@@ -5,8 +5,8 @@
 |---|---:|---:|
 | 中文期刊 | 70 | 0 |
 | 外文期刊 | 276 | 47 |
-| 智库 | 215 | 183 |
-| 新闻 | 1188 | 1292 |
+| 智库 | 220 | 186 |
+| 新闻 | 1312 | 1416 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -31,7 +31,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 35 条、国内政治与公共政策 25 条、外交政策 21 条、军事议题 21 条、科技治理 19 条、冲突与和平 15 条
+按发表日统计，议题可以重叠。国际安全 35 条、国内政治与公共政策 25 条、军事议题 22 条、外交政策 21 条、科技治理 19 条、冲突与和平 15 条
 
 - [“追求卓越的教育工作者”组织2026年春季“课堂之声”调查](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOakI2dXkzU2ZKaDBNNkpSWXlkSlF4T2l6TkJLRzlLZ2wzWThGemJQbDhURFl5VjMzR3JXaUNyUG55Q04yTm51YnF6VWN0QU9QSFgwLW8zZnJROWZYenVQVnpUMGFDMWZ2dEFiWkJmZlA1bnctbWhPN01vVlpaZU04dnB5eXFVTHR2d0hQSy1Nb3pwN1ROYV95UGJJck9wX3pvbnIwYnN5TEhOejVGVEkzc3QwQnlXc2tPMGFLbnUyVm1UcXhSeF9zb3hhMU94Yllra2laRzRoeFNXc3diYk11UjZoYnYxZDhiTTBUZmF2TWxZSmZ4Snc) · RAND · 2026-12-18
 - [为美国供电：规划、定价与合作伙伴关系](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFhLblBUdUk5aEVpcEtCWVJhaFZaSGVENE9zdldVOHc3X05rSEJPdGJoVUJUTVhEckZTRVpud3RWRUdrZFFld0RHUTRDTDRCYkZ1UHAxaTBTdTBuQnlPQjRDcDhmQW1jNXc2ZzJTd1M4S1FlZGVGcm1qU29ZanQwcmZSMDM) · CSIS · 2026-12-17
@@ -42,20 +42,20 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 222 条、冲突与和平 188 条、国际安全 174 条、大国关系 131 条、军事议题 112 条、国际组织 79 条
+按发表日统计，议题可以重叠。外交政策 253 条、冲突与和平 208 条、国际安全 207 条、大国关系 136 条、军事议题 134 条、国际组织 87 条
 
-- [韩国强烈抗议日本新版安保文件有关独岛主张](https://www.chinanews.com.cn/gj/2026/12-19/10751441.shtml) · 中国新闻网 · 2026-12-19
-- [米利班德警告美国不要重启对伊朗的敌对行动](https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran) · The Guardian · 2026-12-19
-- [俄乌和伊朗战事持续，德国呼吁保障海上航线安全](https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783) · DW · 2026-12-19
-- [艾森科特：以色列军队将在加沙驻留‘很长一段时间’](https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot) · Al Jazeera · 2026-12-19
-- [土耳其国防部长称，土方希望处置俄制S-400系统](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn) · Reuters · 2026-12-19
-- [德国各州投票决定研究取缔极右翼德国选择党的可能性](https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html) · The New York Times · 2026-12-19
+- [联合国维和人员将在未来一年内分阶段撤出黎巴嫩](https://www.bbc.co.uk/news/articles/c65y1yde4ke1o) · BBC · 2026-12-19
+- [据报道，因涉达赖喇嘛言论，《沙丘3》在中国的首批放映被取消](https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment) · The Guardian · 2026-12-19
+- [联合国：数万人逃离苏丹冲突，乍得援助需求上升](https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un) · Al Jazeera · 2026-12-19
+- [外交部：日本妄图摆脱所谓“战后束缚”，各方必须高度警惕](https://news.google.com/rss/articles/CBMic0FVX3lxTE9wU2hJSTlEUmJ4eGctOWotSThsSVJ5azZpdHg1dm1PMFNZOEtudGx1WXJVN1hDQ2hDdlBXTmFZLWVhRTZEZFFxUnprNUJKVGhVLTJ0NnhTQl84Nnp1WVp3cDVOdjdwVDJDUDMxeDF2aDBGN28) · 观察者网 · 2026-12-19
+- [八国外长发表联合声明，呼吁防止海湾地区局势进一步升级](https://www.thepaper.cn/newsDetail_forward_34736038) · 澎湃新闻 · 2026-12-19
+- [德国向美国海军出售新型护卫舰的竞标方案扩展，纳入坦帕造船厂计划](https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan) · TWZ · 2026-12-19
 
 ## 学术书籍
 
-已核实 87 本，本周入库 87 本，按出版日计算本周出版 6 本。另有 1849 条候选书目待核。
+已核实 98 本，本周入库 98 本，按出版日计算本周出版 7 本。另有 1836 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-19，新闻采集时间 2026-12-20 02:07。
-全库待补译题名 226 条，待分类学术和智库记录 0 条，仅可手动检索的外文期刊记录 10 条。
+全库待补译题名 97 条，待分类学术和智库记录 5 条，仅可手动检索的外文期刊记录 10 条。
