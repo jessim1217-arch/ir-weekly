@@ -1,0 +1,93 @@
+{
+  "batch": "13356b10cf436d5013dd",
+  "records": [
+    {
+      "id": "8788b79a680d949cf74f",
+      "translation": "CIDCA: China is helping developing countries participate in development in the intelligent era",
+      "topics": [
+        "发展与援助",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "37933117c305ea51b8df",
+      "translation": "Q&A: As Iran seeks to break the maritime blockade, will the U.S.–Iran standoff escalate?",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "5473eef0da43b0f72d40",
+      "translation": "Israeli prime minister says Israel’s military will maintain its ‘strongest possible deployment’ in Gaza",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ca42cd52d217f095ba3c",
+      "translation": "莎拉·杜特尔特被罢免，菲律宾2028年总统选举失去一名领先者，但杜特尔特家族仍有影响力",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "70dc225988c6e42b087b",
+      "topics": []
+    },
+    {
+      "id": "e3fdcc7f3416741578fa",
+      "translation": "EU agrees to fully open Ukraine’s accession talks after Hungary was the main opponent",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "伊朗寻求打破海上封锁",
+      "summary": "报道说伊朗寻求打破海上封锁，并讨论美伊对峙是否会随之升级；报道并未断言已经升级。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "37933117c305ea51b8df"
+      ]
+    },
+    {
+      "name": "以色列总理表示将维持加沙驻军",
+      "summary": "以色列总理表示，以军将在加沙保持其所称的最强有力部署；这一说法是以色列政府的公开表态。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "5473eef0da43b0f72d40"
+      ]
+    },
+    {
+      "name": "莎拉·杜特尔特被罢免改变菲律宾选举格局",
+      "summary": "报道认为，莎拉·杜特尔特被罢免使菲律宾二〇二八年总统选举失去一名领先者，但其家族仍有影响力。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "ca42cd52d217f095ba3c"
+      ]
+    },
+    {
+      "name": "欧盟同意全面开启乌克兰入盟谈判",
+      "summary": "欧盟同意全面开启乌克兰入盟谈判；报道指出，此前匈牙利是主要反对方。",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ],
+      "ids": [
+        "e3fdcc7f3416741578fa"
+      ]
+    }
+  ]
+}
