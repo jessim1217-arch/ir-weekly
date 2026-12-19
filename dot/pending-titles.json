@@ -2,6 +2,223 @@
  "papers": [],
  "items": [
   {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际组织",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413",
+   "title": "Sudan war still world's largest humanitarian crisis",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up",
+   "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34744769",
+   "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34744459",
+   "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "TWZ",
+   "url": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
+   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw",
+   "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+   "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+   "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309",
+   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+   "title": "Romanian president blames Russia for drone attacks against 3 ships in Black Sea",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
+   "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "移民与难民"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
    "source": "TWZ",
    "url": "https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
    "title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
@@ -2737,6 +2954,334 @@
     []
    ],
    "seen": "2026-12-19"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751818.shtml",
+   "title": "7名军人在俄军方医院火灾中死亡",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "人民网",
+   "url": "https://world.people.com.cn/n1/2026/1219/c1002-40854329.html",
+   "title": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶续征反倾销税",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "区域一体化"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261219/409602f60a5e48b4a1e1c695a7715618/c.html",
+   "title": "微视频｜勇立潮头共扬帆",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+   "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "气候与环境"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo",
+   "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+   "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
+   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others",
+   "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tMUoyNldYTUV6VmVOcnVudnNEYnFtUlNyMDU5UDRJSERlN1BfWndGVUFYRzNxQ1JDOU1SNDFRQUlVVFdlVEI5djRaRUtKN1ducHhEV0lTeWVaS0lpNjdONHRudjR2dFhHbHRjaUlBQTBEbm8",
+   "title": "警惕！“核潜艇只是一步，日本谋求重获开战能力”",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZmhydU5vNUFuMXVuQ093VDJ5YVhnTXVLMjMyOEluNUVRdWVZOEZPYldSOWFRRWF1NDNjdjM0dndwT0VaVXpacllMVkRranpvM2ZxNFV6QURBenZJWnAyMEFpcWlLNWQ2N0laWVRhby1PeU0",
+   "title": "俄军总参谋长警告：北约一个月内可在俄边境屯兵30万",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际组织",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kMVhXWGhqTm0wVUVmTHhibS0wZnRJLVRPdFBla0FKeG5IMXRGMXlUWHRVQi1SNEtIWjZyaXctdGZIMHdaYzZxbS1pNHVWdGIxa0FXS0ZsVFpSV1BrT0tUNnNONHU5amEtLWVlZmVPTmUyMEU",
+   "title": "俄罗斯一军方医院发生火灾，致7名军人死亡",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44a1pGbWJIcHpTdDZXSHJsQkRRb0JuWHRmTnh4LVZsbUlDcjVhOXdiS0ttRFl3b21kREZ1S05PdGVTR2FlVzFvWmktUFNfNlUtR1hFay01S2Z1ZW5xZ0dtMVBXMEI2MGFiZkthRlNRd25ZczA",
+   "title": "以总理放话：只给哈马斯4个月",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRjZielRMUF9KM09rZ2FkeEhCbTFUTW1UUE5fU3ZxQVh5cEFOZUhPMzU4OVVTelFRTkZ6eElsRDZ0ZDB3RTR5VDNFQ2dmT2pLdFFxTTliTjFoMnVzNjV2Y0huQ19YNmhuNEdzNTBncTktSE0",
+   "title": "扎卢日内辞职，“或为参选乌克兰总统布局”",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw",
+   "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcllnbHEwcTUyUE1JMXE0aWRhSmR3cDFiYV9SZWJOMF9neTZvd0hyb3VnRHpITEtFZnZjeUpBYTJyazIxT3hyOHRlUmlEeV9YQ3NKcTVJNWZTcmRHejVwM2dhY01QdTJ6bllOeUxkdkZuLXV0bnBkT3haMEpEazdwVEFXTm5qS1BHOXFxUWgyc2pFUGduVzRQLThORVlhODBpYkdjM0owRXVPWFlBT2VJU2Z0VTFudTNxN2lqeGlfUW53b1NLQ2hXcHVNQ01oX0xh",
+   "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o",
+   "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN",
+   "title": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw",
+   "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlNVWlJ2RlV5dW81b0pZYTJKS2FxblM4ak96S2dQdVVuN0liNGhGSXZmTjBwRG00SUdKakNwdWtUcFUwRWd4ajJJZm51X211OFVmV1dadXhmNFBKendPem1oQjU0NDhhRzQwMDlDLXRlN1EzaFd4UURBUl9sMGw4cVZiWVNlckQ2dE9ORmY5RnFkWVVMaDNyZEtUYXJRUlRSOTNpOHR3",
+   "title": "India coal mine death toll rises to 50, eight still missing",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ",
+   "title": "Taiwan to investigate companies named in new US tech blacklist",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-20"
   },
   {
    "source": "Reuters",
