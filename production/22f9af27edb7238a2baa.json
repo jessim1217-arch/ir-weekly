@@ -1,0 +1,78 @@
+{
+  "batch": "22f9af27edb7238a2baa",
+  "records": [
+    {
+      "id": "c0713a60bca4a8603715",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/right-not-a-privilege/1786EB1E835DBAF1E75BA4AAE3DD7877",
+      "date": "2026-11-07",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "权利而非特权：美国内战后的选举权",
+      "summary": "本书围绕内战后的美国选举权，比较限制前邦联支持者投票、争取黑人男性选举权及妇女争取选举权三个进程。作者指出，三者的权利诉求相互参照，黑人男性一度取得的权利又遭暴力和法律限制，而联邦政府在这一时期对投票权的保障仍然有限。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "e167421b07c383a46b1e",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63529",
+      "date": "2026-10-21",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "残障与国际法：潜力与局限",
+      "summary": "这部论文集以《残疾人权利公约》及国际人权框架为线索，审视国际法如何界定残障，以及能否改变产生歧视的社会条件。各章讨论无障碍、合理便利、流动和包容等问题，并结合区域法律视角，考察权利承诺在实践中的作用与边界。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "6340ff5772772f5acbb6",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112249079/html",
+      "date": "2026-08-03",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系",
+        "国际政治经济学"
+      ],
+      "translation": "审视当代民主：文选",
+      "summary": "本书选编中欧大学民主研究所《民主评论》于二十一世纪二十年代前半期刊载的对谈。文集从民主与平等、欧洲一体化、民主思想的全球传播、公共记忆、政治经济和法治争论等切面，呈现不同制度和历史语境下民主理想与现实的张力。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "dd039e723c50eea2a514",
+      "status": "unavailable"
+    },
+    {
+      "id": "3ed505e2a9ad7786b833",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691287362/twilight-of-the-dons-pdf",
+      "date": "2026-04-28",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "大学名流的黄昏：从二战到撒切尔主义的英国知识分子",
+      "summary": "作者以战后牛津和剑桥大学学界为中心，追踪知识精英借由与英国建制的联系获得公共影响、后来又逐渐失去这一地位的过程。书中用六十年代学生抗议和八十年代撒切尔主义的兴起等事件，说明学界对政治变化的反应并不一致，部分学者也助推了这种转向。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "82255c2ead15769759f1",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/saving-apartheid/9780231215886/",
+      "date": "2026-03-17",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "挽救种族隔离：冷战结束之际的白人国际主义",
+      "summary": "本书重建冷战末期为南非种族隔离辩护的跨大西洋极右翼网络，考察美国保守派、福音派媒体和民间团体如何联动。作者指出，随着反种族隔离动员壮大和旧秩序瓦解，一些参与者转而借用不区分种族和人权话语，延续跨国组织关系。",
+      "basis": "出版社书介"
+    }
+  ]
+}
