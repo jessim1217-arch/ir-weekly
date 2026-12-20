@@ -864,5 +864,23 @@
     "provider": "Dot"
    }
   }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxNc2R3MzRNZTMxZU1seVplZktXSHJsdEhWTy0zUUplUVFHaWtOTWFQSHE3Yk5TaTdKQVozbG10RnU5X2Zna2xJTzgyYXRkb01iOGtudWY2NjR5ek5EZzVwQ2VJNnZJODhzeWpPbmRLUUVHeUw1TUhoalJ3YTZsSll3UE5kMjVDcTlXeVduNEtmLXVXUUlmY001WFNTOGF4amp4S3FseTEtRWREanEzUkpiOENFdFJhM1p3WHA3VUc2TkQ5RXVIZEhKZXFzY2d2NVVJdXlMSzkzUVhLZl84dHB6ZjJGd2RPTzA0MVhJVGFCQzZfT3l0S1kwSFNienBZeFdFcmFyU2MydkhTYm44d09taWdObU5uTXB4ZzJsaUdRT09LbWU1dDhkajRpVUxCSWlOd2t2N0pLdHB2ZFlnTXNxWW5sNm91OU80RmI4TkFMU2JWMnlnTUpXcWhjT3p0NXJsTS1lZ0VBUFZ0UWc4eFVYREtMemEwdmV5NFRPT05kSWRueGdGVEhFV1dOQ1paMVZkb2gtaTkzMXBYeGc1UVhRZ3FpTlJHczdaN1pjV0FwLTJkMy1YNE53bzBqZVZ0dm5xTXB2bWFnT3N6XzJfdjRObzQ5VU1EdTBCOGM0eHdOM1RqUEFHUkttXzM1XzVQUG14S2pYWFBMdTg3WTRo",
+   "title": "Student Subscription",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-21"
+  }
  }
 ]
