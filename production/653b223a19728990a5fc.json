@@ -1,0 +1,101 @@
+{
+  "batch": "653b223a19728990a5fc",
+  "records": [
+    {
+      "id": "10caa57644e4d1829f59",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "JP=Japan"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "2e6ada2f48e79812a4ce",
+      "topics": [
+        "外交政策",
+        "国际秩序与战略",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2,
+      "status": "read",
+      "summary": "迈克尔·弗罗曼用“脆弱性”概括2026年的外交形势。他认为，伊朗战争仍有升级风险，中美关系虽趋于平稳却未脱离不确定性，人工智能对安全、就业和市场的影响也尚难判断。文章强调的是危机可能加剧，而非断言这些风险已兑现。"
+    },
+    {
+      "id": "cf8ab4b473d25534cce3",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "中东"
+      ],
+      "countries": [
+        "IL=Israel"
+      ],
+      "kind": 0,
+      "status": "read",
+      "summary": "作者认为，以色列新政府释放修复对欧关系的信号，但不能据此判断其定居点政策和对巴立场已改变。文章建议欧洲恢复对话，同时保留经贸及科研合作方面的压力工具，并以加沙人道准入、约旦河西岸政策等可核实进展作为深化关系的依据。"
+    },
+    {
+      "id": "92aceff97d3a63ddc2fe",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "国家能力"
+      ],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "IQ=Iraq"
+      ],
+      "kind": 0,
+      "status": "read",
+      "summary": "作者将伊拉克新总理约束武装团体及限制库尔德地区政府权力的尝试，置于2003年后中央与地方长期争夺权力的背景中。文章认为国内外约束将迫使巴格达妥协，建议欧洲通过务实合作支持渐进改革，并关注中央权力扩大可能给少数群体带来的风险。"
+    },
+    {
+      "id": "0d51382fd51e8c79c054",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ],
+      "concepts": [
+        "依赖与脆弱性"
+      ],
+      "methods": [],
+      "regions": [
+        "东亚",
+        "欧洲"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "a076285624fa62e4afdb",
+      "status": "unavailable"
+    }
+  ]
+}
