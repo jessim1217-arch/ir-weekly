@@ -1,12 +1,12 @@
 # IR Weekly · 最近七天
-2026-12-14 至 2026-12-20（北京时间）
+2026-12-15 至 2026-12-21（北京时间）
 
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
 | 中文期刊 | 70 | 0 |
-| 外文期刊 | 276 | 47 |
-| 智库 | 220 | 186 |
-| 新闻 | 1392 | 1496 |
+| 外文期刊 | 276 | 44 |
+| 智库 | 281 | 167 |
+| 新闻 | 1487 | 1499 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -20,7 +20,7 @@
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。国际安全 9 条、气候与环境 7 条、外交政策 6 条、全球治理 5 条、国内政治与公共政策 5 条、国际组织 4 条
+按发表日统计，议题可以重叠。国际安全 9 条、气候与环境 7 条、外交政策 6 条、全球治理 5 条、国内政治与公共政策 5 条、国际秩序与战略 4 条
 
 - [国家与人民：评估欧盟人口迁出国的个人自由与集体责任](https://doi.org/10.1111/jcms.70206) · JCMS-Journal of Common Market Studies · 2026-12-17
 - [《第九区》与移民政治：从阿甘本到阿伦特](https://doi.org/10.1017/s0260210526102563) · Review of International Studies · 2026-12-17
@@ -31,31 +31,31 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 35 条、国内政治与公共政策 25 条、军事议题 22 条、外交政策 21 条、科技治理 19 条、冲突与和平 15 条
+按发表日统计，议题可以重叠。国际安全 28 条、科技治理 20 条、国内政治与公共政策 19 条、冲突与和平 18 条、外交政策 16 条、军事议题 10 条
 
-- [“追求卓越的教育工作者”组织2026年春季“课堂之声”调查](https://news.google.com/rss/articles/CBMi9gFBVV95cUxOakI2dXkzU2ZKaDBNNkpSWXlkSlF4T2l6TkJLRzlLZ2wzWThGemJQbDhURFl5VjMzR3JXaUNyUG55Q04yTm51YnF6VWN0QU9QSFgwLW8zZnJROWZYenVQVnpUMGFDMWZ2dEFiWkJmZlA1bnctbWhPN01vVlpaZU04dnB5eXFVTHR2d0hQSy1Nb3pwN1ROYV95UGJJck9wX3pvbnIwYnN5TEhOejVGVEkzc3QwQnlXc2tPMGFLbnUyVm1UcXhSeF9zb3hhMU94Yllra2laRzRoeFNXc3diYk11UjZoYnYxZDhiTTBUZmF2TWxZSmZ4Snc) · RAND · 2026-12-18
-- [为美国供电：规划、定价与合作伙伴关系](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFhLblBUdUk5aEVpcEtCWVJhaFZaSGVENE9zdldVOHc3X05rSEJPdGJoVUJUTVhEckZTRVpud3RWRUdrZFFld0RHUTRDTDRCYkZ1UHAxaTBTdTBuQnlPQjRDcDhmQW1jNXc2ZzJTd1M4S1FlZGVGcm1qU29ZanQwcmZSMDM) · CSIS · 2026-12-17
-- [五分之一的加州居民预计将因极端天气搬家](https://carnegieendowment.org/emissary/2026/12/migration-disasters-california-survey) · Carnegie · 2026-12-17
-- [电话响起之前：欧盟为何应重启塞尔维亚与科索沃的对话](https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/) · ECFR · 2026-12-17
-- [通往2028年之路：美国、英国与欧洲的跨大西洋联盟前景如何？](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZYU25sMS1zODVMaWcxRWNEbmV5dVJ5X2t3OHVpdG9jeXlQYkhvRko1by0zNEphdWE3Z0JsMDduSk0tSVo0U2x1bHBkRDZrOTA5UV9JUGFVaTFnd1MxOVc5RTdiNDVVV3d5VWF1YUNTaWNBbGV0T2NPcG9PMnAwQ2lWOWMtVHhHNjZweGNLSEJPXzQzc3FZWFVDT2hfdlNCaVo2QUxaTFNCaGhQMUw4NWpwUXhaUHBYMnd0MTdKaG5fdw) · Chatham House · 2026-12-17
-- [欧洲在印太地区的防务参与：忙碌的一年与2027年值得关注的动向](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1FReTJldTZvOUZtYzhGV1UtMmRKWHVmdXY4Nll0TEE0ckhmMGktdW9nakljYUJrcGRxR19DRHBQNVpRZ2xEX1FmVnYyU1BiT3lmc3VYeXpzcmo3QTVrZ0JsYjFRSGhwRHN2dThGSlFXQWRuZmZOSXFqekgyOEFDQmkybjdrcl9TTnZhb0g4X2R4a3NaSWJGMktsLU5NUGVxMkQ0WEtYZmhYaW1vTXF2ZVotSFVXQjliZlBBWHloaUpOOTZuZ20yRExWdUx2R1p0cDcxcEtybnpnVHJGTmFz) · IISS · 2026-12-17
+- [美国在亚洲大陆必须摒弃战略幻想](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw) · Carnegie · 2026-12-19
+- [2026年春季教师在数学和科学教学中使用生成式人工智能的情况](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw) · RAND · 2026-12-19
+- [战略性算力管制可以与中美人工智能合作并行](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklYa29iMXdodlZYSWRhaWVZZkY1bnJ1Wkc5V0ZZaVRXVjUzei1TQ2JQVTRwTzFUU3lZOGpWc19HdDRsU1VlZlBCNGFRWWRzaEQyRTJjUDdma2M3OTRNbHdlTkxqZ1UwWnJOSTdUQkxHZ1pqOVhrSVZzZUkyZG1HVWw1d25SM1pRd0tPNDZ1U0pCeHlNMy04) · CSIS · 2026-12-18
+- [伊朗、人工智能、乌克兰与“新雅尔塔”：2026年如何改变世界](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGpfYjJVTHRsa2hYWk5ZUWZKeUVEMGswYnJFOExCZmU3YkpqWWktNkt4VFh1MWdPaTcxUE04VWZsLUtpUXhPU2J5S0JLNDZDZE1vUlhVQWpWTzFLWTNLd1g0TUUtYzQ3eTFfYndQdmtUU2ZuUHFPU19CLTc0V0tkMF9jbkk4eTVJckh3eThHV01WRHNJbnRscVdmUlhDYVU5azQzR2xuREpFRDFhOXRZc3U3YS1pS3lkVmc) · Chatham House · 2026-12-18
+- [欧洲各自为政的威慑方式可能传递无力应对的信号](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0cGJFTUpPSV9YNzNKTmlyQmFGa2VoTTBHV3VSSkt0ekpRcHlnNC1HYi0zQ29oTXJXcWJaWXhfWUtxeDI3cTZvNVVYX1JKNlZjajc2Qkd2b3gwWVZaWUdFd3czZWNGNUF1VFlyN3huOXMxU0xXZlM5V1lmckNHcDNpNTBDTEw5ZDVldjJwOGVDeV96Z2w3UW80ZWJoR0lvUmJj) · RUSI · 2026-12-18
+- [且慢喝彩：欧洲应如何与以色列艾森科特政府打交道](https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/) · ECFR · 2026-12-18
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 279 条、冲突与和平 224 条、国际安全 215 条、军事议题 148 条、大国关系 138 条、国际组织 93 条
+按发表日统计，议题可以重叠。外交政策 295 条、国际安全 221 条、冲突与和平 219 条、军事议题 148 条、大国关系 124 条、国际组织 96 条
 
-- [罗马尼亚指责俄罗斯在这个北约成员国水域袭击三艘货船](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo) · BBC · 2026-12-20
-- [苏丹战争仍是全球最大的人道主义危机](https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413) · DW · 2026-12-20
-- [美国削减粮食援助，首都慈善机构难以应付](https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up) · Al Jazeera · 2026-12-20
-- [孟加拉国安全部队与前总理哈西娜支持者冲突致5死](https://www.thepaper.cn/newsDetail_forward_34744769) · 澎湃新闻 · 2026-12-20
-- [即将上任的美国众议院军事委员会主席将审视“哨兵”洲际弹道导弹项目](https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair) · TWZ · 2026-12-20
-- [据称美国将塞尔维亚工厂致命爆炸归咎于俄罗斯间谍](https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html) · The New York Times · 2026-12-20
+- [日本多地民众集会反对政府借新版“安保三文件”扩军](https://world.people.com.cn/n1/2026/1220/c1002-40854357.html) · 人民网 · 2026-12-20
+- [民主党高层对美国拟向以色列交付60亿美元武器表示“愤怒”](https://www.bbc.co.uk/news/articles/cqy7r713k6m4o) · BBC · 2026-12-20
+- [乌克兰的圣诞节：在俄罗斯炮火下盼望奇迹](https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748) · DW · 2026-12-20
+- [美国在太平洋袭击船只后，三名幸存者获救](https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific) · Al Jazeera · 2026-12-20
+- [俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判](https://www.thepaper.cn/newsDetail_forward_34745122) · 澎湃新闻 · 2026-12-20
+- [据《纽约时报》报道，美方将塞尔维亚工厂爆炸与俄罗斯军事情报机构格鲁乌联系起来](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc) · Reuters · 2026-12-20
 
 ## 学术书籍
 
-已核实 98 本，本周入库 98 本，按出版日计算本周出版 7 本。另有 1836 条候选书目待核。
+已核实 110 本，本周入库 110 本，按出版日计算本周出版 6 本。另有 1823 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-20，新闻采集时间 2026-12-20 19:39。
-全库待补译题名 247 条，待分类学术和智库记录 5 条，仅可手动检索的外文期刊记录 10 条。
+全库待补译题名 91 条，待分类学术和智库记录 61 条，仅可手动检索的外文期刊记录 10 条。

@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-20T21:46+08:00",
- "start": "2026-12-14",
- "end": "2026-12-20",
+ "generatedBeijing": "2026-12-21T00:13+08:00",
+ "start": "2026-12-15",
+ "end": "2026-12-21",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
-  "think": 220,
-  "news": 1392
+  "think": 281,
+  "news": 1487
  },
  "published": {
   "cn": 0,
-  "en": 47,
-  "think": 186,
-  "news": 1496
+  "en": 44,
+  "think": 167,
+  "news": 1499
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -29,9 +29,9 @@
   "IISS"
  ],
  "manualSearchAll": 10,
- "pendingTitles": 247,
- "missingTitlesAll": 247,
- "missingAcademicAnalysisAll": 5,
+ "pendingTitles": 91,
+ "missingTitlesAll": 91,
+ "missingAcademicAnalysisAll": 61,
  "topics": {
   "cn": [],
   "en": [
@@ -56,48 +56,48 @@
     5
    ],
    [
-    "国际组织",
+    "国际秩序与战略",
     4
    ]
   ],
   "think": [
    [
     "国际安全",
-    35
-   ],
-   [
-    "国内政治与公共政策",
-    25
-   ],
-   [
-    "军事议题",
-    22
-   ],
-   [
-    "外交政策",
-    21
+    28
    ],
    [
     "科技治理",
+    20
+   ],
+   [
+    "国内政治与公共政策",
     19
    ],
    [
     "冲突与和平",
-    15
+    18
+   ],
+   [
+    "外交政策",
+    16
+   ],
+   [
+    "军事议题",
+    10
    ]
   ],
   "news": [
    [
     "外交政策",
-    279
-   ],
-   [
-    "冲突与和平",
-    224
+    295
    ],
    [
     "国际安全",
-    215
+    221
+   ],
+   [
+    "冲突与和平",
+    219
    ],
    [
     "军事议题",
@@ -105,11 +105,11 @@
    ],
    [
     "大国关系",
-    138
+    124
    ],
    [
     "国际组织",
-    93
+    96
    ]
   ]
  },
@@ -232,165 +232,166 @@
   },
   {
    "group": "think",
-   "source": "RAND",
-   "title": "Educators for Excellence Voices from the Classroom Survey, Spring 2026 - RAND",
-   "alternate": "“追求卓越的教育工作者”组织2026年春季“课堂之声”调查",
-   "published": "2026-12-18",
-   "indexed": "2026-12-18",
+   "source": "Carnegie",
+   "title": "In Continental Asia, The U.S. Needs to Check Strategic Delusions at the Door - Carnegie Endowment for International Peace",
+   "alternate": "美国在亚洲大陆必须摒弃战略幻想",
+   "published": "2026-12-19",
+   "indexed": "2026-12-20",
    "topics": [
-    "教育与文化"
+    "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOakI2dXkzU2ZKaDBNNkpSWXlkSlF4T2l6TkJLRzlLZ2wzWThGemJQbDhURFl5VjMzR3JXaUNyUG55Q04yTm51YnF6VWN0QU9QSFgwLW8zZnJROWZYenVQVnpUMGFDMWZ2dEFiWkJmZlA1bnctbWhPN01vVlpaZU04dnB5eXFVTHR2d0hQSy1Nb3pwN1ROYV95UGJJck9wX3pvbnIwYnN5TEhOejVGVEkzc3QwQnlXc2tPMGFLbnUyVm1UcXhSeF9zb3hhMU94Yllra2laRzRoeFNXc3diYk11UjZoYnYxZDhiTTBUZmF2TWxZSmZ4Snc"
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Teachers' Use of Generative AI in Math and Science Instruction, Spring 2026 - RAND",
+   "alternate": "2026年春季教师在数学和科学教学中使用生成式人工智能的情况",
+   "published": "2026-12-19",
+   "indexed": "2026-12-20",
+   "topics": [
+    "科技治理",
+    "前沿科技治理"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw"
   },
   {
    "group": "think",
    "source": "CSIS",
-   "title": "Powering America: Planning, Pricing, and Partnerships - CSIS | Center for Strategic and International Studies",
-   "alternate": "为美国供电：规划、定价与合作伙伴关系",
-   "published": "2026-12-17",
-   "indexed": "2026-12-17",
+   "title": "Strategic Compute Controls Can Coexist with U.S.-China AI Cooperation - CSIS | Center for Strategic and International Studies",
+   "alternate": "战略性算力管制可以与中美人工智能合作并行",
+   "published": "2026-12-18",
+   "indexed": "2026-12-20",
    "topics": [
-    "能源与资源",
-    "国内政治与公共政策"
+    "科技治理",
+    "大国关系",
+    "前沿科技治理"
    ],
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFhLblBUdUk5aEVpcEtCWVJhaFZaSGVENE9zdldVOHc3X05rSEJPdGJoVUJUTVhEckZTRVpud3RWRUdrZFFld0RHUTRDTDRCYkZ1UHAxaTBTdTBuQnlPQjRDcDhmQW1jNXc2ZzJTd1M4S1FlZGVGcm1qU29ZanQwcmZSMDM"
-  },
-  {
-   "group": "think",
-   "source": "Carnegie",
-   "title": "One in Five Californians Expect to Move Due to Extreme Weather - Carnegie Endowment for International Peace",
-   "alternate": "五分之一的加州居民预计将因极端天气搬家",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "气候与环境",
-    "移民与难民"
-   ],
-   "url": "https://carnegieendowment.org/emissary/2026/12/migration-disasters-california-survey"
-  },
-  {
-   "group": "think",
-   "source": "ECFR",
-   "title": "Before the phone rings: Why the EU should revive the Serbia-Kosovo dialogue",
-   "alternate": "电话响起之前：欧盟为何应重启塞尔维亚与科索沃的对话",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://ecfr.eu/article/before-the-phone-rings-why-the-eu-should-revive-the-serbia-kosovo-dialogue/"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklYa29iMXdodlZYSWRhaWVZZkY1bnJ1Wkc5V0ZZaVRXVjUzei1TQ2JQVTRwTzFUU3lZOGpWc19HdDRsU1VlZlBCNGFRWWRzaEQyRTJjUDdma2M3OTRNbHdlTkxqZ1UwWnJOSTdUQkxHZ1pqOVhrSVZzZUkyZG1HVWw1d25SM1pRd0tPNDZ1U0pCeHlNMy04"
   },
   {
    "group": "think",
    "source": "Chatham House",
-   "title": "The Road to 2028: America, the UK and Europe – what does the future hold for the Transatlantic Alliance? - Chatham House",
-   "alternate": "通往2028年之路：美国、英国与欧洲的跨大西洋联盟前景如何？",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
+   "title": "Iran, AI, Ukraine and the ‘New Yalta’: How 2026 changed the world - Chatham House",
+   "alternate": "伊朗、人工智能、乌克兰与“新雅尔塔”：2026年如何改变世界",
+   "published": "2026-12-18",
+   "indexed": "2026-12-20",
    "topics": [
-    "国际安全",
-    "外交政策"
+    "科技治理",
+    "前沿科技治理"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYWZYU25sMS1zODVMaWcxRWNEbmV5dVJ5X2t3OHVpdG9jeXlQYkhvRko1by0zNEphdWE3Z0JsMDduSk0tSVo0U2x1bHBkRDZrOTA5UV9JUGFVaTFnd1MxOVc5RTdiNDVVV3d5VWF1YUNTaWNBbGV0T2NPcG9PMnAwQ2lWOWMtVHhHNjZweGNLSEJPXzQzc3FZWFVDT2hfdlNCaVo2QUxaTFNCaGhQMUw4NWpwUXhaUHBYMnd0MTdKaG5fdw"
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGpfYjJVTHRsa2hYWk5ZUWZKeUVEMGswYnJFOExCZmU3YkpqWWktNkt4VFh1MWdPaTcxUE04VWZsLUtpUXhPU2J5S0JLNDZDZE1vUlhVQWpWTzFLWTNLd1g0TUUtYzQ3eTFfYndQdmtUU2ZuUHFPU19CLTc0V0tkMF9jbkk4eTVJckh3eThHV01WRHNJbnRscVdmUlhDYVU5azQzR2xuREpFRDFhOXRZc3U3YS1pS3lkVmc"
   },
   {
    "group": "think",
-   "source": "IISS",
-   "title": "Europe’s Indo-Pacific defence engagement: a busy year and what to look out for in 2027 - The International Institute for Strategic Studies",
-   "alternate": "欧洲在印太地区的防务参与：忙碌的一年与2027年值得关注的动向",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
+   "source": "RUSI",
+   "title": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence - Royal United Services Institute (RUSI)",
+   "alternate": "欧洲各自为政的威慑方式可能传递无力应对的信号",
+   "published": "2026-12-18",
+   "indexed": "2026-12-20",
    "topics": [
-    "国际安全",
-    "外交政策"
+    "国际安全"
    ],
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1FReTJldTZvOUZtYzhGV1UtMmRKWHVmdXY4Nll0TEE0ckhmMGktdW9nakljYUJrcGRxR19DRHBQNVpRZ2xEX1FmVnYyU1BiT3lmc3VYeXpzcmo3QTVrZ0JsYjFRSGhwRHN2dThGSlFXQWRuZmZOSXFqekgyOEFDQmkybjdrcl9TTnZhb0g4X2R4a3NaSWJGMktsLU5NUGVxMkQ0WEtYZmhYaW1vTXF2ZVotSFVXQjliZlBBWHloaUpOOTZuZ20yRExWdUx2R1p0cDcxcEtybnpnVHJGTmFz"
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0cGJFTUpPSV9YNzNKTmlyQmFGa2VoTTBHV3VSSkt0ekpRcHlnNC1HYi0zQ29oTXJXcWJaWXhfWUtxeDI3cTZvNVVYX1JKNlZjajc2Qkd2b3gwWVZaWUdFd3czZWNGNUF1VFlyN3huOXMxU0xXZlM5V1lmckNHcDNpNTBDTEw5ZDVldjJwOGVDeV96Z2w3UW80ZWJoR0lvUmJj"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
+   "alternate": "且慢喝彩：欧洲应如何与以色列艾森科特政府打交道",
+   "published": "2026-12-18",
+   "indexed": "2026-12-19",
+   "topics": [
+    "外交政策",
+    "冲突与和平"
+   ],
+   "url": "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
+   "alternate": "Rallies Across Japan Oppose Military Expansion Under the Revised Three Security Documents",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
+   "topics": [
+    "外交政策",
+    "军事议题"
+   ],
+   "url": "https://world.people.com.cn/n1/2026/1220/c1002-40854357.html"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "alternate": "罗马尼亚指责俄罗斯在这个北约成员国水域袭击三艘货船",
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "alternate": "民主党高层对美国拟向以色列交付60亿美元武器表示“愤怒”",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
-    "国际安全",
-    "冲突与和平"
+    "外交政策",
+    "军事议题"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Sudan war still world's largest humanitarian crisis",
-   "alternate": "苏丹战争仍是全球最大的人道主义危机",
+   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+   "alternate": "乌克兰的圣诞节：在俄罗斯炮火下盼望奇迹",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
-    "发展与援助",
     "冲突与和平"
    ],
-   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413"
+   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-   "alternate": "美国削减粮食援助，首都慈善机构难以应付",
+   "title": "Three survivors rescued after US boat strike in Pacific",
+   "alternate": "美国在太平洋袭击船只后，三名幸存者获救",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
-    "发展与援助"
+    "国际安全",
+    "军事议题"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up"
+   "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific"
   },
   {
    "group": "news",
    "source": "澎湃新闻",
-   "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
-   "alternate": "Five killed in clashes between Bangladeshi security forces and supporters of former prime minister Hasina",
+   "title": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判",
+   "alternate": "Russian Deputy Foreign Minister: Russia Willing to Join Next Round of Russia–US–Ukraine Talks When Conditions Are Ripe",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
-    "选举政治",
+    "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34744769"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34745122"
   },
   {
    "group": "news",
-   "source": "TWZ",
-   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
-   "alternate": "即将上任的美国众议院军事委员会主席将审视“哨兵”洲际弹道导弹项目",
-   "published": "2026-12-20",
-   "indexed": "2026-12-20",
-   "topics": [
-    "军事议题"
-   ],
-   "url": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair"
-  },
-  {
-   "group": "news",
-   "source": "The New York Times",
-   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "alternate": "据称美国将塞尔维亚工厂致命爆炸归咎于俄罗斯间谍",
+   "source": "Reuters",
+   "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
+   "alternate": "据《纽约时报》报道，美方将塞尔维亚工厂爆炸与俄罗斯军事情报机构格鲁乌联系起来",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
     "国际安全",
     "外交政策"
    ],
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 98,
-  "firstIndexed": 98,
-  "published": 7,
+  "total": 110,
+  "firstIndexed": 110,
+  "published": 6,
   "failedPrefixes": [],
-  "pending": 1836
+  "pending": 1823
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 1855,
