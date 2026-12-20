@@ -1,0 +1,98 @@
+{
+  "batch": "c315c9374b49665b1ec7",
+  "records": [
+    {
+      "id": "c987635f70a4603d5313",
+      "translation": "Chinese Reading Room Opens at Kenya National Library",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5575e1160d5bbe026409",
+      "translation": "Nine Injured in Restaurant Fire in Central Moscow",
+      "topics": []
+    },
+    {
+      "id": "f23881ee51041acfa532",
+      "translation": "Major-Power Diplomacy at the Highest Level Opens a New Chapter Across Mountains and Seas",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "048c5574adb75b822060",
+      "translation": "Wang Yi Announces Practical Measures to Support the World Artificial Intelligence Cooperation Organization",
+      "topics": [
+        "国际组织",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "734b4373fb24a74057bc",
+      "translation": "Wang Yi Announces That the World Artificial Intelligence Cooperation Organization Has Officially Begun Operations",
+      "topics": [
+        "国际组织",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "817fe6ec72880cddf1f7",
+      "translation": "Japan’s New Three Security Documents Expose Its Ambitions to Remilitarize",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "473cec9ed6729719f36f",
+      "translation": "Criticism Continues Across Japanese Society",
+      "topics": []
+    },
+    {
+      "id": "35df0a047949fa529c19",
+      "translation": "International Community Voices Firm Opposition and Strong Protest",
+      "topics": []
+    },
+    {
+      "id": "c0a0bbd47eb1bb312607",
+      "translation": "IOC Issues Guidelines for Screening Biological Sex; Transgender Women Will Be Ineligible for Women’s Events",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "357aea2d05f53d0bfbd7",
+      "translation": "Putin: Russia Will Respond to NATO’s Containment Policy and Deploy Forces in Areas It Sees as Threatened",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "世界人工智能合作组织开始运行",
+      "summary": "王毅宣布世界人工智能合作组织正式投入实体化运行，并发布中国支持该组织发展的务实举措。",
+      "topics": [
+        "国际组织",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "048c5574adb75b822060",
+        "734b4373fb24a74057bc"
+      ]
+    },
+    {
+      "name": "普京表示俄罗斯将回应北约政策",
+      "summary": "普京表示俄罗斯将回应他所称的北约遏制政策，称俄罗斯将采取相应军事部署措施。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "357aea2d05f53d0bfbd7"
+      ]
+    }
+  ]
+}
