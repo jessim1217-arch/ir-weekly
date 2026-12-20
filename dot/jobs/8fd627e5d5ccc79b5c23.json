@@ -1,0 +1,319 @@
+{
+ "batch": "8fd627e5d5ccc79b5c23",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies",
+   "id": "5e083d9ae9c59483c1a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Fourth baby dies from severe cold in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza",
+   "id": "24dfa27ce1e4368d5e7f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two killed in vehicle explosion near Iran's capital",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF",
+   "id": "7d0c7b2b3186b02509bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+   "id": "33ec6fe99dc89537f6cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+   "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+   "id": "d54eb91ecc1fed66f787",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“霾”字当选2026年马来西亚年度汉字",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752124.shtml",
+   "id": "b6766c16c41fce3914ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+   "id": "db549667f27e74083c78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
+   "id": "b5dc468b767b7fc4b186",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "肯尼亚国家图书馆中国书屋启用",
+   "url": "https://world.people.com.cn/n1/2026/1220/c1002-40854570.html",
+   "id": "16fc14f3ab6824c32e5e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+   "id": "79592c5967c1f939918b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+   "id": "e34aa8a8480839017c46",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+   "id": "1639288c088b1e43239f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "id": "22b38aebc96cddeb9d2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+   "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more",
+   "id": "ef87bcf4b84ce2cce178",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination",
+   "id": "8f53cf6f012cc735d861",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government",
+   "id": "1ee56c348dadf2d9dbcb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Explosion near Tehran kills two in suspected assassination",
+   "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination",
+   "id": "66df8b4b9f054b981664",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm",
+   "id": "2085fd4754e7ef1475f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+   "id": "999448f69d2baef773c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
+   "url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats",
+   "id": "665edbca5ce3de6d3744",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+   "id": "94aa28aae31aa15d4329",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How severe is Iran’s energy crisis as winter sets in?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in",
+   "id": "bbf02dff1e2e6e128aa4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+   "id": "78591987b56d2a6a52f3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+   "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future",
+   "id": "b549441a2fd055fef77c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-21T02:44+08:00"
+}

@@ -153,9 +153,23 @@
    "count": 6,
    "file": "dot/jobs/61604eef3236f74c6664.json",
    "deadline": "2026-12-21T14:30+08:00"
+  },
+  {
+   "batch": "8fd627e5d5ccc79b5c23",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/8fd627e5d5ccc79b5c23.json",
+   "deadline": "2026-12-21T14:30+08:00"
+  },
+  {
+   "batch": "43129b4d39574d7766b0",
+   "category": "news",
+   "count": 16,
+   "file": "dot/jobs/43129b4d39574d7766b0.json",
+   "deadline": "2026-12-21T14:30+08:00"
   }
  ],
- "generated": "2026-12-21T00:49+08:00",
+ "generated": "2026-12-21T02:44+08:00",
  "lastReview": {
   "time": "2026-12-21T00:13+08:00",
   "accepted": {
