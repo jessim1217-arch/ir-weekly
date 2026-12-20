@@ -1,0 +1,211 @@
+{
+  "batch": "8861c4044e47b2e00e5f",
+  "records": [
+    {
+      "id": "baad8ca88a2e18a91785",
+      "translation": "Rallies Across Japan Oppose Military Expansion Under the Revised Three Security Documents",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "ff7934b016590509c93d",
+      "translation": "民主党高层对美国拟向以色列交付60亿美元武器表示“愤怒”",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4037dbd419fc12bcd823",
+      "translation": "智利下令英美资源集团旗下铜矿在泄漏事故后暂停运营",
+      "topics": [
+        "金融与投资",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "0a5c6172543fd35dbc1c",
+      "translation": "美国第一夫人梅拉尼娅·特朗普称反特朗普共和党人的爱泼斯坦相关指控是“谎言”",
+      "topics": []
+    },
+    {
+      "id": "70216e5e90354c212cb9",
+      "translation": "厄尔尼诺助长灾难性降雨，厄瓜多尔至少12人死亡",
+      "topics": []
+    },
+    {
+      "id": "e824152a81f7775b1476",
+      "translation": "法国警方与法院严厉应对圣诞节前的抗议",
+      "topics": []
+    },
+    {
+      "id": "9a29cc62dbbfb1dc9f7f",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0a5f0e786dfa263d6b62",
+      "translation": "乌克兰的圣诞节：在俄罗斯炮火下盼望奇迹",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "618e97c6170213bcfa90",
+      "translation": "美国在太平洋袭击船只后，三名幸存者获救",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "b2d6a90f85680a3ae38b",
+      "translation": "与美国关系趋紧，古巴领导人警告如遭袭将出现“人间地狱”",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "84ab90970fa5431f25cc",
+      "translation": "西班牙铁路运营商遭网络攻击，个人数据受到影响",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "d18573e4bed0020d689a",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "409f184d4e4ef69c3c68",
+      "translation": "尼日利亚一个选情胶着的州为何在一月选举前出现分裂",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "b873f955dc5e228d6d60",
+      "translation": "服装设计借鉴达赖喇嘛引发争议，中国取消《沙丘》首映",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8425adeebb9dd6a821ee",
+      "translation": "French Media: Vehicle in the French President’s Security Detail Suspected of Fatally Striking a Pedestrian",
+      "topics": []
+    },
+    {
+      "id": "d8aea7b72f78db67de74",
+      "translation": "Russian Deputy Foreign Minister: Russia Willing to Join Next Round of Russia–US–Ukraine Talks When Conditions Are Ripe",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "5eaf81abdeab31e12a26",
+      "translation": "梅拉尼娅·特朗普指责共和党议员就爱泼斯坦档案散布“毫无根据的谎言”",
+      "topics": []
+    },
+    {
+      "id": "ec1a302512e87db155c8",
+      "translation": "据《纽约时报》报道，美方将塞尔维亚工厂爆炸与俄罗斯军事情报机构格鲁乌联系起来",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fafb5ce0c9781145fcf7",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "69a30c16712bfbf7434e",
+      "translation": "瑞典在数十年开放之后改变移民政策，转向开始显现成效",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "1f7f2d925c9d74ae5065",
+      "translation": "巴西最高法院减轻对因参与2023年亲博索纳罗骚乱而被定罪者的刑罚",
+      "topics": []
+    },
+    {
+      "id": "12947fe12732e6f1d5a0",
+      "translation": "数千人集会，参加艾森科特总理上任以来以色列规模最大的抗议",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "6a9e96226e7f8874a44a",
+      "translation": "受厄尔尼诺助长的强降雨过后，厄瓜多尔搜寻失踪人员",
+      "topics": []
+    },
+    {
+      "id": "6bad6dd165c5f1f35f57",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "日本多地集会反对扩大军事力量",
+      "summary": "日本多地民众举行集会，反对政府以修订后的三份安保文件为依据扩大军事力量。",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ],
+      "ids": [
+        "baad8ca88a2e18a91785"
+      ]
+    },
+    {
+      "name": "美国对以军援引发民主党高层反对",
+      "summary": "美国计划向以色列交付价值六十亿美元的武器，一名民主党高层对此表达强烈不满。",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ],
+      "ids": [
+        "ff7934b016590509c93d"
+      ]
+    },
+    {
+      "name": "俄罗斯称有条件参加新一轮三方谈判",
+      "summary": "俄罗斯副外长称，俄方愿在条件成熟时参加与美国和乌克兰的新一轮三方谈判。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "d8aea7b72f78db67de74"
+      ]
+    },
+    {
+      "name": "瑞典调整长期移民政策",
+      "summary": "报道关注瑞典结束数十年开放立场后的移民政策转向，并称政策开始显现成效。",
+      "topics": [
+        "移民与难民"
+      ],
+      "ids": [
+        "69a30c16712bfbf7434e"
+      ]
+    }
+  ]
+}
