@@ -1,0 +1,244 @@
+{
+  "batch": "eb934d3c6e306b1cac51",
+  "records": [
+    {
+      "id": "1e516d9bacc03cf27168",
+      "translation": "Magnitude 5.5 Earthquake Strikes Turkey at a Depth of 10 Kilometers",
+      "topics": []
+    },
+    {
+      "id": "bce5d30332c009db8190",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "dc8346634b47ad2418b3",
+      "translation": "US Military Strikes What It Calls a Drug-Trafficking Boat in the Eastern Pacific",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "39f3a1f3f6091606e7a7",
+      "translation": "Cambridge Vice-Chancellor Steps Back from Some Duties Following Misconduct Allegations",
+      "topics": []
+    },
+    {
+      "id": "60ce73d9ee41591a5d37",
+      "translation": "Claiming a Funding Shortage While Expanding Its Fleet: What Is Japan Calculating?",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "45d621269c239b1a73e9",
+      "translation": "他出色的考试成绩引发使用人工智能作弊的怀疑，随后被发现死亡",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "bcabf62573b7731c4338",
+      "translation": "特拉维夫抗议新政府期间，29名警察受伤",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "7242f1250ac29dc89a2e",
+      "translation": "伊朗战事直播：德黑兰警告美国，若战事重启将面临“更大”风险",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "fd324e14b7a367ba9122",
+      "translation": "哈西娜支持者与孟加拉国安全部队发生冲突，造成七人死亡",
+      "topics": [
+        "选举政治",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9ed251f21a35004747f9",
+      "translation": "伊朗称美国在为异见人士提供武器，这是真的吗？",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "11225f369345c1a6ed93",
+      "translation": "联合国将迎来代理领导人：目前已知情况",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "c86f1b5258f46844b17b",
+      "translation": "Weekly Military Review: What Kind of Collaborative Combat Aircraft Does the United States Want?",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "d471c31af6af0ff4021b",
+      "translation": "Who Urged Trump to Strike Iran? US Democrats Are Set to Investigate",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ca4374d385355669e291",
+      "translation": "Who Urged Trump to Strike Iran? Democrats Are Set to Investigate",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "570d6ecc6d52f88d9737",
+      "translation": "Chinese Embassy in the US Urges Chinese Citizens There to Scan the QR Code, Download and Register",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "dffd6d00deba8a3bf7f8",
+      "translation": "Trump: It Is Absurd Not to Sell Chips to the Place That Makes Them",
+      "topics": [
+        "经济安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "f554ac9c96213c13bbc2",
+      "translation": "Japan Casts Off the Guise of an Exclusively Defense-Oriented Policy, Accelerates Remilitarization and Turns Back the Clock",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "544c49373b26f888a388",
+      "translation": "特拉维夫抗议再度演变为暴力冲突，内塔尼亚胡呼吁推翻艾森科特政府",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "eb154311f020a73bd9ac",
+      "translation": "据约旦国家媒体报道，约旦将处决三名涉及致命教堂袭击的男子",
+      "topics": []
+    },
+    {
+      "id": "955c0f19e2a636bac486",
+      "translation": "特朗普表示，希望调查所谓中国干预的工作组继续工作更久",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "a3c045b6a390aebbb083",
+      "translation": "哥斯达黎加将一名涉嫌领导贩毒团伙的人引渡至美国",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6e4bcddd794bb69baa3a",
+      "translation": "兼具细腻与坚韧的演员热纳维耶芙·比若去世，享年84岁",
+      "topics": []
+    },
+    {
+      "id": "f4534e1374e2433b7272",
+      "translation": "数千人在以色列示威，反对艾森科特政府",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "ea2339b7a56284abb909",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "以色列新政府遭遇大规模抗议",
+      "summary": "数千人在以色列示威反对艾森科特政府；内塔尼亚胡呼吁推翻该政府。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "bcabf62573b7731c4338",
+        "544c49373b26f888a388",
+        "f4534e1374e2433b7272"
+      ]
+    },
+    {
+      "name": "伊朗警告战事重启的风险",
+      "summary": "伊朗方面警告美国，如果双方战事重新开始，美方面临的风险将比此前更大。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "7242f1250ac29dc89a2e"
+      ]
+    },
+    {
+      "name": "孟加拉国安全部队与哈西娜支持者交锋",
+      "summary": "前总理哈西娜的支持者与孟加拉国安全部队发生冲突，报道指有人死亡。",
+      "topics": [
+        "选举政治",
+        "冲突与和平"
+      ],
+      "ids": [
+        "fd324e14b7a367ba9122"
+      ]
+    },
+    {
+      "name": "联合国或将迎来代理领导人",
+      "summary": "报道指联合国将迎来代理领导人，现有题名没有给出具体人选或正式任命情况。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "11225f369345c1a6ed93"
+      ]
+    },
+    {
+      "name": "美国民主党拟调查对伊朗开战决策",
+      "summary": "报道指出，美国民主党人拟调查有哪些人推动特朗普对伊朗动武，题名未提供调查结论。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "d471c31af6af0ff4021b",
+        "ca4374d385355669e291"
+      ]
+    },
+    {
+      "name": "哥斯达黎加向美国引渡一名嫌疑人",
+      "summary": "哥斯达黎加向美国引渡一名涉嫌领导贩毒团伙的人；该人所涉罪名尚为指控。",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ],
+      "ids": [
+        "a3c045b6a390aebbb083"
+      ]
+    }
+  ]
+}
