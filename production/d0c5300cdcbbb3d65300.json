@@ -1,0 +1,207 @@
+{
+  "batch": "d0c5300cdcbbb3d65300",
+  "records": [
+    {
+      "id": "76910a37c704126ce3eb",
+      "translation": "徒步热吸引更多肯尼亚人走进山区，安全隐忧仍存",
+      "topics": []
+    },
+    {
+      "id": "514993a0510824a320b0",
+      "translation": "这家人与少年违法者同住，称这种安排比普通监狱更严苛",
+      "topics": []
+    },
+    {
+      "id": "fbd09fd3f6b9503ba4cc",
+      "translation": "美国副总统万斯在保守派大会上遭喝倒彩",
+      "topics": []
+    },
+    {
+      "id": "35bf0887e677d724063e",
+      "translation": "巴西司法机关减轻数十名博索纳罗支持者的刑罚",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "607740cbb9f823029ffb",
+      "translation": "数千人参加以色列迄今规模最大的反对新政府抗议",
+      "topics": []
+    },
+    {
+      "id": "df9c37798bccceb56f35",
+      "translation": "约旦处决三名在致命教堂袭击案中获罪的男子",
+      "topics": [
+        "国际法",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "558f8967ec6d9fb509a3",
+      "translation": "US Blames Russian Military Intelligence; Russia Angrily Rejects the Claim",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c7ef084d701e7c28c683",
+      "translation": "Cuban President Says US Has No Justification for Military Action After Reports of US Planning",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "e124fb251183db87744b",
+      "translation": "South Korea Put Up 1.5 Trillion, Yet Trump Complains: We Got Nothing",
+      "topics": [
+        "外交政策",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "c9492ab81cef034a66b0",
+      "translation": "Brazilian Reporter Robbed During Live Street Broadcast; Feed Continues After Phone Is Snatched, Accidentally Showing Robber’s Face",
+      "topics": []
+    },
+    {
+      "id": "823e1a9d6eafae50d9b3",
+      "translation": "Putin: Foreign Intelligence Services Are Trying to Undermine Russian Sovereignty",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f0340a678e9ac67166e2",
+      "translation": "据约旦国家电视台报道，约旦处决致命教堂袭击案的行凶者",
+      "topics": [
+        "国际法",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "118b84bc2f5a03292837",
+      "translation": "澳大利亚内政部在线服务遭网络攻击",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "d525f669a083ef9cedf3",
+      "translation": "印度军方潜水员参加煤矿救援，事发一周后发现幸存者希望渺茫",
+      "topics": []
+    },
+    {
+      "id": "b5a0d29676857c19924a",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "3b92d1b06280716c6211",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "2e73f70465ee23f9bf11",
+      "translation": "是南非的移民典范，还是失灵制度中的欺诈证据？",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "9e1d8cfd8e9b5c3e0adc",
+      "translation": "加拿大最高法院裁定随机拦车检查构成种族歧视",
+      "topics": []
+    },
+    {
+      "id": "52f69a5b897233e00c65",
+      "translation": "数千人集会反对以色列新政府，特拉维夫发生激烈冲突",
+      "topics": []
+    },
+    {
+      "id": "3b4f5520d5c3d8c835a0",
+      "translation": "法国逮捕数百名抗议者，部署7万名警员应对圣诞节前的骚乱",
+      "topics": []
+    },
+    {
+      "id": "f9fa2ae160432033e70c",
+      "translation": "萨帕塔主义者与墨西哥寻找失踪者的母亲们一起参加历史性游行",
+      "topics": []
+    },
+    {
+      "id": "bfbde9f3e2aa8748e4b3",
+      "translation": "Cambodia Plans January Trials in Major Online Fraud Cases Including Prince Group; Billions of Dollars in Assets Could Be Nationalized",
+      "topics": [
+        "国际法",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "f860963ecdc443be7603",
+      "translation": "International Perspective: France’s Budget Barely Passes, but Fiscal Woes Persist",
+      "topics": []
+    },
+    {
+      "id": "811d221e3d06ec9d7fde",
+      "translation": "Country Profile: Jordan Seeks Strategic Balance as Regional Turmoil Heightens Security Dilemmas",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "约旦处决教堂袭击案涉案人员",
+      "summary": "约旦国家电视台称，当局已处决一起致命教堂袭击案的行凶者，报道将此事与此前袭击关联。",
+      "topics": [
+        "国际法",
+        "政治暴力与恐怖主义"
+      ],
+      "ids": [
+        "df9c37798bccceb56f35",
+        "f0340a678e9ac67166e2"
+      ]
+    },
+    {
+      "name": "古巴总统回应美方动武报道",
+      "summary": "针对美国据报筹划军事行动，古巴总统表示美国没有任何正当理由对古巴采取军事行动。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "c7ef084d701e7c28c683"
+      ]
+    },
+    {
+      "name": "澳大利亚内政部在线服务遭网络攻击",
+      "summary": "澳大利亚内政部的网上服务遭到网络攻击，现有标题没有提供攻击者身份或具体影响范围。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "118b84bc2f5a03292837"
+      ]
+    },
+    {
+      "name": "柬埔寨拟审理重大电信诈骗案件",
+      "summary": "柬埔寨拟于明年一月审理包括太子集团在内的重大电诈案，相关资产可能被收归国有。",
+      "topics": [
+        "国际法",
+        "金融与投资"
+      ],
+      "ids": [
+        "bfbde9f3e2aa8748e4b3"
+      ]
+    }
+  ]
+}
