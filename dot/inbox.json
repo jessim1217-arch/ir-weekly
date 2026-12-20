@@ -1,13 +1,6 @@
 {
  "jobs": [
   {
-   "batch": "b64b604e2108727ff7cd",
-   "category": "academic",
-   "count": 3,
-   "file": "dot/jobs/b64b604e2108727ff7cd.json",
-   "deadline": "2026-12-21T02:30+08:00"
-  },
-  {
    "batch": "bcf45af7bb7d3942c974",
    "category": "academic",
    "count": 6,
@@ -171,24 +164,11 @@
  ],
  "generated": "2026-12-21T02:44+08:00",
  "lastReview": {
-  "time": "2026-12-21T00:13+08:00",
+  "time": "2026-12-21T04:18+08:00",
   "accepted": {
-   "reportTitle": 61,
-   "translation": 95,
-   "topics": 106,
-   "eventReviews": 106,
-   "study": 5,
-   "reportReview": 5,
-   "bookDeferred": 6,
-   "book": 12
+   "privateTranslation": 3
   },
-  "needsBackup": {
-   "translation": 15
-  },
-  "needsDotRetry": {
-   "reportTitle": 8,
-   "reportReview": 1
-  }
+  "needsBackup": {}
  },
  "abstractBacklog": {
   "waitingForSlot": 274,
