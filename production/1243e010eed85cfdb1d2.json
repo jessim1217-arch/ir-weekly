@@ -1,0 +1,224 @@
+{
+  "batch": "1243e010eed85cfdb1d2",
+  "records": [
+    {
+      "id": "6f4d58b0550278e1c37f",
+      "translation": "Ministry of Commerce: China to Continue Anti-Dumping Duties on Imports of EPDM Rubber from the United States, South Korea and the European Union",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "f713eb09a8eb9306cd33",
+      "translation": "Short Video: Taking the Lead and Setting Sail Together",
+      "topics": []
+    },
+    {
+      "id": "995f43d47b4dbd6e66a8",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8558a983c9f68e27ba50",
+      "translation": "悉尼将于2027年举办威廉王子的“为地球奋斗奖”颁奖活动",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "e15920d725a470c334cc",
+      "translation": "我用当童工时使用的工具制作令人不安的尖刺服装",
+      "topics": []
+    },
+    {
+      "id": "f1c3e446ad9c9e6b91c4",
+      "translation": "乌克兰“铁将军”在民调中领先后辞去驻英大使一职",
+      "topics": [
+        "外交政策",
+        "选举政治"
+      ]
+    },
+    {
+      "id": "3f2926667674a0747b0e",
+      "translation": "联合国维和人员即将撤离之际，以色列袭击黎巴嫩南部致两人死亡",
+      "topics": [
+        "冲突与和平",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "46b3dcee0ba0d036f506",
+      "translation": "一名美国军人因在Polymarket就尼古拉斯·马杜罗下注被定罪，其他部分指控获判无罪",
+      "topics": []
+    },
+    {
+      "id": "e37e84c641741cdfd47b",
+      "translation": "Warning: Nuclear Submarines Are Only One Step as Japan Seeks to Regain the Ability to Wage War",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "44cc61ebf8349adb4c2b",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "f279aab8c478c8798cd4",
+      "translation": "Fire at a Russian Military Hospital Kills Seven Service Members",
+      "topics": []
+    },
+    {
+      "id": "552d309e87320bd310de",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6d5ebd8048f4bd7f65ba",
+      "translation": "Zaluzhnyi Resigns, in a Possible Move to Run for Ukraine’s Presidency",
+      "topics": [
+        "选举政治",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "57df12d0efd4fd7c136d",
+      "translation": "罗马尼亚总统指责俄罗斯在黑海对船只发动无人机袭击",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2dfea4beb186c83042a1",
+      "translation": "叙利亚和尼泊尔敦促联合国独立调查以色列开火致四名维和人员死亡一事",
+      "topics": [
+        "国际组织",
+        "国际法",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f64dc19c2e22b1cfee24",
+      "topics": [
+        "冲突与和平",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "42f593c44e20b9610e9b",
+      "translation": "共和党中期选举失利后，万斯在年轻保守派中试探2028年的竞选主张",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "d14fcdd24bed4f28c95a",
+      "translation": "也门胡塞武装声称袭击了沙特多处能源设施",
+      "topics": [
+        "冲突与和平",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "6af6727158df7109cbeb",
+      "translation": "印度煤矿事故死亡人数升至50人，仍有8人失踪",
+      "topics": []
+    },
+    {
+      "id": "f5e783af1f149ded7949",
+      "translation": "台湾方面将调查被列入美国最新科技黑名单的企业",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中国延续进口三元乙丙橡胶反倾销税",
+      "summary": "中国商务部宣布，对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税。",
+      "topics": [
+        "国际贸易"
+      ],
+      "ids": [
+        "6f4d58b0550278e1c37f"
+      ]
+    },
+    {
+      "name": "扎卢日内辞去乌克兰驻英大使职务",
+      "summary": "扎卢日内在民调中领先后辞去乌克兰驻英大使职务；有报道猜测此举与可能参选总统有关。",
+      "topics": [
+        "外交政策",
+        "选举政治"
+      ],
+      "ids": [
+        "f1c3e446ad9c9e6b91c4",
+        "6d5ebd8048f4bd7f65ba"
+      ]
+    },
+    {
+      "name": "以色列袭击黎巴嫩南部，联合国维和人员将撤离",
+      "summary": "报道说，以色列袭击黎巴嫩南部造成人员死亡；此事发生在联合国维和人员即将撤离之际。",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "3f2926667674a0747b0e"
+      ]
+    },
+    {
+      "name": "罗马尼亚总统指责俄罗斯袭击黑海船只",
+      "summary": "罗马尼亚总统将黑海船只遇袭归咎于俄罗斯，该指控系罗方表态，题名不表明有独立认定。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "57df12d0efd4fd7c136d"
+      ]
+    },
+    {
+      "name": "叙利亚与尼泊尔呼吁联合国调查维和人员遇害",
+      "summary": "叙利亚和尼泊尔敦促联合国开展独立调查，追查以色列开火致维和人员死亡一事。",
+      "topics": [
+        "国际组织",
+        "国际法",
+        "冲突与和平"
+      ],
+      "ids": [
+        "2dfea4beb186c83042a1"
+      ]
+    },
+    {
+      "name": "也门胡塞武装声称在沙特发动袭击",
+      "summary": "也门胡塞武装声称对沙特境内设施发动袭击；这是该组织的单方面说法，题名未提供独立核实。",
+      "topics": [
+        "经济安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "d14fcdd24bed4f28c95a"
+      ]
+    },
+    {
+      "name": "台湾方面拟调查被美国列入科技黑名单的企业",
+      "summary": "台湾方面将调查被列入美国最新科技黑名单的企业，题名未披露具体调查结论。",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ],
+      "ids": [
+        "f5e783af1f149ded7949"
+      ]
+    }
+  ]
+}
