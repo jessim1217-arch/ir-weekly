@@ -1,0 +1,319 @@
+{
+ "batch": "eb934d3c6e306b1cac51",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "土耳其发生5.5级地震 震源深度10千米",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml",
+   "id": "1e516d9bacc03cf27168",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国空军学院附近发生枪击案 致一名警察重伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml",
+   "id": "bce5d30332c009db8190",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军在东太平洋打击一艘所谓“贩毒船”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751826.shtml",
+   "id": "dc8346634b47ad2418b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "被指行为不端 剑桥大学校长暂停履行部分职责",
+   "url": "https://world.people.com.cn/n1/2026/1220/c1002-40854397.html",
+   "id": "39f3a1f3f6091606e7a7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "一边喊缺钱 一边扩舰队：日本打的什么算盘？",
+   "url": "https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml",
+   "id": "60ce73d9ee41591a5d37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+   "id": "45d621269c239b1a73e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+   "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+   "id": "bcabf62573b7731c4338",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+   "id": "7242f1250ac29dc89a2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+   "id": "fd324e14b7a367ba9122",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran claims the US is arming dissidents. Is it true?",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true",
+   "id": "9ed251f21a35004747f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN set for caretaker leader: Here’s what we know",
+   "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know",
+   "id": "11225f369345c1a6ed93",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "一周军评：美国想要的CCA长什么样？",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbVlBTHItNVctdjRHaUM2N0lIZVg2bEFjT2Rwam5TTGtoX3pvbWlWb2JHTi1EMVFQZUJpNDcxX1RPeE5pNms2WmFtN0lvanRBNVlmdHhIWkkxa2g2Q1BnRHJER0d6NjlUYkE",
+   "id": "c86f1b5258f46844b17b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "谁怂恿特朗普打伊朗？美国民主党要查了",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcWtDcEJYWHhxWDY4WGo3anREYS1jRDlTZkZZRVdaUlJubERsTkNvNFFESmZ2SWJ2Y0k4Zy03YUIybkJfd0d4MFRfeVhFNHFnZWVEMU1WX05ZUFpVMFJkVGV4WmEzVlhCZ3hNU0FIenR2b3MtUlFhWTl4X1Z2TXhTelpsOA",
+   "id": "d471c31af6af0ff4021b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "谁怂恿特朗普打伊朗？民主党要查了",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qbEQ2NFRhNnBfSUdpNzFweUVPSVo3c1Z1a2VoMUN6SWRtYWZ3TU5FX2lpNGVRNHdodUw4elpXbHpUeFNYTkkya1pHX1F6Q3VZV09uOW1qTGNCSGwxMm83RUktenZ6TWdrR2VlY1FwZmxRZWc",
+   "id": "ca4374d385355669e291",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "驻美大使馆提醒：在美中国公民请积极扫码下载登记",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbGRzS0JoUGtURzYyemdoQVRNOUZzdUFFVFhsQW4xVXljT19LZjNtRUVWV1JFd1U2SEdPZFJlWjNWbllMQ2wxd2pTMk5ERFRkMmZ1Rm8zU3dkY0FCaHBWbDZwckpYQ1dmRUhhbWZ1a0RsLWwtUm5NRTlHTzNYOFdxYmMxaw",
+   "id": "570d6ecc6d52f88d9737",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普：不把芯片卖给生产它的地方很荒唐",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34746070",
+   "id": "dffd6d00deba8a3bf7f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "撕下“专守防卫”伪装，加快“再军事化”进程，日本再开历史倒车",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34745794",
+   "id": "f554ac9c96213c13bbc2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w",
+   "id": "544c49373b26f888a388",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Jordan to execute three men over deadly church attack, state media says",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn",
+   "id": "eb154311f020a73bd9ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says he wants group probing alleged China interference to work longer",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c",
+   "id": "955c0f19e2a636bac486",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Costa Rica extradites suspected drug trafficking ringleader to US",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVloYUlfRG5sT0xlOXhGdVR2b3E4NUdlaVl3SFZKbG5RLWlfWTlRVzBraTk3M1YyUS1WUUo2TGhnVGROWWhpVDREVDJGVVg1U214WEstbTlLMjZBZG5wcUNibTVlUVRkcGJ0ME1kTXBRNl9vZkl1TEZjTlZlcm9JenNRbnhORVc1dUNqb1YyQ21mNXEtcmswTkFJTU8xOEdaczR1bXExSWFzV3JBbXNWS1JuUQ",
+   "id": "a3c045b6a390aebbb083",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+   "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+   "id": "6e4bcddd794bb69baa3a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+   "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+   "id": "f4534e1374e2433b7272",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "也门胡塞武装称将袭击沙特所有红海港口",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751866.shtml",
+   "id": "ea2339b7a56284abb909",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

@@ -1,0 +1,51 @@
+{
+ "batch": "f5cfbbf2cf70f4e6444f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
+   "url": "https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+   "id": "9c43c5143f4eb4fae2e4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF",
+   "id": "278d09fec1a8ca26467d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Israel says error in 'preventive firing' aimed at infiltration routes caused deadly Syria strike",
+   "url": "https://abcnews.com/International/wireStory/israel-error-preventive-firing-aimed-infiltration-routes-caused-139019334",
+   "id": "1198353149df218c1178",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "- MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vOVBVLTdyN2ZjcXluX3g4TlR1VlZnSDBYdlozdTNkVHFyeXF1MVZpemliTmExdzMxUFJNWWNfU0Q5YjJCYmVXTUkxUmE4SEE",
+   "id": "52e5ba05683790f6bfec",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-20T06:32+08:00",
+ "generatedBeijing": "2026-12-20T16:39+08:00",
  "start": "2026-12-14",
  "end": "2026-12-20",
  "firstIndexed": {
@@ -22,22 +22,15 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-20 05:53",
- "thinkCheck": "2026-12-19",
+ "newsCheck": "2026-12-20 13:53",
+ "thinkCheck": "2026-12-20",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [
-  "CSIS",
-  "Carnegie",
-  "RAND",
-  "Chatham House",
-  "IISS",
-  "RUSI",
-  "SWP",
-  "Ifri"
+  "IISS"
  ],
  "manualSearchAll": 10,
- "pendingTitles": 122,
- "missingTitlesAll": 122,
+ "pendingTitles": 272,
+ "missingTitlesAll": 272,
  "missingAcademicAnalysisAll": 5,
  "topics": {
   "cn": [],

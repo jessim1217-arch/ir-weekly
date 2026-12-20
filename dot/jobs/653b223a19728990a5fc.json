@@ -1,0 +1,79 @@
+{
+ "batch": "653b223a19728990a5fc",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "Brookings",
+   "title": "Japan’s bold new national security and defense strategies",
+   "url": "https://www.brookings.edu/articles/japans-bold-new-national-security-and-defense-strategies/",
+   "id": "10caa57644e4d1829f59",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "2026: A Year on a Knife’s Edge",
+   "url": "https://www.cfr.org/articles/2026-a-year-on-a-knifes-edge",
+   "id": "2e6ada2f48e79812a4ce",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
+   "url": "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/",
+   "id": "cf8ab4b473d25534cce3",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Old story, new characters: The struggle to strengthen Iraq’s central government",
+   "url": "https://ecfr.eu/article/old-story-new-characters-the-struggle-to-strengthen-iraqs-central-government/",
+   "id": "92aceff97d3a63ddc2fe",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China",
+   "url": "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/",
+   "id": "0d51382fd51e8c79c054",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Who Decides When Allied Navies Act? - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13X0dXbkRTcnpwOWpQckdLcU5LZEN0dEcxWG1xdk9xd2x1U3lrTlpJQ09XOEV6UkZMRzZYTURLYUlwa1FXY0dOVTZXdWlfSDM0M3N2XzZuVmkyV0NCMHZheERzYzl4S3ZvN0hTMmlTcnRhZ3h3T1Fn",
+   "id": "a076285624fa62e4afdb",
+   "articleUrl": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/who-decides-when-allied-navies-act",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

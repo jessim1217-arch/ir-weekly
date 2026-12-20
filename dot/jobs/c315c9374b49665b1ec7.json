@@ -1,0 +1,137 @@
+{
+ "batch": "c315c9374b49665b1ec7",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "肯尼亚国家图书馆中国书屋启用",
+   "url": "https://www.news.cn/world/20261219/6d973192cb454e56a668398f3abe92c7/c.html",
+   "id": "c987635f70a4603d5313",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "莫斯科市中心一餐厅火灾致9人受伤",
+   "url": "https://www.news.cn/world/20261219/4688ebcca5004c9c88c0864a03b2201b/c.html",
+   "id": "5575e1160d5bbe026409",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "大国元首外交，跨山越海再谱新篇",
+   "url": "https://www.news.cn/world/20261219/c2c946e69ae5401f96e9303cea5d9b04/c.html",
+   "id": "f23881ee51041acfa532",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+   "url": "https://www.news.cn/world/20261219/f0f0f8c505514fa59553a530fbba47a2/c.html",
+   "id": "048c5574adb75b822060",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "王毅宣布世界人工智能合作组织正式投入实体化运行",
+   "url": "https://www.news.cn/world/20261219/6d3923a0c0cc4ed5b591158f602382fc/c.html",
+   "id": "734b4373fb24a74057bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本新“安保三文件”暴露“再军事化”野心",
+   "url": "https://www.news.cn/world/20261219/0197249f6c404d71956cb3171685da61/c.html",
+   "id": "817fe6ec72880cddf1f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本各界持续发声批评",
+   "url": "https://www.news.cn/world/20261219/f5276b28fbe04973a7324f383a6d9cfe/c.html",
+   "id": "473cec9ed6729719f36f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "国际社会坚决反对和强烈抗议",
+   "url": "https://www.news.cn/world/20261219/e20dcb31e3404400aaa9ad253bd018b2/c.html",
+   "id": "35df0a047949fa529c19",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "国际奥委会发布生理女性筛查指南，跨性别女性将无缘女子组比赛",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1waDVFblN1THlDV2JQMkdPVFZmb2hGYWhVVHlTXzQzM0RxQ3NUNU0xby00MkF4X3plUnFzcEhlandwT011RFEwa3dUcDVoXzhUVnRiVS1pRDJBS1k2QWpsTw",
+   "id": "c0a0bbd47eb1bb312607",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "普京：将回应北约遏制政策，在受威胁方向部署相应兵力",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GTFVtS1pGd0Q5Q1FlOUhSNE1DcElqWG01RE5nbU5YZmE5WHZDa1FyblhSQXVYb2xiNEwybDFscnhzMkpXb0dwdmI5cnBpVzBFNzhhVkF2Nmdvc1V1RHVaRmppLWlhTGZaR1FFOE5QbGFwaEU",
+   "id": "357aea2d05f53d0bfbd7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

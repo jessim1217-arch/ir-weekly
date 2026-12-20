@@ -1,0 +1,40 @@
+{
+ "batch": "b64b604e2108727ff7cd",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "JCMS-Journal of Common Market Studies",
+   "title": "Cross‐Domain Learning in the Establishment of SAFE and the Ukraine Facility: From ‘Failing Forward’ to ‘Succeeding Forward’ in EU Financial Assistance Integration?",
+   "url": "https://doi.org/10.1111/jcms.70210",
+   "id": "d9417d25f7ae144fc260",
+   "tasks": [
+    "privateTranslation"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "The politics of transformative expertise: How the IPCC and IPBES navigate between competing practices of knowledge authorization",
+   "url": "https://doi.org/10.1017/s0260210526102538",
+   "id": "c31b1e97d3aafe5e3110",
+   "tasks": [
+    "privateTranslation"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Lawless order? Regulations, illegalism, and security guardianship in Delhi",
+   "url": "https://doi.org/10.1093/secdia/xhag024",
+   "id": "3d2d9b74cebc18d41969",
+   "tasks": [
+    "privateTranslation"
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

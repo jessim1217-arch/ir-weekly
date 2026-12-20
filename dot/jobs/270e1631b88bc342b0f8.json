@@ -1,0 +1,205 @@
+{
+ "batch": "270e1631b88bc342b0f8",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "SWP",
+   "title": "Ready for diffusion? Russia’s “cultural turn” and the post-Soviet space - Stiftung Wissenschaft und Politik (SWP)",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTllDdm5UdHJnTGpPUGlIRlNTOVZiTFhJUENNTU5YRVBEUWkwQzVOeDBaaUtVbkRVODM2eTdqQ1JqbnBkVzZxYUYyTURTLUdqc09tdnhkYkJIWm9leXV4RGhNOWZhb1NUakNTVUotWkJsRG1YcERSZHBSejk1V0ZBR0N4UGZmd0JLQjhFcmNkZm5QXzg1TlU0RmVhRTBKT1dRX0dPZ1VSNFh2SzZLY3c",
+   "id": "f1023df47d6a8bc7811c",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "Ifri",
+   "title": "Media Interventions - l'Institut français des relations internationales (IFRI)",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jX1ExZVFJeGZXTEd5bGZuSVFUSl9kNGVWRXpONDdVc2VNbTNLOUVxQkZNeTVGOW5qRHRJUU40d1hHekNHUy0yWWdXWVZwQ0lkck1qWEpIeE9aU1haLVhfSEx2SjQ4VG1w",
+   "id": "620907f36daa36171664",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Syria - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKZDVmU1ZOMGRMWFNJMmRORXlzejR2aVRWdjRmQjM1ZlhqajhIc21CUTZvSFlUcm1oYVZLVUNmM1c4Mll0Wk1XVFl6TlV4MWgzMi13Nmxn",
+   "id": "e781f4ecdd1349e4c5c1",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Recording: RUSI/Atlantic Council Cloud Sovereignty - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXNjMU5jMWVacllBU2Q0enUwTmJ4R3IxUkJHUzNwRl9aVjRzRnlnXzA4ZHpza3JPd1doZnFqRm5lS2lkRllveU8zZVBhMU1zeWhiZGpyLTFsbWJudWhTLVNnU2ZzXzA3SGlnc2RHeHVfU3dieFM5bkRxVHBKU0FlYVU4d3otM2FhcDdUWmpsQUx4cnIzUVRNMEQ0MA",
+   "id": "c3944bb3a1e15f7f3ec4",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "think",
+   "source": "Ifri",
+   "title": "Search publications - l'Institut français des relations internationales (IFRI)",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaVVsQnlDQWlMZzRsb3RGcnFMQmItT3I0aE04M2VPVWpKV1FnTG9pSGZJWUR6SldkaEs5bm5jMmRwek4wa0k3ZzlrZDE2eXpaWEU1RkNhRHQ3Zmp1bC1vTWdTaFdaRnFsSTAwT2hJeGV1N3RzS1ZBNG1vZXVzUExsMGo0TVlBMG1mWU9TbmppaVY",
+   "id": "03c53f35b267442fb6c2",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Mapping North Korean Forced Labor in Global Supply Chains - Beyond Parallel",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGFPV3I4ZTg0VExnMGZtbGFxdzZoeDFsWXB2enBidnhrZVU4SDlJbW5qdHgxUmYxcm1maUgzVlpsZlk2MTlMR3F6cnE3QWZsSGVlQ2NISDBIak1Ed0VOMjZLZmYySkpQNWVCbmhBZU9NZEQtTzN3bEhIV0w4R1Q5bnBPSFEtR3VId1Y4UFdMWWc",
+   "id": "a62b4d2f10fead9373ad",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Russia - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM0I4V2RQelZsR3BUOVlieXNVbG13ZnRLUjBLZXFGckZadlZxT1JQVE0xZ2ZpS0p2cEUwT2duWUFSbWVEelRpRjZYejBaY3lJOU8zZHRYMGstMTJHdXUzTGVzWGc3MW42d2otbHlzeXlXNUtkeVVSWWpfUVBFRGlnWQ",
+   "id": "246ed1c7d2fbd21cc6ec",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "think",
+   "source": "SWP",
+   "title": "Why the Postponed Turkey–Africa Summit Is about More Than Libya - Stiftung Wissenschaft und Politik (SWP)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlNqdllfWUE5eHFyOG9GZ3hNdm9sT210dEcxSW41NUh1cHpqRldkbDFPQzV1N0lpei1FTjlobnZ0dnoxX00xYXJQLTRRR0VXWFJSSS1YbWFmUVZuZmlnSllsR1ZuUnhnMGdhUEtJTFRoeW9VYVdKd01qUzVIa3dhS0tkMWV3eF9QMVMySlh1WGhmRDZ5WUVpb2RPWmR4Y2lDNXFoa0NhcDI",
+   "id": "b03973c737c964ba5d35",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "CDS Warns of Russian Pressure on Ukraine and NATO in 2027 at RUSI Lecture - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcU01RUZlb1hCWl9YRXJCOHZPcURwRVM1VEFfRkhPa2FVb2o3ejc2OGdveThLY0V5c2lpN1BIWXAwRDExQWFrUjN2UTZMZ3B2RTlxNGdhWFlHVVVxekJobjhLMEI2b2pYNWtfcGJTLW5ET3pZeS1RbElkNnEzUEM5MVJjY1dPd21sbkFRQnNTSWh4bml5NW9MOGhiRFQ1U1VOMTVLOWp0M0ExX29jb2c",
+   "id": "b496553a64d49fad595f",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Spain's Shift Right, a \"Kill Switch,\" and the Battle for an EU Budget - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGhyZFFLOUNpZTNoWEdKUkh4aW9PUkZOTkdIc0xlcE43TkVjUjg1dDV5NW5DeG9RN3BGUEN3TVFMaVB4Y3U3OHNob0JYZDA5cHpSSjYtTGNDeEZrWWlTeFNmckFFWko3SGM5dUM0WXRacFNKRXNWYlY5UFBBUkZZb3J0Skc0MWthQzBMVXNQZEl5NkdO",
+   "id": "dab707cd8a5a09063e3a",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "China’s Evolving Footprint in Iraq - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZTN6amhmZ0V2RXcxVUQzVlM2UTBwb21lcVJHY1ZCanVNMmo4SFk4b3ZwMzZWcGVHZVdmRGd6YzhHTjRVSkJpYTliSmpPblhlMmV5TkZ3T25xMGxiZzcySmZadTdJNC1lcENQSmtKS05NUFBCQXliaXB4bEJxMkd4aGxMSi1iVXVrNV9jeng5amt3SHM",
+   "id": "580823440cb6103d53ee",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Skills That Pay: The Differential Returns to Academic Achievement - RAND",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90WDdEdFI4NHZaeURiN0hKT3ZJb3FxYXRhejBLSExzUEV3VGw0QWhhM2NyX09Zb05kSHJ4MkhEaGFBZWdvazgxVFRlT3gxeW0yYl9lbjR6N01TYjh5dlAwUVo1THNHZDZ5V2ctdQ",
+   "id": "73a71a85ef1762e1278a",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Raj Shah Elected to RAND Board of Trustees - RAND",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXZxOE1hOTZMc19kblBPc3g2bHVSeUUyWmRIN0dOZDUyYmFyNGlMNGlDejF0RU4tVUJUX1YzUGhTWWJjTGplckliUUJSVjNfTmxGZElZRjhPQ2MybGlUVWs1QjROUVgyYUt2WklFbnlPbkp0TVJUWExqRGtvNEVWazF2d0ZXQkk3UnhQaDAtVmM",
+   "id": "4c1f5454c6b34e11861b",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "group": "think",
+   "source": "Chatham House",
+   "title": "Marion Messmer - Chatham House",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNUkpocldxNVJyc1VpalRWR0xITG93anF0X0FFYlVKTHdTUzA1N0JnZ29NeF9Hc0NrVVNjdlNiUmZlU2w4U2dmdDJzN214TXFmYmltNUllcHlwRGZybWVkN01GemtLTEtDUEJUWElCNjE",
+   "id": "eea798a8f9f3b161a98b",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Taking the Pulse: Is Europe Doomed Without a Budget Agreement? - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV2Fsb1g5RHJlcXZYbHBpQmctM196UDBDaVFjLVA2dnVjTFN6MFUyX2hwRC1kamp0M3FwdlZMeWlnTFdiX3BMdUlFY2NCSjF6SWRLWUoyM0U0RzBaa2FMeVZLVWxlSm5OY09haTFOdmJZX2RLTlZIdEpQNUdpNUQ2a3pfYVdpSzZUNndIeTAzV1E3N3luTndlRnNNb3lIemJtd2dQanNLcm9EUEg3R0VPMTFoZFY5a0I5V3d2WDAzRQ",
+   "id": "92853dedf70e187d1525",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Beyond Cynicism and Nostalgia: A Foreign Policy Worthy of America With Senator Michael Bennet - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYnhVQnZTZ2hqb0NwbnU1SFJBbDlwd0JoMmgtUVVKMHROTHZrMFdJUmVHUjhiYVN6eXNnY0IwMG95QTlZclp4OGJsUkRSUUJPSHVSeXF4OUxKemx5eTF1WHN5dHRGN0ZXMkJsVGpIYzVfNU1fLTgtaTgtdWNqQXRfeVBwZ3p6c0kwUzJNMmFWVjBzUE5OMnktWWpRdXA1bDJoWDBhblJFOWpKelFoRDBiN1RULVhvLXI2ZjN5ZnVwNHphSEx5cDgydThMVDdjVXJ4azdF",
+   "id": "3e23449948c87e35ce76",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "From Broadband Deployment to Household Adoption: Evidence from Large Local Expansions - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HT2ZPSWZOMHdJUllSd3NCaVBwUkFNa093MERLa2lfUlYxMXlqRkR3TlJBSUJYbUFLSkY1clhabmUycU1jVzc5eUdMdFhCSFMyVTBMNGs0dFBBUnhsX19aT1lfOGlwampq",
+   "id": "20b876b2c8c4e495b68e",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "From Broadband Deployment to Household Adoption: Evidence from Large Local Expansions - RAND",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcDBTWTZ3MUdUYmVsSThfamNtbU9TZTZ3TFhTQkROV25YazBPMGhCbU9QWkNqRVRta0ttbHZIVVF6UzVBSlNtQU1hb0IydmVtbHQ3ZG1pZzMxb1BER285OTJQeG00d2xkdldWSUhobmxuTV9zNlBIb051d1hMZk9ZVnUyY05XdGF0dTQ2RHdOcEdjaU1EQ0V6YllpNl8",
+   "id": "e4f61f1268e0fc8a1baf",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-10"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

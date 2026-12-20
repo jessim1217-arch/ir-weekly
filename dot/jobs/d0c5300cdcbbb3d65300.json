@@ -1,0 +1,319 @@
+{
+ "batch": "d0c5300cdcbbb3d65300",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
+   "id": "76910a37c704126ce3eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro",
+   "id": "514993a0510824a320b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US Vice President JD Vance jeered at conservative convention",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention",
+   "id": "fbd09fd3f6b9503ba4cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+   "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters",
+   "id": "35bf0887e677d724063e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Thousands join Israel’s biggest protest yet against new government",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+   "id": "607740cbb9f823029ffb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Jordan executes three men for deadly church attack",
+   "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say",
+   "id": "df9c37798bccceb56f35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美方称俄军情局负责，俄方愤怒驳斥",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wYzF3bWpYVnczbXV5bVA4cllfZFdaX2hta0d0RTI5bzhqdy1kd1lYRnJDMXpUX0FjUjI5TEVIOTNFTzJSdVJlUlZQZ0t0NkpGRXlTWURXUElfYklSbnRSYURpeWV5b1R1SGs2cjFDS081NGs",
+   "id": "558f8967ec6d9fb509a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美军被曝筹划动武，古巴国家主席：美国没有任何正当理由",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1uQ1NsTGI3aUhOLXp4YmZqUTlxWnRlcC1nWEV3bUx0aXJNX1k5MVcwRjVsN3k0MU5TRWJFVFRHWXAwdnFoRmZfRG5kQzFJbW5mbGJlY2M5ZXEtUVVaVkpkcnhpZ3ZhR1FQQ1BId3pISjU1dms",
+   "id": "c7ef084d701e7c28c683",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩国掏了1.5万亿，特朗普还抱怨：我们啥也没得到",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNXzFNdGZMeEZUODhFVzZNZ0tLalhKWjRXTlk1SkRhX1R5ME83azRoejh3bElPMTdUelk0bEhwcDJTTm1lZ2FBTDE0VG9UM1F6UHgyb3dhUnF3TVp2NVRMQ0NQSl9PQ1Z6WUVDVjlKNmcwakE",
+   "id": "e124fb251183db87744b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "巴西记者街头直播遭抢，手机被夺走后画面仍在继续，劫匪面部意外入镜",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yRFYyZm1qYVh3aEdTZlB2ZktWeG4xLWhVNzVwRUY4WkFMSXRtVXFYXzk3cHJ0dHBLOEFRTm1fQU9ZU3FVbUdhb2NrWDV0M096Q0Y4R3RVRS1MbWdNS1pHWU1BSF82dUR6U1ZTdl9sLWlmY2c",
+   "id": "c9492ab81cef034a66b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "普京：外国情报机构企图破坏俄罗斯主权",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mZmlXNzQ4Q2F6Sl81cF92ajNmMVE2VHZ6SkN2Y3M4enJ2azNIQ1F2OXhNQ0JpUFhYZzdPMDZqY2RyX3pPdkctQlcxbFE0blBQVFhvRUVCVjRrVms2T0hkZXBqaWxrU2poMTFSOHVlcUw1U28",
+   "id": "823e1a9d6eafae50d9b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Jordan executes perpetrators of deadly church attack, state TV says",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK",
+   "id": "f0340a678e9ac67166e2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Australia’s Home Affairs hit by cyber attack on online services",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv",
+   "id": "118b84bc2f5a03292837",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ",
+   "id": "d525f669a083ef9cedf3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US strike on alleged drug boat in Caribbean kills four",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5Vbko1LVJnRXhmUU5ORjVRblVLMzdtYS12QnVkYjZ3MktHcUEtT09Rc09hZHRRdG03YW5fNTVkZkNKY3dUTEFfR2ROWm10XzlWZzAtdHBWVkU1WnJteC1QeXdSNGZiMU1veEgyaVVxbGJ5NWhJSnBWZDZfc0FTWWllNW9vcnEwdlZGWHBWVkhwNWk1",
+   "id": "b5a0d29676857c19924a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Three people survive strike on drug boat in Pacific, US military says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR",
+   "id": "3b92d1b06280716c6211",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+   "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+   "id": "2e73f70465ee23f9bf11",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+   "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+   "id": "9e1d8cfd8e9b5c3e0adc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
+   "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
+   "id": "52f69a5b897233e00c65",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+   "url": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+   "id": "3b4f5520d5c3d8c835a0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Zapatistas join Mexico’s searching mothers in historic march for the disappeared",
+   "url": "https://abcnews.com/International/wireStory/zapatistas-join-mexicos-searching-mothers-historic-march-disappeared-139068126",
+   "id": "f9fa2ae160432033e70c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "柬埔寨拟于明年1月开审太子集团等重大电诈案，数十亿美元资产或收归国有",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HWDBtVWljbmVDanJZMWJvUFhpWnZXV1FnTUhvU3l2NzJxSDdmQmlTcHBtemdpWVBscWQwTHRoeVhDT0ZnUFFMMUlLU1pGMFZYaG82TFRvVk5yeEFrNUZfLTdMYlczWjF3TmdXNlFLRmNEeDA",
+   "id": "bfbde9f3e2aa8748e4b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "国际观察丨预算案涉险“过关” 法国财政困局难解",
+   "url": "https://www.news.cn/world/20261219/8a55af1008bd41ed8d8e7ebebcead0ae/c.html",
+   "id": "f860963ecdc443be7603",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "列国鉴丨地区动荡加剧安全困境 约旦寻求战略平衡",
+   "url": "https://www.news.cn/world/20261219/367d07bd43104a1b859b2b94408b80ff/c.html",
+   "id": "811d221e3d06ec9d7fde",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

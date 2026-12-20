@@ -1,0 +1,108 @@
+{
+ "batch": "22f9af27edb7238a2baa",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009841962",
+   "source": "Cambridge University Press",
+   "title": "A Right Not a Privilege: The Suffrage in the Post-Civil War United States",
+   "author": "Nicole Etcheson",
+   "isbn": [
+    "9781009841962",
+    "9781009841955",
+    "9781009841986"
+   ],
+   "registered": "2026-11-07",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009841962/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "c0713a60bca4a8603715"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197930434.001.0001",
+   "source": "Oxford University Press",
+   "title": "Disability and International Law: Promise and Limits",
+   "author": "Neha Jain, Sarah M H Nouwen",
+   "isbn": [
+    "9780197930403",
+    "9780197930427"
+   ],
+   "registered": "2026-10-21",
+   "publisherPage": "https://academic.oup.com/book/63529",
+   "tasks": [
+    "book"
+   ],
+   "id": "e167421b07c383a46b1e"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112249079",
+   "source": "De Gruyter",
+   "title": "Reviewing Contemporary Democracy: An Anthology",
+   "author": "Ferenc Laczó, Katarzyna Krzyżanowska, Oliver Garner, Vera Scepanovic",
+   "isbn": [
+    "9783112249062",
+    "9783112249079",
+    "9783112249086"
+   ],
+   "registered": "2026-09-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112249079/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "6340ff5772772f5acbb6"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787546",
+   "source": "Cornell University Press",
+   "title": "Military Humanitarianism: Aid Operations and Armed Forces",
+   "author": "Brian Drohan, Margot Tudor",
+   "isbn": [
+    "9781501787546"
+   ],
+   "registered": "2026-07-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "dd039e723c50eea2a514"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691287362",
+   "source": "Princeton University Press",
+   "title": "Twilight of the Dons: British Intellectuals from World War II to Thatcherism",
+   "author": "Colin Kidd",
+   "isbn": [
+    "9780691287362"
+   ],
+   "registered": "2026-04-28",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "3ed505e2a9ad7786b833"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/dell21588",
+   "source": "Columbia University Press",
+   "title": "Saving Apartheid: White Internationalism at the End of the Cold War",
+   "author": "Augusta Dell'Omo",
+   "isbn": [
+    "9780231565592"
+   ],
+   "registered": "2026-03-17",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "82255c2ead15769759f1"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}

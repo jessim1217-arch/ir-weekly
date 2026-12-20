@@ -1,0 +1,108 @@
+{
+ "batch": "06f4cb37acdab55ca64b",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003672319",
+   "source": "Routledge",
+   "title": "Counterterrorism as a Gendered Institution: Women and the Paradox of Inclusion",
+   "author": "Sofia Patel",
+   "isbn": [
+    "9781003672319"
+   ],
+   "registered": "2026-12-08",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003672319",
+   "tasks": [
+    "book"
+   ],
+   "id": "e8f88cf8b4ae56cc2d08"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009875585",
+   "source": "Cambridge University Press",
+   "title": "Transnational Repression: A Comparative Perspective Across Autocracies and Democracies",
+   "author": "Klaus Brummer, Šumit Ganguly",
+   "isbn": [
+    "9781009875585",
+    "9781009875592",
+    "9781009875578"
+   ],
+   "registered": "2026-11-07",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009875585/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "577cc976f6fa83ec3634"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780197630334.001.0001",
+   "source": "Oxford University Press",
+   "title": "The Year of Victory: How the North Won the Civil War",
+   "author": "Brian Holden Reid",
+   "isbn": [
+    "9780197630334",
+    "9780197630365"
+   ],
+   "registered": "2026-10-22",
+   "publisherPage": "https://academic.oup.com/book/63445",
+   "tasks": [
+    "book"
+   ],
+   "id": "e366b5b8a7443a5eab1b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111317595",
+   "source": "De Gruyter",
+   "title": "De Gruyter Handbook of Technology, Media, and Democracy",
+   "author": "Philip M. Napoli, Robyn Caplan, Kenneth Rogerson",
+   "isbn": [
+    "9783111317311",
+    "9783111317595",
+    "9783111317892"
+   ],
+   "registered": "2026-10-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111317595/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "845f65bbcd9b965c48fe"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787850",
+   "source": "Cornell University Press",
+   "title": "The Lies That Bind Us: Nationalism and History Textbooks",
+   "author": "Ahsan I. Butt",
+   "isbn": [
+    "9781501787850"
+   ],
+   "registered": "2026-07-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "9071a76cdb1aed9e2513"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691284651",
+   "source": "Princeton University Press",
+   "title": "A Real Right to Vote: How a Constitutional Amendment Can Safeguard American Democracy",
+   "author": "Richard L. Hasen",
+   "isbn": [
+    "9780691284651"
+   ],
+   "registered": "2026-05-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "dafe28df4fd1d7346eda"
+  }
+ ],
+ "created": "2026-12-20T16:39+08:00"
+}
