@@ -70,6 +70,7 @@ def build():
                         'pending':len(load('bookpending')) if (DOCS/'bookpending.js').exists() else 0}
     progress=json.loads((DOCS/'progress.json').read_text('utf8'))
     facts['abstractQueueAtLastCheckpoint']={k:progress.get(k) for k in ['total','translated','updated']}
+    facts['originalAbstracts']={k:sum(bool(r.get('hasAbstract')) for r in papers if group(r)==k) for k in ('cn','en')}
     for k in ('cn','en','think','news'):
         active=[r for r in recent if group(r)==k]
         def labels(r):
@@ -108,5 +109,7 @@ def build():
         lines+=['','## 学术书籍','',f"已核实 {info['total']} 本，本周入库 {info['firstIndexed']} 本，按出版日计算本周出版 {info['published']} 本。另有 {info['pending']} 条候选书目待核。"]
     lines+=['','## 数据状态','',f"期刊核对日 {health['day']}，智库核对日 {facts['thinkCheck']}，新闻采集时间 {facts['newsCheck']}。",
             f"全库待补译题名 {facts['missingTitlesAll']} 条，待分类学术和智库记录 {facts['missingAcademicAnalysisAll']} 条，可定位至期刊目录 {facts['issueLinks']} 条，仅可手动检索的外文期刊记录 {facts['manualSearchAll']} 条。"]
+    counts=facts['originalAbstracts']
+    lines+=['',f"原摘要归档：中文 {counts['cn']} 篇，外文 {counts['en']} 篇。外文已译 {progress.get('translated',0)} 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。"]
     (DOCS/'weekly.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
 if __name__=='__main__':build()

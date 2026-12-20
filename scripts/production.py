@@ -48,6 +48,11 @@ def state():
     lang = load('language', {})
     names = load('titles', {})
     src = unpack('scripts/source.bin')
+    for r in papers:
+        u=r['url']
+        v=lang.get(u,{})
+        if not r['cn'] and licensed_report_abstract(v):
+            src.setdefault(u,v['original'])
     translated = unpack('scripts/translations.bin')
     prior = len(translated)
     index = {r['url']:r for r in papers+feeds['items']}
@@ -63,7 +68,7 @@ def persist():
     save('language','language',lang)
     if prior != len(translated):
         pack('scripts/translations.bin',translated)
-        targets = [r['url'] for r in papers if not r['cn'] and r['url'] in src]
+        targets = [r['url'] for r in papers if not r['cn'] and (r.get('hasAbstract') or r['url'] in src)]
         write(Path('docs/progress.json'),dict(translated=sum(u in translated for u in targets),
              total=len(targets),updated=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')))
     write(INBOX,inbox)
@@ -92,9 +97,13 @@ def prepare():
     (ROOT/'jobs').mkdir(parents=True,exist_ok=True)
     write(ROOT/'vocab.json',dict(newsTopics=news.topics, topics=academic.topics,
           concepts=academic.ideas, methods=academic.methods, regions=academic.regions))
-    active={x['url'] for j in inbox['jobs'] for x in json.loads(jobfile(j['batch']).read_bytes())['records']}
+    queued=[x for j in inbox['jobs'] for x in json.loads(jobfile(j['batch']).read_bytes())['records']]
+    active={x['url'] for x in queued}
+    slots=max(0,24-sum('abstractZh' in x.get('tasks',[]) for x in queued))
+    backlog=0
+    archive_only=0
     buckets={'academic':[], 'news':[], 'report':[]}
-    for u,r in sorted(index.items(),key=lambda pair:lang.get(pair[0],{}).get('lastCheck','')):
+    for u,r in sorted(index.items(),key=lambda pair:pair[1].get('lastAbstractAttempt') or lang.get(pair[0],{}).get('lastCheck','')):
         if u in active:continue
         k=briefing.group(r)
         row=briefing.material(r,lang)
@@ -109,12 +118,22 @@ def prepare():
             if r.get('eventChecked') is False or ('topics' in todo and not r.get('eventChecked')):todo.append('events')
         else:
             if not r.get('study'):todo.append('study')
+            if k=='en' and u not in src and r.get('hasAbstract') and u not in translated:
+                archive_only+=1
             if k=='en' and u in src and u not in translated:
                 license=r.get('openLicense','')
                 if re.fullmatch(r'https://creativecommons\.org/licenses/by(-nc)?/4.0/?',license):
                     row.update(original=src[u],license=license,author=r.get('author',''))
-                if row.get('original')==src[u]:todo.append('abstractZh')
-                else:todo.append('privateTranslation')
+                if row.get('original')==src[u]:
+                    if slots:
+                        todo.append('abstractZh')
+                        slots-=1
+                    else:
+                        backlog+=1
+                        row.pop('original',None)
+                else:
+                    archive_only+=1
+                    if todo:todo.append('privateTranslation')
             v=lang.get(u,{})
             if (k=='think' and official_report(u,r) and not v.get('zh') and
                 v.get('reportStatus')!='notArticle' and v.get('reportReviewVersion')!=1 and
@@ -128,6 +147,7 @@ def prepare():
         row.update(tasks=todo,date=briefing.published(r))
         row['id']=digest(row)
         buckets['report' if REPORT_FIELDS.intersection(todo) else 'news' if k=='news' else 'academic'].append(row)
+    inbox['abstractBacklog']=dict(waitingForSlot=backlog,archiveOnly=archive_only)
     buckets['book']=book_review.book_jobs(book_pending,active,digest)
     inbox['generated']=NOW.isoformat(timespec='minutes')
     def quick(x):
@@ -145,7 +165,7 @@ def prepare():
                file=jobfile(batch).as_posix(),deadline=deadline(NOW)))
     def priority(job):
         batch_rows=json.loads(jobfile(job['batch']).read_bytes())['records']
-        return (not all(map(quick,batch_rows)), job['deadline'])
+        return (not all(map(quick,batch_rows)), job['deadline'],not any('abstractZh' in r.get('tasks',[]) for r in batch_rows))
     inbox['jobs'].sort(key=priority)
     write(INBOX,inbox)
     print('Dot queue',len(inbox['jobs']),'batches',sum(j['count'] for j in inbox['jobs']),'records')
@@ -207,6 +227,8 @@ def apply_field(x,y,f):
             return True
     if f=='study':return bool(r.get('study')) or add_study(r,x,y)
     if f in ['abstractZh','privateTranslation']:
+        if f=='abstractZh' and u not in translated:
+            index[u]['lastAbstractAttempt']=NOW.isoformat(timespec='minutes')
         return u in translated or (f=='abstractZh' and x['original']==src.get(u) and add_translation(u,y.get(f),'Dot'))
     if f=='topics':
         if 'newsTopics' in r:return True

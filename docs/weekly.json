@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-21T00:19+08:00",
+ "generatedBeijing": "2026-12-21T00:45+08:00",
  "start": "2026-12-15",
  "end": "2026-12-21",
  "firstIndexed": {
@@ -166,6 +166,32 @@
   },
   {
    "group": "en",
+   "source": "Security Studies",
+   "title": "Climate Crisis and the Justice of Wars",
+   "alternate": "气候危机与战争的正义性",
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
+   "topics": [
+    "气候与环境",
+    "冲突与和平"
+   ],
+   "url": "https://doi.org/10.1080/09636412.2026.2706020"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "After US media funding cuts: what is the role for Australia in supporting news ecosystems in the Pacific?",
+   "alternate": "美国削减媒体资助后，澳大利亚能为太平洋地区的新闻生态提供哪些支持？",
+   "published": "2026-12-17",
+   "indexed": "2026-12-18",
+   "topics": [
+    "传播与舆论",
+    "发展与援助"
+   ],
+   "url": "https://doi.org/10.1080/10357718.2026.2780195"
+  },
+  {
+   "group": "en",
    "source": "Review of International Studies",
    "title": "District 9 and the politics of migration: From Agamben to Arendt",
    "alternate": "《第九区》与移民政治：从阿甘本到阿伦特",
@@ -202,32 +228,6 @@
     "民族与宗教"
    ],
    "url": "https://doi.org/10.1177/00108367261515023"
-  },
-  {
-   "group": "en",
-   "source": "Politics",
-   "title": "Radical right populists in the room: Formal and informal strategies against gender + equality in the Council of the European Union",
-   "alternate": "激进右翼民粹主义者入场：欧盟理事会内部反对“性别＋”平等的正式与非正式策略",
-   "published": "2026-12-16",
-   "indexed": "2026-12-18",
-   "topics": [
-    "性别政治",
-    "区域一体化"
-   ],
-   "url": "https://doi.org/10.1177/02633957261515034"
-  },
-  {
-   "group": "en",
-   "source": "Security Dialogue",
-   "title": "Northern Irish policing and the “sticky” police-craft of COIN",
-   "alternate": "北爱尔兰警务与难以摆脱的反叛乱警务技艺",
-   "published": "2026-12-16",
-   "indexed": "2026-12-18",
-   "topics": [
-    "国际安全",
-    "历史与思想"
-   ],
-   "url": "https://doi.org/10.1093/secdia/xhag029"
   },
   {
    "group": "think",
@@ -393,8 +393,12 @@
   "pending": 1823
  },
  "abstractQueueAtLastCheckpoint": {
-  "total": 1855,
+  "total": 2684,
   "translated": 1855,
-  "updated": "2026-12-20T16:17:45Z"
+  "updated": "2026-12-20T16:42:45Z"
+ },
+ "originalAbstracts": {
+  "cn": 958,
+  "en": 2684
  }
 }

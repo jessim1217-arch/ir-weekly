@@ -173,7 +173,10 @@ def ingest_issue(j,y,n,step,u,doc):
  if not doc.h1 or j.split('(')[0] not in doc.h1.text or not doc.select_one('.feiyouxian') or f'{y}年第{n}期' not in doc.select_one('.feiyouxian').get_text(strip=True):return 0
  ids=set()
  for a in doc.select('.ct-detail .caption a'):
-  code=re.search(r'articleinfo\?id=([\w-]+)',a.get('onclick',''))
+  parent=a.find_parent('p')
+  if not parent:continue
+  marker=parent.select_one('[data-id]')
+  code=re.fullmatch(r'([\w-]+)',marker['data-id']) if marker else re.search(r'articleinfo\?id=([\w-]+)',a.get('onclick',''))
   if not code or code[1] in ids:continue
   title=a.get_text(strip=True)
   if j=='政治学研究' and re.search(r'(年会|会议|研讨会|座谈会)综述$|——评三卷本',title):continue
@@ -200,7 +203,14 @@ if __name__=='__main__':
   from archive_ir import pack,unpack
   original=unpack('scripts/source.bin')
   pending={k:v for k,v in new_text.items() if k not in original}
-  if pending:pack('scripts/source.bin',{**original,**pending})
+  from abstract_sources import fill
+  original.update(pending)
+  added=fill(rows,original)
+  if added or pending:
+   pack('scripts/source.bin',original)
+   done=unpack('scripts/translations.bin')
+   targets=[r['url'] for r in rows if not r['cn'] and (r.get('hasAbstract') or r['url'] in original)]
+   P('docs/progress.json').write_text(json.dumps(dict(total=len(targets),translated=sum(u in done for u in targets),updated=dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))))
  save('year-data','yearData',sorted(rows,key=lambda r:r['month'],reverse=True))
  save('health','health',dict(day=day,counts=status,checks=checks))
  print('Sources with results',sum(n>0 for n in status.values()),'total',len(rows))

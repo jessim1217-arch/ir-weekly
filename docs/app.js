@@ -62,27 +62,50 @@ cutoff.setUTCDate(cutoff.getUTCDate()-6)
 const week=cutoff.toISOString().slice(0,10)
 const sorted=records.slice().sort((a,b)=>b.when.localeCompare(a.when))
 function toggle(i){const u=records[i].url;saved.has(u)?saved.delete(u):saved.add(u);localStorage.setItem('ir-saved',JSON.stringify([...saved]));render()}
+async function verifiedOriginal(r,text){
+ if(!text||!r.abstractDigest)return ''
+ const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text))
+ return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('')===r.abstractDigest?text:''
+}
+async function nationalAbstract(r){
+ const url=new URL(r.abstractUrl||r.url),code=url.searchParams.get('id')
+ if(url.hostname!=='ncpssd.org'||!code||!/^[A-Za-z0-9_-]{6,64}$/.test(code))return ''
+ const res=await fetch('https://ncpssd.org/articleinfoHandler/getjournalarticletable',{
+  method:'POST',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(9500),
+  headers:{'Content-Type':'application/json'},body:JSON.stringify({lngid:code,type:'中文期刊文章',pageType:1})})
+ const {data}=await res.json()
+ return data?.lngid===code?verifiedOriginal(r,data.remarkc?.trim()):''
+}
 async function openRecord(r){
  const v=r.ai
  modal('<div class="detailSource">'+cover(r.source)+'<small>'+safe((r.kind==='news'?mediaLabel(r.source):r.source)+' · '+r.dateLabel+' · '+r.basis)+'</small></div><h2>'+titleMarkup(r)+'</h2><div class="by">'+safe(r.author)+'</div><div class="summary">'+(v.zh?'<strong>作者摘要 · '+(v.supplement?'中文补译（Codex）':'中文翻译')+'</strong><p>'+safe(v.zh)+'</p>':'')+(!v.zh&&!v.original&&v.summary?'<strong>AI 概述 · 依据公开正文节选</strong><p>'+safe(v.summary)+'</p>':'')+'<div id="original"></div></div>'+studyInfo(r)+readOriginal(r)+(r.ref?'　<a target="_blank" rel="noopener" href="'+link(r.ref)+'">期刊目录 ↗</a>':''))
  const el=$('#original')
- if(v.license)el.insertAdjacentHTML('afterend','<p><a href="'+link(v.license)+'" target="_blank" rel="noopener">原作许可 · '+(v.license.includes('/by-nc/')?'CC BY-NC':'CC BY')+' 4.0 ↗</a>　中文由 '+safe(v.translator||'Qwen')+' 翻译</p>')
+ if(v.license)el.insertAdjacentHTML('afterend','<p><a href="'+link(v.license)+'" target="_blank" rel="noopener">原作许可 · '+(v.license.includes('/by-nc/')?'CC BY-NC':'CC BY')+' 4.0 ↗</a>'+(v.zh?'　中文由 '+safe(v.translator||'Qwen')+' 翻译':'')+'</p>')
  let original=v.original
+ if(!original&&r.cn&&r.abstractSource==='国家哲学社会科学文献中心'){
+  el.textContent='正在核对文献中心原摘要…'
+  try{original=await nationalAbstract(r)}catch{}
+  if(!original){
+   el.innerHTML='<p>暂时无法在此核实摘要。<a target="_blank" rel="noopener" href="'+link(r.abstractUrl||r.url)+'">前往文献中心查阅 ↗</a></p>'
+   return
+  }
+ }
  if(!original&&r.url.startsWith('https://doi.org/')){
   el.textContent='正在查询原始摘要…'
   const doi=r.url.slice(16)
-  try{
+  if(!r.abstractDigest)try{
    const x=await (await fetch('https://api.crossref.org/works/'+encodeURI(doi),{signal:AbortSignal.timeout(6000)})).json()
-   original=x.message.abstract?.replace(/<[^>]+>/g,' ').trim();if(original?.length<20)original=''
+   if(x.message.DOI?.toLowerCase()===doi.toLowerCase())original=x.message.abstract?.replace(/<[^>]+>/g,' ').trim()
+   if(original?.length<60||/^an abstract is not available/i.test(original))original=''
   }catch{}
-  if(!original)try{
+  if(!original&&r.abstractSource==='OpenAlex')try{
    const x=await (await fetch('https://api.openalex.org/works/https://doi.org/'+encodeURI(doi),{signal:AbortSignal.timeout(5000)})).json()
    let words=[]
    for(const [word,positions] of Object.entries(x.abstract_inverted_index||{}))for(const k of positions)if(k<10000)words[k]=word
-   original=words.join(' ').trim()
+   if(x.doi?.toLowerCase()===r.url.toLowerCase())original=await verifiedOriginal(r,words.join(' ').trim())
   }catch{}
  }
- el.innerHTML=original?'<strong>作者摘要 · 原文</strong><p>'+safe(original)+'</p>':r.kind==='news'?'':v.reportStatus==='hasAbstract'&&originalUrl(r)?'<p>作者摘要请见原文链接。</p>':v.summary?'':originalUrl(r)?'<p>暂未取得可展示的摘要，请查看原文。</p>':''
+ el.innerHTML=original?'<strong>作者摘要 · '+safe(r.abstractSource||'原文')+'</strong><p>'+safe(original)+'</p>':r.kind==='news'?'':v.reportStatus==='hasAbstract'&&originalUrl(r)?'<p>作者摘要请见原文链接。</p>':v.summary?'':originalUrl(r)?'<p>暂未取得可展示的摘要，请查看原文。</p>':''
 }
 const tabs=['全部','中文期刊','外文期刊','智库']
 function buttons(arr,k,fn){return arr.map((s,i)=>'<button class="'+(i===k?'on':'')+'" onclick="'+fn+'('+i+')">'+safe(s)+'</button>').join('')}
