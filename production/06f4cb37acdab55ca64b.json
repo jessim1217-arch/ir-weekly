@@ -1,0 +1,57 @@
+{
+  "batch": "06f4cb37acdab55ca64b",
+  "records": [
+    {
+      "id": "e8f88cf8b4ae56cc2d08",
+      "status": "unavailable"
+    },
+    {
+      "id": "577cc976f6fa83ec3634",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/transnational-repression/5E02980B9E67AE7B7702C382ECB2EA3C",
+      "date": "2026-11-07",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "跨国镇压：威权政体与民主政体的比较视角",
+      "summary": "本书考察国家如何在境外对本国社群施加压制，并以不同地区的案例比较民主政体与威权政体的行为。各章从安全观念、国家能力及侨民与母国关系等角度分析个案，借此讨论跨国镇压为何出现、如何因情境而异，以及现有国际规范面临何种挑战。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "e366b5b8a7443a5eab1b",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63445",
+      "date": "2026-10-22",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史"
+      ],
+      "translation": "胜利之年：北方如何赢得美国内战",
+      "summary": "本书重新审视美国内战中联邦取胜的原因，质疑单凭南方内部分裂或北方物资优势即可解释战局的看法。作者以战争后期各战区的历史叙述为基础，强调结果并非从一开始就已注定，认为联邦持续削弱邦联维持战争的能力，才使其资源优势转化为胜利。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "845f65bbcd9b965c48fe",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111317595/html",
+      "date": "2026-08-31",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "德古意特技术、媒体与民主手册",
+      "summary": "本手册汇集跨学科研究，讨论数字技术和媒体制度如何影响民主生活。各章分别梳理数字鸿沟、内容审核、政治定向传播、新闻业中的人工智能及公共服务媒体等议题。全书呈现不同研究视角，重点是理解媒体权力、信息不平等与公共治理之间如何相互影响。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "9071a76cdb1aed9e2513",
+      "status": "unavailable"
+    },
+    {
+      "id": "dafe28df4fd1d7346eda",
+      "status": "excluded"
+    }
+  ]
+}
