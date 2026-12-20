@@ -1,0 +1,91 @@
+{
+ "batch": "a45f723af200ce831cb7",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Transnational infrastructure projects and derisking in the Black Sea–Caspian region",
+   "url": "https://doi.org/10.1080/13563467.2026.2773450",
+   "original": "Current research on how states and international financial institutions (IFIs) manage infrastructure investments suggests that investment predominantly follows the derisking model, whereby states use revenue guarantees and various other incentives to make infrastructure ‘investible' for private capital. Drawing on case studies of large transnational infrastructural projects, including energy pipelines, offshore gas extraction, electricity cables and container transport corridors, we challenge the relevance of derisking by showing that, rather than making infrastructure investible for private capital, transnational consortia in the Black Sea and Caspian region (BSC) rely on large parastatals and smaller state-owned enterprises to own and operate cross-border infrastructure directly. In doing so, the states in these consortia show agency in transnational infrastructure development rather than being passive transit countries caught between great powers. These findings point to a distinct ‘Global East’ pathway of infrastructure-led development, rooted in post-socialist institutional legacies and an interstitial geopolitical positioning between the EU, Russia, and China.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Mihai Varga, Aron Buzogány",
+   "id": "83a49ce445ec2020347d",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "Antisemitism by Detour: Propaganda and Participation in Gaming-Adjacent Spaces",
+   "url": "https://doi.org/10.1080/09546553.2026.2729052",
+   "original": "Gaming-adjacent platforms have become powerful vectors for antisemitic content, producing forms of digital hatred qualitatively distinct from social media. In the wake of the October 7, 2023 Hamas attack, this research investigated antisemitic visual propaganda across thirteen platforms, from mainstream spaces like TikTok, Steam, and VRChat, to fringe sites like Gab and 4chan. Through integrated semiotic-thematic analysis of 350 images sampled from a corpus of over 10,000 collected across twelve months, this article outlines four key findings. First, AI-generated imagery automated the mass reproduction of centuries-old economic stereotypes. Second, immersive virtual reality experiences enabled users to embody Nazi roleplay and Holocaust simulations. Third, sandbox games like Minecraft and Roblox were exploited to construct antisemitic monuments and symbols within family-friendly environments. Fourth, purpose-built games like Tunnel Rabbi deployed achievement mechanics to normalise extremist narratives. Across these findings, interactive participation recast users from spectators into co-producers of hate, distinguishing gaming-adjacent antisemitism from passive media consumption. Crucially, this antisemitism operated predominantly through Umwegkommunikation — indirect, coded communication travelling through gaming aesthetics, humour, and cultural symbols—defeating moderation systems calibrated for overt hate speech. The article concludes with targeted recommendations for researchers, platform operators, policymakers, and educators.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Ashton Kingdon",
+   "id": "bd0a36620a35c348d33c",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-11-12"
+  },
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "Let’s Play Extremism: Analysing Trends and Identifying Gaps in the Study of Far-Right Gaming Videos",
+   "url": "https://doi.org/10.1080/09546553.2026.2733359",
+   "original": "This article examines the exploitation of Let’s Play (LP) gaming videos by far-right actors to mainstream white supremacist ideologies within digital gaming communities. Through a comprehensive literature review and content analysis of the Nordic Resistance Movement’s (NRM) BitChute gaming series, we demonstrate how LP videos serve as vehicles for political radicalisation beyond traditional entertainment purposes. The analysis reveals that LP videos function as cultural artefacts valued for creator personalities rather than solely gaming content, enabling parasocial relationships that facilitate processes of ideological transmission. Far-right LP content often circumvents content moderation systems, thereby reaching mainstream audiences through coded language and cultural references. These videos also operate as metapolitical tools, furthering cultural transformation, whereby actors strategically “occupy culture” to advance white supremacist political ideologies. The case study of the NRM’s “Gaming with Tiwaz” series demonstrates how a designated terrorist organisation has strategically deployed LP videos to normalise neo-Nazi ideology through casual framing, community-building, and affective engagement. This research also identifies critical gaps in understanding radicalisation pathways, audience reception, and effective intervention strategies within gaming environments.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Imogen Richards, Morgan Pinder, Cam Smith, Helen Young",
+   "id": "be765b6e2e81c593f2be",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-11-12"
+  },
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "Understanding the Pathways from Grievance to Political Violence: The Role of Ethnic Narcissism and Perceived Victimhood on Support for Political Violence in New Zealand",
+   "url": "https://doi.org/10.1080/09546553.2026.2747324",
+   "original": "Political violence is a growing problem in the western world. Using data from 29,759 adults in New Zealand, here we examine the role of two factors predicting support for political violence: (a) perceived ethnic victimhood, the view that the larger society is hostile toward one’s ethnic group, and (b) ethnic narcissism, the view that one’s ethnic group is owed more than they are given. Combining these two factors, we find that white majority group individuals who believe that society is hostile toward their ethnic group show significantly more support for political violence, particularly when they also believe their ethnic group is owed more than they are given and are insecurely attached to their group. However, white majority group individuals who are securely attached to their ethnic identity and do not believe they deserve more do not reveal such tendencies, and this relationship only holds for the white majority group, and not for ethnic minority groups. Thus, it is a particular kind of white identity, one that feels entitled, insecure, and threatened that is most likely to endorse violence for political ends when combined with a sense of grievance and victimhood.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Scott Danielson, Kumar Yogeeswaran, Jamila Badis, Chris G. Sibley",
+   "id": "1c45c2bd61301d4d2f4d",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-11-10"
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Cyber resilience in critical space infrastructure: A protection framework to better fuse their legal and technical governance",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101767",
+   "original": "The growing dependence on space infrastructure for global communication, navigation and defence has made it a critical target for cyber threats. This paper explores strategies to enhance cyber resilience in space systems by examining the critical intersection between space infrastructure and cybersecurity and proposes an improved space systems design approach that is more cognisant of the growing threat landscape. Drawing on two rounds of structured interviews with space designers, this research highlights the security risks exacerbated by governance challenges and uncertain legal protections for space systems, while examining how cyber resilience strategies can be employed to mitigate those risks. The study emphasises that there is a need to align legal standards and technical practices, because of the increasing potential of cyber threats that target satellites, ground stations, and communication links. By identifying key themes such as integration and adaptability, this paper provides insights into how legal protection, standards and technical measures can work together to protect critical space assets. These findings underscore the urgent requirement for robust, interdisciplinary solutions that bridge the gap between existing engineering approaches and the emerging cybersecurity landscape in space operations. The proposed new cyber resilience strategy for safeguarding space infrastructure is novel and significant in an era of increasing reliance on these essential systems.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Syed Shahzad, Felicity Deane, Keith F. Joiner, Li Qiao, Emiliya Suprun",
+   "id": "592dbdc3e64684d4b1e7",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Below destructive thresholds: International legal responses to the most prevalent cyberattacks on space assets",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101800",
+   "original": "Most malicious cyber operations targeting space assets result in their temporary incapacitation or involve momentary unauthorised access. Yet, the legal implications of such transitory and low-intensity effects are often overlooked, with most of the literature focused on those with exceptionally destructive outcomes. This gap may contribute to the escalation of tensions through misinterpretation and miscalculation of states' cyber activity intentions. Against this background, this article undertakes a comprehensive analysis of the international legal framework relevant to regulating cyber operations with lower destructive effects. It begins by examining the sources of international law, as outlined in Article 38 of the Statute of the International Court of Justice, and identifies that international conventions, customary international law, and general principles of law are insufficient to establish a robust regulatory framework for such operations. This article also assesses alternative soft law mechanisms developed through multilateral diplomatic processes associated with the United Nations (UN), particularly those resulting from the work of Groups of Governmental Experts (GGEs) and Open-Ended Working Groups (OEWGs). Furthermore, recent efforts to clarify the application of existing law to cyber and space operations through expert manuals such as the Tallinn Manual, the Tallinn Manual 2.0, and the Woomera Manual, are also investigated. Ultimately, the analysis concludes that although no unified regulatory framework exists for most malicious cyber operations targeting space assets, existing soft law offers potential avenues for addressing these gaps. However, the compartmentalisation of space and cybersecurity, combined with the high destructive thresholds established in current legal doctrines, still thwarts the identification of specific obligations, permissions, and prohibitions.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Vinicius Guedes Gonçalves de Oliveira, Melissa de Zwart",
+   "id": "1a7649ab61e6780213d8",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-21T00:49+08:00"
+}

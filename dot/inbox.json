@@ -8,6 +8,34 @@
    "deadline": "2026-12-21T02:30+08:00"
   },
   {
+   "batch": "bcf45af7bb7d3942c974",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/bcf45af7bb7d3942c974.json",
+   "deadline": "2026-12-21T14:30+08:00"
+  },
+  {
+   "batch": "d3cd79373fd9779eb918",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/d3cd79373fd9779eb918.json",
+   "deadline": "2026-12-21T14:30+08:00"
+  },
+  {
+   "batch": "a45f723af200ce831cb7",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/a45f723af200ce831cb7.json",
+   "deadline": "2026-12-21T14:30+08:00"
+  },
+  {
+   "batch": "2006f6a9c3726ca9bdfe",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/2006f6a9c3726ca9bdfe.json",
+   "deadline": "2026-12-21T14:30+08:00"
+  },
+  {
    "batch": "fb610c2b943796b9c0a8",
    "category": "academic",
    "count": 6,
@@ -127,7 +155,7 @@
    "deadline": "2026-12-21T14:30+08:00"
   }
  ],
- "generated": "2026-12-21T00:19+08:00",
+ "generated": "2026-12-21T00:49+08:00",
  "lastReview": {
   "time": "2026-12-21T00:13+08:00",
   "accepted": {
@@ -147,5 +175,9 @@
    "reportTitle": 8,
    "reportReview": 1
   }
+ },
+ "abstractBacklog": {
+  "waitingForSlot": 274,
+  "archiveOnly": 531
  }
 }
