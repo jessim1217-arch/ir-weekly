@@ -1,0 +1,208 @@
+{
+  "batch": "eb31fedeeda0ecbb302a",
+  "records": [
+    {
+      "id": "2d1c2ed7d73d88bfe87e",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "5eeae3f6d497c2e35023",
+      "translation": "Criticism of the Revised Three Security Documents Continues Across Japanese Society",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "101bb56efed5946d2f48",
+      "translation": "UN Secretary-General Selection Stalls as Security Council Reaches Preliminary Decision on Acting Chief",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "9dca672503331f6e6837",
+      "translation": "Chinese Consulate Issues Alert as Risk of Magnitude 8 or Stronger Quake in Japan Increases Over the Next Week",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e814ba4c36e3b0612d71",
+      "translation": "独家：资深议员称，美国参议院将调查特朗普如何让美国卷入对伊战争",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0b540d1bfa67cec2893e",
+      "translation": "用于走私香烟的气球撞上停在立陶宛的瑞安航空客机",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8b6889fd224f4df08fef",
+      "translation": "印度监管机构拟限制而非禁止儿童使用社交媒体",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "fca76327d1e3f0d7cb32",
+      "translation": "担忧新一轮骚乱影响圣诞购物，法国多座城市加强防范",
+      "topics": []
+    },
+    {
+      "id": "565f3639dde889559346",
+      "translation": "俄方称俄罗斯南部遭无人机袭击，三人受伤、一家企业起火",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "dd04036045aafefc6d7b",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d953cac4b360b060d9d0",
+      "translation": "美国财政部解除对六家公司和九艘油轮的制裁",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b997f62d0dd61e22cd98",
+      "translation": "法国东部一家大型航空与国防企业的火势已获控制",
+      "topics": []
+    },
+    {
+      "id": "f8e6512a95cda1199dcd",
+      "translation": "生活成本抗议前，法国部署7万名警力并实施限制",
+      "topics": []
+    },
+    {
+      "id": "f399fb8d015b63edd9ea",
+      "translation": "短篇小说",
+      "topics": []
+    },
+    {
+      "id": "14dd7c626f69c6f75aa3",
+      "translation": "我们最喜欢的2026年加拿大图书",
+      "topics": []
+    },
+    {
+      "id": "40674e5bde0935abb645",
+      "translation": "韩国流行乐团防弹少年团悼念遇害的纽约厨师，地铁殴打事件引发全球公愤",
+      "topics": []
+    },
+    {
+      "id": "5ae3bc76e7b961fa73a2",
+      "translation": "停电时怎么办：芬兰如何训练公民应对连续数日无电",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b5300233c795d93f24f5",
+      "translation": "随着美国加大军事压力，一些陷入绝境的古巴人寄望特朗普推翻共产党政权",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "b711e63f857df1b92e5c",
+      "translation": "生活成本抗议前，法国部署7万名警力并实施限制",
+      "topics": []
+    },
+    {
+      "id": "63bd4f58f1cc657f5a37",
+      "translation": "中国取消《沙丘3》首映活动及部分放映",
+      "topics": []
+    },
+    {
+      "id": "722a677ac9ef0c7c7985",
+      "translation": "边境管控数据泄露中，最严重的问题并非涉及名人",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "ef8fcfef907ea69346a5",
+      "translation": "一项历时20年的宇宙学巡天最重大的发现，是有东西不见了",
+      "topics": []
+    },
+    {
+      "id": "7643159736c64b12df2d",
+      "topics": []
+    },
+    {
+      "id": "75a7abbf9fef60e1cc59",
+      "translation": "Seven Service Members Die in Fire at a Russian Military Hospital",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "日本各界批评新版安保文件",
+      "summary": "日本各界持续就新版安保文件发声，报道所涉及的批评集中于日本安全政策的调整。",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ],
+      "ids": [
+        "5eeae3f6d497c2e35023"
+      ]
+    },
+    {
+      "name": "联合国新秘书长遴选受阻",
+      "summary": "报道说联合国新秘书长遴选遇到困难，安理会已就代理秘书长人选作出初步决定。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "101bb56efed5946d2f48"
+      ]
+    },
+    {
+      "name": "美国参议院据称将调查对伊开战决策",
+      "summary": "一名资深美国议员称，参议院将调查特朗普政府如何使美国卷入对伊朗的战争。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "e814ba4c36e3b0612d71"
+      ]
+    },
+    {
+      "name": "美国财政部解除部分制裁",
+      "summary": "美国财政部解除对六家公司和九艘油轮的制裁，题名未交代涉及实体的具体归属。",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ],
+      "ids": [
+        "d953cac4b360b060d9d0"
+      ]
+    },
+    {
+      "name": "美国对古巴的军事压力受到关注",
+      "summary": "报道说，随着美国加大军事压力，一些古巴人寄望特朗普推动古巴政府更迭。",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ],
+      "ids": [
+        "b5300233c795d93f24f5"
+      ]
+    }
+  ]
+}
