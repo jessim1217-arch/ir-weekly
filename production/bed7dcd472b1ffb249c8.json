@@ -1,0 +1,66 @@
+{
+  "batch": "bed7dcd472b1ffb249c8",
+  "records": [
+    {
+      "id": "c14569ab09398b15bff5",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/make-china-great-again/9780231566438",
+      "date": "2026-03-31",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "让中国再次伟大：网络架空历史小说与大众威权主义",
+      "summary": "本书追问中国网络架空历史小说为何流行，以及读者参与如何影响威权政治的社会认同。作者结合数字民族志和数十部小说分析，考察国家干预、市场机制与读者偏好如何共同塑造这一文类，并指出民族复兴想象既能呼应官方叙事，也可能与之产生张力。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "4c6e84a25e1c33f5c84b",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300283396/nuclear-weapons/",
+      "date": "2026-03-24",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "核武器：一部国际史",
+      "summary": "本书从核武器问世写到冷战结束，考察这种武器如何改变国际秩序和各国对安全的理解。作者以美国与苏联的军备竞争及印度与巴基斯坦的对立等为线索，对照核危机与军控讨论，说明国家长期面对的政策难题：如何在谋求安全的同时降低核战争风险。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "f23c56cfc95f6f0d2cdf",
+      "status": "verified",
+      "publisherPage": "https://www.sup.org/books/law/we-voters",
+      "date": "2026-03-03",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "我们选民：塑造美国选举的宪制选择",
+      "summary": "本书追问美国选举由谁制定规则、哪些人获得代表，以及选票如何转化为政治权力。作者依据宪法文本、制宪历史和最高法院的重要判决，说明不少选举争议并无宪法规定的唯一答案；宪法提供的是制度框架，后续选择及改革仍需由每一代公民参与。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a503a2b781a2f8ca992e",
+      "status": "unavailable"
+    },
+    {
+      "id": "e7afeb78a3cdd55b33fd",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262049948/rewiring-democracy/",
+      "date": "2025-10-21",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "重塑民主：人工智能将如何改变政治、政府与公民身份",
+      "summary": "本书讨论人工智能如何改变民主制度的日常运转。两位作者考察竞选传播、公共决策及公民参与等场景，既分析误导信息与错误决策的风险，也讨论拓宽参与、辅助政策分析的可能。其核心判断是，结果并非由技术单独决定，也取决于制度设计和社会选择。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "d11ac34e2783c6c71996",
+      "status": "unavailable"
+    }
+  ]
+}
