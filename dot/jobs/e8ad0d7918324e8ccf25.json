@@ -1,0 +1,108 @@
+{
+ "batch": "e8ad0d7918324e8ccf25",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003686286",
+   "source": "Routledge",
+   "title": "The Conscious Therapeutic Alliance: A Framework for Building Transformative Relationships",
+   "author": "Michelle M. May",
+   "isbn": [
+    "9781003686286"
+   ],
+   "registered": "2026-12-04",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003686286",
+   "tasks": [
+    "book"
+   ],
+   "id": "db596c29408e4d3184e4"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009866682",
+   "source": "Cambridge University Press",
+   "title": "How Propaganda Wins: The Making of Loyal Audiences in Autocracies",
+   "author": "Anton Shirikov",
+   "isbn": [
+    "9781009866682",
+    "9781009866675",
+    "9781009866705"
+   ],
+   "registered": "2026-11-06",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009866682/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "ed25bb1c29786457bea3"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197928691.001.0001",
+   "source": "Oxford University Press",
+   "title": "A Nuclear Peace: British Society and the Cold War, 1945-1962",
+   "author": "Jessica Douthwaite",
+   "isbn": [
+    "9780197928691",
+    "9780197928660"
+   ],
+   "registered": "2026-10-21",
+   "publisherPage": "https://academic.oup.com/book/63526",
+   "tasks": [
+    "book"
+   ],
+   "id": "044e690051f7db16213b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112235904",
+   "source": "De Gruyter",
+   "title": "The Empire versus the Fly: The Governance of Science and Disease in British East Africa, 1919–1960",
+   "author": "Michael Pesek",
+   "isbn": [
+    "9783112235898",
+    "9783112235904",
+    "9783112235911"
+   ],
+   "registered": "2026-09-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112235904/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "04f29de17b980b422e1a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787614",
+   "source": "Cornell University Press",
+   "title": "Authoritarian Markets: The Politics of China's Banking Explosion",
+   "author": "Adam Y. Liu",
+   "isbn": [
+    "9781501787614"
+   ],
+   "registered": "2026-06-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "ffe1ae546abacfe5aab9"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691279817",
+   "source": "Princeton University Press",
+   "title": "Why Ancient Chinese Political Thought Matters: Four Dialogues on China’s Past, Present, and Future",
+   "author": "Daniel A. Bell",
+   "isbn": [
+    "9780691279817"
+   ],
+   "registered": "2026-04-14",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "fe3649960f060373d7d7"
+  }
+ ],
+ "created": "2026-12-21T00:19+08:00"
+}

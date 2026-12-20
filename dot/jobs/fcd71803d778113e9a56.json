@@ -1,0 +1,91 @@
+{
+ "batch": "fcd71803d778113e9a56",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "NATO weighs security needs on its eastern flank as new challenges loom",
+   "url": "https://abcnews.com/International/wireStory/war-peace-nato-weighs-security-eastern-flank-new-139069880",
+   "id": "23c7d1ff4d43728b7785",
+   "tasks": [
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+   "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse/",
+   "id": "5dab3be6c9c2269383d6",
+   "tasks": [
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "日本正在危险转向，但中国也有足够底气应对",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aZ3JhV0tfV3Z0ZG1EZFUxdWVUSXc3MWNnR2lRYW9wYl9Mb1g5Ql9nSTFMSEs5RTFDaFdkSFFYcWJnZEItR1NkQ2ZKNFNxSnkzQllCQlBsNllicEJNWnFwMGRYdUtSUQ",
+   "id": "a910da5ace382849c2f3",
+   "tasks": [
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普威胁韩国：不掏钱，就撤军",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93SnNzdjE4X202MWtKd2wzQ2kwYktBOHdwTFFPSHZ2bDJJVXU1Q1NTSzgtMGZIeWw5bmNkTFppazk1MUhjUWp0VjBTU09iQ2tXeWV4RlpRUGRwR0JMOUVMXy1vcDcxdXVLUjVDZTVZbkg4RjQ",
+   "id": "cb35a9cf438baefa559d",
+   "tasks": [
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国女排队长等36支国家队队长，联名致信国际排联：若谈不拢，或采取集体行动",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10bjRPTld0NERjVjR5TWk2aVBHcFRsSGZFdmR1V0xhaTZLLU9IX1ZvRE9MbVIyU2Z6aEtIZHFzeThYelJ2Zmc3Y3phampmTWhVS1JGX3hLTWRTdmQ5RERTM3NFVjRmQQ",
+   "id": "3fb97fefadee7068e1c1",
+   "tasks": [
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "苏林：永远铭记中国对越南抗法战争的宝贵支持",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TTE5EVHpFbmFySk4tZjZSSEpvMUlTZS1xX3ZOUGlFaF8tbzdKakQ2SWNtVHdGSWZwX201NFNWVWVsRTNyVkREX2xrQXc5WFV5SzdXcVp0eGtqN19jVnpSSkRzUUlOdXBSQlJmMXlHUzBzc1E",
+   "id": "92829eebb96ec49d6068",
+   "tasks": [
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "The year in review: Influential people who have died in 2026",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaEluTFplSFJSY09UZDFYbmRyU2hmTlFaME9mVU5YamxxMnFabjk5RkdRM3cxVlpyZ0RCUUczb2hJSmRNSGtRbFQyNldmdjFhNm9RbExyNlZUM2pOb3VLQjJZMERfckZ5eVlJbTluYU1BQnlERG9lS1RuOS1CT0VZSTNQR3RnV0V1YkZzVjZn",
+   "id": "8daa637f13eaec8129ad",
+   "tasks": [
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "created": "2026-12-21T00:19+08:00"
+}

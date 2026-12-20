@@ -1,0 +1,108 @@
+{
+ "batch": "61604eef3236f74c6664",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009744836",
+   "source": "Cambridge University Press",
+   "title": "Incidents at Sea in US Diplomacy and International Law",
+   "author": "James Kraska, Raul Pedrozo",
+   "isbn": [
+    "9781009744836",
+    "9781009744829",
+    "9781009744874"
+   ],
+   "registered": "2026-11-03",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009744836/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "10c8862ac9582e705671"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197750681.001.0001",
+   "source": "Oxford University Press",
+   "title": "Border Territories: Listening to the Soundscapes of Postwar West German Radio Drama",
+   "author": "Caroline A Kita",
+   "isbn": [
+    "9780197750643",
+    "9780197750681"
+   ],
+   "registered": "2026-10-15",
+   "publisherPage": "https://academic.oup.com/book/63505",
+   "tasks": [
+    "book"
+   ],
+   "id": "7b5bacddb6db8d40ad66"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112231791",
+   "source": "De Gruyter",
+   "title": "Everyday Democracy: Building Resilience Against Polarization and Radicalization",
+   "author": "Pernilla Jonsson Severson, Emma Ricknell",
+   "isbn": [
+    "9783112231784",
+    "9783112231791",
+    "9783112231807"
+   ],
+   "registered": "2026-09-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112231791/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "faa1d448e184ed8be777"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501786563",
+   "source": "Cornell University Press",
+   "title": "The Sudans: Africa's Search for Peace, Democracy, and Two Viable States",
+   "author": "Alex de Waal, Willow Berridge",
+   "isbn": [
+    "9781501786563"
+   ],
+   "registered": "2026-05-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "42e220549dc480ec58c2"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691257891",
+   "source": "Princeton University Press",
+   "title": "The Roman World War: From the Ides of March to Cleopatra’s Suicide",
+   "author": "Giusto Traina",
+   "isbn": [
+    "9780691257891"
+   ],
+   "registered": "2026-04-07",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "1b019a7b38de3859fecd"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/debu20574",
+   "source": "Columbia University Press",
+   "title": "The Lavender Bans: A Century of Anti-LGBTQ+ Policies in the US Military",
+   "author": "Dorian Rhea Debussy",
+   "isbn": [
+    "9780231566056"
+   ],
+   "registered": "2026-03-10",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "56de9f63fe20bfb36d9d"
+  }
+ ],
+ "created": "2026-12-21T00:19+08:00"
+}
