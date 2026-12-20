@@ -6,7 +6,7 @@
 | 中文期刊 | 70 | 0 |
 | 外文期刊 | 276 | 47 |
 | 智库 | 220 | 186 |
-| 新闻 | 1312 | 1416 |
+| 新闻 | 1392 | 1496 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -42,14 +42,14 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 253 条、冲突与和平 208 条、国际安全 207 条、大国关系 136 条、军事议题 134 条、国际组织 87 条
+按发表日统计，议题可以重叠。外交政策 279 条、冲突与和平 224 条、国际安全 215 条、军事议题 148 条、大国关系 138 条、国际组织 93 条
 
-- [联合国维和人员将在未来一年内分阶段撤出黎巴嫩](https://www.bbc.co.uk/news/articles/c65y1yde4ke1o) · BBC · 2026-12-19
-- [据报道，因涉达赖喇嘛言论，《沙丘3》在中国的首批放映被取消](https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment) · The Guardian · 2026-12-19
-- [联合国：数万人逃离苏丹冲突，乍得援助需求上升](https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un) · Al Jazeera · 2026-12-19
-- [外交部：日本妄图摆脱所谓“战后束缚”，各方必须高度警惕](https://news.google.com/rss/articles/CBMic0FVX3lxTE9wU2hJSTlEUmJ4eGctOWotSThsSVJ5azZpdHg1dm1PMFNZOEtudGx1WXJVN1hDQ2hDdlBXTmFZLWVhRTZEZFFxUnprNUJKVGhVLTJ0NnhTQl84Nnp1WVp3cDVOdjdwVDJDUDMxeDF2aDBGN28) · 观察者网 · 2026-12-19
-- [八国外长发表联合声明，呼吁防止海湾地区局势进一步升级](https://www.thepaper.cn/newsDetail_forward_34736038) · 澎湃新闻 · 2026-12-19
-- [德国向美国海军出售新型护卫舰的竞标方案扩展，纳入坦帕造船厂计划](https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan) · TWZ · 2026-12-19
+- [罗马尼亚指责俄罗斯在这个北约成员国水域袭击三艘货船](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo) · BBC · 2026-12-20
+- [苏丹战争仍是全球最大的人道主义危机](https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413) · DW · 2026-12-20
+- [美国削减粮食援助，首都慈善机构难以应付](https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up) · Al Jazeera · 2026-12-20
+- [孟加拉国安全部队与前总理哈西娜支持者冲突致5死](https://www.thepaper.cn/newsDetail_forward_34744769) · 澎湃新闻 · 2026-12-20
+- [即将上任的美国众议院军事委员会主席将审视“哨兵”洲际弹道导弹项目](https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair) · TWZ · 2026-12-20
+- [据称美国将塞尔维亚工厂致命爆炸归咎于俄罗斯间谍](https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html) · The New York Times · 2026-12-20
 
 ## 学术书籍
 
@@ -58,4 +58,4 @@
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-20，新闻采集时间 2026-12-20 13:53。
-全库待补译题名 272 条，待分类学术和智库记录 5 条，仅可手动检索的外文期刊记录 10 条。
+全库待补译题名 192 条，待分类学术和智库记录 5 条，仅可手动检索的外文期刊记录 10 条。

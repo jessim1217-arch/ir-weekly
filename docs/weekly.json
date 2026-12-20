@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-20T16:39+08:00",
+ "generatedBeijing": "2026-12-20T18:25+08:00",
  "start": "2026-12-14",
  "end": "2026-12-20",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
   "think": 220,
-  "news": 1312
+  "news": 1392
  },
  "published": {
   "cn": 0,
   "en": 47,
   "think": 186,
-  "news": 1416
+  "news": 1496
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -29,8 +29,8 @@
   "IISS"
  ],
  "manualSearchAll": 10,
- "pendingTitles": 272,
- "missingTitlesAll": 272,
+ "pendingTitles": 192,
+ "missingTitlesAll": 192,
  "missingAcademicAnalysisAll": 5,
  "topics": {
   "cn": [],
@@ -89,27 +89,27 @@
   "news": [
    [
     "外交政策",
-    253
+    279
    ],
    [
     "冲突与和平",
-    208
+    224
    ],
    [
     "国际安全",
-    207
-   ],
-   [
-    "大国关系",
-    136
+    215
    ],
    [
     "军事议题",
-    134
+    148
+   ],
+   [
+    "大国关系",
+    138
    ],
    [
     "国际组织",
-    87
+    93
    ]
   ]
  },
@@ -310,80 +310,78 @@
   {
    "group": "news",
    "source": "BBC",
-   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-   "alternate": "联合国维和人员将在未来一年内分阶段撤出黎巴嫩",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "alternate": "罗马尼亚指责俄罗斯在这个北约成员国水域袭击三艘货船",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
    "topics": [
-    "国际组织",
+    "国际安全",
     "冲突与和平"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o"
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
   },
   {
    "group": "news",
-   "source": "The Guardian",
-   "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
-   "alternate": "据报道，因涉达赖喇嘛言论，《沙丘3》在中国的首批放映被取消",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
+   "source": "DW",
+   "title": "Sudan war still world's largest humanitarian crisis",
+   "alternate": "苏丹战争仍是全球最大的人道主义危机",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
    "topics": [
-    "外交政策"
+    "发展与援助",
+    "冲突与和平"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+   "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
-   "alternate": "联合国：数万人逃离苏丹冲突，乍得援助需求上升",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
+   "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+   "alternate": "美国削减粮食援助，首都慈善机构难以应付",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
    "topics": [
-    "发展与援助",
-    "冲突与和平",
-    "移民与难民"
+    "发展与援助"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un"
-  },
-  {
-   "group": "news",
-   "source": "观察者网",
-   "title": "外交部：日本妄图摆脱所谓“战后束缚”，各方必须高度警惕",
-   "alternate": "Foreign Ministry: Japan is attempting to shed so-called ‘postwar constraints,’ and all parties must remain highly vigilant",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
-   "topics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wU2hJSTlEUmJ4eGctOWotSThsSVJ5azZpdHg1dm1PMFNZOEtudGx1WXJVN1hDQ2hDdlBXTmFZLWVhRTZEZFFxUnprNUJKVGhVLTJ0NnhTQl84Nnp1WVp3cDVOdjdwVDJDUDMxeDF2aDBGN28"
+   "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up"
   },
   {
    "group": "news",
    "source": "澎湃新闻",
-   "title": "八国外长发表联合声明，呼吁防止海湾地区局势进一步升级",
-   "alternate": "Foreign ministers of eight countries issue joint statement urging against further escalation in the Gulf",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
+   "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
+   "alternate": "Five killed in clashes between Bangladeshi security forces and supporters of former prime minister Hasina",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
    "topics": [
-    "外交政策",
+    "选举政治",
     "冲突与和平"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34736038"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34744769"
   },
   {
    "group": "news",
    "source": "TWZ",
-   "title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
-   "alternate": "德国向美国海军出售新型护卫舰的竞标方案扩展，纳入坦帕造船厂计划",
-   "published": "2026-12-19",
-   "indexed": "2026-12-19",
+   "title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
+   "alternate": "即将上任的美国众议院军事委员会主席将审视“哨兵”洲际弹道导弹项目",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
    "topics": [
-    "国际贸易",
     "军事议题"
    ],
-   "url": "https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan"
+   "url": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+   "alternate": "据称美国将塞尔维亚工厂致命爆炸归咎于俄罗斯间谍",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
+   "topics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
   }
  ],
  "books": {
