@@ -1,0 +1,206 @@
+{
+  "batch": "15d2b552c135ed536d0f",
+  "records": [
+    {
+      "id": "05b507f394276aa799b5",
+      "translation": "Fire Breaks Out at Central Moscow Restaurant: 138 People Present, Including 66 Children; Nine Taken to Hospital",
+      "topics": []
+    },
+    {
+      "id": "d405270e08d6ad53f75b",
+      "translation": "Japan’s Revised Three Security Documents Spark Controversy: Protesters Oppose Military Expansion and Fear Higher Taxes Will Squeeze Living Standards",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "5f99f4ab5bea0c570a7d",
+      "translation": "International Perspective: Chinese Tourist Arrivals Surge 80% as Brazil Seizes the Tourism Opportunity",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ce321970aea271d19125",
+      "translation": "French Interior Ministry Says 73,000 Joined Demonstrations Ahead of the Holiday Break",
+      "topics": []
+    },
+    {
+      "id": "292a7aafba1f2159620f",
+      "translation": "Several Artworks Damaged at Rome Estate; Estimated Losses Exceed €11 Million",
+      "topics": []
+    },
+    {
+      "id": "b97e4dca5172bab43e20",
+      "translation": "French Prosecutors Investigate Suspected Fatal Pedestrian Collision Involving Presidential Security Vehicle",
+      "topics": []
+    },
+    {
+      "id": "aa839679957abb56bdc6",
+      "translation": "Fire at Russian Military Hospital Kills Seven Service Members",
+      "topics": []
+    },
+    {
+      "id": "0923f89ad029afeabe23",
+      "translation": "Suspect Dead After Shooting Near the US Air Force Academy",
+      "topics": []
+    },
+    {
+      "id": "206246e22c6da87bf1bc",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "d3b5b1ab2393d45d8da4",
+      "translation": "Awards Ceremony Held for Fourth E-Light China–Iraq Short Video Competition",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3b44749d9e7c664f9e7f",
+      "translation": "Confucius Institute at Thailand’s Mahasarakham University Celebrates Its 20th Anniversary",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "171a232e6f414a2b07b2",
+      "translation": "2026 Pokhara International Dragon Boat and Mountain Trail Races Get Underway in Nepal",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4d796c381e86ea2e318c",
+      "translation": "Jilin Diary, Day One: From America’s Motor City to China’s Motor City",
+      "topics": []
+    },
+    {
+      "id": "52e031ff9072628a83ce",
+      "translation": "Fourth Wanxinda Indonesia–China Youth Forum Held in Jakarta",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "706d040b0f45461f61dc",
+      "translation": "Jakarta–Bandung High-Speed Railway Introduces Smart Sorting Bins at Halim Station",
+      "topics": [
+        "金融与投资",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "826e25b59681290d4c66",
+      "translation": "Hainan Free Trade Port Expands Visa-Free Network, Making Travel Easier",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "af8366eb9c40b5b54999",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e08151983b5bee5e1813",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "fd1da6d6185b6df6dcdc",
+      "translation": "Five Killed in Clash Between Bangladeshi Security Forces and Supporters of Former Prime Minister Hasina",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0a21b57396e0a975f131",
+      "translation": "Serbia Seeks International Experts’ Help Investigating Military Factory Explosion",
+      "topics": [
+        "国际安全",
+        "国际法"
+      ]
+    },
+    {
+      "id": "0a66ef25a97ddf21d5e5",
+      "translation": "以色列反政府抗议演变为暴力冲突，数十人受伤",
+      "topics": []
+    },
+    {
+      "id": "930b489166370568db7d",
+      "translation": "塞尔维亚寻求国际协助调查工厂爆炸",
+      "topics": [
+        "国际安全",
+        "国际法"
+      ]
+    },
+    {
+      "id": "449f4f707eed7bdfff94",
+      "translation": "新一轮网络攻击波及澳大利亚内政部",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "8a3495b994e4cbed536b",
+      "translation": "万斯在保守派大会遭喝倒彩，点名批评起哄者",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "日本新版安保文件引发争议",
+      "summary": "日本民众抗议新版安保文件带来的扩军安排，并担忧增税措施给民生支出造成额外压力。",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ],
+      "ids": [
+        "d405270e08d6ad53f75b"
+      ]
+    },
+    {
+      "name": "孟加拉国安全部队与前总理支持者冲突",
+      "summary": "孟加拉国安全部队与前总理哈西娜的支持者发生冲突，报道指出此次冲突造成人员死亡。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "fd1da6d6185b6df6dcdc"
+      ]
+    },
+    {
+      "name": "塞尔维亚寻求协助调查工厂爆炸",
+      "summary": "塞尔维亚正寻求国际协助，邀请专家调查一起工厂爆炸事件，报道未给出已经确定的调查结论。",
+      "topics": [
+        "国际安全",
+        "国际法"
+      ],
+      "ids": [
+        "0a21b57396e0a975f131",
+        "930b489166370568db7d"
+      ]
+    },
+    {
+      "name": "澳大利亚内政部遭网络攻击",
+      "summary": "报道说，澳大利亚内政部在新一轮网络攻击中受到波及，标题没有说明攻击者身份或影响程度。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "449f4f707eed7bdfff94"
+      ]
+    }
+  ]
+}
