@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-20T18:25+08:00",
+ "generatedBeijing": "2026-12-20T21:46+08:00",
  "start": "2026-12-14",
  "end": "2026-12-20",
  "firstIndexed": {
@@ -22,15 +22,15 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-20 13:53",
+ "newsCheck": "2026-12-20 19:39",
  "thinkCheck": "2026-12-20",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [
   "IISS"
  ],
  "manualSearchAll": 10,
- "pendingTitles": 192,
- "missingTitlesAll": 192,
+ "pendingTitles": 247,
+ "missingTitlesAll": 247,
  "missingAcademicAnalysisAll": 5,
  "topics": {
   "cn": [],
