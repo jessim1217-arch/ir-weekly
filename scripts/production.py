@@ -186,10 +186,11 @@ def add_translation(u,t,provider):
     a=src.get(u,'')
     if not a or not zh(t,max(30,len(a)//9),len(a)*2+200):return False
     translated[u]=t
-    v=lang.setdefault(u,{})
+    v=lang.get(u,{})
     license=index[u].get('openLicense') or v.get('license','')
     if re.fullmatch(r'https://creativecommons\.org/licenses/by(-nc)?/4.0/?',license):
         v.update(original=a,zh=t,license=license,translator=provider,checked=True)
+        lang[u]=v
     return True
 
 def apply_field(x,y,f):

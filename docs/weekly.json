@@ -1,37 +1,36 @@
 {
- "generatedBeijing": "2026-12-21T00:13+08:00",
+ "generatedBeijing": "2026-12-21T00:18+08:00",
  "start": "2026-12-15",
  "end": "2026-12-21",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
-  "think": 281,
-  "news": 1487
+  "think": 267,
+  "news": 1568
  },
  "published": {
   "cn": 0,
   "en": 44,
-  "think": 167,
-  "news": 1499
+  "think": 162,
+  "news": 1580
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
   "cn": 893,
   "en": 2729,
-  "think": 308,
+  "think": 304,
   "news": 160
  },
  "journalCheck": "2026-12-18",
  "newsCheck": "2026-12-20 19:39",
- "thinkCheck": "2026-12-20",
+ "thinkCheck": "2026-12-21",
  "zeroOrFailedJournals": [],
- "zeroOrFailedFeeds": [
-  "IISS"
- ],
- "manualSearchAll": 10,
- "pendingTitles": 91,
- "missingTitlesAll": 91,
- "missingAcademicAnalysisAll": 61,
+ "zeroOrFailedFeeds": [],
+ "manualSearchAll": 0,
+ "issueLinks": 10,
+ "pendingTitles": 0,
+ "missingTitlesAll": 0,
+ "missingAcademicAnalysisAll": 57,
  "topics": {
   "cn": [],
   "en": [
@@ -63,7 +62,7 @@
   "think": [
    [
     "国际安全",
-    28
+    27
    ],
    [
     "科技治理",
@@ -75,7 +74,7 @@
    ],
    [
     "冲突与和平",
-    18
+    17
    ],
    [
     "外交政策",
@@ -93,15 +92,15 @@
    ],
    [
     "国际安全",
-    221
+    241
    ],
    [
     "冲突与和平",
-    219
+    239
    ],
    [
     "军事议题",
-    148
+    165
    ],
    [
     "大国关系",
@@ -109,7 +108,7 @@
    ],
    [
     "国际组织",
-    96
+    97
    ]
   ]
  },
@@ -309,80 +308,80 @@
   },
   {
    "group": "news",
-   "source": "人民网",
-   "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
-   "alternate": "Rallies Across Japan Oppose Military Expansion Under the Revised Three Security Documents",
+   "source": "Reuters",
+   "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+   "alternate": "孟加拉国前总理哈西娜的支持者与安全部队冲突，6人死亡",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
-    "外交政策",
-    "军事议题"
-   ],
-   "url": "https://world.people.com.cn/n1/2026/1220/c1002-40854357.html"
-  },
-  {
-   "group": "news",
-   "source": "BBC",
-   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-   "alternate": "民主党高层对美国拟向以色列交付60亿美元武器表示“愤怒”",
-   "published": "2026-12-20",
-   "indexed": "2026-12-20",
-   "topics": [
-    "外交政策",
-    "军事议题"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
-  },
-  {
-   "group": "news",
-   "source": "DW",
-   "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
-   "alternate": "乌克兰的圣诞节：在俄罗斯炮火下盼望奇迹",
-   "published": "2026-12-20",
-   "indexed": "2026-12-20",
-   "topics": [
+    "选举政治",
     "冲突与和平"
    ],
-   "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748"
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+   "alternate": "波兰称俄罗斯付钱让青少年在纪念碑上涂写煽动性标语",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "alternate": "孟加拉国安全部队与前领导人哈西娜的支持者冲突，5人死亡、数十人受伤",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
+   "topics": [
+    "选举政治",
+    "冲突与和平"
+   ],
+   "url": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+   "alternate": "乌克兰起诉基辅汽车炸弹案一名嫌疑人，一名军事指挥官在袭击中身亡",
+   "published": "2026-12-20",
+   "indexed": "2026-12-20",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Three survivors rescued after US boat strike in Pacific",
-   "alternate": "美国在太平洋袭击船只后，三名幸存者获救",
+   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "alternate": "胡塞武装称袭击了沙特发电站，敦促人员撤离港口",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
     "国际安全",
-    "军事议题"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific"
-  },
-  {
-   "group": "news",
-   "source": "澎湃新闻",
-   "title": "俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判",
-   "alternate": "Russian Deputy Foreign Minister: Russia Willing to Join Next Round of Russia–US–Ukraine Talks When Conditions Are Ripe",
-   "published": "2026-12-20",
-   "indexed": "2026-12-20",
-   "topics": [
-    "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34745122"
+   "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
   },
   {
    "group": "news",
-   "source": "Reuters",
-   "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
-   "alternate": "据《纽约时报》报道，美方将塞尔维亚工厂爆炸与俄罗斯军事情报机构格鲁乌联系起来",
+   "source": "中国新闻网",
+   "title": "美国空军学院附近发生枪击案 致一名警察重伤",
+   "alternate": "Shooting near US Air Force Academy seriously injures police officer",
    "published": "2026-12-20",
    "indexed": "2026-12-20",
    "topics": [
-    "国际安全",
-    "外交政策"
+    "国际安全"
    ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml"
   }
  ],
  "books": {
@@ -395,7 +394,7 @@
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 1855,
-  "translated": 1852,
-  "updated": "2026-12-18T20:49:12Z"
+  "translated": 1855,
+  "updated": "2026-12-20T16:17:45Z"
  }
 }

@@ -39,6 +39,12 @@ function studyInfo(r){
  return '<div class="studyInfo"><small>'+safe(r.study.provider||'DeepSeek')+' · '+evidence+(r.study.kind===1?' · 疑似非研究条目':'')+'</small>'+labels+'</div>'
 }
 const records=[...library,...feeds.items]
+for(const r of feeds.items){
+ if(r.aliases?.some(url=>saved.has(url))){
+  for(const url of r.aliases)saved.delete(url)
+  saved.add(r.url)
+ }
+}
 for(const [i,r] of records.entries()){
  r.id=i;r.ai=language[r.url]||{}
  const originalChinese=/[一-龥]/.test(r.title)

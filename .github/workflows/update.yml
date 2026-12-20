@@ -37,7 +37,7 @@ jobs:
             IR_ARCHIVE_KEY="$ARCHIVE" python scripts/journals.py
            fi
           python scripts/title_gate.py stage
-          git add docs scripts/source.bin dot/pending-titles.json
+          git add docs scripts/source.bin dot/pending-titles.json dot/index-review.json
           git diff --cached --quiet || (git commit -m 'Refresh public indexes' && git push)
       - name: Reserve budget
         id: reserve

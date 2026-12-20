@@ -53,7 +53,8 @@ def build():
            'thinkCheck':max((v[0] for s,v in feeds['status'].items() if s not in feeds['newsMedia']),default=None),
            'zeroOrFailedJournals':[s for s,n in health['counts'].items() if n<=0],
            'zeroOrFailedFeeds':[s for s,v in feeds['status'].items() if v[1]<=0],
-           'manualSearchAll':sum(bool(r.get('directUnavailable')) for r in papers),
+           'manualSearchAll':sum(bool(r.get('directUnavailable') and not r.get('articleEntry')) for r in papers),
+           'issueLinks':sum(bool(r.get('directUnavailable') and r.get('articleEntry')) for r in papers),
            'pendingTitles':waiting,
            'missingTitlesAll':waiting+sum(not titles.get(r['url']) for r in items),
            'missingAcademicAnalysisAll':sum(not r.get('study') for r in items if group(r)!='news'),
@@ -106,6 +107,6 @@ def build():
         info=facts['books']
         lines+=['','## 学术书籍','',f"已核实 {info['total']} 本，本周入库 {info['firstIndexed']} 本，按出版日计算本周出版 {info['published']} 本。另有 {info['pending']} 条候选书目待核。"]
     lines+=['','## 数据状态','',f"期刊核对日 {health['day']}，智库核对日 {facts['thinkCheck']}，新闻采集时间 {facts['newsCheck']}。",
-            f"全库待补译题名 {facts['missingTitlesAll']} 条，待分类学术和智库记录 {facts['missingAcademicAnalysisAll']} 条，仅可手动检索的外文期刊记录 {facts['manualSearchAll']} 条。"]
+            f"全库待补译题名 {facts['missingTitlesAll']} 条，待分类学术和智库记录 {facts['missingAcademicAnalysisAll']} 条，可定位至期刊目录 {facts['issueLinks']} 条，仅可手动检索的外文期刊记录 {facts['manualSearchAll']} 条。"]
     (DOCS/'weekly.md').write_text('\n'.join(lines)+'\n',encoding='utf8')
 if __name__=='__main__':build()

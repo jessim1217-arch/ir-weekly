@@ -43,7 +43,11 @@ if __name__ == '__main__':
     papers, feeds = load('year-data', []), load('feeds', {})
     restore(papers, feeds)
     if sys.argv[1] == 'stage':
-        stage(papers, feeds, load('titles', {}))
+        from index_review import check
+        names=load('titles', {})
+        check(feeds['items'],names,load('language',{}))
+        stage(papers, feeds, names)
+        titles.save(names)
     else:
         assert sys.argv[1] == 'restore'
     save('year-data','yearData',papers)

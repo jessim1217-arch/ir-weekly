@@ -5,8 +5,8 @@
 |---|---:|---:|
 | 中文期刊 | 70 | 0 |
 | 外文期刊 | 276 | 44 |
-| 智库 | 281 | 167 |
-| 新闻 | 1487 | 1499 |
+| 智库 | 267 | 162 |
+| 新闻 | 1568 | 1580 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -31,7 +31,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 28 条、科技治理 20 条、国内政治与公共政策 19 条、冲突与和平 18 条、外交政策 16 条、军事议题 10 条
+按发表日统计，议题可以重叠。国际安全 27 条、科技治理 20 条、国内政治与公共政策 19 条、冲突与和平 17 条、外交政策 16 条、军事议题 10 条
 
 - [美国在亚洲大陆必须摒弃战略幻想](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw) · Carnegie · 2026-12-19
 - [2026年春季教师在数学和科学教学中使用生成式人工智能的情况](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw) · RAND · 2026-12-19
@@ -42,14 +42,14 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 295 条、国际安全 221 条、冲突与和平 219 条、军事议题 148 条、大国关系 124 条、国际组织 96 条
+按发表日统计，议题可以重叠。外交政策 295 条、国际安全 241 条、冲突与和平 239 条、军事议题 165 条、大国关系 124 条、国际组织 97 条
 
-- [日本多地民众集会反对政府借新版“安保三文件”扩军](https://world.people.com.cn/n1/2026/1220/c1002-40854357.html) · 人民网 · 2026-12-20
-- [民主党高层对美国拟向以色列交付60亿美元武器表示“愤怒”](https://www.bbc.co.uk/news/articles/cqy7r713k6m4o) · BBC · 2026-12-20
-- [乌克兰的圣诞节：在俄罗斯炮火下盼望奇迹](https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748) · DW · 2026-12-20
-- [美国在太平洋袭击船只后，三名幸存者获救](https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific) · Al Jazeera · 2026-12-20
-- [俄副外长：俄愿在条件成熟时参加下轮俄美乌三方谈判](https://www.thepaper.cn/newsDetail_forward_34745122) · 澎湃新闻 · 2026-12-20
-- [据《纽约时报》报道，美方将塞尔维亚工厂爆炸与俄罗斯军事情报机构格鲁乌联系起来](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc) · Reuters · 2026-12-20
+- [孟加拉国前总理哈西娜的支持者与安全部队冲突，6人死亡](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw) · Reuters · 2026-12-20
+- [波兰称俄罗斯付钱让青少年在纪念碑上涂写煽动性标语](https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html) · The New York Times · 2026-12-20
+- [孟加拉国安全部队与前领导人哈西娜的支持者冲突，5人死亡、数十人受伤](https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309) · ABC News · 2026-12-20
+- [乌克兰起诉基辅汽车炸弹案一名嫌疑人，一名军事指挥官在袭击中身亡](https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander) · The Guardian · 2026-12-20
+- [胡塞武装称袭击了沙特发电站，敦促人员撤离港口](https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations) · Al Jazeera · 2026-12-20
+- [美国空军学院附近发生枪击案 致一名警察重伤](https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml) · 中国新闻网 · 2026-12-20
 
 ## 学术书籍
 
@@ -57,5 +57,5 @@
 
 ## 数据状态
 
-期刊核对日 2026-12-18，智库核对日 2026-12-20，新闻采集时间 2026-12-20 19:39。
-全库待补译题名 91 条，待分类学术和智库记录 61 条，仅可手动检索的外文期刊记录 10 条。
+期刊核对日 2026-12-18，智库核对日 2026-12-21，新闻采集时间 2026-12-20 19:39。
+全库待补译题名 0 条，待分类学术和智库记录 57 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
