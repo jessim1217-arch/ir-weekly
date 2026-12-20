@@ -341,7 +341,9 @@
   ],
   "date": "2026-12-08",
   "url": "https://www.taylorfrancis.com/books/9781003672319",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.4324/9781003668107": {
   "doi": "10.4324/9781003668107",
@@ -356,7 +358,9 @@
   ],
   "date": "2026-12-08",
   "url": "https://www.taylorfrancis.com/books/9781003668107",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.4324/9781003686286": {
   "doi": "10.4324/9781003686286",
@@ -712,23 +716,6 @@
   "attempts": 1,
   "retry": "2026-12-23"
  },
- "10.1515/9783111317595": {
-  "doi": "10.1515/9783111317595",
-  "isbn": [
-   "9783111317311",
-   "9783111317595",
-   "9783111317892"
-  ],
-  "source": "De Gruyter",
-  "title": "De Gruyter Handbook of Technology, Media, and Democracy",
-  "author": "Philip M. Napoli, Robyn Caplan, Kenneth Rogerson",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-10-15",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111317595/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9783112231791": {
   "doi": "10.1515/9783112231791",
   "isbn": [
@@ -744,23 +731,6 @@
   ],
   "date": "2026-09-30",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112231791/html",
-  "seen": "2026-12-16"
- },
- "10.1515/9783112249079": {
-  "doi": "10.1515/9783112249079",
-  "isbn": [
-   "9783112249062",
-   "9783112249079",
-   "9783112249086"
-  ],
-  "source": "De Gruyter",
-  "title": "Reviewing Contemporary Democracy: An Anthology",
-  "author": "Ferenc Laczó, Katarzyna Krzyżanowska, Oliver Garner, Vera Scepanovic",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-30",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112249079/html",
   "seen": "2026-12-16"
  },
  "10.1515/9783112235904": {
@@ -1081,7 +1051,9 @@
   ],
   "date": "2026-07-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9781501787904": {
   "doi": "10.1515/9781501787904",
@@ -1113,7 +1085,9 @@
   ],
   "date": "2026-07-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9781503647039": {
   "doi": "10.1515/9781503647039",
@@ -1329,7 +1303,10 @@
   ],
   "date": "2026-05-12",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28",
+  "status": "excluded"
  },
  "10.1515/9783111405087": {
   "doi": "10.1515/9783111405087",
@@ -1346,21 +1323,6 @@
   ],
   "date": "2026-05-08",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111405087/html",
-  "seen": "2026-12-16"
- },
- "10.1515/9780691287362": {
-  "doi": "10.1515/9780691287362",
-  "isbn": [
-   "9780691287362"
-  ],
-  "source": "Princeton University Press",
-  "title": "Twilight of the Dons: British Intellectuals from World War II to Thatcherism",
-  "author": "Colin Kidd",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-04-28",
-  "url": "",
   "seen": "2026-12-16"
  },
  "10.1515/9781503646469": {
@@ -1472,21 +1434,6 @@
    "政治学"
   ],
   "date": "2026-03-10",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.1515/9781503645486": {
-  "doi": "10.1515/9781503645486",
-  "isbn": [
-   "9781503645486"
-  ],
-  "source": "Stanford University Press",
-  "title": "We the Voters: The Constitutional Choices That Shape America's Elections",
-  "author": "Lori Ringhand",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-03-03",
   "url": "",
   "seen": "2026-12-16"
  },
@@ -3258,40 +3205,6 @@
   ],
   "date": "2025-01-08",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111256252/html",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009875585": {
-  "doi": "10.1017/9781009875585",
-  "isbn": [
-   "9781009875585",
-   "9781009875592",
-   "9781009875578"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Transnational Repression: A Comparative Perspective Across Autocracies and Democracies",
-  "author": "Klaus Brummer, Šumit Ganguly",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-07",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009875585/type/book",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009841962": {
-  "doi": "10.1017/9781009841962",
-  "isbn": [
-   "9781009841962",
-   "9781009841955",
-   "9781009841986"
-  ],
-  "source": "Cambridge University Press",
-  "title": "A Right Not a Privilege: The Suffrage in the Post-Civil War United States",
-  "author": "Nicole Etcheson",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-11-07",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009841962/type/book",
   "seen": "2026-12-16"
  },
  "10.1017/9781009866682": {
@@ -8348,22 +8261,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/oso/9780197630334.001.0001": {
-  "doi": "10.1093/oso/9780197630334.001.0001",
-  "isbn": [
-   "9780197630334",
-   "9780197630365"
-  ],
-  "source": "Oxford University Press",
-  "title": "The Year of Victory: How the North Won the Civil War",
-  "author": "Brian Holden Reid",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-10-22",
-  "url": "https://academic.oup.com/book/63445",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197928691.001.0001": {
   "doi": "10.1093/9780197928691.001.0001",
   "isbn": [
@@ -8378,22 +8275,6 @@
   ],
   "date": "2026-10-21",
   "url": "https://academic.oup.com/book/63526",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197930434.001.0001": {
-  "doi": "10.1093/9780197930434.001.0001",
-  "isbn": [
-   "9780197930403",
-   "9780197930427"
-  ],
-  "source": "Oxford University Press",
-  "title": "Disability and International Law: Promise and Limits",
-  "author": "Neha Jain, Sarah M H Nouwen",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-10-21",
-  "url": "https://academic.oup.com/book/63529",
   "seen": "2026-12-16"
  },
  "10.1093/9780197750681.001.0001": {
@@ -12705,36 +12586,6 @@
   "attempts": 1,
   "retry": "2026-12-27"
  },
- "10.7312/han-22054": {
-  "doi": "10.7312/han-22054",
-  "isbn": [
-   "9780231566438"
-  ],
-  "source": "Columbia University Press",
-  "title": "Make China Great Again: Online Alt-History Fiction and Popular Authoritarianism",
-  "author": "Rongbin Han",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-03-31",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.7312/dell21588": {
-  "doi": "10.7312/dell21588",
-  "isbn": [
-   "9780231565592"
-  ],
-  "source": "Columbia University Press",
-  "title": "Saving Apartheid: White Internationalism at the End of the Cold War",
-  "author": "Augusta Dell'Omo",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-03-17",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.7312/debu20574": {
   "doi": "10.7312/debu20574",
   "isbn": [
@@ -13106,7 +12957,9 @@
   ],
   "date": "2025-12-16",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.4159/9780674300804": {
   "doi": "10.4159/9780674300804",
@@ -13218,21 +13071,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.12987/9780300283396": {
-  "doi": "10.12987/9780300283396",
-  "isbn": [
-   "9780300283396"
-  ],
-  "source": "Yale University Press",
-  "title": "Nuclear Weapons: An International History",
-  "author": "David Holloway",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-03-24",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/9780300285703": {
   "doi": "10.12987/9780300285703",
@@ -13413,21 +13251,6 @@
   ],
   "date": "2025-10-21",
   "url": "https://direct.mit.edu/books/book/6043/Digital-Authoritarianism-in-the-MakingRepression",
-  "seen": "2026-12-16"
- },
- "10.7551/mitpress/15845.001.0001": {
-  "doi": "10.7551/mitpress/15845.001.0001",
-  "isbn": [
-   "9780262384414"
-  ],
-  "source": "The MIT Press",
-  "title": "Rewiring Democracy: How AI Will Transform Our Politics, Government, and Citizenship",
-  "author": "Bruce Schneier, Nathan E. Sanders",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-10-21",
-  "url": "https://direct.mit.edu/books/book/6042/Rewiring-DemocracyHow-AI-Will-Transform-Our",
   "seen": "2026-12-16"
  },
  "10.7551/mitpress/15251.001.0001": {
