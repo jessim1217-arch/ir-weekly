@@ -1,0 +1,173 @@
+{
+  "batch": "43129b4d39574d7766b0",
+  "records": [
+    {
+      "id": "ae98ccd456ce0d1ad95c",
+      "translation": "Air India Staff Suspected of Selling Stolen Aircraft Parts Worth About 25 Million Rupees",
+      "topics": []
+    },
+    {
+      "id": "d12795ed3a9bdffaaafa",
+      "translation": "Musk Praises Chinese Friend, the ‘Only Person Better Than Him at Physics’: ‘Amazing!’",
+      "topics": []
+    },
+    {
+      "id": "eb4f6493e5c26fe58c5d",
+      "translation": "Netanyahu Calls for Anti-Government Protest, Rally Sparks Unrest",
+      "topics": []
+    },
+    {
+      "id": "655538d2bb512490f604",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "89551903f7356b83637b",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6e63474990056bfecdc8",
+      "translation": "特朗普称有关选举舞弊和外国干预的报告已按时提交",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "bc84eb9e35bb8a0ba723",
+      "translation": "真主党在贝鲁特举行迄今最大规模的反政府集会后，两人死亡",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b400a6bc0039947caa51",
+      "translation": "教宗欢迎乌克兰圣诞停火，呼吁实现“公正持久的和平”",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8a1b138228274011066d",
+      "translation": "印度航空就攸关安全的飞机零部件被盗一事向警方举报员工",
+      "topics": []
+    },
+    {
+      "id": "3bde2acc483830fa20f3",
+      "translation": "朝中社称，朝鲜领导人金正恩在全体会议上发表“重要讲话”",
+      "topics": []
+    },
+    {
+      "id": "8232ecf6b390022d0db6",
+      "translation": "赫卡比预计特朗普与艾森科特的关系将“富有成果”，称赞美以联盟并关注圣地基督徒",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0d535013cd158aaad33d",
+      "translation": "以色列总理谴责特拉维夫抗议活动演变为暴力冲突",
+      "topics": []
+    },
+    {
+      "id": "4e81895b04c94b3ae9e7",
+      "translation": "教宗欢迎古巴释放囚犯和俄罗斯在乌克兰实施圣诞停火的举措",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a26e5e0a1497f35f3517",
+      "translation": "巴基斯坦和印度因边境人员遇害事件爆发外交争端",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "edf2d6bdc541b8a870c6",
+      "translation": "巴西免费健身房为无家可归者和戒瘾康复者提供锻炼、乳清蛋白和尊严",
+      "topics": []
+    },
+    {
+      "id": "701661f58026abb189fb",
+      "translation": "真主党支持者涌入贝鲁特，参加数周来规模最大的反政府抗议",
+      "topics": [
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "以色列抗议发生暴力冲突",
+      "summary": "以色列反政府示威演变为暴力冲突，以色列总理谴责在特拉维夫发生的抗议暴力。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "eb4f6493e5c26fe58c5d",
+        "0d535013cd158aaad33d"
+      ]
+    },
+    {
+      "name": "乌方称克里米亚一处交通设施遭袭",
+      "summary": "乌克兰方面表示，克里米亚一处交通设施遇袭导致交通中断；这一说法来自基辅。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "655538d2bb512490f604"
+      ]
+    },
+    {
+      "name": "伊拉克南部油轮遇袭",
+      "summary": "知情人士称，伊拉克南部有油轮遭袭；报道中的这一说法尚未获得独立核实。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "89551903f7356b83637b"
+      ]
+    },
+    {
+      "name": "真主党支持者在贝鲁特举行反政府抗议",
+      "summary": "真主党支持者在贝鲁特举行大规模反政府抗议；另有报道说集会后发生人员死亡。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "bc84eb9e35bb8a0ba723",
+        "701661f58026abb189fb"
+      ]
+    },
+    {
+      "name": "教宗欢迎乌克兰圣诞停火与古巴释放囚犯",
+      "summary": "教宗欢迎乌克兰圣诞停火及古巴释放囚犯的举措，并呼吁实现公正持久的和平。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "b400a6bc0039947caa51",
+        "4e81895b04c94b3ae9e7"
+      ]
+    },
+    {
+      "name": "印巴因边境人员遇害爆发外交争端",
+      "summary": "巴基斯坦和印度围绕边境人员遇害事件发生外交争端，报道未核实争端是否解决。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "a26e5e0a1497f35f3517"
+      ]
+    }
+  ]
+}
