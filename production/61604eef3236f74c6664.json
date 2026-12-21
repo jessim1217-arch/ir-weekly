@@ -1,0 +1,68 @@
+{
+  "batch": "61604eef3236f74c6664",
+  "records": [
+    {
+      "id": "10c8862ac9582e705671",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/incidents-at-sea-in-us-diplomacy-and-international-law/A36A72EE8C19838ADC00CAAB96206C1A",
+      "date": "2026-11-03",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "美国外交与国际法中的海上事件",
+      "summary": "本书以1798年至2025年间涉及美国的海上争端为线索，结合历史叙述与法律分析，考察中立权、航行自由和海上自卫等原则如何在外交争议中得到解释，以及美国在塑造海洋法规则过程中扮演的角色。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "7b5bacddb6db8d40ad66",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63505",
+      "date": "2026-10-15",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "边界地带：聆听战后西德广播剧的声音景观",
+      "summary": "本书选取十部1945年至1965年间在汉堡制作的广播剧，对照评论、听众来电和广播研究资料，考察声音、音乐与沉默如何表现战后流离经验，以及广播制作者如何在纳粹宣传的历史背景下重新思考批判性聆听与民主。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "faa1d448e184ed8be777",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/de/document/doi/10.1515/9783112231791/html",
+      "date": "2026-11-16",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "日常民主：增强抵御极化与激进化的韧性",
+      "summary": "这部论文集将民主放在选举和正式机构之外考察，关注它在日常交往和非正式参与中如何被实践。各章从不同社会情境出发，讨论民众参与公共生活的空间，以及这些空间如何促进包容并帮助社会应对极化与激进化。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "42e220549dc480ec58c2",
+      "status": "unavailable"
+    },
+    {
+      "id": "1b019a7b38de3859fecd",
+      "status": "unavailable"
+    },
+    {
+      "id": "56de9f63fe20bfb36d9d",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/the-lavender-bans/9780231566056/",
+      "date": "2026-03-10",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国家安全"
+      ],
+      "translation": "薰衣草禁令：美国军队反LGBTQ+政策的一百年",
+      "summary": "本书结合跨学科研究和档案材料，将第一次世界大战以来美国军队和情报机构排斥性少数群体的政策分为六个时期，追问政策为何调整、相关理由如何演变，并将这些延续与转变置于美国国家安全机构扩张的历史中。",
+      "basis": "出版社书介"
+    }
+  ]
+}
