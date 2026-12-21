@@ -375,7 +375,10 @@
   ],
   "date": "2026-12-04",
   "url": "https://www.taylorfrancis.com/books/9781003686286",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28",
+  "status": "excluded"
  },
  "10.4324/9781003659136": {
   "doi": "10.4324/9781003659136",
@@ -436,7 +439,9 @@
   ],
   "date": "2026-12-03",
   "url": "https://www.taylorfrancis.com/books/9781003787396",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.4324/9781003599500": {
   "doi": "10.4324/9781003599500",
@@ -731,7 +736,9 @@
   ],
   "date": "2026-09-30",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112231791/html",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9783112235904": {
   "doi": "10.1515/9783112235904",
@@ -748,7 +755,9 @@
   ],
   "date": "2026-09-30",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112235904/html",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9783112216927": {
   "doi": "10.1515/9783112216927",
@@ -1221,7 +1230,9 @@
   ],
   "date": "2026-06-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9783111616445": {
   "doi": "10.1515/9783111616445",
@@ -1288,7 +1299,9 @@
   ],
   "date": "2026-05-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9780691284651": {
   "doi": "10.1515/9780691284651",
@@ -1360,21 +1373,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111599779/html",
   "seen": "2026-12-16"
  },
- "10.1515/9780691279817": {
-  "doi": "10.1515/9780691279817",
-  "isbn": [
-   "9780691279817"
-  ],
-  "source": "Princeton University Press",
-  "title": "Why Ancient Chinese Political Thought Matters: Four Dialogues on China’s Past, Present, and Future",
-  "author": "Daniel A. Bell",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-04-14",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9780691257891": {
   "doi": "10.1515/9780691257891",
   "isbn": [
@@ -1388,7 +1386,9 @@
   ],
   "date": "2026-04-07",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9780691233628": {
   "doi": "10.1515/9780691233628",
@@ -1597,7 +1597,9 @@
   ],
   "date": "2026-02-03",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.1515/9781503644489": {
   "doi": "10.1515/9781503644489",
@@ -3205,40 +3207,6 @@
   ],
   "date": "2025-01-08",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111256252/html",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009866682": {
-  "doi": "10.1017/9781009866682",
-  "isbn": [
-   "9781009866682",
-   "9781009866675",
-   "9781009866705"
-  ],
-  "source": "Cambridge University Press",
-  "title": "How Propaganda Wins: The Making of Loyal Audiences in Autocracies",
-  "author": "Anton Shirikov",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-11-06",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009866682/type/book",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009744836": {
-  "doi": "10.1017/9781009744836",
-  "isbn": [
-   "9781009744836",
-   "9781009744829",
-   "9781009744874"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Incidents at Sea in US Diplomacy and International Law",
-  "author": "James Kraska, Raul Pedrozo",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-11-03",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009744836/type/book",
   "seen": "2026-12-16"
  },
  "10.1017/9781009888790": {
@@ -8261,38 +8229,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780197928691.001.0001": {
-  "doi": "10.1093/9780197928691.001.0001",
-  "isbn": [
-   "9780197928691",
-   "9780197928660"
-  ],
-  "source": "Oxford University Press",
-  "title": "A Nuclear Peace: British Society and the Cold War, 1945-1962",
-  "author": "Jessica Douthwaite",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-10-21",
-  "url": "https://academic.oup.com/book/63526",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197750681.001.0001": {
-  "doi": "10.1093/9780197750681.001.0001",
-  "isbn": [
-   "9780197750643",
-   "9780197750681"
-  ],
-  "source": "Oxford University Press",
-  "title": "Border Territories: Listening to the Soundscapes of Postwar West German Radio Drama",
-  "author": "Caroline A Kita",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-10-15",
-  "url": "https://academic.oup.com/book/63505",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197860847.001.0001": {
   "doi": "10.1093/9780197860847.001.0001",
   "isbn": [
@@ -12586,36 +12522,6 @@
   "attempts": 1,
   "retry": "2026-12-27"
  },
- "10.7312/debu20574": {
-  "doi": "10.7312/debu20574",
-  "isbn": [
-   "9780231566056"
-  ],
-  "source": "Columbia University Press",
-  "title": "The Lavender Bans: A Century of Anti-LGBTQ+ Policies in the US Military",
-  "author": "Dorian Rhea Debussy",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-03-10",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.7312/peng21194": {
-  "doi": "10.7312/peng21194",
-  "isbn": [
-   "9780231565288"
-  ],
-  "source": "Columbia University Press",
-  "title": "Jimmy Carter and China: Multilateral Competition in the Global Cold War",
-  "author": "Sheng Peng",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-03-10",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.7312/gree21597": {
   "doi": "10.7312/gree21597",
   "isbn": [
@@ -12975,7 +12881,9 @@
   ],
   "date": "2025-11-18",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.4159/9780674300590": {
   "doi": "10.4159/9780674300590",
@@ -13071,21 +12979,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.12987/9780300285703": {
-  "doi": "10.12987/9780300285703",
-  "isbn": [
-   "9780300285703"
-  ],
-  "source": "Yale University Press",
-  "title": "Affairs of Humanity: The Religious Origins of Humanitarian Diplomacy in Britain and Europe, 1690-1748",
-  "author": "Catherine Arnold",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2025-12-16",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/9780300286083": {
   "doi": "10.12987/9780300286083",
@@ -13251,7 +13144,9 @@
   ],
   "date": "2025-10-21",
   "url": "https://direct.mit.edu/books/book/6043/Digital-Authoritarianism-in-the-MakingRepression",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-28"
  },
  "10.7551/mitpress/15251.001.0001": {
   "doi": "10.7551/mitpress/15251.001.0001",
