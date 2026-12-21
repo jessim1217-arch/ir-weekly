@@ -1,0 +1,67 @@
+{
+  "batch": "e8ad0d7918324e8ccf25",
+  "records": [
+    {
+      "id": "db596c29408e4d3184e4",
+      "status": "excluded"
+    },
+    {
+      "id": "ed25bb1c29786457bea3",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/how-propaganda-wins/7184ACF5081564F9C31E5222423E3C53",
+      "date": "2026-11-06",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "宣传何以奏效：威权体制中忠实受众的形成",
+      "summary": "作者分析俄罗斯黄金时段电视报道，并结合原创调查，解释权威媒体为何能在受众怀疑其真实性的情况下继续获得信任。书中提出，媒体通过认同受众的身份、肯定其世界观并满足日常资讯需求来建立忠诚，随后以其他国家作比较。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "044e690051f7db16213b",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63526",
+      "date": "2026-10-21",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "核和平：英国社会与冷战（1945—1962年）",
+      "summary": "作者借助口述访谈和档案，考察二战时尚未成人、又早于婴儿潮出生的一代英国人怎样理解冷战中的核威胁与安全。研究从民防、反核活动和家庭生活等角度，说明国际局势如何经由安全观念、道德感受与家庭经验进入平民日常。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "04f29de17b980b422e1a",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/de/document/doi/10.1515/9783112235904/html",
+      "date": "2026-11-16",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "帝国对阵采采蝇：英属东非的科学与疾病治理（1919—1960年）",
+      "summary": "作者以英属东非防治人畜锥虫病的历史为线索，追踪科学家、殖民官员与伦敦殖民部之间的合作。书中认为，对疾病传播媒介的治理促使殖民当局把经济发展摆到更重要的位置，也为伦敦更直接介入东非殖民政策创造了条件。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "ffe1ae546abacfe5aab9",
+      "status": "unavailable"
+    },
+    {
+      "id": "fe3649960f060373d7d7",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691279817/why-ancient-chinese-political-thought-matters",
+      "date": "2026-04-14",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "中国古代政治思想为何重要：关于中国过去、现在与未来的四场对话",
+      "summary": "作者用四场置于现代情境的虚构对话，呈现儒家、道家、法家与墨家对政治生活的不同理解。他把孔子、孟子、商鞅和墨子等人的思想放到有关腐败、家庭政策和文化资助的争议中，借此说明古代论辩仍可为思考今天的公共问题提供资源。",
+      "basis": "出版社书介"
+    }
+  ]
+}
