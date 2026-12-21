@@ -1,0 +1,228 @@
+{
+  "batch": "8a564387cdbee3762e15",
+  "records": [
+    {
+      "id": "825e453ef86b12aa5329",
+      "translation": "102岁乌克兰大饥荒幸存者回忆家人因饥荒离世",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ed35c6df78d65c5012f6",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b8cd772a9b70507b71b4",
+      "translation": "伊朗新任石油部长哈米德·博瓦尔德是谁？",
+      "topics": [
+        "经济安全"
+      ]
+    },
+    {
+      "id": "28cc4df13d554bef65fc",
+      "translation": "美国参议院未通过国防政策预算，或打破65年纪录",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "5bb1b8cbd511db981403",
+      "translation": "以色列在被占领的约旦河西岸展开突袭，逮捕逾60名巴勒斯坦人",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "de854ca04860cf3b4cfd",
+      "translation": "两党妥协促美监控授权续期案获通过，法案送交特朗普",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e1925943dc3559a69e61",
+      "translation": "古巴常驻联合国代表称古巴“愿意对话”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "64ef5661fbfa5726928d",
+      "translation": "俄乌战争外溢：为何黑海船只遇袭事件激增？",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c28a769bdee87567bf2c",
+      "translation": "Pakistan’s Foreign Ministry: Four Pakistani Citizens Killed in an Attack in Iran",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c3d19344e5368772047f",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "21556ca854a6679845cc",
+      "translation": "紧张局势过后，伊拉克政府与库尔德当局就国际边界达成协议",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ffefa3cb16576802a784",
+      "translation": "卢拉确认奥多·法莱罗将出任巴西下一任外交部长",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d582f36041b8179efca7",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e58111492f1cb56baa8f",
+      "translation": "一种致命病毒正在逼近一座特大城市",
+      "topics": []
+    },
+    {
+      "id": "1bde454e3368d9247ab4",
+      "translation": "尽管阿拉伯人与犹太人之间关系日趋紧张，以色列一座城市仍庆祝跨宗教节日",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b95f3d23059f41b6efaa",
+      "translation": "当地官员和居民称，叛军在最新推进中夺取刚果东部桑盖镇",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "bf2a053cf6053f9cc34b",
+      "translation": "What Is Japan Really Planning by Extending Its Presence to Outlying Pacific Islands and Sharply Raising Its Defense Budget?",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "599426de69fa8d371733",
+      "translation": "Residential Fires in Several Parts of Japan Leave Five Dead",
+      "topics": []
+    },
+    {
+      "id": "0b1c8c4bc2d418d55b94",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "277f82024fa8759cb520",
+      "translation": "Iran’s Government Offices Nationwide to Close for One Day to Save Energy",
+      "topics": []
+    },
+    {
+      "id": "9b6b8e43d502b6e67b0c",
+      "translation": "Iranian Government Offices to Close for One Day to Save Energy",
+      "topics": []
+    },
+    {
+      "id": "e472e1fcb16345c1082b",
+      "translation": "卢拉任命亲密顾问奥多·法莱罗为巴西下一任外交部长",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f95ecbaf197ae12746fa",
+      "translation": "印度矿井爆炸死亡人数升至50人，救援进入最后阶段",
+      "topics": []
+    },
+    {
+      "id": "564ca43d3c9c5846db2d",
+      "translation": "纽约州地方政府就安大略湖更名一事起诉特朗普",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "乌克兰通报克里米亚交通受影响",
+      "summary": "乌方表示近期袭击影响了克里米亚交通，报道对具体受影响的运输范围表述不一。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "ed35c6df78d65c5012f6",
+        "d582f36041b8179efca7",
+        "0b1c8c4bc2d418d55b94"
+      ]
+    },
+    {
+      "name": "以方在约旦河西岸展开拘捕",
+      "summary": "报道说，以色列在被占领的约旦河西岸展开行动，多名巴勒斯坦人在行动中被捕。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "5bb1b8cbd511db981403"
+      ]
+    },
+    {
+      "name": "美国监控授权续期案送交总统",
+      "summary": "美国两党就监控授权续期达成妥协，相关法案已获通过并送交特朗普处理。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "de854ca04860cf3b4cfd"
+      ]
+    },
+    {
+      "name": "古巴驻联合国代表称愿开展对话",
+      "summary": "古巴常驻联合国代表表示古巴愿意开展对话，报道未说明已有谈判时间或方案。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "e1925943dc3559a69e61"
+      ]
+    },
+    {
+      "name": "伊拉克中央与库尔德当局达成边界协议",
+      "summary": "伊拉克政府与库尔德当局在紧张局势后达成关于国际边界的协议，具体安排未在标题披露。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "21556ca854a6679845cc"
+      ]
+    },
+    {
+      "name": "卢拉任命巴西下一任外交部长",
+      "summary": "巴西总统卢拉确认其亲密顾问奥多·法莱罗将出任下一任外交部长。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "ffefa3cb16576802a784",
+        "e472e1fcb16345c1082b"
+      ]
+    }
+  ]
+}
