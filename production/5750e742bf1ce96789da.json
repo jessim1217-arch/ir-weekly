@@ -1,0 +1,85 @@
+{
+  "batch": "5750e742bf1ce96789da",
+  "records": [
+    {
+      "id": "09627a53909019bc3d81",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "527b620c34f422328306",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "9564155fbdab1deff0cc",
+      "topics": [
+        "劳工与就业",
+        "人权与人道事务",
+        "国际贸易"
+      ],
+      "concepts": [
+        "全球价值链"
+      ],
+      "methods": [],
+      "regions": [
+        "全球与跨区域"
+      ],
+      "countries": [
+        "KP=North Korean"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "515b0895019fde49e45e",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "0552c7593ea629dc7a35",
+      "topics": [
+        "区域一体化",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "ES=Spain"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "e6e6087d18541ff5c404",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚",
+        "中东"
+      ],
+      "countries": [
+        "CN=China",
+        "IQ=Iraq"
+      ],
+      "kind": 0
+    }
+  ]
+}
