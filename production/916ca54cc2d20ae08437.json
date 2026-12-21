@@ -1,0 +1,244 @@
+{
+  "batch": "916ca54cc2d20ae08437",
+  "records": [
+    {
+      "id": "6f6f5536612ed0b54b11",
+      "translation": "Jilin Diary, Day Two: At Minus 17 Degrees, Long Lines Still Form at Breakfast Stalls",
+      "topics": []
+    },
+    {
+      "id": "4ffdaa47a2fb1d1cd7a1",
+      "translation": "“Japan Is Abandoning the Ideal of a Peaceful Nation and Sliding Toward Military Expansion”",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "ead8d2ac6cbc9907d357",
+      "translation": "The Rise of Laos’s Generic Drug Industry and the Concerns Behind It",
+      "topics": [
+        "经济安全"
+      ]
+    },
+    {
+      "id": "d4d85c0678dfb25095cf",
+      "translation": "Israel’s New Prime Minister Says No Withdrawal from Gaza in the Short Term; Hamas Condemns the Remarks",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "87ce2022621dc0f0d058",
+      "translation": "Building Confidence and Momentum for Global Development",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "e910fa43e490f6660648",
+      "translation": "“Keep Championing Open Trade and Inclusive Development”",
+      "topics": [
+        "国际贸易",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "7821043b00b41b38a61d",
+      "translation": "Russia–China Year of Education Advances Bilateral Cooperation in Education",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5f93ed575410a6bd152d",
+      "translation": "China’s Innovation Ecosystem Opens Up Opportunities for Entrepreneurs",
+      "topics": []
+    },
+    {
+      "id": "803118b79dd0466edf5b",
+      "translation": "U.S. Senate Declines to Advance the National Defense Authorization Bill",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "f0f5488dd31431f5e9a9",
+      "translation": "Brazilian President Lula Announces His Pick for Foreign Minister",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "da0eb9ef5e88f09f0d44",
+      "translation": "Bullying Cases in Japanese Primary and Secondary Schools Reach a Record High",
+      "topics": []
+    },
+    {
+      "id": "0fabf9dd6e3d19554c66",
+      "translation": "France Sets Passenger Surcharge at Charles de Gaulle Airport to Repay Loans",
+      "topics": []
+    },
+    {
+      "id": "6ebea918127cff317a04",
+      "translation": "Chinese and American Youth Meet in Zhijiang, Hunan",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a27e7dca8dd93fd8e96f",
+      "translation": "Snapshots of Going Global: Chinese New Energy Vehicles Head to Brazil, Giving China–Brazil Cooperation a Boost",
+      "topics": [
+        "国际贸易",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "c8e3c14b8e871be7e8f9",
+      "translation": "From Visiting China to Shopping in China: New Options for South Korean Consumers",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "38b96ab023abd23bf752",
+      "translation": "U.S. Media: Israel’s New Prime Minister Plans First In-Person Meeting with Trump on the 22nd",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e472de2446bbfd811572",
+      "translation": "Philippine President Marcos Nominates Senator Sotto for Vice President",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "6d609d90561312d26dcb",
+      "translation": "Malaysia’s Barisan Nasional Withdraws Support for the Unity Government",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "3902b37b23b6745b1e39",
+      "translation": "South Korean Defense Ministry: Recent Talks with U.S. Did Not Address Withdrawing or Reducing U.S. Forces in Korea",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "54040b70463b4da5bf87",
+      "translation": "Eurostar High-Speed Rail Service Experiences a Data Security Incident",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "2da9700921f539bae308",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "bf358d74fa2d6f90563a",
+      "translation": "Brazilian President Lula Announces His Pick for Foreign Minister",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c412e72fcd3efb8501c0",
+      "translation": "Mass Rally in Lebanese Capital Protests Government Measures and Calls for Expelling U.S. Ambassador",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "333aa2f4b8f41f4c1e35",
+      "translation": "World Bank Raises 2026 Growth Forecast for China",
+      "topics": [
+        "金融与投资"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "以方就加沙撤军和哈马斯解除武装表态",
+      "summary": "以色列新总理称短期内不会撤出加沙，遭哈马斯谴责；以防长另就解除武装发出警告。",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ],
+      "ids": [
+        "d4d85c0678dfb25095cf",
+        "2da9700921f539bae308"
+      ]
+    },
+    {
+      "name": "美国参议院未推进国防授权法案",
+      "summary": "美国参议院拒绝推进国防授权法案，法案未能在此次程序中取得进展。",
+      "topics": [
+        "军事议题"
+      ],
+      "ids": [
+        "803118b79dd0466edf5b"
+      ]
+    },
+    {
+      "name": "巴西总统公布新外长人选",
+      "summary": "巴西总统卢拉宣布新一任外交部长人选，两条报道均指向同一项人事宣布。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "f0f5488dd31431f5e9a9",
+        "bf358d74fa2d6f90563a"
+      ]
+    },
+    {
+      "name": "马来西亚国民阵线撤回对政府支持",
+      "summary": "马来西亚国民阵线宣布不再支持团结政府，此前该联盟是政府的支持力量之一。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "6d609d90561312d26dcb"
+      ]
+    },
+    {
+      "name": "韩国否认近期韩美磋商涉及驻军撤减",
+      "summary": "韩国国防部称，两国近期磋商未讨论撤出或减少驻韩美军的问题。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "3902b37b23b6745b1e39"
+      ]
+    },
+    {
+      "name": "欧洲之星报告数据安全事件",
+      "summary": "欧洲之星高铁发生数据安全事件，公开报道将其描述为涉及这项跨境铁路服务的事件。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "54040b70463b4da5bf87"
+      ]
+    },
+    {
+      "name": "世界银行上调中国经济增长预期",
+      "summary": "世界银行上调对中国二零二六年经济增速的预期，报道未给出调整幅度。",
+      "topics": [
+        "金融与投资"
+      ],
+      "ids": [
+        "333aa2f4b8f41f4c1e35"
+      ]
+    }
+  ]
+}
