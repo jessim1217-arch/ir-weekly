@@ -882,5 +882,63 @@
    ],
    "seen": "2026-12-21"
   }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "title": "- Stiftung Wissenschaft und Politik (SWP)",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRkpyRllFdDVrS2ZxU0lNLVlZRi15OHN4eEh0LXBhZERDd0RkazNwWnl4YkYxQnhDby1jOXQ3RUdWV1hlczQwemVlU3VMcVk5SHFFQzR4cXd4T0I4QTE2dnp4TXRNeGVTLW1IcnhGS09xdzJXd3NnRDh3VmpWVWlkNEFmRTZSdjhHT21Ib0tKd05rMnluY1hHMDFuTFdRN0JacldrVTlyOVh3SUhneTd0WXhQaTk4RVgyd05BQ2VfNHpUVnVxV2tlRVdUc3R0RlJobnM4aw",
+   "source": "SWP",
+   "month": "2026-12",
+   "date": "2026-12-19",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-21"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnhsSHFhNjN3YmtNVmVmb1BwOEJfVXpYXzBZY2dfUmswbnp4NW5tRk9pVkNSUWp4b3F3TTJXRG5aT0tGallYSkRmeGlVamoxLXhza0FLMEFoUllUQkJRVXR5Q1lWUFNjdktOR0dsWnpQaWdkMTgxS19KQzV1THlDbDNta1JGSGxJUzdrMA",
+  "row": {
+   "title": "Mapping North Korean Forced Labor in Global Supply Chains - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRks5anJoRTlUQUtsb0pZOHpWMGF1Ry1sV0J3RXhwVG5aT2x2ZXpKMGxyTnNlZFF0aVZRV0gyRENrUnpQbXZfYzZkcHRxOFVvSGc0eHVGZFJ0c2JCc0w5b1d1THpSYnlkZDIyR25qUjREVWQxY2lyZ0RXd2pCZXZmejBPc2toR0JvNmc",
+   "source": "CSIS",
+   "month": "2026-12",
+   "date": "2026-12-17",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "经济安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-21"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWVR0bl9JZXB5UThzdXN4VERLSk04eHBzQndSVDdnbDA1aDRaZndaaS1FZEdQeWlnb2phTHZlTTNRVndIaVItZjlLTzFzb3RNVVhNNms0cG4yNy1UQXZZM0VNSFFGV2EzeC05TnIyblZISUEtY2ZrNTFSX3ROVlYyamVScWVRVjN0ZlhxYUdHRG9vOEJTcmJldXRlWjJaNXllZWtMeFlmTTh4MFkyWW5JN2dnUQ",
+  "row": {
+   "title": "Once “Inconceivable!”: Reflections on Space Warfare with Gen. Stephen N. Whiting, Commander of U.S. Space Command - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSHRSOTRHc0xCVW83S3JpUVFycU5UMVh4dmlQM0ZFMjd5d2JRZnlrcm51Yk51OEZKNUNwU2tHcE53dlhYclBhTzQ2ZFE2SWczOEhlcExVLWFHWkpoZTQxNkJFYXctVEFBTVZLQUNESHVYdFUtSVV5eE80V2tscmkwNDZyb2k1MENxcnFRTTB3WDFVd3hEYWZSaGU1TWJVSVRvSVJlckJJWE1HZW1zazZLTnh0ekZ2QQ",
+   "source": "CSIS",
+   "month": "2026-12",
+   "date": "2026-12-14",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-21"
+  }
  }
 ]
