@@ -1,0 +1,202 @@
+{
+  "batch": "a97ff4ad8a6912027d7a",
+  "records": [
+    {
+      "id": "3794d5d4071dff48b1f3",
+      "topics": []
+    },
+    {
+      "id": "5c7cf0184ff45c4dfaeb",
+      "translation": "马来西亚总理安瓦尔的主要盟友撤回支持，多名部长将辞职，政府遭受重挫",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "75e1f4785608084389b8",
+      "translation": "菲律宾总统提名一名参议员盟友接替被免职的副总统",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "4e465501bde67c691b35",
+      "translation": "US Troops Still Drive Drunk Despite a Senior Japanese Official Personally Patrolling the Streets",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "ca58de6671212d2fca88",
+      "translation": "巴基斯坦称四名本国公民在伊朗遇难",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b976e237461f8a486027",
+      "translation": "网络攻击导致利比亚政府网站中断",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "505fa4585edd1b1a1a3d",
+      "translation": "美国参议院共和党人以特朗普提名的上诉法院法官人选收官，加速确认法官的行动告一段落",
+      "topics": []
+    },
+    {
+      "id": "50e4767a01ed14aca00e",
+      "translation": "Starbucks Sells a Stake, Burger King Changes Hands, and Tims Seeks Outside Help: Why Are Foreign Brands Struggling?",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "0b8cd6f620f52d82f992",
+      "translation": "Reporter’s Notebook: The US–Iran Conflict and Qatar’s Reflections",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c1a52e04703d59e193af",
+      "translation": "US Media: National Defense Authorization Act Fails to Pass the Senate",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "32cc67e22f0226de8717",
+      "translation": "What the Miami Trip Reveals About the Scope and Responsibilities of China’s Head-of-State Diplomacy",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ee7cab01da6f6af264bb",
+      "translation": "Country Watch: The Rise of Laos’s Generic Drug Industry and the Concerns Beneath It",
+      "topics": [
+        "国际贸易",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "97a8889581d8e158ceb3",
+      "translation": "Three Decades of Traditional Chinese Medicine Aid to Namibia: A Bridge of Friendship Across Mountains and Seas",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1229e6d5d4625da58e1a",
+      "translation": "US Senate Declines to Advance National Defense Authorization Act",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "33a285f7595a53b03d4f",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9cddf865e73c68b8a643",
+      "translation": "Reporter’s Notebook: Where Is Home? The Struggle of Afghan Returnees to Rebuild Their Lives",
+      "topics": [
+        "移民与难民",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "9c23d53e7e3010ab3b53",
+      "translation": "巴基斯坦与印度因边境人员遇害发生外交争执",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ce23f722b7eccc094648",
+      "translation": "美国新规禁止参议员与工作人员发生性关系",
+      "topics": []
+    },
+    {
+      "id": "96e057b08754a5c5b590",
+      "translation": "既非战争也非和平：新挑战临近，北约权衡东翼安全需求",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "5f3bea8240143f44bbba",
+      "translation": "他们并非无意参选：如何解读潜在总统候选人的表态",
+      "topics": [
+        "选举政治"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "马来西亚执政伙伴撤回支持",
+      "summary": "报道称，马来西亚总理安瓦尔的一名主要执政伙伴撤回支持，相关部长将辞职，政府受到冲击。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "5c7cf0184ff45c4dfaeb"
+      ]
+    },
+    {
+      "name": "菲律宾总统提名参议员接任副总统",
+      "summary": "菲律宾总统提名一名参议员盟友接替遭免职的副总统，题名描述的是继任提名而不是就任。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "75e1f4785608084389b8"
+      ]
+    },
+    {
+      "name": "利比亚政府网站遭网络攻击",
+      "summary": "报道说，利比亚政府网站受到网络攻击并出现服务中断，题名未说明攻击者身份。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "b976e237461f8a486027"
+      ]
+    },
+    {
+      "name": "美国参议院拒绝推进国防授权法案",
+      "summary": "据报道，美国参议院拒绝推进国防授权法案，该法案未能在这一阶段获得参议院通过。",
+      "topics": [
+        "军事议题"
+      ],
+      "ids": [
+        "c1a52e04703d59e193af",
+        "1229e6d5d4625da58e1a"
+      ]
+    },
+    {
+      "name": "巴基斯坦与印度因边境人员遇害发生争执",
+      "summary": "巴基斯坦与印度因边境人员遇害爆发外交争执，题名没有确认事件责任或后续处置。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "9c23d53e7e3010ab3b53"
+      ]
+    }
+  ]
+}
