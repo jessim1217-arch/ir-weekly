@@ -1,0 +1,88 @@
+{
+  "batch": "fb610c2b943796b9c0a8",
+  "records": [
+    {
+      "id": "4f6dd09b45eff1c6749d",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "d00b27e99b648fb523ae",
+      "topics": [
+        "外交政策",
+        "国际秩序与战略",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "亚洲"
+      ],
+      "countries": [
+        "US=U.S."
+      ],
+      "kind": 0
+    },
+    {
+      "id": "a60ff2a3ae55d83484a0",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "3b755820aa749573bdae",
+      "topics": [
+        "教育与文化",
+        "前沿科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "c22eac1d0d836c05b1c0",
+      "topics": [
+        "国际关系学科与方法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "6779d9c5630df91e270d",
+      "topics": [
+        "科技治理",
+        "大国关系",
+        "经济安全"
+      ],
+      "concepts": [
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "US=U.S.",
+        "CN=China"
+      ],
+      "kind": 0
+    }
+  ]
+}
