@@ -1,0 +1,49 @@
+{
+  "batch": "01e4c2aace2e0da1543e",
+  "records": [
+    {
+      "id": "1f69e5488abfbff80030",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/jimmy-carter-and-china/9780231211956/",
+      "date": "2026-03-10",
+      "translation": "吉米·卡特与中国：全球冷战中的多边竞争",
+      "summary": "作者以美国、中国大陆、台湾地区、西欧和俄罗斯的档案为基础，重建卡特政府对华政策的形成过程，并考察其他政府如何理解和回应美国调整对华关系。书中把技术竞争与战略、意识形态竞争并列，说明它们如何共同塑造冷战后期的美中关系及其长期影响。",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "edition": "正式出版",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "9096880b3142041a9266",
+      "status": "unavailable"
+    },
+    {
+      "id": "429d284e427a1890353c",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300285703/affairs-of-humanity/",
+      "date": "2025-12-16",
+      "translation": "人道事务：英国与欧洲人道主义外交的宗教起源（1690—1748年）",
+      "summary": "作者追问，为异国受迫害群体发声的人道主义外交何时出现，并把线索追到十八世纪初的英国及欧洲。研究关注宗教团体所受的迫害与英国外交回应，考察英国从援助外国新教徒到关切其他宗教群体的变化，从而说明宗教如何塑造早期人道政治。",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "edition": "正式出版",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "dae1906f9c12254ddf1f",
+      "status": "unavailable"
+    },
+    {
+      "id": "49782925f6c824c10055",
+      "status": "unavailable"
+    },
+    {
+      "id": "2e8f1c6f958208155452",
+      "status": "unavailable"
+    }
+  ]
+}
