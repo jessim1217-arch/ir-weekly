@@ -1,0 +1,82 @@
+{
+  "batch": "57878f85d4343d334d51",
+  "records": [
+    {
+      "id": "38a93ac9a593b2917fe4",
+      "topics": [
+        "公共卫生",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "45fa2edb6255e6cbe82e",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [
+        "联盟政治"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "US=U.S.",
+        "KR=Korea"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "074a3059ed3fecbf1bd3",
+      "topics": [
+        "发展与援助"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "b6f92ea4c2a5f38e3986",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "IQ=Iraq"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7a814f4fb4149a7f8d77",
+      "topics": [
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "UG=Uganda"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "ec76be42086d88c5f2d4",
+      "topics": [
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
