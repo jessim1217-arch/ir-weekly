@@ -6,7 +6,7 @@
 | 中文期刊 | 70 | 0 |
 | 外文期刊 | 276 | 44 |
 | 智库 | 267 | 162 |
-| 新闻 | 1568 | 1580 |
+| 新闻 | 1599 | 1611 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -31,33 +31,33 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 27 条、科技治理 20 条、国内政治与公共政策 19 条、冲突与和平 17 条、外交政策 16 条、军事议题 10 条
+按发表日统计，议题可以重叠。国际安全 31 条、国内政治与公共政策 21 条、外交政策 20 条、科技治理 18 条、军事议题 15 条、大国关系 12 条
 
 - [美国在亚洲大陆必须摒弃战略幻想](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw) · Carnegie · 2026-12-19
 - [2026年春季教师在数学和科学教学中使用生成式人工智能的情况](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw) · RAND · 2026-12-19
 - [战略性算力管制可以与中美人工智能合作并行](https://news.google.com/rss/articles/CBMilwFBVV95cUxPSklYa29iMXdodlZYSWRhaWVZZkY1bnJ1Wkc5V0ZZaVRXVjUzei1TQ2JQVTRwTzFUU3lZOGpWc19HdDRsU1VlZlBCNGFRWWRzaEQyRTJjUDdma2M3OTRNbHdlTkxqZ1UwWnJOSTdUQkxHZ1pqOVhrSVZzZUkyZG1HVWw1d25SM1pRd0tPNDZ1U0pCeHlNMy04) · CSIS · 2026-12-18
-- [伊朗、人工智能、乌克兰与“新雅尔塔”：2026年如何改变世界](https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGpfYjJVTHRsa2hYWk5ZUWZKeUVEMGswYnJFOExCZmU3YkpqWWktNkt4VFh1MWdPaTcxUE04VWZsLUtpUXhPU2J5S0JLNDZDZE1vUlhVQWpWTzFLWTNLd1g0TUUtYzQ3eTFfYndQdmtUU2ZuUHFPU19CLTc0V0tkMF9jbkk4eTVJckh3eThHV01WRHNJbnRscVdmUlhDYVU5azQzR2xuREpFRDFhOXRZc3U3YS1pS3lkVmc) · Chatham House · 2026-12-18
+- [中国与美国：2027年的世界](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZdHZjYVpUWVNHc21zRWxHRzhuQVozR05zclQwbk8zV0YwQzROd1JDV1p4RUxabDZEZDV0NjViWkhnNU1BUTJnMGI2RzFVSjQ3RHZoV2NicUxRQWlnWE9ScGdJMVFqdURNUTFEWA) · Chatham House · 2026-12-18
 - [欧洲各自为政的威慑方式可能传递无力应对的信号](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0cGJFTUpPSV9YNzNKTmlyQmFGa2VoTTBHV3VSSkt0ekpRcHlnNC1HYi0zQ29oTXJXcWJaWXhfWUtxeDI3cTZvNVVYX1JKNlZjajc2Qkd2b3gwWVZaWUdFd3czZWNGNUF1VFlyN3huOXMxU0xXZlM5V1lmckNHcDNpNTBDTEw5ZDVldjJwOGVDeV96Z2w3UW80ZWJoR0lvUmJj) · RUSI · 2026-12-18
 - [且慢喝彩：欧洲应如何与以色列艾森科特政府打交道](https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/) · ECFR · 2026-12-18
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 295 条、国际安全 241 条、冲突与和平 239 条、军事议题 165 条、大国关系 124 条、国际组织 97 条
+按发表日统计，议题可以重叠。外交政策 317 条、冲突与和平 257 条、国际安全 249 条、军事议题 167 条、大国关系 124 条、国际组织 96 条
 
-- [孟加拉国前总理哈西娜的支持者与安全部队冲突，6人死亡](https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw) · Reuters · 2026-12-20
-- [波兰称俄罗斯付钱让青少年在纪念碑上涂写煽动性标语](https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html) · The New York Times · 2026-12-20
-- [孟加拉国安全部队与前领导人哈西娜的支持者冲突，5人死亡、数十人受伤](https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309) · ABC News · 2026-12-20
-- [乌克兰起诉基辅汽车炸弹案一名嫌疑人，一名军事指挥官在袭击中身亡](https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander) · The Guardian · 2026-12-20
-- [胡塞武装称袭击了沙特发电站，敦促人员撤离港口](https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations) · Al Jazeera · 2026-12-20
-- [美国空军学院附近发生枪击案 致一名警察重伤](https://www.chinanews.com.cn/gj/2026/12-20/10751827.shtml) · 中国新闻网 · 2026-12-20
+- [以色列在加沙发动袭击致4人死亡，艾森科特延续内塔尼亚胡政策](https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies) · Al Jazeera · 2026-12-21
+- [教宗在节日前讲话中欢迎乌克兰圣诞停火及古巴释放囚犯](https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address) · Fox News · 2026-12-21
+- [肯尼亚国家图书馆中国书屋启用](https://world.people.com.cn/n1/2026/1220/c1002-40854570.html) · 人民网 · 2026-12-20
+- [数万名真主党支持者在贝鲁特市中心举行大规模抗议](https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o) · BBC · 2026-12-20
+- [内塔尼亚胡号召反政府示威，集会引发骚乱](https://www.thepaper.cn/newsDetail_forward_34749617) · 澎湃新闻 · 2026-12-20
+- [特朗普称有关选举舞弊和外国干预的报告已按时提交](https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzNyeWFQd0RZV0h2d0xFSkEyc2dIYVU5Q1hBQTBydGFZcWdiYzNsSWR4RF9SZFFJWTdWSlB3MmRmUDBLc09sM0xHY1FKTGJvOU5Eci1qR0VHOFFKYjdFYXY2R3JjaUZ2NVJQUWRxZ1l3eEtnaTd2SXNDdDFJaWh6M1Zja1VXREExZ2hWRnNjZFQ4REtucmpjZTR0d0lEaHNKQmNwd01GYjgyZ0Uxc2Z2ZjFqbw) · Reuters · 2026-12-20
 
 ## 学术书籍
 
-已核实 110 本，本周入库 110 本，按出版日计算本周出版 6 本。另有 1823 条候选书目待核。
+已核实 118 本，本周入库 118 本，按出版日计算本周出版 6 本。另有 1814 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-21，新闻采集时间 2026-12-21 14:53。
-全库待补译题名 196 条，待分类学术和智库记录 57 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 165 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1855 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1877 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
