@@ -1,0 +1,93 @@
+{
+  "batch": "b6da3f78f93e77e3e0f3",
+  "records": [
+    {
+      "id": "4db173e9a1ca9b85d1e0",
+      "topics": [
+        "能源与资源",
+        "国际贸易"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北极"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "a260fbfa9d08cfef8a35",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ],
+      "concepts": [
+        "联盟政治"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "US=U.S.",
+        "AU=Australia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "5631422e939293b468fd",
+      "topics": [
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "全球与跨区域"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "5447ecf623404195de3a",
+      "topics": [
+        "国际安全",
+        "历史与思想"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "031a9aae88e75314c7a1",
+      "topics": [
+        "金融与投资",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "85008224014a7222ed9a",
+      "topics": [
+        "军事议题",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "US=US"
+      ],
+      "kind": 0
+    }
+  ]
+}
