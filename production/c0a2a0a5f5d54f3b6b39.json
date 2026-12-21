@@ -1,0 +1,79 @@
+{
+  "batch": "c0a2a0a5f5d54f3b6b39",
+  "records": [
+    {
+      "id": "519e4161b806646846fd",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "MD=Moldova"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "26366d78dcdbeb1b0160",
+      "topics": [
+        "公共卫生",
+        "传播与舆论"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=US"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "78a35d8a298f3908aeac",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "9975e6ca1ea5eaffafdd",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "ea3ab3d28518e9a67679",
+      "topics": [
+        "全球治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "e779ac9ded175d537e2b",
+      "topics": [
+        "国际安全",
+        "政治经济与产业",
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 0
+    }
+  ]
+}
