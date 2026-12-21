@@ -1,0 +1,88 @@
+{
+  "batch": "db8e6e30e53f3aa1ba3a",
+  "records": [
+    {
+      "id": "0531c867acdfd6aeb7d4",
+      "topics": [
+        "大国关系",
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "CN=China",
+        "US=US"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "70d8c42b997a5e24c269",
+      "topics": [
+        "国际秩序与战略",
+        "国际安全",
+        "前沿科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "IR=Iran",
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "368e6bed7f8708d2d709",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "0f0f5fd888b8a61e591e",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [
+        "威慑理论"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "ef2deee0a7dad9861114",
+      "topics": [
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "3af5028cbd6db91d3052",
+      "topics": [
+        "军事议题",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "GB=UK"
+      ],
+      "kind": 0
+    }
+  ]
+}
