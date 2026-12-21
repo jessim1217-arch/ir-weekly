@@ -92,118 +92,8 @@
   },
   {
    "source": "DW",
-   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975",
-   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "DW",
    "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329",
    "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
-   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
-   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank",
-   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "金融与投资"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
-   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
-   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
-   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
    "month": "2026-12",
    "date": "2026-12-21",
    "basis": "公开订阅",
@@ -216,24 +106,16 @@
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34750042",
-   "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-21"
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -250,37 +132,12 @@
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN",
-   "title": "Iraqi, Kurdish authorities strike international borders deal after tensions",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "军事议题"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWlnckZYWmtVeWk1UVVDMjRLZWZrRzgzdnhFVkV2R2Q0dGxNNzFueVBwNkZVd3JXQTZSNkhVWkVJdldHYk1kMHdYcmVHVjZWWkZpTjZGalBycVNrVy1IWG9ZX1F2aHhMYVBUWjVPM0tTTndRVVBMT0xPZEtqNTNxMlVRLU5aSTg2d1g2aGtVRUNSRHlvcmxHXzdlbmZCd2x1WjFhdFRPOXg5bnM",
-   "title": "Lula confirms Audo Faleiro as Brazil's next foreign minister",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The New York Times",
@@ -291,88 +148,23 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-   "title": "A Deadly Virus Nears a Megacity",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267",
-   "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
-   "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
-   "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
-   "title": "日本多处住宅发生火灾 已致5人死亡",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-21"
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -383,104 +175,23 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml",
-   "title": "为节约能源 伊朗全国政府机构将暂停办公一天",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854654.html",
-   "title": "伊朗政府机构将暂停办公一天以节约能源",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister",
-   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
-   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change",
-   "title": "Local New York governments sue Trump over Lake Ontario name change",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34750332",
-   "title": "以防长：若90天内哈马斯未能解除武装，以方将自行采取行动",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
     [
-     "冲突与和平",
-     "军事议题"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "澎湃新闻",
@@ -491,41 +202,20 @@
    "basis": "全球速报",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha",
-   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "国际安全",
+     "军事议题"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-   "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "军事议题",
+    "国际安全"
    ],
-   "seen": "2026-12-21"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -536,26 +226,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "title": "The 1776 Publication of The American Crisis, No. 1",
-   "url": "https://www.cfr.org/articles/the-1776-publication-of-the-american-crisis-no-1",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "title": "Dash - Stiftung Wissenschaft und Politik (SWP)",
@@ -567,88 +251,6 @@
    "kind": "think",
    "tags": [
     [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752305.shtml",
-   "title": "菲律宾总统马科斯提名参议员索托担任副总统",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752304.shtml",
-   "title": "外媒：菲律宾总统马科斯提名参议员索托担任副总统",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752265.shtml",
-   "title": "第四届印尼—中国青年论坛在雅加达举办",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752300.shtml",
-   "title": "日本扩军备武引担忧：和平与民生走向崩溃的“亡国之路”",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752252.shtml",
-   "title": "日本正抛弃和平国家理念，滑向军事扩张路线”",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平",
-     "军事议题"
-    ],
     [],
     []
    ],
@@ -669,7 +271,12 @@
     [],
     []
    ],
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -680,29 +287,18 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752195.shtml",
-   "title": "以防长：将给哈马斯三个月时间解除武装",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
-     "冲突与和平",
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -714,478 +310,23 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml",
-   "title": "AI成网络攻击“利器”，全球打响网络安全防御战",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752165.shtml",
-   "title": "美“星舰”第16次试飞被叫停 马斯克发声",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752163.shtml",
-   "title": "一场枪击引发“外交罗生门”，印度东西两线齐戒备",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855029.html",
-   "title": "巴西和统会向尼泰罗伊市儿童捐赠爱心物资",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855025.html",
-   "title": "越南姑娘带你55秒穿越新民大街",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855007.html",
-   "title": "2026中国巴西研究大会在京举行",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855002.html",
-   "title": "国家国际发展合作署发布《国际发展合作的中国实践》全球发展项目库案例篇报告",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "发展与援助"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854993.html",
-   "title": "2026中华文化大乐园希腊园在雅典开营",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854987.html",
-   "title": "第八届“丝路杯”中卢乒乓球友谊赛在卢森堡举行",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854979.html",
-   "title": "酷玩推荐官：在长春“这有山”把登山变成漫步",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854957.html",
-   "title": "吉林日记·第二天： 零下17度，早餐摊前依然排着长队",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854616.html",
-   "title": "“日本正抛弃和平国家理念，滑向军事扩张路线”",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
      "国际安全",
-     "冲突与和平",
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854870.html",
-   "title": "老挝仿制药产业的崛起与隐忧",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854878.html",
-   "title": "以新总理称短期内不会撤出加沙 哈马斯斥责",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854614.html",
-   "title": "为全球发展注入信心与动力",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854613.html",
-   "title": "“继续倡导开放贸易和包容发展”",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854962.html",
-   "title": "“俄中教育年”促进两国教育合作",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854968.html",
-   "title": "中国创新生态为创业者带来广阔机遇",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854830.html",
-   "title": "美参议院拒绝推进国防授权法案",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854781.html",
-   "title": "巴西总统卢拉宣布新外长人选",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854827.html",
-   "title": "日本中小学校园霸凌事件数量创新高",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854853.html",
-   "title": "法国确定戴高乐机场旅客附加税额 用于还贷",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/febf19743a474d18976a970a6ac3b2b7/c.html",
-   "title": "中美青少年相聚湖南芷江",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "大国关系"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/1362443a306548cf99876f410b9e03c2/c.html",
-   "title": "出海图志丨中国新能源汽车出海巴西 助力中巴合作“加速跑”",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/32799bcd3baf43f48ecbb79e79b12da6/c.html",
-   "title": "从“中国游”到“中国购”——韩国人的消费新选项",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/407c8902caa54da1b9076a17d98f12a3/c.html",
-   "title": "美媒：以新总理拟22日与特朗普举行首次面对面会晤",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/3fbde759042d4d01a3b1334c8da509f3/c.html",
-   "title": "菲总统马科斯提名参议员索托担任副总统",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/a94d288fa77c4036965ff03ea2f85d3e/c.html",
-   "title": "马来西亚国民阵线宣布不再支持团结政府",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/0b2422584ac04a62a107d17fc08ee765/c.html",
-   "title": "韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/afbf97bae2f64a6f88c03e978eada7f8/c.html",
-   "title": "“欧洲之星”高铁发生数据安全事件",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -1203,393 +344,17 @@
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/83ea196207fc46219a63650dcf35b6ab/c.html",
-   "title": "巴西总统卢拉宣布新外长人选",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/c.html",
-   "title": "黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "央视网",
-   "url": "https://news.cctv.com/2026/12/21/ARTINYFMIrUOnG8TjbU2u9gL261221.shtml",
-   "title": "世行上调2026年中国经济增速预期",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
-   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-   "title": "US braces for storm that could bring Christmas travel disruption",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
-   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
-   "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
-   "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
-   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-   "title": "'Dunesday' helps smash US box office record with $465m weekend",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
-   "title": "We're optimistic about the new Spanish government",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
-   "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-   "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-   "title": "China confirms first Mers virus cases since 2015, including one death",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
-   "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
-   "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
-   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions",
-   "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
-   "title": "Copper mine in Chile still spilling contaminated water into river",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
-   "title": "US Senate passes chip export controls amid Nvidia scandal",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "经济安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority",
-   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
-   "title": "Cyberattack targets Libya’s government websites, disrupts services",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
-   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
-   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "经济安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
+   "eventChecked": true
   },
   {
    "source": "观察者网",
@@ -1600,240 +365,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oRWY0X0hhZ0Y0SkUwMkxJXzBCRTlRUmxreVRrcy1JRzZUaE50cU1fZ1BlV2lIaWlmOTdQLXdsVTNPNG13YUtNdFIzNGg3enNyaEE4OUh3RjhkaTNwUDJiVGJKRQ",
-   "title": "2026年度字词揭晓",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fdllTTnA0UHJNcktPYlk2bXY2eGNsb3NXUlNVcndfbkViT2pZUVZ4WHY3RWJ2RkZva25vdDFVM2l5VGc2SDBGR1FCTVRKN2daMVpPU0VhVkE1T294Ym5DMG5RbC1uNklCLV9YVGxTWUhNVFE",
-   "title": "查戈斯主权归谁？马尔代夫：我们16世纪就有，比毛里求斯更早",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vVmNod1B5OG5oeERTb0h3RTBzR1RtOTJ2ZGNPUVhfb3RGM0c5SWxtXy1QUnRrZm5LUFVnNTlMUENKWTJLLS1nWGNTODZHc0tVNGFSR2RVcDc3ZWZJazNBaWpR",
-   "title": "比亚迪瞄准2030年进军F1？外媒称其评估收购“小红牛”",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwQU5TaTdCX1JjLXp1N2l0M3U1V2FLLXZZNlVocWRNT2tHa0tuUUlJVC1kN3QtZmpqLTBzMlowRDhUUHdxaUVUbUlyZHloZWpKblZpaUFKSjdadEF5X3JPaFJNdzN4MkZEMVE",
-   "title": "中金公司报警",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BYXRwX3R5UmJPZjJLMjY3T0htZUFVaUtramJCUXZPWThQZXhrVDdneEprcF9QcEZZQXhHYUFhQ3J4UXVWNkFIX29MeVIycFlBZmhTYjVva1BtNURwNWRxZmhzdjh2dw",
-   "title": "中金公司在会后报警，西安警方通报：网络相关信息不实",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34751926",
-   "title": "全球前瞻｜以色列新总理本周“旋风式”访美，日本关西经济界访华",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34751271",
-   "title": "AI代理办起虚拟婚礼、训练“女儿”模型，OpenAI紧急叫停实验",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34751264",
-   "title": "马来西亚国民阵线宣布不再支持团结政府",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn",
-   "title": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEVTZWRlTVRnemJXSFVvOW1NdFl3dF9iMzgzU0lJeV9IUExrek1ucGMzU3dFLVZUWWtPdzU1TDVUdmp4QjNhOHNnTDdFM3Q3X2JSWjJOclRlMzNfbUtQSVJXMmdfRnNiV01hbHE3NmwzYmZENURuU0NYNmdvNElicnFObUlCNHVnLXFIN3h4cTA0UzNzLUljMGJubzZTNXo3NVNkaVVSSDVHNmcyaWVhRUt3",
-   "title": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg",
-   "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
     [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE",
-   "title": "Gold muted as markets await inflation data for Fed rate clues",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUlReGdiVnhQU1dHZDJRdTM0SnJmR0Y2QXQwcW1sR1RENDFMRHhsM09YT21CNnVrazU0YXVSUm9sdzJWNUozbXZtS0VBbEZ3ZkR1TFZKeXY0M3ZKQVdTTTFiLWxPTDl5OW5RNEItSTJaWG1zWUxiVFJtMkdKamttdnNGXzc3RmJQYUNURnRuRTkwRGFFLUxscC1YN2I0aWhrZmpYc3ZfR3NMTGtT",
-   "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ",
-   "title": "Shares climb in Asia, traders wary on Nvidia, inflation",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR",
-   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1844,150 +389,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag",
-   "title": "Dollar retreats from highs as traders prepare to stand down for holidays",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU",
-   "title": "Indian shares fall tracking higher crude; state banks, pharma drag",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
     [
-     "金融与投资"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdTNSQjllLWR2UXo3UlhWM3Vkdk82NC1LQ1lLQWtrb0ZTMmM0OEFNQWxOX2ZSMHJ0S1FkQVlKZ1hibjRfbEZTYnZ6bVRhZUpudnJzVUlsRmRJaTBodVFtNnJhNkIwYTBnbGtldjVLZE8yUmlNbkhMLXg0dS15Y0p5Q0s0eDE4OHFxR0U4ZXZHbHFIOGNmN25selVZQmNrMlVpMGhEa1RMTQ",
-   "title": "The death toll in a coastal town in Ecuador battered by El Niño rains rises to 19",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREpCc0JrZUlxcXlGMnZHaktEUGhkLUpWWjNvWGp1S3hTS3EzalNma0tDeWE5ajZiQVQ1eGNSZ1RwOENCWGVYRUlDTmxXNVIteVdIRjYwTWhUUHI0WlF5U2ZEandxTDVaYU1mWHJNSW5IMkRudzNjTjJpdnZ6OFF3OFFIal9TeGNwdFhGZmVqc01WbEhzTDdZek1vYU9HX0VrSS0ycEFMR1VlLTlUM1NXaTdzY0VCM1pEZnF3Z0J3",
-   "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-   "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "移民与难民"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-   "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-   "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-   "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/us-lets-122-humanitarian-ships-iran-undercutting-tehrans-aid-blockade-claims",
-   "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1998,43 +413,14 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
-   "title": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [],
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/philippine-president-names-senator-ally-replace-ousted-vice-139084674",
-   "title": "Philippine president names senator ally to replace ousted vice president",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
+   "seen": "2026-12-21",
+   "newsTopics": [],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -4366,182 +2752,6 @@
    "eventChecked": true
   },
   {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TaEkyQmVuaDlfeWFKOGFXUkJ0VEdhMk96SlVQUjA0VTdNaHZKV05hdGlJdjBhZkFSeUZTMXdlQURHRDVMU3VMc0xJdEdLbGdfR0JjQnVodVdfenJkYk05R0I0RExsYXpfU0NDQmhaSlBXZ2M",
-   "title": "日本高官亲自上街巡逻，美军照样酒驾",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw",
-   "title": "Pakistan says four nationals killed in Iran",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc",
-   "title": "Cyberattack disrupts Libyan state websites",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGF1WWxvZnZ4S3ppMXh4OUJVWnNRVEMxX2NJLXBaSVM5cFZsVEsxV2NJUjE5Vm1rSmZvcWpwMTl5Vm5tMVBEMDRIaVkyVmhXeF9IOXMtcXdMdWtILTVpZXJQSDR3ZnBBZGVCc0lWY3lueDYyZGJ1N016YlVjVktROXdBQXFTTURhbFFWM055YTcyWmhHVmU0b3B1aFczOTRJTzh0WnFwS1ZSTUNRdzIzN2M3TmF0czU1LV9kbHNGUWJQbnc",
-   "title": "US Senate Republicans cap judge approvals race with Trump's appeals court nominee",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFZEdjZXpzdE5mMmpxTTNxSzl5M3JzSHk4U2xqTThybDNoOThBNXUtS0NQWTBCMklMQ3hscS0ySGRuVVdfSEtHcGRicE43RlVTdklyVTQ4UjFaM2hVV2c4Wnp4UVk",
-   "title": "星巴克卖股权、汉堡王易主、Tims也要找外援，洋品牌怎么都撑不住了",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261220/e6b76f4f9f7b4ee99feec398451dac5f/c.html",
-   "title": "记者手记丨美伊冲突与卡塔尔的思考",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261220/b1251010ed714d5fb18fca0f9ede38f9/c.html",
-   "title": "美媒：美国国防授权法案未在参议院通过",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261220/a01492ad4cd646adaee71ce24ec373bd/c.html",
-   "title": "从迈阿密之行看中国元首外交的格局与担当",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261220/d018848ab33a42d992ab810669bcc4d4/c.html",
-   "title": "列国鉴丨记者观察：老挝仿制药产业的崛起与隐忧",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html",
-   "title": "三十载中医援纳：一座跨越山海的友谊之桥",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261220/3f37c5bc190742b6a3847f8210a5be87/c.html",
-   "title": "美参议院拒绝推进国防授权法案",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
    "source": "新华网",
    "url": "https://www.news.cn/world/20261220/58912426369a4f53b351fc820f9e99dc/c.html",
    "title": "乌国防部长证实乌军袭击克里米亚大桥",
@@ -4551,94 +2761,19 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261220/2153dea81c04449c88d57dada5d015d6/c.html",
-   "title": "记者手记丨何以为家：阿富汗返乡者生活重建之困",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTV5QWtXeGF5cXhIQVBfZGMxX243MTJRNGpoS1liU1o2Y0YxWFlCcVlvTlg4Y0g0N1hpUXpsYlI3di1Mek9QR1dPUFZHWWFPeXlNOTF1NXBUYnRQSlJhU2dTV0ltekkxTXdhd2FpbDZzTGFrU2ZkbmpKRmswU0RwTnN5a1VNZk9mM2RsbXotNElzN2dwUmpRcXBBcnQybVdrZE0tcGZMUENCQzZSVG5jUUV2Y1I",
-   "title": "Pakistan and India in diplomatic spat over border killing",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0YyXzgzZ0w3WXhVLUJndUhBeTVGaXVHMm9tRTMyT253Q0hRM24yT0liSTVINTdVMU82bkc1am1jb2ZPdmpsZGRWNnFVVlJpU2pfMnZ0eElKOElmUjVuN1l4RFZPT0FrOFAtTF9WLXVPTWl3Tm1vNS1LdzhXdjR6cFhyNEdlSHluczQydWpQTk1vazU3",
-   "title": "A new rule bans sexual relations between US senators and staff",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ",
-   "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
      "国际安全",
-     "国际组织",
-     "冲突与和平",
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-21"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuS1B1NE5kR1B2YzNMMjZDQ0JNMFozMTRpM1pQbWRtcmNrZFY2VExNejhaSlIyQzZuRVo1VTctZjdTSGF1VUNUTXBSYlM1WGZDXzdweTFWRGdfZlZiS3FjUjhnOEtwYVgxc1hidDdkSUt1aVctZFZF",
-   "title": "They’re not NOT running: How to decode what potential presidential candidates say",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-21",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-21"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "观察者网",
@@ -4656,38 +2791,6 @@
    "seen": "2026-12-22"
   },
   {
-   "title": "What’s Next for U.S. Energy Diplomacy After the NDAA Setback? - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa25kMHZMSkRMQm9xcmxSbjYyYWRyRkRSeTNERnJlVzBhSVRocGJZUFB5cVZod1V0QXFJMmxYSld3RGNYNmZta0ZRcDdtckxzbmRSMkV2OGpQWVJ2QnhLR2c2SC10X1paT08tMHpXei1jQlpmRi1Ob0ZjSmtsQmNkQjhicHRZQQ",
-   "source": "CSIS",
-   "month": "2026-12",
-   "date": "2026-12-18",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "title": "How Can America Compete, Deter, and Lead in 2027? - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0VCSW9VWnpvMHFGV3h1aF9kSnA0a29yUnZQU1V0aEpZUXQzbjlsX2dZUmprVkZTUXRJVmViSU1xR3pLZ1pDNkRrUDZONTFGeEF2T18yMEREMldKeHg4VmdkNzllUzdzUUYzaEhUX0JQV211cVN4bEkxODJQM19xeHhnWGNHQmpOaGhoYQ",
-   "source": "CSIS",
-   "month": "2026-12",
-   "date": "2026-12-18",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
    "title": "Russia and Eurasia - Royal United Services Institute (RUSI)",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmhCRjZwUW1EUFlBM3QtVkhaT2lrMXlVMWNIM0ViLWY4NGJiQ0djNkpFOFdfTGlZOS1kMHpKNTY5c0FrNl9sZEkzcFU4OGZQNDN1cm10bTM4SHVWU1Nlbnc0RXhhTVp3bUFkQnNTZndKem1GM2Y2cG1VYURyM2xkbFRsdUR6NWRtYXFBZTFlYWs",
    "source": "RUSI",
@@ -4697,39 +2800,6 @@
    "kind": "think",
    "tags": [
     [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "title": "China Wants to Run the World’s Seabeds. Who Will Stop Them? - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzhQV2lOejRaNGg0ZE45ZEVGSVV0S3RzWE94bjJxbXpHMU5kcGVJWlhMYWtlM2hpbkxTVFRnbVA4Ty1GQ0h2UUotdjJWb0g3aVVvd2Z5LTBqUThHUDl1WGxld1ZkczRqb0QtQXZmNENnQ0Q2cDdmdmFLc09lUW9VMW9GUXJHRDNBcGhwT1l4eklNZ3BWWGhabWFRY29FZldlUkxZUGhQYmt4amxDTmNXa1hJWGpnUQ",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-18",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "title": "What’s Going On in Cyberspace? What Recent Technology Failures Reveal About America’s Cyber and Digital Vulnerabilities - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX0RPclluV2FXYkt0UWRlOXFxazJtdU9KTjh1MGYzcEZ5OEl2NEdXbjhBRTNrUk80amY4cExJWkFNMDhQb3Vvb3lsWGczTEVJcnVRLW9vdVV5ZTFxeUgwY2xLY0RXbUlRZ3gzb2d4c1NsRm9aTl9rWkdRTVBJbFVqaUpJc3FpTy0tbmZkSEFkLVhDbmMwR19MeEhtZHEtMENpQWdqY2hfdEN4Ymh0SERKSkRDeXJWSHc",
-   "source": "CSIS",
-   "month": "2026-12",
-   "date": "2026-12-17",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
     [],
     []
    ],
@@ -4751,24 +2821,6 @@
    "seen": "2026-12-21"
   },
   {
-   "title": "Reducing Insider Risk at Frontier AI Labs - RAND",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OYW5SY1hfSTRqMUcxTms5U3lwTnFEMmNNRUZoZ0c0VG9wTTM4Y1NuVkVmTWFvN2E5enZta1BnSmswbmdvWURtZ3VyZTBQN01rMXhONGZJakJIU2k2algtOWdfbkhKSXJP",
-   "source": "RAND",
-   "month": "2026-12",
-   "date": "2026-12-10",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
    "title": "Tom Keatinge - Royal United Services Institute (RUSI)",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHaDBLM25Kc0ZHazZhcjZkNXY2WkRlTWNVc1RCTkM0MkdVbjlKVF9GTzBxZk55LVZyNGstanE3M1IxNFhHR0lZOG53bEQ",
    "source": "RUSI",
@@ -4778,41 +2830,6 @@
    "kind": "think",
    "tags": [
     [],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "title": "No bases, no pacts? Japan’s quiet Pacific defence bid - l'Institut français des relations internationales (IFRI)",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFVfNUZLQUtESmdHOWJGWjJnQXJJeUkyR3c1bF9nRUxkdXVmczJOdWV4YVBoendxeUlBYnVQdHJSSkhWMDdGSHdxNVZSQTIzcU1qb0c0YVg5Rmo4a3JHV19FNmtPd3dXZEtQMGF1RjBfOF94RmF1djIxdlgyb3F2dlE3ZFhzZS1xOW81MlEtYXFJRHpka19Rd2FneFJEQQ",
-   "source": "Ifri",
-   "month": "2026-12",
-   "date": "2026-12-10",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-21"
-  },
-  {
-   "title": "Can Government Keep Up with the Impact of Technology on Global Finance? - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMDlCZG40aXdMU1JXQzJxWHRydXhrWVBZR2dNbDlZanJtZ0g2aXl0WGotdmVIbnNhWlFqZlEtUWhUcE5UaTJ5N1dGSVVXdUF2aDl2bkEyN2ppc3Z2akdFcU4tOFlYODRrZURsMnkwbF9mVUswS2ZYQ004Q0tWc011dEFQbG0wX3A1a1JfU2RET2pZRUJ4Zk5Tc2lNalFrbjdOWkctY0xXdw",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-09",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "金融与投资"
-    ],
     [],
     []
    ],
