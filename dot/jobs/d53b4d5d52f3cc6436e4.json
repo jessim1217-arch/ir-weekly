@@ -1,0 +1,205 @@
+{
+ "batch": "d53b4d5d52f3cc6436e4",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two killed in vehicle explosion near Iran's capital",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF",
+   "id": "c8658a2b07fc7775e51e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329",
+   "id": "06de8d5a78b2a924cbb2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+   "url": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
+   "id": "d12415b7e8a969be66a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "id": "354a9fb1081428475f36",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+   "id": "18359ff5e4879caf96c8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本据称将在冲绳新建雷达基地",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34750272",
+   "id": "d17d15060348ae5fe7cf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+   "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+   "id": "8b5a31b1dde89e1d8258",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml",
+   "id": "8918b27c0fea67baa82d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "黎真主党支持者集会抗议政府 其间发生枪击致1死多人伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752228.shtml",
+   "id": "6ad9e79d951247a5a902",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "一艘油轮在伊拉克领海遭不明来源无人机袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752194.shtml",
+   "id": "d3831555286176d19606",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以防长：若哈马斯三个月内未解除武装 以方将采取行动",
+   "url": "https://www.news.cn/world/20261221/d8f0d9cfd0dd4733bf7fc713453d2b7c/c.html",
+   "id": "b8eb7f9368be9124f1ed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "西线枪击、东线挖壕，印度两头戒备",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUmx1VHJOQjBDUEtVaUYtQ0s4SmZ3TlZOVlJZRjcwRHR3WlFxbjlVeXU3LTVfLWhyQlVPX0RnQXJQZm1mMS05Sjk5R19vcnhFQ2d2NDZuVFZEWDdrckNCMkhzdXBZVEx5YzMyM0xnZkUyMlU",
+   "id": "91e764d1d87bb786f628",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM",
+   "id": "ba2492626ee760d08a8f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+   "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+   "id": "bdb502973dfa06fdece1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
+   "id": "ec0095b9b19a61ab20fd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+   "id": "2b8b0e880d46c71488c6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "id": "72ef53a5ff9f72e08161",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+   "id": "cbae129690101ce950cd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-22T06:11+08:00"
+}

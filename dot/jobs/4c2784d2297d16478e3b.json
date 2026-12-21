@@ -1,0 +1,280 @@
+{
+ "batch": "4c2784d2297d16478e3b",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+   "id": "15614411d09db559f013",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "At least 18 killed in 2 separate bus crashes in South Africa",
+   "url": "https://abcnews.com/International/wireStory/18-killed-2-separate-bus-crashes-south-africa-139087501",
+   "id": "89dd86c2ae76757948b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Parts of South Sudan face imminent threat of famine as peace deal falters",
+   "url": "https://abcnews.com/International/wireStory/parts-south-sudan-face-imminent-threat-famine-peace-139093251",
+   "id": "609f52527c2ba2df9fc8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Pope Leo XIV meets with F1 champion Kimi Antonelli at the Vatican",
+   "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-lover-things-automotive-meets-f1-139092074",
+   "id": "0be6c4b549cbc33bc03f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Former Serbian prime minister and others arrested for alleged corruption",
+   "url": "https://abcnews.com/International/wireStory/former-serbian-prime-minister-arrested-alleged-corruption-139085245",
+   "id": "1e15e00bfa702265bf40",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Pope Leo XIV presses Vatican to show humility and act faster for abuse survivors",
+   "url": "https://abcnews.com/International/wireStory/pope-leo-xiv-presses-vatican-show-humility-act-139085801",
+   "id": "af3fc42cc2c8e3b87b9f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Renowned Egyptian singer Mohamed Mounir dies at 72",
+   "url": "https://abcnews.com/International/wireStory/renowned-egyptian-singer-mohamed-mounir-dies-72-139086032",
+   "id": "a2e94d9bfd8c570ec5a4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
+   "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
+   "id": "0877c98e983a8686c336",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "At least 20 people die in landslides caused by torrential rain in Congo's capital",
+   "url": "https://abcnews.com/International/wireStory/20-people-die-landslides-caused-torrential-rain-congos-139092582",
+   "id": "ec23c7fe8665dd99399d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+   "url": "https://abcnews.com/International/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139091601",
+   "id": "61073787cc3588833bfb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "French prosecutor says 2 arrested over foiled plot; targets included politicians",
+   "url": "https://abcnews.com/International/wireStory/french-prosecutor-2-arrested-foiled-attack-plot-targets-139086476",
+   "id": "383172a3e408528ccad5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Police kill polar bears, likely a mother and her cub, in Iceland",
+   "url": "https://abcnews.com/International/wireStory/police-kill-polar-bears-mother-cub-iceland-139086730",
+   "id": "2e7af6420c6dc7da53ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+   "url": "https://abcnews.com/International/wireStory/european-investigators-visit-serbia-after-explosives-factory-blasts-139085802",
+   "id": "ccf2ca2a3325f1ed4df1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+   "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/",
+   "id": "2d8d1b195f7ca2d9db66",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "2026 Was the Year of ‘Too Big to Fire’",
+   "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+   "id": "53235f2c97685e6ecd7e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+   "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+   "id": "a95a607dfa2230c931bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Rich People Can’t Buy Elections Like They Used To",
+   "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+   "id": "730f64fa3c9a2de5a593",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
+   "url": "https://www.wired.com/story/winter-solstice/",
+   "id": "b5748c194375d0577470",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Why People Hate Data Centers This Time Around",
+   "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+   "id": "6a1017eeacb7de631181",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "The six worst technologies of 2026",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM0kxX3h3UjFxR3ZkdEkwd1JZZkJ1Ql9Ea3RHdFBrdmdoV0hJTHRINzNIZlU0SGVQZFNRYlJfZE15MDZEb25NN0pscExKZ2ozWEJfaHlScnlYbndDLXNiZlNZdC10MElvbFZvbmVBYldYcExXcmphZmFwR1NHQ25qbEJFUlQzMi1pekg3NzJLLXDSAZYBQVVfeXFMTzdTaThqRG9GRjE1eEhwYVBCQ2FPYW1vdC1LMGMtVVJTVFk2Vm05Y2tDTEczbm8yY2hCdFg1eF9Ia0laQ2xwYjRnVjZBc25GMXVDWXFKTWxEcGowQXZVR3JYdU5TdUNJanlSRzFJNnBOZ3N0emZwT3ByV21kcU1JZVFWc24zOWJTcmJRc2gzWEE5c2haS2pB",
+   "id": "c78e5204321866f0e4f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“他向泽连斯基摊牌：自己要竞选总统”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kLVExdGluRWNSdldLbHlZMkhrV1ExM1lFdjlZYXVJQ0RPdFFBeEZPN2lQZmhUamR4bC1lYXZLUjNlYzJTcHVweVQ2RG05VjgzM21LUGVHNkNiQU4tb28yeHlPa3Vic2Z1LURPYU0xVjNqN0E",
+   "id": "18fc63131b58e70c6377",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-22T06:11+08:00"
+}

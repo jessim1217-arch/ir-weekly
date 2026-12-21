@@ -1,0 +1,91 @@
+{
+ "batch": "d5e333a9e62bc5db5afb",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Violence and capital accumulation in Colombia: the dominant social bloc of the 2000s",
+   "url": "https://doi.org/10.1080/13563467.2026.2747293",
+   "original": "This article addresses a puzzle in analysing Colombia’s political economy: the coexistence of macroeconomic stability with persistent armed conflict, illicit economies and high levels of inequality. Drawing on the concept of the Dominant Social Bloc (DSB) developed by Bruno Amable and Stefano Palombarini, it argues that violence and illicit economies were not external to Colombia’s accumulation regime during the 2000s but were incorporated into the coalition that sustained it. By adapting the DSB framework to Colombia, the article incorporates economic dependency, armed conflict, and drug trafficking into the analysis. Based on qualitative evidence from public discourse and political positioning, the article identifies a DSB comprising domestic and foreign capital, landowners, narco-paramilitary actors, and segments of subaltern groups. It shows how a political strategy centred on security and foreign investment aligned the expectations of these actors and secured their political support, articulating economic, coercive, territorial, and symbolic power into a relatively stable coalition. More broadly, the article contributes to political economy debates by showing how violence and crime can become embedded within the coalitions that sustain accumulation regimes.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Manuela Mahecha Alzate",
+   "id": "720e422b07f086a73cbe",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-14"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Central bank digital currencies, financial subordination and the quest for infrastructural autonomy: the introduction of the eNaira in Nigeria",
+   "url": "https://doi.org/10.1080/13563467.2026.2737141",
+   "original": "Political economists have only recently begun to grapple with the question of how to conceptualise and systematically explain the responses of states in lower-income countries to the rise of digital money. This article connects scholarship on financial infrastructures and international financial subordination to conceptualise the factors that explain the investments of central banks in lower-income countries in the development of central bank digital currencies (CBDCs). My main contention is that limited control of infrastructure is an important dimension of international financial subordination. I illustrate this argument focusing on the case of Nigeria, the second country in the world which launched a CBDC. My analysis suggests that Nigeria introduced her CBDC, the eNaira, to enhance her autonomy in the context of a subordinated position in the global financial and monetary system. Nigerian authorities considered the eNaira as a state-controlled financial infrastructure which they envisaged to reduce the reliance on externally controlled payment infrastructures. As such, this paper contributes to broader debates about how lower-income countries navigate the disruptions associated with FinTech. This includes the questions of how much sovereignty they have in the governance of digital financial infrastructures and how much influence foreign players have over their digital financial infrastructure.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Florence Dafe",
+   "id": "d909a2529f29eda6d431",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-03"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Stack disruption: Worldcoin’s standards for the world",
+   "url": "https://doi.org/10.1080/13563467.2026.2737139",
+   "original": "Converging digital technologies, particularly artificial intelligence (AI) and blockchain, are challenging seemingly settled standards of trust, privacy, and identity within global finance. This article examines how financial technology (fintech) firms are disrupting established norms of financial governance by circumventing traditional actors, especially banks, through the case of World, an OpenAI-affiliated ‘proof of personhood’ initiative co-founded by Sam Altman. Headquartered in San Francisco, World provides digital passports and cryptocurrency (Worldcoin) in exchange for biometric data. Built to address challenges of human identification in the era of AI, World reconfigures informational governance and marginalises conventional authorities. We argue that World contributes to wider, ongoing disruption of longstanding conventions of trust and privacy in financial governance. World separates users from the fiduciary roles traditionally held by banks and governments, mediating value and identity with minimal oversight and increased risks for individuals. Rather than representing a peripheral experiment, World demonstrates how AI and blockchain technologies are contributing to attempts at redefining the boundaries between finance, data, and identity. This case highlights how fintech disruption not only challenges regulatory frameworks but also redefines the standards of trust and privacy that structure the contemporary political economy.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Malcolm Campbell-Verduyn, Marc Lenglet, Pascal Lafourcade",
+   "id": "b55a79ecdeb4b3e62d83",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-12"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "The geoeconomics of wholesale central bank digital currencies: great power rivalry",
+   "url": "https://doi.org/10.1080/13563467.2026.2737132",
+   "original": "Wholesale central bank digital currencies (wCBDCs) are digital forms of central bank money designed for high-value transactions among financial institutions and corporations. The main jurisdictions have moved along this ‘road’ to wCBDCs at different start-times and at different speeds: China has been a first mover, also setting up a mini-lateral arrangement; the European Union (EU) has been a second mover, mostly focusing on the intra-EU dimension so far; and the United States (US) has been a late mover and quite reluctant to travel along the path. What explains this variation? This paper argues that geoeconomic dynamics, especially the quest for autonomy concerning critical financial infrastructures and currency statecraft, are central to understanding the uneven development of wCBDCs. Empirical evidence is drawn from public documents, media coverage, and 20 elite interviews across jurisdictions. The paper contributes to the literature on the weaponisation of finance and international currency rivalry, demonstrating that wCBDCs are utilised to mitigate vulnerabilities and expand monetary influence.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Lucia Quaglia, Amy Verdun",
+   "id": "7b8cbf758b3363d08b54",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-01"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Globalization unravelling? ASML and the geopolitics of Europe-China tech decoupling",
+   "url": "https://doi.org/10.1080/13563467.2026.2751102",
+   "original": "This article investigates the geopolitical dynamics driving Europe’s emerging technological decoupling from China. Focusing on the semiconductor industry and the Dutch semiconductor firm ASML, it examines how technonationalism emanating from the US has shaped a small European member state’s policy response amid intensifying US–China rivalry. The article analyses how national security arguments and US strategic influence aimed at undermining China’s advances in high-tech has reshaped the Dutch semiconductor export control regime in a way that seemingly contradicts both ASML’s corporate interests and Dutch long-term economic interests. Moreover, cutting the dependency ties of China to one of the few chokepoint industries and tech firms in the EU arguably undermines its commitment to ‘technological sovereignty’. We explain these puzzling outcomes through the inherent contradictions within technonationalism and the tensions between state and corporate actors strategizing around different national security and profit-oriented interests. As such, we argue that the case of ASML offers a useful prism through which to study the ongoing ‘geoeconomic’ shift in the global political economy in which the alignment of the geopolitical and capital logics characteristic of neoliberal globalisation is coming apart, with state and corporate actors attempting to realign these logics into different configurations.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Naná De Graaff, Jaša Veselinovič, Adam Tyler",
+   "id": "727055be5cb414836ffb",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-30"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Globalised but divided: European corporations and the EU’s geoeconomic turn against China",
+   "url": "https://doi.org/10.1080/13563467.2026.2751107",
+   "original": "The European Union’s ‘geoeconomic turn’ against China is hotly debated among international political economy scholars, but the role of Europe’s leading corporations in this shift remains underexplored. This article focuses on the European Round Table for Industry, an elite forum of corporate executives tightly connected to the European Commission. The ERT played a key role in aligning European integration with corporate interests from the 1980s to 2000s. However, it has fallen out of step with the European Commission, whose posture has hardened since branding China a ‘systemic rival’. The disjuncture between the Commission’s assertive stance and the ERT’s more tentative approach to China prompts us to test and rethink what we know about state-business relations in a new geoeconomic age. Drawing on data under-used in IPE to chart ERT firms’ ‘territorial’ and ‘network integration’ with China, our analysis reveals a significant minority of firms deeply integrated into the Chinese market and supplier base, a small group of firms with minimal ties potentially receptive to the EU’s ‘geoeconomic turn’, and a large array of partially integrated companies in between these two positions. This uneasy balance of forces within the ERT explains why it is trailing rather than driving the EU’s stance.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Julian Germann, Steve Rolf, Joseph Baines, Sean Kenji Starrs",
+   "id": "e6e9329cb878e4c24094",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-23"
+  }
+ ],
+ "created": "2026-12-22T06:11+08:00"
+}

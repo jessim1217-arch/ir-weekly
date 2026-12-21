@@ -1,0 +1,319 @@
+{
+ "batch": "0aff7a2f323c16775ade",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“看见中国—遇见吉林”丨长春：冰雪之下，涌动着蓬勃生机",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855134.html",
+   "id": "4eb10ce5beca41770d02",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "西班牙友人：来吉林北大湖赴一场酣畅淋漓的滑雪之旅",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855095.html",
+   "id": "44ed1dbdd599a296cf7c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国－中亚外长第七次会晤联合声明",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855221.html",
+   "id": "d65fd370aeb5b2a75c70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "亚投行将扩大2027年债券融资规模",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855218.html",
+   "id": "cb88322ca08b674a33d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "沙特称吉赞港口遭袭已致一人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855155.html",
+   "id": "080ebf74f440e167e78e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "外交部介绍世界人工智能合作组织首任秘书长情况",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855127.html",
+   "id": "d44d6d514f0895858370",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855125.html",
+   "id": "6f546e93ac1e73b98a18",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "菲总统马科斯提名参议员索托担任副总统",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855107.html",
+   "id": "02860ddf1f46148415f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "紧张关系缓解？伊拉克中央政府与库区达成妥协",
+   "url": "https://www.news.cn/world/20261221/555fdd2171f64a779bfd1303585f6366/c.html",
+   "id": "bcd65e72590aa4602b90",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "沉浸式中餐厅向世界传递中国味",
+   "url": "https://www.news.cn/world/20261221/7510be5f8ad34f75b6a1ca82fd5271cb/c.html",
+   "id": "722dc7a6e5fcbd46dc4c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部谈日本决定大幅提升防卫费：国际社会应高度警惕",
+   "url": "https://www.news.cn/world/20261221/6fc27aa27679432a8696a7d8329a50c8/c.html",
+   "id": "a1257f9291a2f39db428",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部介绍世界人工智能合作组织首任秘书长情况",
+   "url": "https://www.news.cn/world/20261221/0481cb9a9c4b4abf91457079e89335bd/c.html",
+   "id": "54d20fd1a5d00548e685",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "换届在即 美国会共和党人“批量”批准人事提名",
+   "url": "https://www.news.cn/world/20261221/2e92cb82524540d981d53469c57afd7f/c.html",
+   "id": "81294680eb6d1eae0f90",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "塞尔维亚前总理武切维奇被捕",
+   "url": "https://www.news.cn/world/20261221/7b82090df76b47cdb8d88dc3cb745325/c.html",
+   "id": "28f893a443f00d3d3a10",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "智能体“擅作主张” OpenAI叫停测试",
+   "url": "https://www.news.cn/world/20261221/5d0228d0e4724734bdc6eec06957a128/c.html",
+   "id": "93222c66c0bbab662dfe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+   "id": "0e10285a8974fd93ff10",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Four Seasons singer Frankie Valli dies aged 92",
+   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
+   "id": "637c3c8bab2fb0b2b886",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "European investigators to help Serbia establish cause of deadly explosion",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o",
+   "id": "931f54784c5ade2a0e53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
+   "id": "9be0ecd33b0b93e7c1ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
+   "id": "d7856f5778cfb19da09d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+   "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o",
+   "id": "eb42b726f638620d5bae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+   "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o",
+   "id": "a7c97fcb35bd6ba7ed7c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko",
+   "id": "13f0f563266281c8d4c6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+   "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo",
+   "id": "c21afc6223a53c7920c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-22T06:11+08:00"
+}

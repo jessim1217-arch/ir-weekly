@@ -1,0 +1,319 @@
+{
+ "batch": "014e440570790566fdaf",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Serbian police arrest former PM and eight others over corruption",
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption",
+   "id": "6d3bac4f33f0b119c470",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+   "id": "100bbf57ffd434b0e502",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+   "id": "9f5daa92ba6f37617ebb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+   "id": "1ad728538813953739ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本长崎市民团体举行集会 反对安保政策转向",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752648.shtml",
+   "id": "f64c53f9a05e5fa82766",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "【世界说】日本军事扩张与历史修正暗流交织 专家警告：其动向正侵蚀亚洲互信",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752647.shtml",
+   "id": "6b7d5c4763e6a407d51f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "意大利学者：海南自贸港封关首年跑出加速度",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml",
+   "id": "cf9f010d6ac8f3a3a5b4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml",
+   "id": "e93b141d811156f78dbd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚总理宣布改组内阁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752607.shtml",
+   "id": "bf1b8aaced82c49f7bb7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "阿联酋发生卡车与客车相撞事故致12人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752528.shtml",
+   "id": "1f41cc4e0e3a2c4d4228",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国外长巴罗进入加沙地带",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752514.shtml",
+   "id": "1ec7e382de52d20344f0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "新年临近 哈萨克斯坦多措并举稳定食品价格",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752499.shtml",
+   "id": "33dc303d37d6ce2f16cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国国防部：韩美双方从未讨论驻韩美军撤离或裁员",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752488.shtml",
+   "id": "3b04c3d65fc61be0cdd3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国12月前20天出口额创历史同期新高",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
+   "id": "80e3843729c68d02c1a7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：塞尔维亚前总理武切维奇被捕",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752442.shtml",
+   "id": "4023d94081613260640a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
+   "id": "0edf2008bca6ae775d61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "记者手记丨从“中国游”到“中国购”——韩国人的消费新选项",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752396.shtml",
+   "id": "2b66a147e8959b87eb6f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "英媒：AI赋能中国污水处理技术快速发展",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752394.shtml",
+   "id": "aa6e373d413bb841a414",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "纽约再发暴力抢劫：一华裔外卖员遭多名蒙面男子围殴，摩托车被抢",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752422.shtml",
+   "id": "eb160cd49098758ea046",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "世界银行上调2026年中国经济增速预期",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752401.shtml",
+   "id": "72c6631205cc5f1b44df",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以色列新总理艾森科特将赴美会晤特朗普 寻求美国支持",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752397.shtml",
+   "id": "a2f24bdd14ed82938743",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国纽约一医院被曝给46名孕妇开风险药物：未经患者同意，涉事医生遭解雇",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752357.shtml",
+   "id": "0718ddabe74cea7d0202",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国驻日本大使馆举办西藏和平解放75周年图片展",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855149.html",
+   "id": "53c4ee4c94e71c08d5d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中韩研究学会在韩举办系列活动",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855138.html",
+   "id": "a74af4e081d5873a3387",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-22T06:11+08:00"
+}

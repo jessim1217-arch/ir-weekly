@@ -1,0 +1,319 @@
+{
+ "batch": "c044bc1380c7e28e4749",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Egyptian singer Mohamed Mounir, who brought Nubian culture to centre stage, dies at 72",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdW55ZkNYQ1Y4TlJRbjJEb1pwdmR4RnlPQ0QzelE2NTZZN25UVUdEYzltMjA4dzhHeHNfbWxwWFQtSUVhNUQwZThReTlFa0V2N1RiamNqU1FTeGw5QjVINjdjd0ZUTnM1MzhheFlhWUNXTGVxaVlzcElXMWxPdjZaV2hNWjlpNUxzQ3E3aFQ3U3NSTC1aaE1UOGpPbFZvUGtLRGthVnktNHdSLWZHVTlpNi0zR3dMUE9pa3ZKcklKeTZkZXNrUTZYdw",
+   "id": "ae72470392253509fd07",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "How migration pushed Europe to cut deals with Libya's Haftars",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeGo4a2RHT09PMGJZOVNmYm11WmVSXzlGTkFBQ211THB0SmtlZEJmLWo1c0tiOWNLZTlEYzlWMEY5cjEzbE5XeGRwTlltaUR4UmhXZ1VyTzF3LW9OVmpzSGFRMzhoeTVLcnNSRmVjNDdiUXRTMjRsTjB2TllHZVFtWTVLWmg3N0ZfbmJrRk1IZE54SFBjMWxsTEszdmRnaGJMLU9HRVV6cjdfQQ",
+   "id": "81eb0f65dae58588ed15",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Poland foils Russian-ordered arson plot in Gdansk",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGt4MXlIMFJleDFyMndzajROd3AwWWYxNE5YaDFLNk4tRU83Ym9QTmsxa3NndzBMTXJSVzBGNks4MkM4dU1Ndm1YUVhDTUEtTktreEJ5bnVfWl9nd0UxbDFPMTVUNXgxY3Y3SFFYYm9KckhITFpxdlRxemRSdUJWNEVJdlRQWVVKYkhkZG4zZ0Vqdw",
+   "id": "2c54ddc5d43806cb2027",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Serbia's former PM Vucevic arrested in corruption investigation",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFlzWGVYVU1IQWsxUXVFX2xNZ0FxTzRqM1pKNS1JMnE2NkdhRzRma3pnZ0pYSmUzYURGb0doNGViYlM2QnhFX2FSQWQ0a1JWVUZrSXdlRy1zbG5CZDcySHN4c2NsOXJ4RlpaUW1JRjVIbXFRbVNQczRUeExkOEExeTVkaXZMcENsZS05TVA3Q29MRWhmUE1mLUZRRml5aV9NbXpJ",
+   "id": "2f97f1b5628bb4ad42b7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Vance's quest to emerge from Trump's shadow meets skepticism on the young right",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1gxeThzMjB0YTBudXpCQUJSU0NsMXctMktmUndvUUwzYUhvbUUzSWdYekVuY0ROdDVGTUJGTFVYOGxVRWZ2cGg3M1JrbVRYc2ZSWnQ1VUZrV2kzb1UzZThIWFVNRGN5QUNQY2F0Z0tEZXhRei16b2gtSkpERHdHUnlrYk1MUXR0akpFNUpZTy1LN2g1ZGNXeFlrRF9BVElsYUJWckcxRU15VjQ",
+   "id": "8d0e6b8794ef88377131",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Egypt's president and Israeli PM discuss Gaza in phone call, Egyptian presidency says",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEJtdzJQeDlxeEtJOTJnX2RTcVh3SV90blpxNnVrSzI2UVZmNDVHLWZtaWhGYVEyc3J4eWhWVW5uQjZQU09CTFpBZWVqY0Z2UkJLdUluRjlkOFpVdHp1dWpWV2FWOHJQMnI0TXNhR3JJX1pSZWVFelBsQWNsQlN5Y0wzT3ZZaTY4Uk1iWlR4bDdoTGlzOVJzUW53NldmS1F4R2JhR21nRUczYTVwcDFYamRtc1ZjSzFjYVI3ZTVuajRFb0d2c3loT29B",
+   "id": "4cb932ec94b88865a1d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EU investigators to arrive in Serbia to probe deadly munitions factory blast",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUJzZk9wNl9JeFB2TDRCblYtZnIzSjdYNjJvblJuVEdEaEFGODMyaHA3dUZXa2Z5OXFvYUs5WEZZanpWZUxWa0xiUDR1TjE1YmdxSjczN1NMZW12NUpxa2diakpzZzRnYUxxUlZZS3d0a2xnam5zVF9mOU1fall0Tnl5T1o1Rlp3ZE9iWndBUmJmUGNOaWZjeUFtSVh5VGRwNzhLajV6YVFPeTUxZjBYVUd1a2wweXc",
+   "id": "80036e61049bbd67a446",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNUhpVkdScGI3UW9KYm1jTm03aGMzS2lkQkllNk01dnVaU0lpLUk2MHp1Q1FDd1AtVVlQdndpTHVtRC1Jd3V6XzBoVENoYjVtZlVNWkY5cmF2eWR2M1pxQUxfM200UVpFZ0Y5eUd3eVdNNUp3R29LbFI0aXEwRnhfTnVvNzNtM0ZlMFRMTGFMa1Z5Rnp2azVRaVU5eWhteHhmdEJPVkRRNW9hWnBzblB3OC1GeEM1MEdGdnFvbklrem1KUm51VWc",
+   "id": "0e99996fdb2ab33e1233",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0Q3Y2cwcGo5cmhMdm1CazBlQ0NWLWFOQkhmUjhWd21wMW04UXFfQkJlWi1QdGtSZ0lZeTdJZG4xNnZLSXVoVFF1SnJzemNaZVNBN1R4ODU5Z0l3SHFuUkhOeUVWX3Z1RHhRTEFUTFpwYW9kLUxSTVljOU5lUUdmS1RqRWJKYWNrMkxCZlA2ZmpuUUpLSGw5N1E4U3h2S1Y2eFE",
+   "id": "3b098bbe24285e5f3906",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Bangladesh tightens security ahead of Hasina's possible return",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1VPcVQ1cTFKcnhDMXFudFRUZnc5RVlTdFlPM3l4YlR4dGw2LU9NS3J0ME53YVVYbGdGN24zOGd5dWhtMUQ4MnhPRHRvZjVkNUozS1ZwdXJESDhzMTBJeG9OSTkyNmFHOE56YjBpd1JYWDhSVGJVcFZXOXA5NmE3S2dldE5CVWdFcGlhWmRBVlNiMC1WRko5cE50aWhYNjgwNVhQMEFORGhndUNrN0tJeV93WQ",
+   "id": "ae13e280a977d00bd4af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2WnM1YS1uZzFGR04zZFNEdzlCWnVWMVcxZVlFNjlWSW0xOVFWcEJodmhPem1OUVUtOEtjYnM1bVNRWTIwem5HUlJQYU0tT25QOXEyY21uYlZ1MkE3Z1hOY1dwTHp5bkl6REdfeWFidU9NWkxMUXY0NzBzM25tM3M",
+   "id": "13307067d86bb2c296ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nigeria's reform-driven revival faces election test",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUhKWlJOdzc4WGU0amU0SjNfdXZDbEZvOC05eGQwNUlzendoOTlGU09tOHpPTHlPYW5kM1J5ekNpaXdaLXdZZFRJSk95X0JZYV95Z196dnVZa0pZQXBJZDZHS281c0pUdlRURjRxY1V1TWM4MmtGbjdTcUlIRXZ2SjE1eDN1ZThBWTc3M05jODJiTTFnSmJDYTY2ZF8wRjRG",
+   "id": "592f72a13be9a2a94f88",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saddam Haftar to take over from his father as Libya's eastern military chief, lawmakers and local media say",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObXlXMFJzcFZ5YzJ0WTRKWl9XZzBYaUM2R3d4RkdHbDc1OUlrZ0FhRm8xVnM4RnJZVE8yeHF3aXpZcUlUbW1jU29rZnlpMmh1ek9FQ0x2SHdfZnVOa1g0b0E5XzZrS2lnY0UwM2wxYlp3d2pMcHp1OThEZHpMLU0zRk43c0dJbkpHSDBNQmJzMF95NGJtVjJpS3p3SlJPSWZqMGdaRGltU1VfamgzSWhiMVowMlpMMjVxTU40WERINUZBX0JEa3FiVg",
+   "id": "efb0cec947cb6bb52f6a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pope Leo urges Vatican cardinals to act decisively on sexual abuse by clergy",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcDBQR3RHNERQNWNBb2RmcFlfTDVlQzdKZ3kxRzc5NUhNSnNHUTV5c1haZVBENU14VVVlWW9rb2s1NWxXWTFMWTVPU0VWcTkzRlNfXzFBWWhfV25OZURWV1k0TFNnZUh1NXpkOWFHQ0Y5d1BsczFMR0NZOXFtbG44RnVjZk9ESTVfTU9SUU9udmluejAwdkZnN2Z2cTltOHAwR0d6ZktkS3Zob1RQcUoxeV9hR01ydzdyS3Uw",
+   "id": "f9f34abf830d40fad28e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Spain's outgoing government pardons former prosecutor, souring transition",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmR2WWpRM0NHNjRkZ1lUVVVjR0x5TGY0c0dYY1FCTGNVbzV2ODJoX2l4RXoyeW13bHZiUHhPdlJGOGoyZC1qQ0lYRGFEVENFZkRpandIVU5BeFljbmplWVpoY0ZRaHRVU1ZwSmE3WEkwWk9PS2x4eEdKVVdqclh2OWpwcEMxaG03OXl1NTg5ajVEQ25OSWp6WmwyQXFyVmVrekVtaWYxSXdHNThvR240WDVmSQ",
+   "id": "9a26d96f1b02b1550948",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Australia forecasts 25% drop in iron ore export value to $50 billion by 2031",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXY2Mk9nX3FjWEp4NVEyb25pZ1c2T2FvNjBWUElaRGppWWVhSzJicENfNHVjRHl1UDhBS1lFTllRM1VwUGdyTExiYXEzM3RsbFVXQ1BwUWt4TnFSQmstaHFvazlpZFZUMVE0UmRKaHhycGtkRVlMdFlWSjhlaFU2LVowVkFiQTJmT2lRYVRIMEZucC1tZzdTdkR1Y0h4bU1PN0pLSjRzNkVIZnhsMjJhLWRqbVpjV28",
+   "id": "e0a2abae62466afab44a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "French prosecutor says 2 arrested over a foiled attack plot; targets included politicians",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWl6RGp2TWEyd1B5a2l6SlNob0NJQ0ZsQWFEdmJwRjFQQm92aUV4UllodHUtaHdZYTVRQ2JMWFEwYi1rRnFiLUhFN0dMSUwzd2FDX0ZHWi1mZ3lkbi0zT1NaUlFjYlM3eHh0ZEFHMzJKczBiTHhIYWR1SzlLNkxqMlRNREJ2ZGd6M2VydTJKVUtyM3JBaGY1c3RpaG9Jbm1mN0ZnaURDU3BHTW05RWNCUXBGWWJsZw",
+   "id": "aa07b94ce350a4cd5f59",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+   "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+   "id": "e97a40170c5477befed1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+   "id": "109f3a2d2127d2fcb45f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What We Know About Iran’s Military Budget",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+   "id": "46b06df0aab9aa840216",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+   "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+   "id": "352a9604e3c3d658e63a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Irreplaceable Eyewitness",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
+   "id": "ff1bd22b3b37bc3bb825",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+   "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
+   "id": "dbb7691dc19f1c0deda8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What If Dark Matter Doesn’t Actually Exist?",
+   "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+   "id": "fd6111b1431f53033acb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-22T06:11+08:00"
+}

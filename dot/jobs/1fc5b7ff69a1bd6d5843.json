@@ -1,0 +1,91 @@
+{
+ "batch": "1fc5b7ff69a1bd6d5843",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "From Exposure to Action: The Role of Political Orientation in Shaping Responses to Terrorism and Ingroup-Directed Violent Intentions",
+   "url": "https://doi.org/10.1080/09546553.2026.2736789",
+   "original": "Can exposure to terrorism provoke violent intentions not only toward adversaries, but also toward ingroup authorities, such as public officials and security forces? While prior research has linked terrorism exposure to heightened aggression, its potential to fuel ingroup-directed violence remains underexplored. This study argues that political orientation plays a pivotal role in shaping responses to terrorism, moderating the relationship between exposure to terrorism and the willingness to engage in violence against authorities. Drawing on theories of political psychology and threat perception, we propose that different political orientations lead to asymmetric reactions to terrorism, with exposure decreasing violent intentions among right-wing individuals while increasing them among left-wing individuals. Analyzing longitudinal survey data collected before and after the October 7, 2023, terrorist attack, our findings challenge conventional assumptions about ideological tendencies toward violence and provide new insights into the psychological mechanisms linking exposure to terrorism and political behavior. The effects’ consistency over two separate samples suggests a stable psychological process rather than a context-dependent response. By focusing on behavioral intentions rather than attitudes, this study advances research on intragroup violence in politically charged environments and sheds light on the conditions under which terrorism reshapes political extremism within communities.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Tal Shaanan, Sivan Hirsch-Hoefler, Julia Elad-Strenger, Daphna Canetti",
+   "id": "fd2d250e963bb5047a96",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-22"
+  },
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "Whose Turn is It? Evaluating Causal Relationships Between Terrorist Ideologies",
+   "url": "https://doi.org/10.1080/09546553.2026.2736781",
+   "original": "Prior research indicates that terrorists use violence to coerce audiences to a political agenda, but one motivation for terrorist action that has yet to be explored is whether violence by one ideology may influence the rate of offending of another. Terrorists are motivated by a set of previously held belief systems, so if a symbol representative of their ideology is threatened, actors may perceive the threat as an attack against themselves which as they rationalize may justify violence. Drawing from the conflict perspective of Tit-for-Tat and vicarious retribution framing, the current study explores the interactive relationship between far-right, far-left, and jihadist ideologies by approaching terrorist activity as a product of reciprocal action between belief systems. Using a vector autoregression (VAR) analytic methodology, the study explores the dynamic relationship between conflicting ideologies by examining the causal mechanisms of event patterns through a series of lagged profiles. The results conclude that an increase in violence by one group will often be associated with an increase in violence by another. This has several theoretical and practical implications, including establishing that terrorist activity does not occur within a vacuum and therefore can be accounted for in current threat assessments and prevention policies.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Austin C. Barber, Steven Chermak, Joshua D. Freilich, Jeff Gruenewald",
+   "id": "5dec4b1e6a75f4b91c56",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-06"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Political Economy",
+   "title": "China’s institution-building amidst (dynamic) network effects: how will the relations between the IMF and newcomer institutions evolve?",
+   "url": "https://doi.org/10.1080/09692290.2026.2748312",
+   "original": "How will the regime complex of balance-of-payments lending evolve amidst ongoing global power shifts? In this paper, we challenge the hitherto static outlook on the viability of external institutional change within the International Monetary Fund’s (IMF) institutional environment. Dominant views in International Political Economy suggest that the IMF’s current focality will persist as China’s reformist approach to balance-of-payments lending and strong network effects favoring the IMF induce (inter-)institutional inertia. In contrast, we argue that the interests of challenger states – particularly China – and their exposure to network effects are dynamic. Depending on challengers’ evolving reformist or revisionist interests and their dynamic exposure to network effects, we derive pathways for external institutional change toward multiple inter-institutional relations between the IMF and newcomer institutions. Based on theoretical extrapolation and empirical trends, we claim that institutional hedging is a probable pathway for China’s institution-building efforts in the near future. For the more distant future, we introduce complementary layering and conflictual counter-institutionalization as highly contingent possibilities and discuss how the (inter-)actions of challengers and defenders during the hedging phase may shape their (non-)materialization. We thereby offer a methodologically innovative and policy-relevant outlook on future institutional change in international finance.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Andreas Kruck, Simon G. Weisser",
+   "id": "59e55b144e5fd2214106",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-28"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Political Economy",
+   "title": "The winding road toward a wholesale digital euro: geoeconomics and bureaucratic politics",
+   "url": "https://doi.org/10.1080/09692290.2026.2739386",
+   "original": "Central bank digital currencies (CBDCs) have become a prominent topic in International Political Economy (IPE). Of particular interest are wholesale CBDCs, given their implications for payment infrastructures, both domestic and cross-border. The European Union (EU), one of the ‘great (financial) powers’, has been working on the development of a wholesale digital CBDC, yet progress has been uneven, characterized by sudden accelerations followed by periods of stasis. What accounts for this winding road toward the wholesale digital euro? Theoretically, we combine two approaches that are rarely deployed in tandem: geoeconomics and bureaucratic politics. Empirically, we show that a geoeconomic rationale, particularly concerns about the vulnerability of critical financial infrastructures in Europe and the desire to strengthen the international role of the euro, helps explain the drive toward a wholesale digital euro. At the same time, bureaucratic politics, understood as competing models sponsored by the main EU national central banks, accounts for the ECB’s cautious approach. In doing so, the paper contributes to the literatures on the weaponisation of finance, the geoeconomics of money, as well as the role of central banks as simultaneously geoeconomic and bureaucratic actors.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Lucia Quaglia, Amy Verdun",
+   "id": "bcc4b81dab0831facab9",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-08"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Political Economy",
+   "title": "Host-country media discourse and China’s economic presence in Africa",
+   "url": "https://doi.org/10.1080/09692290.2026.2752516",
+   "original": "China’s economic engagement in Africa takes place in changing host-country discourse environments, yet the consequences of adverse media reporting for China’s overseas presence remain unclear. We argue that worsening media tone can signal rising operating risk and may therefore trigger adjustment across different margins of presence. Using an annual panel of 54 African countries for 2010–2023, we construct lagged media-tone shocks from the Global Database of Events, Language, and Tone and estimate their dynamic association with Chinese project personnel and FDI stocks. We combine Double Machine Learning with two-way fixed effects, conventional fixed-effects benchmarks, balanced-sample checks and an Afrobarometer exercise. The evidence is consistent with a selective-adjustment pattern. Negative media-tone shocks are associated with a delayed reduction in Chinese project personnel, with effects that emerge at the three- and four-year horizons. Positive shocks show no comparable expansion effect. Chinese overseas presence adjusts primarily to negative shifts in discourse through the more flexible personnel margin, while FDI stocks respond slowly and less consistently. The host country’s institutional context also influences the staffing response. The findings suggest that hostile discourse becomes especially materially consequential when it is likely to translate into operating risk.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Lita Alita, Diana Panke",
+   "id": "bf660191ba8eecf56cff",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-29"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Political Economy",
+   "title": "The fragmented green state: state capacity, green macrofinancial regimes, and political contestation in Thailand’s energy transition",
+   "url": "https://doi.org/10.1080/09692290.2026.2745884",
+   "original": "This paper contributes to debates on green states and green macrofinancial regimes in the Global South. It analyses Thailand, an upper-middle-income country that, although subject to international financial subordination, has sufficient domestic finance to support renewable energy rollout. However, despite consensus on the need for green transition, renewable energy remains low in Thailand’s energy mix. We explain this using the concept of the fragmented green state. State managers in macroeconomic and energy planning express support for green policies, but the fragmented state bureaucracy and contestation between competing coalitions lead to competing green macrofinancial regimes emerging. Fiscal hawks and green planners, linked to a reformist coalition, support weak derisking, including structural market-based reforms to the electricity sector. Geopolitical hawks, in alliance with state and large private energy firms, support limited robust derisking or Big Green State policies to maintain control over the power sector and advance renewables as supplementary to the core business of natural gas. This contestation prevents a green macrofinancial bargain that could support decarbonization. The fragmented green state could be relevant in understanding barriers to decarbonization in other Global South contexts.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Sirima Thongsawang, Robert Yates",
+   "id": "ce44f884b46065743b31",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-10-13"
+  }
+ ],
+ "created": "2026-12-22T06:11+08:00"
+}
