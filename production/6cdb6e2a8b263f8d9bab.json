@@ -1,0 +1,70 @@
+{
+  "batch": "6cdb6e2a8b263f8d9bab",
+  "records": [
+    {
+      "id": "bb18e277013e5e92d7e7",
+      "topics": [
+        "教育与文化",
+        "劳工与就业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 0
+    },
+    {
+      "id": "8658b1a23d5d19e758e2",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "4f98fbc959bdfbe3f5c2",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "92841d00d8e47c1ede19",
+      "topics": [
+        "区域一体化",
+        "金融与投资"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "6e4b3e284333c89b454b",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "d5a9ffcf350fbe75406d",
+      "topics": [
+        "科技治理",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 0
+    }
+  ]
+}
