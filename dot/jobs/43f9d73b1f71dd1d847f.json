@@ -1,0 +1,319 @@
+{
+ "batch": "43f9d73b1f71dd1d847f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+   "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+   "id": "687a7edf07a18339267e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US braces for storm that could bring Christmas travel disruption",
+   "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+   "id": "56bce1bdef78cf2d9eac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do",
+   "id": "17a3d7505e2ca75294fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
+   "id": "5cb239e024d018fed693",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+   "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+   "id": "a4305e51ab83c553f38d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+   "id": "ea1939414bf2e2530a60",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Dunesday' helps smash US box office record with $465m weekend",
+   "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
+   "id": "297b1d178bd646235186",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "We're optimistic about the new Spanish government",
+   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo",
+   "id": "28c0e554da2782d65a81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro",
+   "id": "335627c6af82669f0e45",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "id": "043501a2c39470314391",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "China confirms first Mers virus cases since 2015, including one death",
+   "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+   "id": "9ec720c4f35330aa7d71",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+   "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+   "id": "d44645fb9d9260716ce1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+   "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+   "id": "d8a8d224bfc15da91fd0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino",
+   "id": "c2f2e36c2011dac0fe5c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim",
+   "id": "1f613f61e600aee05aed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions",
+   "id": "68ada7c400dddd6de9b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Copper mine in Chile still spilling contaminated water into river",
+   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river",
+   "id": "575778b942f81bdacdb6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US Senate passes chip export controls amid Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+   "id": "58d1479a0f30250f44cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority",
+   "id": "fc6385abf814635ed1a0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services",
+   "id": "ef01ce7ed7b6abe07193",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+   "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria",
+   "id": "62621785cb6a311c7a84",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+   "id": "e34215aedd235c07ac0e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "西线枪击、东线挖壕，印度两头戒备",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUmx1VHJOQjBDUEtVaUYtQ0s4SmZ3TlZOVlJZRjcwRHR3WlFxbjlVeXU3LTVfLWhyQlVPX0RnQXJQZm1mMS05Sjk5R19vcnhFQ2d2NDZuVFZEWDdrckNCMkhzdXBZVEx5YzMyM0xnZkUyMlU",
+   "id": "09f3ba4cd2bfca05bc13",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "2026年度字词揭晓",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oRWY0X0hhZ0Y0SkUwMkxJXzBCRTlRUmxreVRrcy1JRzZUaE50cU1fZ1BlV2lIaWlmOTdQLXdsVTNPNG13YUtNdFIzNGg3enNyaEE4OUh3RjhkaTNwUDJiVGJKRQ",
+   "id": "7978ac28b0f2a000b019",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-21T17:30+08:00"
+}

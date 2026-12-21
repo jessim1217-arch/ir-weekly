@@ -1,6 +1,13 @@
 {
  "jobs": [
   {
+   "batch": "262df0019d42dee7797e",
+   "category": "report",
+   "count": 16,
+   "file": "dot/jobs/262df0019d42dee7797e.json",
+   "deadline": "2026-12-22T02:30+08:00"
+  },
+  {
    "batch": "bcf45af7bb7d3942c974",
    "category": "academic",
    "count": 6,
@@ -160,9 +167,51 @@
    "count": 16,
    "file": "dot/jobs/43129b4d39574d7766b0.json",
    "deadline": "2026-12-21T14:30+08:00"
+  },
+  {
+   "batch": "8a564387cdbee3762e15",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/8a564387cdbee3762e15.json",
+   "deadline": "2026-12-22T02:30+08:00"
+  },
+  {
+   "batch": "a736401f49b5eb00a084",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/a736401f49b5eb00a084.json",
+   "deadline": "2026-12-22T02:30+08:00"
+  },
+  {
+   "batch": "916ca54cc2d20ae08437",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/916ca54cc2d20ae08437.json",
+   "deadline": "2026-12-22T02:30+08:00"
+  },
+  {
+   "batch": "43f9d73b1f71dd1d847f",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/43f9d73b1f71dd1d847f.json",
+   "deadline": "2026-12-22T02:30+08:00"
+  },
+  {
+   "batch": "0c86e6fcfca700dcba87",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/0c86e6fcfca700dcba87.json",
+   "deadline": "2026-12-22T02:30+08:00"
+  },
+  {
+   "batch": "a97ff4ad8a6912027d7a",
+   "category": "news",
+   "count": 20,
+   "file": "dot/jobs/a97ff4ad8a6912027d7a.json",
+   "deadline": "2026-12-22T02:30+08:00"
   }
  ],
- "generated": "2026-12-21T02:44+08:00",
+ "generated": "2026-12-21T17:30+08:00",
  "lastReview": {
   "time": "2026-12-21T04:18+08:00",
   "accepted": {

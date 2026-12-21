@@ -1,0 +1,319 @@
+{
+ "batch": "8a564387cdbee3762e15",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975",
+   "id": "825e453ef86b12aa5329",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329",
+   "id": "ed35c6df78d65c5012f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+   "id": "b8cd772a9b70507b71b4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak",
+   "id": "28cc4df13d554bef65fc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank",
+   "id": "5bb1b8cbd511db981403",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk",
+   "id": "de854ca04860cf3b4cfd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says",
+   "id": "e1925943dc3559a69e61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea",
+   "id": "64ef5661fbfa5726928d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34750042",
+   "id": "c28a769bdee87567bf2c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+   "url": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
+   "id": "c3d19344e5368772047f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iraqi, Kurdish authorities strike international borders deal after tensions",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN",
+   "id": "21556ca854a6679845cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Lula confirms Audo Faleiro as Brazil's next foreign minister",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQWlnckZYWmtVeWk1UVVDMjRLZWZrRzgzdnhFVkV2R2Q0dGxNNzFueVBwNkZVd3JXQTZSNkhVWkVJdldHYk1kMHdYcmVHVjZWWkZpTjZGalBycVNrVy1IWG9ZX1F2aHhMYVBUWjVPM0tTTndRVVBMT0xPZEtqNTNxMlVRLU5aSTg2d1g2aGtVRUNSRHlvcmxHXzdlbmZCd2x1WjFhdFRPOXg5bnM",
+   "id": "ffefa3cb16576802a784",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "id": "d582f36041b8179efca7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "A Deadly Virus Nears a Megacity",
+   "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+   "id": "e58111492f1cb56baa8f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+   "url": "https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267",
+   "id": "1bde454e3368d9247ab4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Rebels seize town of Sange in eastern Congo in latest advance, a local official and residents say",
+   "url": "https://abcnews.com/International/wireStory/rebels-seize-town-sange-eastern-congo-latest-advance-139075126",
+   "id": "b95f3d23059f41b6efaa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml",
+   "id": "bf2a053cf6053f9cc34b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本多处住宅发生火灾 已致5人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752150.shtml",
+   "id": "599426de69fa8d371733",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+   "id": "0b1c8c4bc2d418d55b94",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "为节约能源 伊朗全国政府机构将暂停办公一天",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752144.shtml",
+   "id": "277f82024fa8759cb520",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "伊朗政府机构将暂停办公一天以节约能源",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854654.html",
+   "id": "9b6b8e43d502b6e67b0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister",
+   "id": "e472e1fcb16345c1082b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase",
+   "id": "f95ecbaf197ae12746fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Local New York governments sue Trump over Lake Ontario name change",
+   "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change",
+   "id": "564ca43d3c9c5846db2d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-21T17:30+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "916ca54cc2d20ae08437",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "吉林日记·第二天： 零下17度，早餐摊前依然排着长队",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854957.html",
+   "id": "6f6f5536612ed0b54b11",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“日本正抛弃和平国家理念，滑向军事扩张路线”",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854616.html",
+   "id": "4ffdaa47a2fb1d1cd7a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "老挝仿制药产业的崛起与隐忧",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854870.html",
+   "id": "ead8d2ac6cbc9907d357",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以新总理称短期内不会撤出加沙 哈马斯斥责",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854878.html",
+   "id": "d4d85c0678dfb25095cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "为全球发展注入信心与动力",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854614.html",
+   "id": "87ce2022621dc0f0d058",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“继续倡导开放贸易和包容发展”",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854613.html",
+   "id": "e910fa43e490f6660648",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“俄中教育年”促进两国教育合作",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854962.html",
+   "id": "7821043b00b41b38a61d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国创新生态为创业者带来广阔机遇",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854968.html",
+   "id": "5f93ed575410a6bd152d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美参议院拒绝推进国防授权法案",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854830.html",
+   "id": "803118b79dd0466edf5b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴西总统卢拉宣布新外长人选",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854781.html",
+   "id": "f0f5488dd31431f5e9a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本中小学校园霸凌事件数量创新高",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854827.html",
+   "id": "da0eb9ef5e88f09f0d44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "法国确定戴高乐机场旅客附加税额 用于还贷",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40854853.html",
+   "id": "0fabf9dd6e3d19554c66",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中美青少年相聚湖南芷江",
+   "url": "https://www.news.cn/world/20261221/febf19743a474d18976a970a6ac3b2b7/c.html",
+   "id": "6ebea918127cff317a04",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "出海图志丨中国新能源汽车出海巴西 助力中巴合作“加速跑”",
+   "url": "https://www.news.cn/world/20261221/1362443a306548cf99876f410b9e03c2/c.html",
+   "id": "a27e7dca8dd93fd8e96f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "从“中国游”到“中国购”——韩国人的消费新选项",
+   "url": "https://www.news.cn/world/20261221/32799bcd3baf43f48ecbb79e79b12da6/c.html",
+   "id": "c8e3c14b8e871be7e8f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：以新总理拟22日与特朗普举行首次面对面会晤",
+   "url": "https://www.news.cn/world/20261221/407c8902caa54da1b9076a17d98f12a3/c.html",
+   "id": "38b96ab023abd23bf752",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "菲总统马科斯提名参议员索托担任副总统",
+   "url": "https://www.news.cn/world/20261221/3fbde759042d4d01a3b1334c8da509f3/c.html",
+   "id": "e472de2446bbfd811572",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "马来西亚国民阵线宣布不再支持团结政府",
+   "url": "https://www.news.cn/world/20261221/a94d288fa77c4036965ff03ea2f85d3e/c.html",
+   "id": "6d609d90561312d26dcb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "韩国国防部：近期韩美磋商未讨论驻韩美军撤减问题",
+   "url": "https://www.news.cn/world/20261221/0b2422584ac04a62a107d17fc08ee765/c.html",
+   "id": "3902b37b23b6745b1e39",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "“欧洲之星”高铁发生数据安全事件",
+   "url": "https://www.news.cn/world/20261221/afbf97bae2f64a6f88c03e978eada7f8/c.html",
+   "id": "54040b70463b4da5bf87",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以防长：若哈马斯三个月内未解除武装 以方将采取行动",
+   "url": "https://www.news.cn/world/20261221/d8f0d9cfd0dd4733bf7fc713453d2b7c/c.html",
+   "id": "2da9700921f539bae308",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "巴西总统卢拉宣布新外长人选",
+   "url": "https://www.news.cn/world/20261221/83ea196207fc46219a63650dcf35b6ab/c.html",
+   "id": "bf358d74fa2d6f90563a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "黎首都大规模集会抗议政府措施并要求驱逐美驻黎大使",
+   "url": "https://www.news.cn/world/20261221/c268936bea8f4e5b82e65266bd81bd8b/c.html",
+   "id": "c412e72fcd3efb8501c0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "世行上调2026年中国经济增速预期",
+   "url": "https://news.cctv.com/2026/12/21/ARTINYFMIrUOnG8TjbU2u9gL261221.shtml",
+   "id": "333aa2f4b8f41f4c1e35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-21T17:30+08:00"
+}

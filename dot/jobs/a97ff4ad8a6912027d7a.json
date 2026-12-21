@@ -1,0 +1,267 @@
+{
+ "batch": "a97ff4ad8a6912027d7a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+   "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+   "id": "3794d5d4071dff48b1f3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Key partner in Malaysia Anwar's government pulls support, ministers to resign in major blow",
+   "url": "https://abcnews.com/International/wireStory/key-partner-malaysia-anwars-government-pulls-support-ministers-139084236",
+   "id": "5c7cf0184ff45c4dfaeb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Philippine president names senator ally to replace ousted vice president",
+   "url": "https://abcnews.com/International/wireStory/philippine-president-names-senator-ally-replace-ousted-vice-139084674",
+   "id": "75e1f4785608084389b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "日本高官亲自上街巡逻，美军照样酒驾",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TaEkyQmVuaDlfeWFKOGFXUkJ0VEdhMk96SlVQUjA0VTdNaHZKV05hdGlJdjBhZkFSeUZTMXdlQURHRDVMU3VMc0xJdEdLbGdfR0JjQnVodVdfenJkYk05R0I0RExsYXpfU0NDQmhaSlBXZ2M",
+   "id": "4e465501bde67c691b35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pakistan says four nationals killed in Iran",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw",
+   "id": "ca58de6671212d2fca88",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cyberattack disrupts Libyan state websites",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc",
+   "id": "b976e237461f8a486027",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US Senate Republicans cap judge approvals race with Trump's appeals court nominee",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVGF1WWxvZnZ4S3ppMXh4OUJVWnNRVEMxX2NJLXBaSVM5cFZsVEsxV2NJUjE5Vm1rSmZvcWpwMTl5Vm5tMVBEMDRIaVkyVmhXeF9IOXMtcXdMdWtILTVpZXJQSDR3ZnBBZGVCc0lWY3lueDYyZGJ1N016YlVjVktROXdBQXFTTURhbFFWM055YTcyWmhHVmU0b3B1aFczOTRJTzh0WnFwS1ZSTUNRdzIzN2M3TmF0czU1LV9kbHNGUWJQbnc",
+   "id": "505fa4585edd1b1a1a3d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "星巴克卖股权、汉堡王易主、Tims也要找外援，洋品牌怎么都撑不住了",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFZEdjZXpzdE5mMmpxTTNxSzl5M3JzSHk4U2xqTThybDNoOThBNXUtS0NQWTBCMklMQ3hscS0ySGRuVVdfSEtHcGRicE43RlVTdklyVTQ4UjFaM2hVV2c4Wnp4UVk",
+   "id": "50e4767a01ed14aca00e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "记者手记丨美伊冲突与卡塔尔的思考",
+   "url": "https://www.news.cn/world/20261220/e6b76f4f9f7b4ee99feec398451dac5f/c.html",
+   "id": "0b8cd6f620f52d82f992",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：美国国防授权法案未在参议院通过",
+   "url": "https://www.news.cn/world/20261220/b1251010ed714d5fb18fca0f9ede38f9/c.html",
+   "id": "c1a52e04703d59e193af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "从迈阿密之行看中国元首外交的格局与担当",
+   "url": "https://www.news.cn/world/20261220/a01492ad4cd646adaee71ce24ec373bd/c.html",
+   "id": "32cc67e22f0226de8717",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "列国鉴丨记者观察：老挝仿制药产业的崛起与隐忧",
+   "url": "https://www.news.cn/world/20261220/d018848ab33a42d992ab810669bcc4d4/c.html",
+   "id": "ee7cab01da6f6af264bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "三十载中医援纳：一座跨越山海的友谊之桥",
+   "url": "https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html",
+   "id": "97a8889581d8e158ceb3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美参议院拒绝推进国防授权法案",
+   "url": "https://www.news.cn/world/20261220/3f37c5bc190742b6a3847f8210a5be87/c.html",
+   "id": "1229e6d5d4625da58e1a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "乌国防部长证实乌军袭击克里米亚大桥",
+   "url": "https://www.news.cn/world/20261220/58912426369a4f53b351fc820f9e99dc/c.html",
+   "id": "33a285f7595a53b03d4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "记者手记丨何以为家：阿富汗返乡者生活重建之困",
+   "url": "https://www.news.cn/world/20261220/2153dea81c04449c88d57dada5d015d6/c.html",
+   "id": "9cddf865e73c68b8a643",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Pakistan and India in diplomatic spat over border killing",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTV5QWtXeGF5cXhIQVBfZGMxX243MTJRNGpoS1liU1o2Y0YxWFlCcVlvTlg4Y0g0N1hpUXpsYlI3di1Mek9QR1dPUFZHWWFPeXlNOTF1NXBUYnRQSlJhU2dTV0ltekkxTXdhd2FpbDZzTGFrU2ZkbmpKRmswU0RwTnN5a1VNZk9mM2RsbXotNElzN2dwUmpRcXBBcnQybVdrZE0tcGZMUENCQzZSVG5jUUV2Y1I",
+   "id": "9c23d53e7e3010ab3b53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "A new rule bans sexual relations between US senators and staff",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0YyXzgzZ0w3WXhVLUJndUhBeTVGaXVHMm9tRTMyT253Q0hRM24yT0liSTVINTdVMU82bkc1am1jb2ZPdmpsZGRWNnFVVlJpU2pfMnZ0eElKOElmUjVuN1l4RFZPT0FrOFAtTF9WLXVPTWl3Tm1vNS1LdzhXdjR6cFhyNEdlSHluczQydWpQTk1vazU3",
+   "id": "ce23f722b7eccc094648",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ",
+   "id": "96e057b08754a5c5b590",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "They’re not NOT running: How to decode what potential presidential candidates say",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuS1B1NE5kR1B2YzNMMjZDQ0JNMFozMTRpM1pQbWRtcmNrZFY2VExNejhaSlIyQzZuRVo1VTctZjdTSGF1VUNUTXBSYlM1WGZDXzdweTFWRGdfZlZiS3FjUjhnOEtwYVgxc1hidDdkSUt1aVctZFZF",
+   "id": "5f3bea8240143f44bbba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-21T17:30+08:00"
+}
