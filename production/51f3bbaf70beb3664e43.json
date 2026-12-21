@@ -1,0 +1,93 @@
+{
+  "batch": "51f3bbaf70beb3664e43",
+  "records": [
+    {
+      "id": "c0d620b5f6020e01f4ef",
+      "topics": [
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "KP=North Korean"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "67438acd8bd51022cc01",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "南亚"
+      ],
+      "countries": [
+        "LK=Sri Lanka"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "8e6a30b37cde7407a711",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索"
+      ],
+      "countries": [],
+      "kind": 0
+    },
+    {
+      "id": "f5d021899df1504d3ae2",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "GB=UK"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "c244255a5744683970bf",
+      "topics": [
+        "传播与舆论",
+        "国际秩序与战略"
+      ],
+      "concepts": [
+        "规范扩散"
+      ],
+      "methods": [],
+      "regions": [
+        "欧亚大陆"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7616510226b78be02182",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
