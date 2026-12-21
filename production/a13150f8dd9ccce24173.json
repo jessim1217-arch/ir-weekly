@@ -1,0 +1,42 @@
+{
+  "batch": "a13150f8dd9ccce24173",
+  "records": [
+    {
+      "id": "998c8b1b39eb3425f77c",
+      "topics": [
+        "外交政策",
+        "能源与资源"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 0
+    },
+    {
+      "id": "b3c05c36357288df2c18",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "93dbf83c7dc731730b22",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
