@@ -687,149 +687,6 @@
    "eventChecked": true
   },
   {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml",
-   "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855324.html",
-   "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855273.html",
-   "title": "元首外交领航向 中吉合作启新程（大使随笔·大国外交·2026年度回眸）",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策",
-     "大国关系"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855271.html",
-   "title": "看到了中国保障人权的具体实践",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855270.html",
-   "title": "中国智造加快进入中东市场（国际视点）",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855269.html",
-   "title": "以团结与责任为基校正全球人权治理",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
-   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
@@ -844,260 +701,12 @@
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
-   "title": "Two polar bears killed in Iceland after rare sighting in country",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
-   "title": "Greenland's PM says plan made in case he was seized by US",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
-   "title": "Why Canada is asking citizens to keep cash on hand",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
-   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
-   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes",
-   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case",
-   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
-   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action",
-   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
-   "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people",
-   "title": "Sudan gold mine collapse kills at least 30 people",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34757288",
-   "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34757278",
-   "title": "安理会通过决议，推荐波拉德担任联合国代理秘书长",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34757182",
-   "title": "荷兰沿海海平面上升速度加快，超过预期",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34756831",
-   "title": "俄对外情报局局长：英法正准备迈向对俄战争",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -1109,12 +718,19 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "军事议题",
+    "国际安全"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -1126,12 +742,19 @@
    "kind": "news",
    "tags": [
     [
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "军事议题"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -1148,54 +771,12 @@
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ",
-   "title": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "军事议题"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms5YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR",
-   "title": "US House of Representatives approves chips export-control legislation",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE",
-   "title": "Trump imposes 100% tariff on US anthracite coal imports",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1207,13 +788,19 @@
    "kind": "news",
    "tags": [
     [
-     "国际组织",
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1225,153 +812,19 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdzdWSy1QLTVZOXVaalhidnM5Y2ozWWdPbGN0OER6V0F5eWZwLWlTVm9VZi00LWRIRVBSbzhGdUw4R0c3RzNYdkoycWdaNS1qVk1ybVZ6WE9OZ2gtNndCb2hwdnlGNFBoX29na1NzMElrUEhVY2xQTmM3eHNDUllJbUVUMi1MalkyaGlxZ0dnOU9jdG1OUTU1d3pTbzVEdWtra0d5eVozcUdkTDY3a05kT0JnSQ",
-   "title": "Vance-backed plan would let states pay married parents to stay home with children",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS0Q3b3FVZkVlWUdyV19SbmJZMHllWUt2ckswRlNTLTIwVmpOYllheEpJNUNVcjZwV1d3cXFCbUh1bGRnWHF1RHhBUUdaVjBsV3NrLVJQUEJBcUh4YnZKMG5NZGJrTWc4YTdNa3ZMUTRoNDdwUHNFY2x5UnV0dW4yZXlRNVlqb2lPX3VEVjc0NlRSb0JxMGNmZ0dUZlBxOVd3R2o5YVFRbS1UTHgz",
-   "title": "Ukraine's Zelenskiy could face new challenge from rival Zaluzhnyi",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnczV2Vla1hhdXlaNzQ3X0E4X2FoSV9pd180NVhvVDJfeEg4MG9jU19RVVlnZ1hBUE53X2w4SFBYNXk3RTVPY0lzZ0ZTUWI2eXVEZE14MHhfM3ZXY01QZjVaZTJkUzV5MHNYTzRnWGtURUJqSDBNX0FrUkQ3VWh0MHNmSnMyRUdnX1VCNnE3ZUZURnQ0MmRLUjRtdGxEMHZxRkR6ZUx1cFJwRWVHVEx0RlJaYy13Q25qYlRCcnNKYXAxbHBISDVacXg5N2FrN2c",
-   "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ",
-   "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakE2NzZidzJnOGN4T1FVeWd5SFZaZnM3WDVTbnZleFVpQy1UUFhyMzRqUDhhemtOM1NQMVo5OU5pbjVDZlhPRjhDTmh6MExlUjZsUXRPODFSa3ByOHNBdDBTYUcyOFI2eEh4YWpGTS0tVkZXY3otSGJPbzhwaU5BcnBKNUJqM1NkVDZramNIQjBucE9oU2xEcURHMXVZZU9uS2NOQlNhU01KVjRPQUpIZ3I5SG94dHFTcW1F",
-   "title": "Nearly 4,000 unaccompanied minors stranded in Spain's Ceuta, government says",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
-   "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
-   "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
-   "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
-   "title": "America’s New Grip on Cuba",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1382,26 +835,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/irans-regime-under-pressure-bessent-backs-striking-truckers-amid-trumps-economic-crackdown",
-   "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "国际安全",
+     "外交政策"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1413,12 +860,19 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1429,11 +883,18 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "政治暴力与恐怖主义"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "政治暴力与恐怖主义"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1444,174 +905,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/greenland-government-prepared-us-capture-prime-minister-venezuelas-139095556",
-   "title": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/lawmakers-east-libya-appoint-powerful-generals-son-replace-139095071",
-   "title": "Lawmakers in Libya appoint general's son to replace him as chief of self-styled army",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
-     "军事议题"
+     "外交政策",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "科技治理",
-     "冲突与和平",
-     "前沿科技治理"
-    ],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "外交政策"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "WIRED",
-   "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
-   "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "MIT Technology Review",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXlOR0dJU1JtdWlCYnRoQ3lxeHo4ejY2dWFZREpKNTc0MWo0Zjl3Nkp2bGFCNkE4RmF6VXIzY2lVYW9Eb3ZONW01d3hZTmRjZno2clBhNG5GeDBadmV2U19GUGZfeTdiR2g0cHpBOXFaMkRVTTFlS2ZVZ2VNSW03MDVFalF2U25kOEo2ekcza29BYktNTWxUelJUWdIBoAFBVV95cUxPQlc4QTYwSW5Nb1dBY1Rsa3FWVWw0aWlEUUhkU0pKa2VZbENjTHZSai1OeE5IZHVNZTVVTnJYbEZQclNJMHJ3TDVqMWJ1Tk9PTWhvdEVZZUM3c2hITkVpNWZvMlA4bE9fTHNVcjNEUFNsQ1l2YkRSUS1rNkdwQ0hpVUhMNW1iSVQ5RkhkdnlodENWTGJLdEotQ3J3Q2VqOHFf",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752715.shtml",
-   "title": "雪茄味还在，文件全没了！以媒曝内塔尼亚胡卸任后办公室被清空",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
-   "title": "主播说联播丨日本“再军事化”狂飙突进，必须遏止！",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml",
-   "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml",
-   "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml",
-   "title": "日政府规划新增自卫队部队及基地 系列动作危害地区安全",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -1623,572 +930,20 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752737.shtml",
-   "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml",
-   "title": "美媒：黄仁勋致员工年终信中再次致歉 承诺全力以赴重赢信任",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml",
-   "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752695.shtml",
-   "title": "塞尔维亚前总理武切维奇被捕 是反腐清查还是政坛交锋？",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752688.shtml",
-   "title": "美明尼苏达州候任州长克洛布彻宣布参议院席位继任人选",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
-   "title": "安理会通过决议 向联大推荐波拉德为联合国代理秘书长",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752670.shtml",
-   "title": "美“星舰”再次实施第16次试飞 发射塔成功捕获助推器",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855595.html",
-   "title": "吉林日记·第三天：“冷”与“暖”",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855428.html",
-   "title": "巴西中国浙江商会在里约热内卢维迪加尔贫民社区开展慈善捐赠",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855427.html",
-   "title": "印尼卢比与离岸人民币本币交易框架正式启动",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855583.html",
-   "title": "紧张关系缓解？伊拉克中央政府与库区达成妥协",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855625.html",
-   "title": "展现应有担当，为全球治理谋动力",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "全球治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855623.html",
-   "title": "中餐出海，如何把好味道做成好生意",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855581.html",
-   "title": "缅甸澜湄农业项目启动",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855587.html",
-   "title": "日本\"安保三文件\"落地 历史警钟再次敲响",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855506.html",
-   "title": "英政府人士匿名批评国王 伯纳姆表示将彻查",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855493.html",
-   "title": "厄瓜多尔总统:许多家庭因厄尔尼诺\"失去一切\"",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855495.html",
-   "title": "马来西亚国阵重申不再支持团结政府",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855556.html",
-   "title": "法国外长进入加沙地带",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855588.html",
-   "title": "美媒：欧洲对美国隐瞒涉乌克兰作战计划情报",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855586.html",
-   "title": "风雪致美国华盛顿州大范围停电和航班取消",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855584.html",
-   "title": "换届在即 美国会共和党人“批量”批准人事提名",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855567.html",
-   "title": "阿联酋发生客车与卡车相撞事故致12人死亡",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261222/b2a7dcc765f14bf3ad0e569126f1dcf7/c.html",
-   "title": "当波兰与中国游戏玩家走进彼此故事",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261222/b0fe502638c348baa2d2994a727821ef/c.html",
-   "title": "安理会向联大推荐联合国副秘书长波拉德为代理秘书长",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261222/52e499d81ed444f6b4f5e641ea531843/c.html",
-   "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261222/c535aa5eed0246869c7cdf9475cad860/c.html",
-   "title": "美国务院批准近135亿美元对沙特、加拿大和英国军售",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261222/dfd55470c0164dcfb824c98f952a22aa/c.html",
-   "title": "墨西哥总统：反对任何针对古巴的军事干预",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261222/91c399759e9147d28d072a8c68ea055d/c.html",
-   "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "央视网",
-   "url": "https://news.cctv.com/2026/12/22/ARTI4XRIZk1fxPC9qD2dLJO8261221.shtml",
-   "title": "国防授权法案65年来或将首次受阻 美国两党在争什么？",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-   "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "移民与难民"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets",
-   "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
-   "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks",
-   "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty",
-   "title": "New York mass shooter convicted of hate crimes, may face death penalty",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
-   "title": "UN Security Council recommends Catherine Pollard as interim chief",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -2205,37 +960,15 @@
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe",
-   "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-   "title": "Poland detains four suspected of Russia-linked arson plots",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-22"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -2253,42 +986,17 @@
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
-   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya",
-   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -2300,122 +1008,23 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iQ281dDNWc2pmQzAyVVR0SUlpSmlQM2tic0lsV3RVa1VvajNtSndIWXBKMTk5SkF4cFV2T1BELXNWbWc5VFk0T1BfYWRhQnNxSF9saC1NS1hNN3gyTDdmOHBXTXB1Q2Ji",
-   "title": "薛凯桓：最令泽连斯基不安的那个人，要回来了？",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YRms3c0hIbU5sVTJfWGdhOHNTM1QyOHFIWk0zMks3UmJIaDdlS3Q2bGdTemMtYjlGYlMxZ28yQ2NnQTh1UUEyOVBDZTA1Z2FJMzN1Q0FnYUh2d0xWanRGeTM4VjVCLVRmVTBscjJQbkw0UTg",
-   "title": "意大利西西里岛小镇出台新规：禁止在黑手党墓前拍照，违者罚款",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34759226",
-   "title": "美众议院通过法案：禁止对战争、暗杀等事件下注",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
      "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34759052",
-   "title": "厄瓜多尔“灾情惨重”，总统表示许多家庭因厄尔尼诺“失去一切”",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34758292",
-   "title": "联合国或迎史上首位女领导人，获推为代理秘书长的波拉德是谁？",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34758338",
-   "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34757819",
-   "title": "以色列新总理今日首度访美，以官员透露其“不会作出无法兑现的承诺”",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -2432,74 +1041,12 @@
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4",
-   "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "军事议题"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ",
-   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "经济安全",
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
-   "title": "Asian shares drift as US chip curb sours AI mood",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr",
-   "title": "Crypto exchange Binance reports $3 billion profit in 2025",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -2511,27 +1058,23 @@
    "kind": "news",
    "tags": [
     [
+     "外交政策",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ",
-   "title": "Gold hits near three-week low as US rate hike bets weigh",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "外交政策",
+    "军事议题"
    ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "外交政策",
+    "军事议题"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -2542,90 +1085,24 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw",
-   "title": "Indian shares open lower as consolidation continues with oil above $90",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E",
-   "title": "UN Security Council recommends insider for caretaker leader after deadlock",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
     [
-     "国际安全"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE",
-   "title": "North Korea adopts new measures to bolster nuclear forces, Kim says",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp",
-   "title": "Dollar holds ground ahead of key US inflation reading",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw",
-   "title": "Families' patience wears thin as India coal mine rescue enters 10th day",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -2636,11 +1113,24 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "外交政策",
+     "军事议题"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-22"
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "外交政策",
+    "军事议题"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "外交政策",
+    "军事议题"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Associated Press",
@@ -2653,27 +1143,18 @@
    "tags": [
     [
      "国际安全",
-     "军事议题"
+     "外交政策"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-   "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "外交政策",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The New York Times",
@@ -2685,27 +1166,23 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
-   "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -2717,106 +1194,23 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
-   "title": "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "What Trump Should Do With His Final Two Years in Office",
-   "url": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "What the Next Congress Can Do About Trump’s Tariffs",
-   "url": "https://www.cfr.org/articles/what-the-next-congress-can-do-about-trumps-tariffs",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
-    [
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Ten Most Significant World Events in 2026",
-   "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Ten Anniversaries to Note in 2027",
-   "url": "https://www.cfr.org/articles/ten-anniversaries-to-note-in-2027",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "How I Got My Career in Foreign Policy: Elliot Ackerman",
-   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-elliot-ackerman",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -5725,119 +4119,6 @@
    "eventChecked": true
   },
   {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tY2ZmWk5NeW1JZXpOOWJkeTQ4dkNSNXFtUm5OcU1vR2JDckhxQjRENHRJTlFscWFnSGJuN2xUZEVqeTNsWmdXYUxiX2xlX3BwTHphUTVkQi1CdVc2QWFvTE53QVg",
-   "title": "“‘AI+游戏’赋能古籍文物数字化，关键是内容协同”",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkxPOHBoTWFPOEZ5a21MUmFvSGtwdHBoTllJQ1plTG80YzhBMnpHbzV2cVYyeGN2OC1uVHZHR1c3c3dqUnBoSkFoUW9zMFlOaTVvQmJoYnJOUFdYRlhJVkJHM09WVGctUWtSaEs4T1I4eGltX1BWbDh6X0lCR0Y5WklhMWJPUGxWZ094OXBZWlEycTlYT0hYT1hjU1ZMLUFJdWsxQU51WV9OS2d5eXFMamdoaXg",
-   "title": "Spain's PP to lead both houses of parliament after agreement with far-right Vox",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/9e53c5ef3a914eb09e9801cf1bd788ba/c.html",
-   "title": "以媒：内塔尼亚胡连文件夹都没给艾森科特留下",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/f1f042e104a94eee811c7d356b99f94f/c.html",
-   "title": "中国海军“吉祥方舟”号医院船访问肯尼亚",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/e9607c5eb7a5457cb8c6eb7387987042/c.html",
-   "title": "新华鲜报｜非洲驻华使节安徽行：探寻中非合作的广阔机遇",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/5d29e9cb851948de85d78ad6499356cd/c.html",
-   "title": "俄对外情报局局长：英法正准备迈向对俄战争",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/2720efcd704c4d7a83de84a942362e39/c.html",
-   "title": "马来西亚总理安瓦尔宣布改组内阁",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "source": "新华网",
    "url": "https://www.news.cn/world/20261221/5fa1633a7de846f7af53032c65a2d4f7/c.html",
    "title": "遭内塔尼亚胡点名抨击 以新任安全部长成刺杀目标",
@@ -5846,123 +4127,22 @@
    "basis": "栏目目录",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/9eb13b9841cb4cf2924b54d5bf8222b9/c.html",
-   "title": "黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261221/e916c547d82d4385b3af88636a516968/c.html",
-   "title": "新闻分析｜AI炒股，真能“稳赚不赔”吗",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTlpHOEg4Q2tuM0JNVUYwb0xUQlNZOHU3MTFnbUplMlZsdThvc3A4dk13VGU4ZDFGdzFQSE45d0pFbkkxR0NTbTRJbU9INnhBTS1hckd4VTNIc2lQQ3ZRWXJmblBZUkhnSHJTeU1icTFoMGM",
-   "title": "想找中方谈，日本关西经济界访华团抵京",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTFaSGktUUFFdzdSTmlySmRXczY1b0RSZjdHTjZPNHcyUzZWRUFIRnVEaW1TQkk5OXNHaGtSdER0SGhualRfVy1PWm0yNElOY29ZYXZ1cElwS2lmbzV4c3ZULU5GazZjeXhlVlM0am1JQTVZSm43c05QOXhla1ZZRk5RNUZoREVuaGFLRWtYR1FjejFWUlZQd2pFeFpHN3dCb1IxazIxVFU",
-   "title": "Argentina receives $1.8 billion from China swap, minister says",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU29mZlBvUFZuenFzX3V3dTZ6QlB5c0ZVSmRhbWk3U09EUW9NUFdPREJrdVZrdk5MOHY2NElUdC10ZkhGVWl0d01XQTFEbDI2RGU1Nm00S0VkcnhVTWlhM05sS3BtbEVxSEpDTnNYN1ctSlgyZnNNdnl5cllyLVBjSmRTTkJjZw",
-   "title": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
     [
-     "国际安全",
-     "军事议题"
+     "政治暴力与恐怖主义"
     ],
     [],
     []
    ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Japan’s New Strategic Documents in Context - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rTjh1bjZDQk9hR0ZGanEyXzh4TGc2NGhLeEl2UU1YQ0ZRdUd5RURMN2tyTWJaYjU2NmF3ekN6c2hWMnFKUGlqVlFhVElHVzFaZGM4TzBoWFBHNnBlVkNyZHhNSjZjdldYektnZGI0MDVfMjhYUkFn",
-   "source": "CSIS",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-22",
+   "newsTopics": [
+    "政治暴力与恐怖主义"
    ],
-   "seen": "2026-12-22"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "title": "Industrial Base Trends: 2026 - CSIS | Center for Strategic and International Studies",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Yy1ZTGxlQ3pZTTNyaXZJQnBXVTVUVjRwbThhTlZ1VXp4dFR1dnVjWG54SDU5R2hQcVBnaTQwYTdteV9iTDZOZ09ocGxRblMwYlNEQ3kzalUwS25mVWJOakRVaFdiRkQw",
-   "source": "CSIS",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Terms of Connection: A New Large Load Energy Strategy - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYlJqMDR1U3hHalJmM1Q2MUxQQ05IZktRM29WSDhoQmFwV2FScTJIZjBSRlFxb3pMd1lGRzFZRkpIaWFuSFZZakNsZW9XNVNwcmVId3huWG5IVnhtampGZXJYQnJUNDhXZUllM0loelJPTDNka3BqdVlOYVpSU2VrWQ",
    "source": "CSIS",
    "month": "2026-12",
    "date": "2026-12-21",
@@ -6012,104 +4192,6 @@
    "seen": "2026-12-22"
   },
   {
-   "title": "Türkiye’s Outsized Role in Libya and Implications for U.S. Policy - Carnegie Endowment for International Peace",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E",
-   "source": "Carnegie",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Twelve Global Affairs Stories That Defined 2026 - Carnegie Endowment for International Peace",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT05ER0ZCVDdIZUF0VllDQnplMDdVTVh2ZkRseEVxVnU1Z1dsZ3c4Wm9TRzNzR3hLT2NMaWZpU3FSZGdXUUtLa2otei01cmhCbHNQUk1Jd2ZiRVo0NGoyckh0ZElNNTI5RlJPUDNLYlFyb0ttVi1IVkpSNHo2M1B1TzhKd1d2WkRveGc",
-   "source": "Carnegie",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Aging Smart: How Korea Is Using Technology to Meet Its Demographic Shift - Carnegie Endowment for International Peace",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzNXM0oyZ2FEcU5JM1dWTmxHTTdENnVCM1BJWTdEdXItSV9qeG4xX1E1NXZHSEtMbWxRdWlQcHMxaFdtMjdkUk1ZcG9Oc2lXRXRDX2JDbzJMMEJBTDZreHk2S19jcWU3cThMamxzR0VyWFRaMzllTndNVnp2R2stdmx3eUlYNXV6RTk2Vi1tcDRNSHI5b3NmTl9FakhwOUtsVE1UR0IzeTd3QXRRc3NablM3a3J5Q2hub1E",
-   "source": "Carnegie",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "The Tricky Balancing Act of Alawites in Lebanon - Carnegie Endowment for International Peace",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkZ0ck9uN2g4RE10QldRbjRVQlg4M0Q0Y09GN3dPOTBpWm12UWZrTG5HMjZ6Mmk4RG5HT1lGZDZrYUFxVWxBUGlrdHh0T191R0p2Z1FQcG1yNk9SUzZ6VDQyOWJJdVN2aU8yWlpIaXFrS1ZlTlNnTUxneld4NzBhem9HNEdaQS1KTGhqU3NucmFyRHdvbzNubkxXa0p5MS03Um1lNTlR",
-   "source": "Carnegie",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Stricter School Cell Phone Policies Linked to Broader Student Benefits - RAND",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0FNTjR1d2ZKc0J2LTZaa0hrcFRCUWU2V2JKYlphWDBBNENEb0xKUnhmUGtmVUFteTVWbUdiekw4WmhXNWlUdVNEYjliSDFMSTFlcV9CaHhZX1JZVVpKWVp1R0oyLTFzTGhGcmNncFkwd0lNWUNFdmJwbUROOGlWSHlTWldRRGJTeFNRczl1b19jZlFFWFJPMm5kT2FYekk",
-   "source": "RAND",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Why Sleep Belongs in the Conversation About Incarceration and Rehabilitation - RAND",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRDVtdzRPSV9JWnlQZFpqSHhDa1ZxekloQjVlQWNiVkg5RGhFc3k5cWxWSTNqWGtPM0Q5bEN3cF9MSjBzeGF6dHR5bnJuTFpTU0JDQ3ZoelYzcGxUNjVya01pMHFNeDBmZ3RocA",
-   "source": "RAND",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "Tactics and Training for Rapid Sortie Generation - RAND",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsNDZwVzVqR2ZrS0hoWTFMTlZmMm84NlktcWhlN01ONmJmZ1dlcFlyRHJVSEc0Y0ZsMkJYOG9ZNDhnX0l1alR4SkdhMFR1Q09NWnRRZ0ozRGI1c1phN0k2c3NQRQ",
    "source": "RAND",
@@ -6119,57 +4201,6 @@
    "kind": "think",
    "tags": [
     [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Factory setting: How the EU can make its India deal work",
-   "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/",
-   "source": "ECFR",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "发布日期",
-   "kind": "think",
-   "tags": [
-    [
-     "区域一体化"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession",
-   "url": "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/",
-   "source": "ECFR",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "发布日期",
-   "kind": "think",
-   "tags": [
-    [
-     "区域一体化"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Systems over strongmen: Why Europe must fill Libya’s diplomatic vacuum",
-   "url": "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum/",
-   "source": "ECFR",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "发布日期",
-   "kind": "think",
-   "tags": [
-    [
-     "外交政策"
-    ],
     [],
     []
    ],
@@ -6208,21 +4239,6 @@
    "seen": "2026-12-22"
   },
   {
-   "title": "Turkey-Azerbaijan Rift Puts ‘Two States, One Nation’ Under Strain - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3BiMkFiRTNuNExKVEt1VGxraWl0NGR1bzRXMlhNWV9LaVV2cVNvUTV5bFhsWVd3YUxqbXA4ekhhTGRnV0VXSXNrYUVSZnRSV2VTRHRTYXZJUndBRXFubjk0SWRXb3gzTVRzVXc1UEsyZ0J6b2pyZDIwSVV4T3NnUW1JbGZfeV8tTG0yLUgyN2prUUQzWHpOa3A1SEw",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "William Armstrong - Royal United Services Institute (RUSI)",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFTTJ1eVd3MWR5ZVZmb191TVBGdTZPbVBtMUh4cGxkZDh1UHhLOWtPVWsxU1FaVlpKYnVKNEt3NFRNVFdvOW9zOGYzZTB1RU5f",
    "source": "RUSI",
@@ -6232,71 +4248,6 @@
    "kind": "think",
    "tags": [
     [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Overall health of UK reserve forces 'remains poor', military review says - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3BLNWJqN2R6cHh0cmdzdGl5LVJWeldfdnBJNVk4WnBoWUR4dnRYa2JuWEhVSnNGQW9KUllkQUxUblNOeDhDMFRvNDdJRTM1NzZsd3JyTE8yeVpudkhQcjdCc0lXOVl1eUN3OGRqOTdlVUxFLTNVNUtxNVNTbF9XX3V3d3NSLVZ2NnpDenJzcGhMeEpRMEtmclBkV0FnUlM0T1ZRakRHY0RGSEtRMWdWRmVzdVQ1RTA",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Putin faces a race against time as control unravels | Tim Willasey-Wilsey - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHRNUjFRRnBOV3pZTGRDQ1RpVzRwc1hIWDhxNHBJODBJYkZzSnVhUThCMnNUbFFMb3JvR0E4Z21QMUdQY0lsbnhidFczU0hPMFJNRTlHOENBVnU3cG4xcTdyMm1zM0VuUE83d01xMjhKcHFCd1FrZS1heVpyaUtjalVac0RLZmJVUTgzMHBtdFl4Y0FwRUtwVm8tUnJ2Qk1GcXoyOHNsSnpzTDRoTnFNbzFKR0k5cjQ",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "The Oligarch at the Center of Russia’s Arms Deals With Iran - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS0RLbk50dkg3aEdzSVJFZVRZekdTVEM0ajRFSTFUSHVNT0QwMFFUcWFnMGN4QmdSQXlrLWIwZk5VQ282am9McEd3V0NsNlhPZk0waks1cW9PQVBXZjMtSUxPSk5tM2J5S2Npc3dTa1dGRnByWW11dVRad0ZnRmdvSGVVWDNWN0lTcUU0VmZBU21tc28",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "The Reform of the EU’s Anti-Fraud Architecture - Stiftung Wissenschaft und Politik (SWP)",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFZXd3JnUlgtdjZPOTBJOGxDT3lTWjMwMUhwYVg1elNtSER1MUdRbG45UWlJRjZVeFJmb2ZfbkQyaS04MmVmUmZhS3o4T3RTQl8tLTJYR19NMGtMbDQybGJESXp5SFVEODNVY2s3cU0ta2xmQzJwc21Eb0dqcHhCNEZ1ZmJ1MFdSN1oxUDNtS18",
-   "source": "SWP",
-   "month": "2026-12",
-   "date": "2026-12-21",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "区域一体化"
-    ],
     [],
     []
    ],
@@ -6661,66 +4612,6 @@
    "eventChecked": true
   },
   {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyUzIza21zNkEtWTV4TXBCNTh6N0Q0Y2toVHI2bHVyVF9rc3FYWFhIclNkSzR0MTh6cDMyZFR3V0Z0MEZURUplZm04VF9fc2c4emdjaXVYOFRta29JaGYwc01QUk93dktiR053eHotQ3h4REk",
-   "title": "一年近80万起，日本校园霸凌事件创新高",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yTEJ3QWRGOHlsa1Q2MFVtZXg2cmw5X3BycXpzc3JrNmZPODU3ZDBwOTRXN0VlZkVDOGdWREQwQ29zUzhqaTNNbFNiUTFXTjZsUXZGTllfYm5wcDRjNEluWnFn",
-   "title": "花20亿美元在上海建一座工厂，丰田正向中国车企“取经”",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxUGYxcFgzVXdIT0phODNMa1F4VWtmWFFJRnNVcHY2VmlBRzVOUDVidUVWX2Z6T2o3eGsyM00wT1MwNTNvWlhQVGFZZzFtdF84SGdHNm9kbm5jbGxQbFlFUmRn",
-   "title": "尚界退出鸿蒙智行？消息不实，但合作走向存多种可能",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00NUJDaVE5VFN1U2tlSjZSMDJ0QV9MSFFZZGlkWmo2c01kcjBvTGpBQXFRZzNlRFdMZ1Z0TXJIS1QybUMyTDlPcElIeTZDXzBxZk5ZQjhJcmN3VlIyVFU4eU9zS0w",
-   "title": "烧几万美元Token就能写出鸿蒙系统？魅族前高管李楠放话后“改口”",
-   "month": "2026-12",
-   "date": "2026-12-20",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "source": "MIT Technology Review",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndWlQTjJwYjljekI0ZnNnZlU3cEExRk5ISk1rQXU0QzEtQk5qYWVNcDU3QTVOaDQ0c09uSk5Jc1VHZWhGY2xPS0QzSHFodGo4UVR4TWRncUpZMmMzbUdvc3NmdkdZdlYz",
    "title": "2026 Year in Review",
@@ -6734,39 +4625,6 @@
     []
    ],
    "seen": "2026-12-23"
-  },
-  {
-   "title": "'Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcWswSjJ4TDNoZm5GdWNEOUZoQjM3U3BqSWR2OWdicHZIamRpRlA5djhaTms5eVBQREVJNXIyNVZnY1RNUHd6Qll6SjlIcmNtbXgwSy1OVkstcVgzcm5WbWFhS1U1d09MbGkzSXZMZ1YxSHM0ckpIX2g1eExuTWRTUzRhZGVZQWJhWUdqVkk5YXpPOGFpQ2w4a3phQko1SnpBazNwbUxheFNQcFp4U3V1U2FjN0dCTXJYWGxweE5tdw",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-19",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Iran claims the US is arming dissidents. Is it true? - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcEl6MGE1M0NRTUZ6T2p4TS1jR2Q5NkZXSUs1djNoQmxWTDlLaHNWc3QxdGRZOVhMem5SZDlkczNmbFlHeUw1LXNGeENOb09LWEpJMFZpaG83eXZqWEdwVllZWDBjaER2NG9WZ013WGZXR3FNMzFvX2lhdGptRHFDRTJxeWc0Y0lRcnJNYkM0Sm84TUxy",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-19",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
   },
   {
    "title": "Cyber and Tech - Royal United Services Institute (RUSI)",
@@ -6817,23 +4675,6 @@
    "seen": "2026-12-21"
   },
   {
-   "title": "Sputnik-S: A Counterspace System with Implications for Nuclear Deterrence Strategy - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHdFZXl2QUQzSWR5Sm1BRkt1TmtlMEtuTlczaGJOTGptamFpRTJsWk9sZTFwaHV5bl9BMzRfQW9NOUZEbXQ1RGoyc2Iwc3l1QXFOVExaQWRlMFYzdVdYV0VYSlo3SzQ2N1duazhXWTRsZ1J6dGw4NFByT1h6UXlmSGZ6T0RuZV9vSnR2V2ZNNV9oOWhscHQ4eGh0Znp2RHUteUE",
-   "source": "CSIS",
-   "month": "2026-12",
-   "date": "2026-12-18",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "Debating Europe’s Security Architecture - Center for a New American Security | CNAS",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd1RnQkVwUDkzZGVYQjBHckR3MHdmc3RtcV9rdWVMVHpfS0JiWUZXanNiNmVWNHVOS2tKNk94dzBMcTJoLTJlQXYzcW9fZlQ2b0M0QXBCb3NNd1NfdUpyWk1jVkVEcldPN1hCQnFic0dZMXBuaTN5TVRVb3JDRGtaMWR6R2xBMkE",
    "source": "CNAS",
@@ -6862,38 +4703,6 @@
     [
      "国际安全"
     ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different? - CNAS - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmZqVWxqeDZHa1BmR2Z1UlllX1pMR1ZCbUU3UnRkRmVVa3hYMHpIN0k3b21zRlpzRXVCUllBVElmcl9YYmhhR3MwcGJuZ3pud2lMNFR1ZGhsRUdTak9uR3FBMHR0OWdxTGJPTk9NLUlibGptTEMzTjNnTWRkdmhsS3prTWk2ak1nVTFUcUp1NUdJTEg3dDV5d0g3MFZjTzJ0RGtUSTFjXzBsUzJBTUJydFFn",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-18",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Lobbyists warn over UK’s foreign influence registration scheme - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOck5pcEVTRW56SWU0dmM0b1hFaGNpbmd0N1VGX3JCdUFva1prV3dvdlBmdXF2djNybVBuX2I3blZGZms3QUFjVnh1RnhWaFVUOTRaSXl4NnBkOXBhLVBmS01VUFZYWS0tNkY4ZmxSS0dUZUV6YXhKbUJrUXY3TkhLaU9YdHlHNTY5dFZwcWc1U2hMTjE0NHp0ZWliNjdUdmZJaWdDblJjaWR0bUpYQW96Rw",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-18",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
     [],
     []
    ],
@@ -6930,21 +4739,6 @@
    "seen": "2026-12-21"
   },
   {
-   "title": "Exploring the \"Optimal Pathway\" to AUKUS Pillar II Success - RAND",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpajF6R3dlZlRuZW0xQ1BiTUpja0RUVkVqTGZ1d25fbU1PTXlwdVNVMWZQVEFQNXVzOVUzQVpVbU9FRFZfZGJqb0ViQnhORk54bl9qeWxfZlhsV3ktNGZCZ2RkRDFNUkVQ",
-   "source": "RAND",
-   "month": "2026-12",
-   "date": "2026-12-17",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "Gun Ownership in America - RAND",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96MnNPTWI0Z3lGWGZIRktKTnNwWGw3cUxwMFc0UGstY3JIUkFrMXpfSVlLemZrQUx3U3duY0RGQVB4VnBKV2R6NkdHTG1LQmhyZkREdTdNeWZucTdXbTVBU3JCd0ZBYm9oWkV3",
    "source": "RAND",
@@ -6962,77 +4756,6 @@
   {
    "title": "National Security Narrative Lab - Center for a New American Security | CNAS",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tSWxDTUc5OUpqY1REUktFV3p5S01xNkQwdFRuS2ZpazNCcFhEV09tTVhXbUN5bmNzWm1OSzRnMnpOZmRuaU9Yb2ZqaTJCelR5UTItSVJZQnNTelJyakxaQnZn",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-17",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Former U.S.trade Official Discusses Lutnick’s Role in Nvidia and Export Controls - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeExBTHlRVkt4cTJpd1VxOHB1SmtwYnotVEhyQ09yWm54U3NHd1Y5QkFMN2RTcUFZWWJlOFQxMS1nLW5ScXdpajNNZ0NfY3ZtNFowWFkzV3M0NGZrNVlYdy1Bb0VMazZRaEdiQ1liSFNZYWR6OEMtQ2R5VnFYX2lxVlFNLWRiWWR2Mi00TU9Md054S28wSVhkUXIzTVV5Z0kwR3ZrQ1BKNEtwZ09ncXpoUkxvZEZqWkg1ZThtUW1R",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-17",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "经济安全",
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Why Did a Senator Call Lutnick a ‘Liability to Our National Security’? | This Is America - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NuczdLeXN1b0lrdXlUWXFHT2M3ajU3Wm9iSlNuM0VFNG5XeFliSWxzMWNxdVYzdTFMejh1N0h5MEhPR2lyNjhZT2hHQldLdmFjakxndjB6MDVVckNObzFlV011ekZtbU5fb3dZME9LTEJnX2l2bjZFUkl5TkFTY3pyaDRXalEwRlN3Ym9SNnRoUC1RTWI1M1M5VHE2dE9kWUVzeXZQc1lNaFpraEVMMktiT0pKTGhCY1d4UWM2RkE",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-17",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "CNAS Insights | “The Common Defense”: Protecting Triad Modernization - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamU4bGJ2VUEzMWZmallvM3RXQ1FpYUlLODlsNERGS2cyaGs3SS1UbnlUTE01Wnl2YWRlTmZYZThVMTdvd3FUUW4xQ1dBV2ZNMVlYSTZDd0doTUJVeXNSbU11Z2hZSV9NOHBiQlFIYnAzUnhjSE9IbkVNcDVOZi1udWNnbzJQYTZlSFEzd1NpbWFCazZySi1BcGxPWS1DM0dWeXVIaUhhMDJ1NEJkTEJqLQ",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-17",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Can the U.S. Build Leverage Against China? With Ely Ratner and Nick Danby - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTzBtU0J3di1UeGlKUWE1YXdjY0E2VmhOWWNPU1RkMXNwV1JxNzdEZDZ0Z2NVM0VpeXR0RnlYYzNYQkVIeHR2empiV2VJM1dJWGtaMGwwOU5ZRFlHRjZCY05sZUM3Nlo0OFEtU3hZc0RJX3oyNTRfZnd3ZlMtTUhhUmRoR0hseTlmTjZPSmlZdUxDM0JsZU1oekptTk9FaVVjQkFOempydXJfLXZ1VnNlWk1QUQ",
    "source": "CNAS",
    "month": "2026-12",
    "date": "2026-12-17",
@@ -7099,39 +4822,6 @@
    "seen": "2026-12-22"
   },
   {
-   "title": "Editorial: RUSI Journal, Issue 7, 2026 - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTQ0VQS3lHZTBCZzBQNHBlaXhuQlZHR0NpS3hNaWlQMFNtYUNVRGlWa0ZmbEdHUTVUaUd5akJ0OEZvNWw5X05USlVseFpWMjFRaTZyQllDaHlNWDQ5dE1RY241SE5sZmNGNUhId2VwME5zeGpMVEN4Sg",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-16",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Kelly v. Hegseth and the Speech Rights of Two Million Military Retirees - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc2toRjFjN0dBY0hteGx2bENpeEp3UkxVZER5bENvSDVKTE15RkdMeTdYWmotOUsxcGJ1LWdUTkMyRHNXd3ZzNDJlclFtSG05TmpvU2ZWbmg4MTBTT2tROV9VcmFXVFpfZXAwVzN0bDdyTjZ2djQtZW9abVNnbW12bGtfZjhQT2x4RWdYZU96dW5STnE3YWVSeWNHaXFWcnVZQkpCcjB1TkVzeWFHcmxFZ2Y2bFRLdw",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-15",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "Jacob Shapiro - Center for a New American Security | CNAS",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5keE9LZ1k3YTE2NmtUaTl2VmRGNWZjYXFIeE05RTRZQXVtN21DVU1jemltNXVjZjFmR0F1NmdVTGZBTXRpXzdlWEVubDRJQU1udEQw",
    "source": "CNAS",
@@ -7149,81 +4839,11 @@
    "seen": "2026-12-22"
   },
   {
-   "title": "Fixing U.S.-China Economics After Trump - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeEx1OHVKMkQ1NzBQQW85WjZKc3VTeG1qOV9zTVRXZ25BbnRPazJDLWlTcDNadmc2UjNUSUkxQm8tOTFubUNITWxHWEJWRmdDTXdsQUFkQ1hBVUZlR0ZVM2o0cjhRVHdrQ2lDc2MwM2FFVGgtRms5WVcxeU1HT1lQNTFWSG1wU2F4STg0",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-15",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "大国关系"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Just How Strong Is Russia’s Economy? - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeVgydjFaOFdYOWdJMnZTMkZxNEtXZTEtN29STlNZYUhNZF9XRkY5WGZZMXJUcDZpR1k2UTN0eDFmU281YU1xR01LQkJBeUZjZDB3QTc1anN2M2JZd3lUSWNHZU02RmRGWHRndlN3Y0FqY2x3UXlTUmhiWV9zbUVzbnFR",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-15",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "The Chief of the Defence staff warns on UK military readiness - Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcm9fSFRrd253aWs0a0huUm9FbWVBUGhRY0ZRaHlxbkJEQVZyaEZlWG1JZHRyM0NGODRqeTFKSHBpWEUtblRHYi01RnhsQmcwUVA1VWVBOU1QZEJKYk44b2hUM2E1V0R5SXBTb0puSldROThBMEQ4aXpMWWFjS0w0R3o2c01vb0NRcDNtOXRLMGZYaHgtWDJvQTVCa3JVZw",
-   "source": "RUSI",
-   "month": "2026-12",
-   "date": "2026-12-15",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "Fireside Chat with James Crabtree - Center for a New American Security | CNAS",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2WTVuLXltcGNvOU1QemRjZVFOdUhLS210TmQyYm02MzNjM19uTHJ0aWd1WjB4ZFpUZXlZNm94N2wzZmlSZmdlUDcxS1BGZS1Nblk3a2oxd3E5WkE3T3FsMldKYXZtanZCeFVsdjBn",
    "source": "CNAS",
    "month": "2026-12",
    "date": "2026-12-14",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Is Spain a Bellwether for Europe? - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14Y1IzcEJBaTZ6bDltV1FpcTA0elFsamxUOU5VU0FlUm90WTNhVTJDZGtEVWFVTS1qS2FpUWZqdmxaQXpoSHA0bWtpZFRTODBrTWdrajZPNGMzcFpqak9sdlRYQXB4aTBVdTU1ZG9mbS1vLUtFZnFLYl96REc2TWc",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-11",
    "basis": "新闻索引",
    "kind": "think",
    "tags": [
@@ -7251,23 +4871,6 @@
    "seen": "2026-12-21"
   },
   {
-   "title": "Sharper | The 2027 NDAA - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wQUpmbWZDNW15ZTc5WnZXanA5MGpaRV9SVTNReUxYbWJKRDFVWEhNYTRtZndqc1MzVEJDSlNBYXdyUE9iZzRhb0x3NzVtTFU5X1NkQkJUdmVMbXl2X2psZnBUUFBFdWpxX0g4dnF3TjFyWUVa",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-10",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "Recording: Closing the Crypto Recovery Gap - Royal United Services Institute (RUSI)",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbkNmUEZVYnFCT0hMNS1UR2ZrWlBGNEZKYkNGWGNEYWFEd2dFdXJLcUNwVFoxdEJTREFYZHZUaUxEVi1EenZ3SnJzNUZLOEpuTi1rV1k0di1ZS1dVb1B1d2NheXNmUnlHUWd1Ykhob2RJZ3pUTG1lRmlQSVdBbTVvUmtzOTNzUzd0MjVucQ",
    "source": "RUSI",
@@ -7277,60 +4880,6 @@
    "kind": "think",
    "tags": [
     [],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "Can the U.S. Protect Its Data From AI? | This Is America - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFVjazJOV2VPbkNobXJnZVl0VS1RNDJDUjlXdUhXenlCLU9NeFNoX09vLU1XQ0pISFY5RzMzR2pDZWVtT3ZPLUV2aHpNSndfNGFEQko5ZWpvWkVTTWpjN0RkeEpzRVoycUxCYlFWN1RiMzVQdTAxNWhnRFdoSTZEMlBTTExWOHozQWRJYjlLdzRTTGxvai13",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-09",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "CNAS Insights | Malaysia Shows Where Chip Export Controls Fall Short - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmpzVFVwYllpZ0dkc25od2ZWbm9HMGFxRFhFeFlPX3RwNkxUblVMa095djZPZktydW9FNVpZWGNqeVFFX0RsS2lvWW03MnRTYl8zb1RZY21XWGh4MXRkRy1oRFRSN21xOEVEeW9ZOXZaWWlhdVBZUHZfY2hkVUtfM0wzQlVVZnM4YVNtcF9jRUhPUE4zSlVGVnRHaUl3dk9oVmpXUDJJUXBwQUo3SmgxTXRBbWI",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-09",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "经济安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "The Answer to America’s Data Center Problem Lies in Global Partnerships - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZk1MY1VzUGtXcktuYjNTbDlmejFGZXd2T2hDLVNDN2JBYjE2S3FaWWtSUEo1S04wbW1oelc4UGtKOERGUG52TzZrMlZrMnRlQkM0Tld5SW9heXZKSVZpYU1xSEl4aVFVWi1Bb0ZWUFJqVkpyVFljUnhDeVQ0OGpLR2FoZWRvMU55LUsyazl1NXBHVHpKaFRoMUljVVp5czBkX1dZUzFpV2lTMldWaXA3b21sRWtPZw",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-09",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
     [],
     []
    ],
@@ -7382,25 +4931,6 @@
    "seen": "2026-12-21"
   },
   {
-   "title": "CNAS Insights | Preparing for AI as a Threat Actor - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ0xELUdudW1PaUZLUFFmOUVBeHNETTQ5LXVQcHV5VjE2UGl6OEFHblIzMHpTRmN6cjZDc3RCaktCNmd0dlBuZWdFQzRrVTl4VlIxenU3QU03VjQ2NlhqOHZvdmJ6TG96NS1MNXdhZVRobDBSSFFXQzlvTHRoVDQxMUxSTTdDS3Ztc0E",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-08",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
    "title": "Alexander W. Butler - Center for a New American Security | CNAS",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aczc2aVU2TnA1eUJfaXpmN2ZzX0ZZdWpVQl85cXZ2WXFHVnlDREo1Rm1aWkc2WG5wZVFIOUgtdGVoMy1ERERITE84U2p6d05q",
    "source": "CNAS",
@@ -7448,59 +4978,6 @@
     []
    ],
    "seen": "2026-12-21"
-  },
-  {
-   "title": "Sharper: The Chips Are Down - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWJNX2xPNjhReVREdEhXcDVUUk5BdEJxQUdReHp5QV9pbGtuU2J5VWRKcGxVRjItdlR0TDV1bjRrMDYwbm9CZmlKSU9GcVR2aE1jNFk2ZnF2VjJBNk9RTFdZNmd6cjRyc1FBNHFzcmZueGVyLUU1dklieE5hcVFqYTdkTGk2ajAw",
-   "source": "CNAS",
-   "month": "2026-11",
-   "date": "2026-11-25",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "An AI Compromise Democrats and Republicans Can Embrace - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNlNLLTg3Um5UU2QyN1FwalFLZUtRMHp6QkdaZDZzd2hLRmNZa093U040bWhUOE1zNk9Va2w0OWNaSHYteG9peW5WOUlzZDBhYldsNkxfczRRRjhSZS14RVNVX2FMRWhoUzVCY21wRjh0V0NyeWNRT1c2QUVGSVF2d0Nib010X196YmtTOTRaTHdqOTB5ZGFRMUFwTGpfOUN6",
-   "source": "CNAS",
-   "month": "2026-11",
-   "date": "2026-11-17",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全",
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
-  },
-  {
-   "title": "The Upside of an American Pullback in the Middle East - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQm9GdjB5ZGRvTTRRVmxIeUJfR01feTlhS0kyZlV2SXVBYlc3dmpxUlB0b3AwR0JyWnZDdGVOdjN2Q2NJNFd2VHpObl9sVDJjR2JncmJZSkxvQzhBbUJWa2pOTlU0UmdTdVZ6Nm9WQ1cxbGwtcDhveUhGekVoY1lmUVBsSTVRZkJlOXBpUG0tbUxFc3k2RlBrajBXaVRvV3c",
-   "source": "CNAS",
-   "month": "2026-11",
-   "date": "2026-11-14",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22"
   },
   {
    "title": "AI Policy Lab - Center for a New American Security | CNAS",
