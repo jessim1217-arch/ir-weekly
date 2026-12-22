@@ -393,7 +393,9 @@
   ],
   "date": "2026-12-03",
   "url": "https://www.taylorfrancis.com/books/9781003659136",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.4324/9781003606468": {
   "doi": "10.4324/9781003606468",
@@ -424,7 +426,9 @@
   ],
   "date": "2026-12-03",
   "url": "https://www.taylorfrancis.com/books/9781003678687",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.4324/9781003787396": {
   "doi": "10.4324/9781003787396",
@@ -774,7 +778,10 @@
   ],
   "date": "2026-09-30",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112216927/html",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29",
+  "status": "excluded"
  },
  "10.1515/9781503648104": {
   "doi": "10.1515/9781503648104",
@@ -792,23 +799,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-23"
- },
- "10.1515/9783110715491": {
-  "doi": "10.1515/9783110715491",
-  "isbn": [
-   "9783110715378",
-   "9783110715491",
-   "9783110715569"
-  ],
-  "source": "De Gruyter",
-  "title": "Critical Corporate Governance and CSR: An African Extractive Sector Perspective",
-  "author": "Sharif Mahmud Khalid",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-16",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110715491/html",
-  "seen": "2026-12-16"
  },
  "10.1515/9781501789052": {
   "doi": "10.1515/9781501789052",
@@ -1390,21 +1380,6 @@
   "attempts": 1,
   "retry": "2026-12-28"
  },
- "10.1515/9780691233628": {
-  "doi": "10.1515/9780691233628",
-  "isbn": [
-   "9780691233628"
-  ],
-  "source": "Princeton University Press",
-  "title": "The Future That Was: A History of Third World Feminism Against Authoritarianism",
-  "author": "Durba Mitra",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-03-17",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9783111170015": {
   "doi": "10.1515/9783111170015",
   "isbn": [
@@ -1420,21 +1395,6 @@
   ],
   "date": "2026-03-15",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111170015/html",
-  "seen": "2026-12-16"
- },
- "10.1515/9780691229713": {
-  "doi": "10.1515/9780691229713",
-  "isbn": [
-   "9780691229713"
-  ],
-  "source": "Princeton University Press",
-  "title": "Answering to Us: Why Democracy Demands Accountability",
-  "author": "Minh Ly",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-03-10",
-  "url": "",
   "seen": "2026-12-16"
  },
  "10.1515/9780691284323": {
@@ -1614,7 +1574,9 @@
   ],
   "date": "2026-02-03",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.1515/9780691264448": {
   "doi": "10.1515/9780691264448",
@@ -1706,7 +1668,9 @@
   ],
   "date": "2026-01-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.1515/9783111662886": {
   "doi": "10.1515/9783111662886",
@@ -1905,7 +1869,9 @@
   ],
   "date": "2025-11-05",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.1515/9781503643826": {
   "doi": "10.1515/9781503643826",
@@ -3209,23 +3175,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111256252/html",
   "seen": "2026-12-16"
  },
- "10.1017/9781009888790": {
-  "doi": "10.1017/9781009888790",
-  "isbn": [
-   "9781009888790",
-   "9781009888806",
-   "9781009888813"
-  ],
-  "source": "Cambridge University Press",
-  "title": "The Science Divide: Covid, Climate Change, and the Crisis of Democracy",
-  "author": "Michael A. Livingston",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-10-30",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009888790/type/book",
-  "seen": "2026-12-16"
- },
  "10.1017/9781009606738": {
   "doi": "10.1017/9781009606738",
   "isbn": [
@@ -3241,7 +3190,9 @@
   ],
   "date": "2026-10-30",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.1017/9781009714488": {
   "doi": "10.1017/9781009714488",
@@ -8229,38 +8180,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780197860847.001.0001": {
-  "doi": "10.1093/9780197860847.001.0001",
-  "isbn": [
-   "9780197860816",
-   "9780197860847"
-  ],
-  "source": "Oxford University Press",
-  "title": "Earth in Pieces: Ecosystems and World Order",
-  "author": "Elana Wilson Rowe",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-10-14",
-  "url": "https://academic.oup.com/book/63499",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197911730.001.0001": {
-  "doi": "10.1093/9780197911730.001.0001",
-  "isbn": [
-   "9780197911709",
-   "9780197911730"
-  ],
-  "source": "Oxford University Press",
-  "title": "The Anatomy of Revolt: The July Revolution and the Struggle for Democracy in Bangladesh",
-  "author": "Md Saidul Islam",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-10-14",
-  "url": "https://academic.oup.com/book/63502",
-  "seen": "2026-12-16"
- },
  "10.1093/9780198988854.001.0001": {
   "doi": "10.1093/9780198988854.001.0001",
   "isbn": [
@@ -12522,36 +12441,6 @@
   "attempts": 1,
   "retry": "2026-12-27"
  },
- "10.7312/gree21597": {
-  "doi": "10.7312/gree21597",
-  "isbn": [
-   "9780231561068"
-  ],
-  "source": "Columbia University Press",
-  "title": "The Long War of Ideas: American Public Diplomacy in Arabic After 9/11",
-  "author": "Nathaniel Greenberg",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-03-03",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.7312/firp20886": {
-  "doi": "10.7312/firp20886",
-  "isbn": [
-   "9780231557665"
-  ],
-  "source": "Columbia University Press",
-  "title": "Beauty and the Nation: Women, Culture, and the National Image in Interwar Vietnam",
-  "author": "Christina E. Firpo",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-01-06",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.7312/kris22086": {
   "doi": "10.7312/kris22086",
   "isbn": [
@@ -12898,7 +12787,9 @@
   ],
   "date": "2025-07-28",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.4159/9780674300538": {
   "doi": "10.4159/9780674300538",
@@ -12979,21 +12870,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.12987/9780300286083": {
-  "doi": "10.12987/9780300286083",
-  "isbn": [
-   "9780300286083"
-  ],
-  "source": "Yale University Press",
-  "title": "Demosthenes: Democracy's Defender",
-  "author": "James Romm",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-09-30",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/9780300286052": {
   "doi": "10.12987/9780300286052",
@@ -13161,7 +13037,9 @@
   ],
   "date": "2025-09-09",
   "url": "https://direct.mit.edu/books/book/6023/Why-School-Boards-MatterReclaiming-the-Heart-of",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2026-12-29"
  },
  "10.7551/mitpress/13675.001.0001": {
   "doi": "10.7551/mitpress/13675.001.0001",
