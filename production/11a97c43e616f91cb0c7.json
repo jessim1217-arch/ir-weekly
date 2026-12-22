@@ -1,0 +1,66 @@
+{
+  "batch": "11a97c43e616f91cb0c7",
+  "records": [
+    {
+      "id": "ea199c8fa5eff473c900",
+      "status": "unavailable"
+    },
+    {
+      "id": "72bcb369f103533ae832",
+      "status": "verified",
+      "date": "2026-10-30",
+      "publisherPage": "https://www.cambridge.org/core/books/science-divide/FEEACEA88CB7DEF08975B442837C22E7",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "科学鸿沟：新冠疫情、气候变化与民主危机",
+      "summary": "利文斯顿以美国、瑞典和日本为比较对象，考察疫情治理和气候政策如何凸显科学专家与选民之间的分歧。他把专家对事实权威受损的担忧与公众对精英替社会作决定的疑虑放在一起讨论，并将分析延伸至美国政府与学界的冲突和人工智能带来的新问题。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "7b0a270b32dbc606e32c",
+      "status": "verified",
+      "date": "2026-10-14",
+      "publisherPage": "https://academic.oup.com/book/63502",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "反抗的解剖：孟加拉国七月革命与民主斗争",
+      "summary": "作者把孟加拉国二〇二四年七月革命置于政治压制、公民空间收缩与社会经济不平等的长期背景之中，追踪公共部门就业配额抗议如何走出校园，汇合劳工、专业团体及其他社会力量，进而从政策争议发展为争取民主与社会正义的全国性运动。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "5488a2380a3efb44eb58",
+      "status": "excluded"
+    },
+    {
+      "id": "4c0559146121ce917f55",
+      "status": "verified",
+      "date": "2026-03-17",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691233628/the-future-that-was-pdf",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "曾经的未来：第三世界女性主义反抗威权主义的历史",
+      "summary": "米特拉从第三世界女性参与知识生产的实践入手，考察她们如何在反抗威权主义的同时重塑有关性别、性与社会的知识。书中不只把女性主义视为对压迫的回应，也将其理解为跨国解放政治的一部分：参与者通过提出新的问题和概念，拓宽了想象另一种政治未来的空间。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "17489988dcc2a572ba82",
+      "status": "verified",
+      "edition": "在线出版",
+      "basis": "出版社书介",
+      "date": "2026-03-03",
+      "publisherPage": "https://cup.columbia.edu/book/the-long-war-of-ideas/9780231215978/",
+      "translation": "漫长的思想之战：九一一事件后美国以阿拉伯语开展的公共外交",
+      "subjects": [
+        "国际关系",
+        "国际关系史"
+      ],
+      "summary": "格林伯格考察九一一事件后美国如何借助阿拉伯语新闻和娱乐内容塑造其在中东的形象，把研究重点从官方资助和传播机构延伸至当地政府及非官方参与者。作者指出，信息在地区内的传播并非美国单方面主导，这有助于理解公共外交投入与实际影响之间的落差。"
+    }
+  ]
+}
