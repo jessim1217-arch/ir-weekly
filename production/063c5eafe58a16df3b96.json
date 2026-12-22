@@ -1,0 +1,274 @@
+{
+ "batch": "063c5eafe58a16df3b96",
+ "records": [
+  {
+   "id": "5d3cb6b360dc954e9b1c",
+   "translation": "格陵兰政府已做好美国像抓捕委内瑞拉马杜罗那样抓捕其总理的准备",
+   "topics": [
+    "大国关系",
+    "外交政策"
+   ]
+  },
+  {
+   "id": "561f05a6b5fe945d190f",
+   "translation": "利比亚议员任命一名将军之子接替其父担任自称为军队的武装组织领导人",
+   "topics": [
+    "冲突与和平",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "d77f490d621cfb0096d8",
+   "translation": "美国国会刚刚接手对华人工智能芯片之争",
+   "topics": [
+    "经济安全",
+    "前沿科技治理"
+   ]
+  },
+  {
+   "id": "1e1d37d51bb2286e50c7",
+   "translation": "周末亚利桑那州出现了一位极右翼英雄，但不是JD·万斯",
+   "topics": []
+  },
+  {
+   "id": "cb183c156634f16878ed",
+   "translation": "为什么生物学家预感人工智能即将带来一场重大考验",
+   "topics": [
+    "前沿科技治理"
+   ]
+  },
+  {
+   "id": "fdd0d0d472755a5ec499",
+   "translation": "The smell of cigars lingers, but the files are all gone! Israeli media reveal Netanyahu’s office was emptied after he stepped down",
+   "topics": []
+  },
+  {
+   "id": "fd288bcfb3e7f11088c2",
+   "translation": "Anchor Commentary | Japan’s Rapid Remilitarization Must Be Curbed!",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "227701c57a9339e24134",
+   "translation": "Quick Commentary | Disapproval of the Takaichi Government Hits a Record High as Military Expansion and Livelihoods Become a Zero-Sum Game",
+   "topics": [
+    "军事议题"
+   ]
+  },
+  {
+   "id": "e0864555dedd241c490b",
+   "translation": "Japanese Groups Oppose the Revised Three Security Documents: Heading Ever Further in a Dangerous Direction",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "939d5434810dc50d4566",
+   "translation": "Japan Plans Additional Self-Defense Force Units and Bases, with a Series of Moves Endangering Regional Security",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "e73957c7777ef9914868",
+   "topics": [
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "6700722a5a2879431ab6",
+   "translation": "Kim Jong Un: North Korea Has Entered a State of Combat Readiness to Respond to the Latest Threats",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "9f604fabdde6c266e682",
+   "translation": "US Media: Jensen Huang Apologizes Again in Year-End Letter to Employees, Pledges to Do Everything Possible to Regain Trust",
+   "topics": []
+  },
+  {
+   "id": "c73feb3f702c7c15a38b",
+   "translation": "Israel’s New Prime Minister to Meet Trump; Iran and Gaza May Be Key Issues",
+   "topics": [
+    "外交政策",
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "9f1678fbfc86eae43c5b",
+   "translation": "Former Serbian Prime Minister Vučević Arrested: Anti-Corruption Crackdown or Political Confrontation?",
+   "topics": []
+  },
+  {
+   "id": "728d8543c19b1fc97c6d",
+   "translation": "Minnesota Governor-Elect Klobuchar Announces Her Choice for Senate Seat Successor",
+   "topics": [
+    "选举政治"
+   ]
+  },
+  {
+   "id": "2cc41b8c8d439f0d44fe",
+   "translation": "Security Council Adopts Resolution Recommending Pollard to the General Assembly as Acting UN Secretary-General",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ]
+  },
+  {
+   "id": "45585936cb7311034a6f",
+   "translation": "US Starship Conducts Its 16th Test Flight, Launch Tower Successfully Catches the Booster",
+   "topics": [
+    "前沿科技治理"
+   ]
+  },
+  {
+   "id": "421bdb3274b51709818b",
+   "translation": "Jilin Diary, Day Three: Cold and Warmth",
+   "topics": []
+  },
+  {
+   "id": "1f9fd4665d853bbc8918",
+   "translation": "Brazil-China Zhejiang Chamber of Commerce Makes Charitable Donations in Rio de Janeiro’s Vidigal Favela",
+   "topics": [
+    "发展与援助"
+   ]
+  },
+  {
+   "id": "b193ad6009197e5f4696",
+   "translation": "Local Currency Transaction Framework for the Indonesian Rupiah and Offshore Renminbi Officially Launched",
+   "topics": [
+    "金融与投资",
+    "国际贸易"
+   ]
+  },
+  {
+   "id": "7c9323fea43d2287a54d",
+   "translation": "Tensions Easing? Iraq’s Central Government Reaches Compromise with Kurdistan Region",
+   "topics": [
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "1c361009e014edcdc02b",
+   "translation": "Demonstrating Due Responsibility and Seeking Momentum for Global Governance",
+   "topics": [
+    "全球治理"
+   ]
+  },
+  {
+   "id": "c8c9e7f897baefac70a1",
+   "translation": "Chinese Cuisine Goes Global: How to Turn Good Flavors into Good Business",
+   "topics": [
+    "国际贸易"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "格陵兰政府关注美国行动",
+   "summary": "报道指格陵兰政府已就其领导人可能遭美国拘捕的情形作出准备，显示当地对美国政策的担忧。",
+   "topics": [
+    "外交政策",
+    "大国关系"
+   ],
+   "ids": [
+    "5d3cb6b360dc954e9b1c"
+   ]
+  },
+  {
+   "name": "美国国会介入对华芯片政策",
+   "summary": "报道指出美国国会进一步介入对华人工智能芯片政策，关注美国国内围绕技术竞争的立法动向。",
+   "topics": [
+    "经济安全",
+    "前沿科技治理"
+   ],
+   "ids": [
+    "d77f490d621cfb0096d8"
+   ]
+  },
+  {
+   "name": "日本安保政策引发争议",
+   "summary": "日本新版安保文件和扩充防卫力量的规划引发争议，多方对军事政策方向及其民生影响提出批评。",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "ids": [
+    "fd288bcfb3e7f11088c2",
+    "227701c57a9339e24134",
+    "e0864555dedd241c490b",
+    "939d5434810dc50d4566"
+   ]
+  },
+  {
+   "name": "苏丹冲突造成伤亡",
+   "summary": "有关报道指出，苏丹西南部发生袭击并造成伤亡，当地冲突及其人道影响受到关注。",
+   "topics": [
+    "冲突与和平"
+   ],
+   "ids": [
+    "e73957c7777ef9914868"
+   ]
+  },
+  {
+   "name": "朝鲜宣布加强战备",
+   "summary": "金正恩表示，朝鲜已进入应对最新威胁的战备状态，反映朝鲜公布的安全政策立场。",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "ids": [
+    "6700722a5a2879431ab6"
+   ]
+  },
+  {
+   "name": "以色列与美国领导人将会晤",
+   "summary": "报道指以色列新任总理即将与美国总统特朗普会晤，伊朗及加沙问题可能成为双方讨论重点。",
+   "topics": [
+    "外交政策",
+    "冲突与和平"
+   ],
+   "ids": [
+    "c73feb3f702c7c15a38b"
+   ]
+  },
+  {
+   "name": "安理会推荐联合国代理秘书长",
+   "summary": "联合国安理会通过决议，向联合国大会推荐波拉德担任联合国代理秘书长。",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ],
+   "ids": [
+    "2cc41b8c8d439f0d44fe"
+   ]
+  },
+  {
+   "name": "印尼启动本币交易框架",
+   "summary": "印度尼西亚卢比与离岸人民币的本币交易框架正式启动，涉及两种货币的跨境金融合作安排。",
+   "topics": [
+    "金融与投资",
+    "国际贸易"
+   ],
+   "ids": [
+    "b193ad6009197e5f4696"
+   ]
+  },
+  {
+   "name": "伊拉克中央政府与库区妥协",
+   "summary": "伊拉克中央政府与库尔德地区达成妥协，相关报道关注双方紧张关系是否将因此得到缓解。",
+   "topics": [
+    "冲突与和平"
+   ],
+   "ids": [
+    "7c9323fea43d2287a54d"
+   ]
+  }
+ ]
+}
