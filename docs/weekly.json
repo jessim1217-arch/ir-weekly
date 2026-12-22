@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-22T17:25+08:00",
+ "generatedBeijing": "2026-12-22T20:07+08:00",
  "start": "2026-12-16",
  "end": "2026-12-22",
  "firstIndexed": {
   "cn": 70,
   "en": 276,
   "think": 275,
-  "news": 1725
+  "news": 1852
  },
  "published": {
   "cn": 0,
   "en": 26,
   "think": 119,
-  "news": 1538
+  "news": 1665
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -28,9 +28,9 @@
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 386,
- "missingTitlesAll": 386,
- "missingAcademicAnalysisAll": 8,
+ "pendingTitles": 259,
+ "missingTitlesAll": 259,
+ "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [
@@ -62,7 +62,7 @@
   "think": [
    [
     "国际安全",
-    26
+    28
    ],
    [
     "外交政策",
@@ -88,27 +88,27 @@
   "news": [
    [
     "外交政策",
-    328
+    354
    ],
    [
     "冲突与和平",
-    256
+    271
    ],
    [
     "国际安全",
-    245
+    258
    ],
    [
     "军事议题",
-    156
+    166
    ],
    [
     "国际组织",
-    88
+    103
    ],
    [
-    "大国关系",
-    88
+    "选举政治",
+    95
    ]
   ]
  },
@@ -264,9 +264,23 @@
    "published": "2026-12-18",
    "indexed": "2026-12-21",
    "topics": [
+    "能源与资源",
     "外交政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa25kMHZMSkRMQm9xcmxSbjYyYWRyRkRSeTNERnJlVzBhSVRocGJZUFB5cVZod1V0QXFJMmxYSld3RGNYNmZta0ZRcDdtckxzbmRSMkV2OGpQWVJ2QnhLR2c2SC10X1paT08tMHpXei1jQlpmRi1Ob0ZjSmtsQmNkQjhicHRZQQ"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "China Wants to Run the World’s Seabeds. Who Will Stop Them? - Royal United Services Institute (RUSI)",
+   "alternate": "中国想主导全球海底，谁会阻止它？",
+   "published": "2026-12-18",
+   "indexed": "2026-12-21",
+   "topics": [
+    "海洋治理",
+    "能源与资源"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzhQV2lOejRaNGg0ZE45ZEVGSVV0S3RzWE94bjJxbXpHMU5kcGVJWlhMYWtlM2hpbkxTVFRnbVA4Ty1GQ0h2UUotdjJWb0g3aVVvd2Z5LTBqUThHUDl1WGxld1ZkczRqb0QtQXZmNENnQ0Q2cDdmdmFLc09lUW9VMW9GUXJHRDNBcGhwT1l4eklNZ3BWWGhabWFRY29FZldlUkxZUGhQYmt4amxDTmNXa1hJWGpnUQ"
   },
   {
    "group": "think",
@@ -283,19 +297,6 @@
   },
   {
    "group": "think",
-   "source": "RUSI",
-   "title": "Europe’s Siloed Approach to Deterrence Risks Communicating Impotence - Royal United Services Institute (RUSI)",
-   "alternate": "欧洲各自为政的威慑方式可能传递无力应对的信号",
-   "published": "2026-12-18",
-   "indexed": "2026-12-20",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0cGJFTUpPSV9YNzNKTmlyQmFGa2VoTTBHV3VSSkt0ekpRcHlnNC1HYi0zQ29oTXJXcWJaWXhfWUtxeDI3cTZvNVVYX1JKNlZjajc2Qkd2b3gwWVZaWUdFd3czZWNGNUF1VFlyN3huOXMxU0xXZlM5V1lmckNHcDNpNTBDTEw5ZDVldjJwOGVDeV96Z2w3UW80ZWJoR0lvUmJj"
-  },
-  {
-   "group": "think",
    "source": "ECFR",
    "title": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
    "alternate": "且慢喝彩：欧洲应如何与以色列艾森科特政府打交道",
@@ -309,92 +310,92 @@
   },
   {
    "group": "news",
-   "source": "DW",
-   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "alternate": "102岁乌克兰大饥荒幸存者回忆家人因饥荒离世",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
+   "source": "Al Jazeera",
+   "title": "Serbian police arrest former PM and eight others over corruption",
+   "alternate": "塞尔维亚警方因腐败案逮捕前总理及另外八人",
+   "published": "2026-12-22",
+   "indexed": "2026-12-22",
    "topics": [
-    "冲突与和平"
+    "国际组织"
    ],
-   "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975"
+   "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption"
   },
   {
    "group": "news",
-   "source": "Al Jazeera",
-   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-   "alternate": "伊朗新任石油部长哈米德·博瓦尔德是谁？",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
+   "source": "The New York Times",
+   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+   "alternate": "伊朗军方控制了本国石油财富，为战争体系提供资金",
+   "published": "2026-12-22",
+   "indexed": "2026-12-22",
    "topics": [
+    "国际安全",
     "经济安全"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard"
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
   },
   {
    "group": "news",
    "source": "澎湃新闻",
-   "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
-   "alternate": "Pakistan’s Foreign Ministry: Four Pakistani Citizens Killed in an Attack in Iran",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
-   "topics": [
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34750042"
-  },
-  {
-   "group": "news",
-   "source": "Reuters",
-   "title": "Iraqi, Kurdish authorities strike international borders deal after tensions",
-   "alternate": "紧张局势过后，伊拉克政府与库尔德当局就国际边界达成协议",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
-   "topics": [
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN"
-  },
-  {
-   "group": "news",
-   "source": "ABC News",
-   "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
-   "alternate": "尽管阿拉伯人与犹太人之间关系日趋紧张，以色列一座城市仍庆祝跨宗教节日",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
-   "topics": [
-    "冲突与和平"
-   ],
-   "url": "https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267"
-  },
-  {
-   "group": "news",
-   "source": "中国新闻网",
-   "title": "布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？",
-   "alternate": "What Is Japan Really Planning by Extending Its Presence to Outlying Pacific Islands and Sharply Raising Its Defense Budget?",
+   "title": "日本据称将在冲绳新建雷达基地",
+   "alternate": "Japan reportedly plans to build a new radar base in Okinawa",
    "published": "2026-12-21",
    "indexed": "2026-12-21",
    "topics": [
     "国际安全",
     "军事议题"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34750272"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人",
+   "alternate": "Armed attack in west-central Colombia leaves eight dead, including two minors",
+   "published": "2026-12-21",
+   "indexed": "2026-12-21",
+   "topics": [
+    "冲突与和平"
+   ],
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以防长：若哈马斯三个月内未解除武装 以方将采取行动",
+   "alternate": "Israeli Defense Minister: Israel will take action if Hamas does not disarm within three months",
+   "published": "2026-12-21",
+   "indexed": "2026-12-21",
+   "topics": [
+    "冲突与和平",
+    "军事议题"
+   ],
+   "url": "https://www.news.cn/world/20261221/d8f0d9cfd0dd4733bf7fc713453d2b7c/c.html"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国驻日本大使馆举办西藏和平解放75周年图片展",
+   "alternate": "Chinese Embassy in Japan holds photo exhibition marking the 75th anniversary of the peaceful liberation of Tibet",
+   "published": "2026-12-21",
+   "indexed": "2026-12-22",
+   "topics": [
+    "外交政策"
+   ],
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855149.html"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 118,
-  "firstIndexed": 118,
+  "total": 127,
+  "firstIndexed": 127,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1814
+  "pending": 1804
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 2684,
-  "translated": 1877,
-  "updated": "2026-12-21T12:21:52Z"
+  "translated": 1900,
+  "updated": "2026-12-22T12:07:13Z"
  },
  "originalAbstracts": {
   "cn": 958,

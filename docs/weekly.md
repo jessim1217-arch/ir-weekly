@@ -6,7 +6,7 @@
 | 中文期刊 | 70 | 0 |
 | 外文期刊 | 276 | 26 |
 | 智库 | 275 | 119 |
-| 新闻 | 1725 | 1538 |
+| 新闻 | 1852 | 1665 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -31,33 +31,33 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 26 条、外交政策 15 条、国内政治与公共政策 15 条、科技治理 13 条、军事议题 11 条、大国关系 10 条
+按发表日统计，议题可以重叠。国际安全 28 条、外交政策 15 条、国内政治与公共政策 15 条、科技治理 13 条、军事议题 11 条、大国关系 10 条
 
 - [美国在亚洲大陆必须摒弃战略幻想](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw) · Carnegie · 2026-12-19
 - [2026年春季教师在数学和科学教学中使用生成式人工智能的情况](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw) · RAND · 2026-12-19
 - [《国防授权法案》受挫后，美国能源外交何去何从？](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa25kMHZMSkRMQm9xcmxSbjYyYWRyRkRSeTNERnJlVzBhSVRocGJZUFB5cVZod1V0QXFJMmxYSld3RGNYNmZta0ZRcDdtckxzbmRSMkV2OGpQWVJ2QnhLR2c2SC10X1paT08tMHpXei1jQlpmRi1Ob0ZjSmtsQmNkQjhicHRZQQ) · CSIS · 2026-12-18
+- [中国想主导全球海底，谁会阻止它？](https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzhQV2lOejRaNGg0ZE45ZEVGSVV0S3RzWE94bjJxbXpHMU5kcGVJWlhMYWtlM2hpbkxTVFRnbVA4Ty1GQ0h2UUotdjJWb0g3aVVvd2Z5LTBqUThHUDl1WGxld1ZkczRqb0QtQXZmNENnQ0Q2cDdmdmFLc09lUW9VMW9GUXJHRDNBcGhwT1l4eklNZ3BWWGhabWFRY29FZldlUkxZUGhQYmt4amxDTmNXa1hJWGpnUQ) · RUSI · 2026-12-18
 - [中国与美国：2027年的世界](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZdHZjYVpUWVNHc21zRWxHRzhuQVozR05zclQwbk8zV0YwQzROd1JDV1p4RUxabDZEZDV0NjViWkhnNU1BUTJnMGI2RzFVSjQ3RHZoV2NicUxRQWlnWE9ScGdJMVFqdURNUTFEWA) · Chatham House · 2026-12-18
-- [欧洲各自为政的威慑方式可能传递无力应对的信号](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0cGJFTUpPSV9YNzNKTmlyQmFGa2VoTTBHV3VSSkt0ekpRcHlnNC1HYi0zQ29oTXJXcWJaWXhfWUtxeDI3cTZvNVVYX1JKNlZjajc2Qkd2b3gwWVZaWUdFd3czZWNGNUF1VFlyN3huOXMxU0xXZlM5V1lmckNHcDNpNTBDTEw5ZDVldjJwOGVDeV96Z2w3UW80ZWJoR0lvUmJj) · RUSI · 2026-12-18
 - [且慢喝彩：欧洲应如何与以色列艾森科特政府打交道](https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/) · ECFR · 2026-12-18
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 328 条、冲突与和平 256 条、国际安全 245 条、军事议题 156 条、国际组织 88 条、大国关系 88 条
+按发表日统计，议题可以重叠。外交政策 354 条、冲突与和平 271 条、国际安全 258 条、军事议题 166 条、国际组织 103 条、选举政治 95 条
 
-- [102岁乌克兰大饥荒幸存者回忆家人因饥荒离世](https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975) · DW · 2026-12-21
-- [伊朗新任石油部长哈米德·博瓦尔德是谁？](https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard) · Al Jazeera · 2026-12-21
-- [巴基斯坦外交部：4名巴公民在伊朗遇袭身亡](https://www.thepaper.cn/newsDetail_forward_34750042) · 澎湃新闻 · 2026-12-21
-- [紧张局势过后，伊拉克政府与库尔德当局就国际边界达成协议](https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN) · Reuters · 2026-12-21
-- [尽管阿拉伯人与犹太人之间关系日趋紧张，以色列一座城市仍庆祝跨宗教节日](https://abcnews.com/International/wireStory/israeli-city-celebrates-interfaith-holiday-arab-jewish-tensions-139076267) · ABC News · 2026-12-21
-- [布局太平洋纵深岛屿、大幅增加防卫预算 日本暗藏何种图谋？](https://www.chinanews.com.cn/gj/2026/12-21/10752153.shtml) · 中国新闻网 · 2026-12-21
+- [塞尔维亚警方因腐败案逮捕前总理及另外八人](https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption) · Al Jazeera · 2026-12-22
+- [伊朗军方控制了本国石油财富，为战争体系提供资金](https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html) · The New York Times · 2026-12-22
+- [日本据称将在冲绳新建雷达基地](https://www.thepaper.cn/newsDetail_forward_34750272) · 澎湃新闻 · 2026-12-21
+- [哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人](https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml) · 中国新闻网 · 2026-12-21
+- [以防长：若哈马斯三个月内未解除武装 以方将采取行动](https://www.news.cn/world/20261221/d8f0d9cfd0dd4733bf7fc713453d2b7c/c.html) · 新华网 · 2026-12-21
+- [中国驻日本大使馆举办西藏和平解放75周年图片展](https://world.people.com.cn/n1/2026/1221/c1002-40855149.html) · 人民网 · 2026-12-21
 
 ## 学术书籍
 
-已核实 118 本，本周入库 118 本，按出版日计算本周出版 0 本。另有 1814 条候选书目待核。
+已核实 127 本，本周入库 127 本，按出版日计算本周出版 0 本。另有 1804 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-22，新闻采集时间 2026-12-22 13:35。
-全库待补译题名 386 条，待分类学术和智库记录 8 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 259 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1877 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1900 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
