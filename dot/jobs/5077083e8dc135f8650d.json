@@ -1,0 +1,205 @@
+{
+ "batch": "5077083e8dc135f8650d",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "What Trump Should Do With His Final Two Years in Office",
+   "url": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office",
+   "id": "8e80aaaeaa37c7c79c22",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "What the Next Congress Can Do About Trump’s Tariffs",
+   "url": "https://www.cfr.org/articles/what-the-next-congress-can-do-about-trumps-tariffs",
+   "id": "bf6e2ed13b95bc36bbaa",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Ten Most Significant World Events in 2026",
+   "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+   "id": "2c393f89d451b6779c9d",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Ten Anniversaries to Note in 2027",
+   "url": "https://www.cfr.org/articles/ten-anniversaries-to-note-in-2027",
+   "id": "29653971a213a4795837",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Elliot Ackerman",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-elliot-ackerman",
+   "id": "49de439903af623a25a7",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Japan’s New Strategic Documents in Context - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rTjh1bjZDQk9hR0ZGanEyXzh4TGc2NGhLeEl2UU1YQ0ZRdUd5RURMN2tyTWJaYjU2NmF3ekN6c2hWMnFKUGlqVlFhVElHVzFaZGM4TzBoWFBHNnBlVkNyZHhNSjZjdldYektnZGI0MDVfMjhYUkFn",
+   "id": "64e5aae8dafada5df00d",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Industrial Base Trends: 2026 - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53Yy1ZTGxlQ3pZTTNyaXZJQnBXVTVUVjRwbThhTlZ1VXp4dFR1dnVjWG54SDU5R2hQcVBnaTQwYTdteV9iTDZOZ09ocGxRblMwYlNEQ3kzalUwS25mVWJOakRVaFdiRkQw",
+   "id": "b696241ed1e886fef020",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Terms of Connection: A New Large Load Energy Strategy - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYlJqMDR1U3hHalJmM1Q2MUxQQ05IZktRM29WSDhoQmFwV2FScTJIZjBSRlFxb3pMd1lGRzFZRkpIaWFuSFZZakNsZW9XNVNwcmVId3huWG5IVnhtampGZXJYQnJUNDhXZUllM0loelJPTDNka3BqdVlOYVpSU2VrWQ",
+   "id": "9e78e783083c6863aa01",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "How Drones, Satellites, and AI Are Changing War - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEMFVra3k5cVlQb01jNlRGcTA4LVhJZUlxVkUzM0p0Z2IxR0tiY0czbi1NX09ycFVsTkV2Z09SMVZoMTBHUFVJbWI3bXlJZ0dCRHZXbW94U0lxbGxJaUwtOUM0M1ZHLTJxR2tMOEpjNnRpMEVVQnltcGlDZjFidw",
+   "id": "7f9d0ce8fa51a8604029",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "Dr. Gevorg Tamamyan, candidate to be next WHO Executive Director - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMzR1RVhpcnV0NE9GT2luTEZDeGYyQnBkVXZKYVF0UHFFNjJDYTdjTE55ZFNwVG14WmlJdHR6RjdqZFJXZmRzdWtGaXFpbHptTzNZRzctVzVVcjI2N3o4S2pMdmZUWm11R1hJNF8wRzJFcFdXNzFXZXNvYkJvOFBkVnFRSndUcE5Nb09IWDBSX05kLW5kVmpBMnJ4YjkwZ1didmEyaA",
+   "id": "e8187c0e7b49ffd875a1",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Türkiye’s Outsized Role in Libya and Implications for U.S. Policy - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E",
+   "id": "988272f10dd1f4fada53",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Twelve Global Affairs Stories That Defined 2026 - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT05ER0ZCVDdIZUF0VllDQnplMDdVTVh2ZkRseEVxVnU1Z1dsZ3c4Wm9TRzNzR3hLT2NMaWZpU3FSZGdXUUtLa2otei01cmhCbHNQUk1Jd2ZiRVo0NGoyckh0ZElNNTI5RlJPUDNLYlFyb0ttVi1IVkpSNHo2M1B1TzhKd1d2WkRveGc",
+   "id": "19b9773be780d7ea1672",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "Aging Smart: How Korea Is Using Technology to Meet Its Demographic Shift - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzNXM0oyZ2FEcU5JM1dWTmxHTTdENnVCM1BJWTdEdXItSV9qeG4xX1E1NXZHSEtMbWxRdWlQcHMxaFdtMjdkUk1ZcG9Oc2lXRXRDX2JDbzJMMEJBTDZreHk2S19jcWU3cThMamxzR0VyWFRaMzllTndNVnp2R2stdmx3eUlYNXV6RTk2Vi1tcDRNSHI5b3NmTl9FakhwOUtsVE1UR0IzeTd3QXRRc3NablM3a3J5Q2hub1E",
+   "id": "bc44cf16c3c1db958dab",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "Carnegie",
+   "title": "The Tricky Balancing Act of Alawites in Lebanon - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSkZ0ck9uN2g4RE10QldRbjRVQlg4M0Q0Y09GN3dPOTBpWm12UWZrTG5HMjZ6Mmk4RG5HT1lGZDZrYUFxVWxBUGlrdHh0T191R0p2Z1FQcG1yNk9SUzZ6VDQyOWJJdVN2aU8yWlpIaXFrS1ZlTlNnTUxneld4NzBhem9HNEdaQS1KTGhqU3NucmFyRHdvbzNubkxXa0p5MS03Um1lNTlR",
+   "id": "53135c79d6c9f109b011",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Stricter School Cell Phone Policies Linked to Broader Student Benefits - RAND",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0FNTjR1d2ZKc0J2LTZaa0hrcFRCUWU2V2JKYlphWDBBNENEb0xKUnhmUGtmVUFteTVWbUdiekw4WmhXNWlUdVNEYjliSDFMSTFlcV9CaHhZX1JZVVpKWVp1R0oyLTFzTGhGcmNncFkwd0lNWUNFdmJwbUROOGlWSHlTWldRRGJTeFNRczl1b19jZlFFWFJPMm5kT2FYekk",
+   "id": "48868ff2ce1dc4c8a29b",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Why Sleep Belongs in the Conversation About Incarceration and Rehabilitation - RAND",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRDVtdzRPSV9JWnlQZFpqSHhDa1ZxekloQjVlQWNiVkg5RGhFc3k5cWxWSTNqWGtPM0Q5bEN3cF9MSjBzeGF6dHR5bnJuTFpTU0JDQ3ZoelYzcGxUNjVya01pMHFNeDBmZ3RocA",
+   "id": "b34784fc18039dc9f16b",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Tactics and Training for Rapid Sortie Generation - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsNDZwVzVqR2ZrS0hoWTFMTlZmMm84NlktcWhlN01ONmJmZ1dlcFlyRHJVSEc0Y0ZsMkJYOG9ZNDhnX0l1alR4SkdhMFR1Q09NWnRRZ0ozRGI1c1phN0k2c3NQRQ",
+   "id": "97c65a4b7dd08424882d",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Factory setting: How the EU can make its India deal work",
+   "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/",
+   "id": "ca6833fd67b22693fc0a",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-22T17:25+08:00"
+}

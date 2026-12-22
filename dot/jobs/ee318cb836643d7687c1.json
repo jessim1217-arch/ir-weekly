@@ -1,0 +1,33 @@
+{
+ "batch": "ee318cb836643d7687c1",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "尚界退出鸿蒙智行？消息不实，但合作走向存多种可能",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxUGYxcFgzVXdIT0phODNMa1F4VWtmWFFJRnNVcHY2VmlBRzVOUDVidUVWX2Z6T2o3eGsyM00wT1MwNTNvWlhQVGFZZzFtdF84SGdHNm9kbm5jbGxQbFlFUmRn",
+   "id": "069a3622766da3b7d8f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "烧几万美元Token就能写出鸿蒙系统？魅族前高管李楠放话后“改口”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00NUJDaVE5VFN1U2tlSjZSMDJ0QV9MSFFZZGlkWmo2c01kcjBvTGpBQXFRZzNlRFdMZ1Z0TXJIS1QybUMyTDlPcElIeTZDXzBxZk5ZQjhJcmN3VlIyVFU4eU9zS0w",
+   "id": "f1eabc795edf81c19282",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-22T17:25+08:00"
+}

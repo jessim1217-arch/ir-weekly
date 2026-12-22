@@ -1,0 +1,319 @@
+{
+ "batch": "c582f3679d2320076aa2",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+   "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe",
+   "id": "519cad8bd43eba811edb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
+   "id": "9d8a0d84e2c3333b0570",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+   "id": "7a20efb716064ac65b90",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal",
+   "id": "baf33c4b3bafa36f7c8b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Who is Saddam Haftar, eastern Libya’s new military commander?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya",
+   "id": "08e2b09d6b5cf9368b44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+   "id": "2df3b7ec87f005f3320e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "薛凯桓：最令泽连斯基不安的那个人，要回来了？",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iQ281dDNWc2pmQzAyVVR0SUlpSmlQM2tic0lsV3RVa1VvajNtSndIWXBKMTk5SkF4cFV2T1BELXNWbWc5VFk0T1BfYWRhQnNxSF9saC1NS1hNN3gyTDdmOHBXTXB1Q2Ji",
+   "id": "f6034fda30379e42cee4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "意大利西西里岛小镇出台新规：禁止在黑手党墓前拍照，违者罚款",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YRms3c0hIbU5sVTJfWGdhOHNTM1QyOHFIWk0zMks3UmJIaDdlS3Q2bGdTemMtYjlGYlMxZ28yQ2NnQTh1UUEyOVBDZTA1Z2FJMzN1Q0FnYUh2d0xWanRGeTM4VjVCLVRmVTBscjJQbkw0UTg",
+   "id": "669c411a41cabbbd2f17",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美众议院通过法案：禁止对战争、暗杀等事件下注",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34759226",
+   "id": "d4773ee9d882a61111c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "厄瓜多尔“灾情惨重”，总统表示许多家庭因厄尔尼诺“失去一切”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34759052",
+   "id": "19b5b3d622ee537444fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "联合国或迎史上首位女领导人，获推为代理秘书长的波拉德是谁？",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34758292",
+   "id": "ca8990d4ac6b9dd8d25c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34758338",
+   "id": "b0c093e7dd31ee2176a4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以色列新总理今日首度访美，以官员透露其“不会作出无法兑现的承诺”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34757819",
+   "id": "096676af64d6e829c036",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
+   "url": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+   "id": "bf42a31cb5bca6b5e916",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Democrats rebuke government's reported Red Cross HQ sale to Trump library foundation",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4",
+   "id": "7bb253ddac0e501b8d63",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOanVuQm5zRTh2QUZRelJnZU8tUmp4b3d2bHRkZkxOd0pQUDc5YTNhWkctU1U4Z2g1YVF1U1Z6T21FN0xqX2xiejBvUVdZMjFwUnIyQTR1QjlLSTRpTzR1RXdFMGFiYm1rZThQUUpLVkljVl9KRjZDOHJMekFyelI2SWF3VTFtSDZyb2FHcWdScDFUZXRCVlRsWm8zNVRqckZlTDByR01HN0dkeG5BY3RZbzUxZl9WMGdXbjczRmxhY0ZCUQ",
+   "id": "838294687141d334e061",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Asian shares drift as US chip curb sours AI mood",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ",
+   "id": "2ee2c09910d119c99dcf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Crypto exchange Binance reports $3 billion profit in 2025",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM1MxVkZ4al9qOG81cTY3OWdGNU95SHB2TzZiaDVRN3BLbDdETXlUeUotSGFodlMwbjdud2VldHdZS29NTWgzUzFLdEt3ZHRsb3o5Tk85eE5UZHBUOWp3T0N4WlI2WmhQbnlraTE0bjUzaF90NHVNQ1pILXRFYnhwVFhjTV9xU3ZzUFF6N0RaZjFQSlhDb2k4d1B1V2Q4dndpWVpr",
+   "id": "fcd0c05b390b3db68f8e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3",
+   "id": "82f4fc8139e557f537c3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gold hits near three-week low as US rate hike bets weigh",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ",
+   "id": "3ff04d1695abdaaf4ab9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE",
+   "id": "e22ccd93c9bf23647373",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Indian shares open lower as consolidation continues with oil above $90",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw",
+   "id": "eac112aac7f19f177d79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UN Security Council recommends insider for caretaker leader after deadlock",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaTBELUZON29EajlKdjlrMkxwY3AtVkstOGZ0dWRuMWZfaFkwQWkyejMySndVVGxLSDJZc3FNYXpIb093M3JBUGYwU1BzTVJzdk90ZjFYMHhIUlRYQ09qZDFhbExiYVRZNFExcWFwR1U5R3hZWEU2LVdhLUpzNFhFZThlSUZ6U0dLdTFmVG5Jd1AtZGdZUmJ1M3ZEbjA0Uzc2RUpGMWxvbDRFMF9PR1Y0WHVTTVVydU15Y0E",
+   "id": "4d5e5f5c24602a48a965",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "North Korea adopts new measures to bolster nuclear forces, Kim says",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU0JNZHhTai1Yd2EtNUxRNTdaaGE2UXdwbHYtdGx6a01fSnlGTmN3dUVSYnN6VEY3MFA2TzZXMGlCUHo3SzU1UURWOVpWRDJ6RE9tS3k0VkQ2aGtwRzdoVUFfRnFoM3dOZDJjTWUzYWhXelFYVHBWb0puZ0ZWQk9UN2hmWU0tbVdZX1Q1dXBkSGJKbG81cHhhUkFGckdaSG5yNEgtU3kzTGp3ZWh5T3RkYXVKaVItZFVSRFE",
+   "id": "ce590b77288f2bc4532d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-22T17:25+08:00"
+}

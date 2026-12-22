@@ -1,0 +1,319 @@
+{
+ "batch": "0fe427f2668b54f43f1c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Dollar holds ground ahead of key US inflation reading",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp",
+   "id": "0d412d22c39ac5ff1556",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Families' patience wears thin as India coal mine rescue enters 10th day",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw",
+   "id": "de607d9dbf09868b10a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkF0X3hWRUR5SWVoVldrZndYZGdtWHE3Sl9OR0ppSXJmVHY0ZE40QnRYRnBYMk40S1Vja2Q1b1V2aTk3RnpHNkpwR3h1Y0pjdjBFVEF6Mm9wQjd0bHBJSnhKSjkzeVhJRW1COGV6bGxqc3FZM01Ja0tPNUs4eGlNRGRqX1Z6cTZtNzhUZzJuN2owRnZzRXBWc3hmeF9HNVJJRGNmazc2TWs3Sl9uNHUxcw",
+   "id": "903e3445d706fd4d9e40",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE",
+   "id": "8f94a0462d583ac9b0ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+   "id": "7affaadad1cb652ba734",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drone Strike in Iraq Kills Several Iranians",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "id": "8e7225efc2a7acc7f97b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran orders third nationwide shutdown as energy shortages, gas crisis spark blackouts",
+   "url": "https://www.foxnews.com/world/iran-orders-third-nationwide-shutdown-energy-shortages-gas-crisis-spark-blackouts",
+   "id": "a2b2abbbeb0e84d2c969",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+   "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+   "id": "01d3941f7efcfcdf4685",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Homicides in Jamaica on pace to fall below 500 for 1st time since 1989",
+   "url": "https://abcnews.com/International/wireStory/jamaica-nears-milestone-homicides-pace-fall-below-500-139106491",
+   "id": "8ef9f3455efd0c02d47d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“‘AI+游戏’赋能古籍文物数字化，关键是内容协同”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tY2ZmWk5NeW1JZXpOOWJkeTQ4dkNSNXFtUm5OcU1vR2JDckhxQjRENHRJTlFscWFnSGJuN2xUZEVqeTNsWmdXYUxiX2xlX3BwTHphUTVkQi1CdVc2QWFvTE53QVg",
+   "id": "754941373c0de358c599",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Spain's PP to lead both houses of parliament after agreement with far-right Vox",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRkxPOHBoTWFPOEZ5a21MUmFvSGtwdHBoTllJQ1plTG80YzhBMnpHbzV2cVYyeGN2OC1uVHZHR1c3c3dqUnBoSkFoUW9zMFlOaTVvQmJoYnJOUFdYRlhJVkJHM09WVGctUWtSaEs4T1I4eGltX1BWbDh6X0lCR0Y5WklhMWJPUGxWZ094OXBZWlEycTlYT0hYT1hjU1ZMLUFJdWsxQU51WV9OS2d5eXFMamdoaXg",
+   "id": "3f89551b2cee4b89ac0b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以媒：内塔尼亚胡连文件夹都没给艾森科特留下",
+   "url": "https://www.news.cn/world/20261221/9e53c5ef3a914eb09e9801cf1bd788ba/c.html",
+   "id": "669aac23a707fe9ee37e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国海军“吉祥方舟”号医院船访问肯尼亚",
+   "url": "https://www.news.cn/world/20261221/f1f042e104a94eee811c7d356b99f94f/c.html",
+   "id": "96371562904868162f6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华鲜报｜非洲驻华使节安徽行：探寻中非合作的广阔机遇",
+   "url": "https://www.news.cn/world/20261221/e9607c5eb7a5457cb8c6eb7387987042/c.html",
+   "id": "680e77d1d54825257e23",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄对外情报局局长：英法正准备迈向对俄战争",
+   "url": "https://www.news.cn/world/20261221/5d29e9cb851948de85d78ad6499356cd/c.html",
+   "id": "8d111b3fd17ab8d255b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "马来西亚总理安瓦尔宣布改组内阁",
+   "url": "https://www.news.cn/world/20261221/2720efcd704c4d7a83de84a942362e39/c.html",
+   "id": "c767913fe671ae4de30b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "遭内塔尼亚胡点名抨击 以新任安全部长成刺杀目标",
+   "url": "https://www.news.cn/world/20261221/5fa1633a7de846f7af53032c65a2d4f7/c.html",
+   "id": "5e51a4a537d30c0e5bcc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令",
+   "url": "https://www.news.cn/world/20261221/9eb13b9841cb4cf2924b54d5bf8222b9/c.html",
+   "id": "296d8fc8775249c342a7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新闻分析｜AI炒股，真能“稳赚不赔”吗",
+   "url": "https://www.news.cn/world/20261221/e916c547d82d4385b3af88636a516968/c.html",
+   "id": "71ea95ad93f807cbd27c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "想找中方谈，日本关西经济界访华团抵京",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JTlpHOEg4Q2tuM0JNVUYwb0xUQlNZOHU3MTFnbUplMlZsdThvc3A4dk13VGU4ZDFGdzFQSE45d0pFbkkxR0NTbTRJbU9INnhBTS1hckd4VTNIc2lQQ3ZRWXJmblBZUkhnSHJTeU1icTFoMGM",
+   "id": "1c552733316a5945f45c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Argentina receives $1.8 billion from China swap, minister says",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTFaSGktUUFFdzdSTmlySmRXczY1b0RSZjdHTjZPNHcyUzZWRUFIRnVEaW1TQkk5OXNHaGtSdER0SGhualRfVy1PWm0yNElOY29ZYXZ1cElwS2lmbzV4c3ZULU5GazZjeXhlVlM0am1JQTVZSm43c05QOXhla1ZZRk5RNUZoREVuaGFLRWtYR1FjejFWUlZQd2pFeFpHN3dCb1IxazIxVFU",
+   "id": "f6fd64f537b5a4a8bf37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU29mZlBvUFZuenFzX3V3dTZ6QlB5c0ZVSmRhbWk3U09EUW9NUFdPREJrdVZrdk5MOHY2NElUdC10ZkhGVWl0d01XQTFEbDI2RGU1Nm00S0VkcnhVTWlhM05sS3BtbEVxSEpDTnNYN1ctSlgyZnNNdnl5cllyLVBjSmRTTkJjZw",
+   "id": "2c3d7ec1c0ce2b8e854b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "一年近80万起，日本校园霸凌事件创新高",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyUzIza21zNkEtWTV4TXBCNTh6N0Q0Y2toVHI2bHVyVF9rc3FYWFhIclNkSzR0MTh6cDMyZFR3V0Z0MEZURUplZm04VF9fc2c4emdjaXVYOFRta29JaGYwc01QUk93dktiR053eHotQ3h4REk",
+   "id": "4397207055e31d314568",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "花20亿美元在上海建一座工厂，丰田正向中国车企“取经”",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yTEJ3QWRGOHlsa1Q2MFVtZXg2cmw5X3BycXpzc3JrNmZPODU3ZDBwOTRXN0VlZkVDOGdWREQwQ29zUzhqaTNNbFNiUTFXTjZsUXZGTllfYm5wcDRjNEluWnFn",
+   "id": "a7188a9128c9aeb68b0a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-22T17:25+08:00"
+}

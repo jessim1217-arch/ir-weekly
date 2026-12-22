@@ -1,0 +1,319 @@
+{
+ "batch": "430201fa1f4690f4179d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml",
+   "id": "1b82dd385f9de9ac24d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855324.html",
+   "id": "debc8b7c0077d87a22e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "元首外交领航向 中吉合作启新程（大使随笔·大国外交·2026年度回眸）",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855273.html",
+   "id": "31c5ce9b6eb5baba713b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "看到了中国保障人权的具体实践",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855271.html",
+   "id": "e20fd8614fae8278d0af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国智造加快进入中东市场（国际视点）",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855270.html",
+   "id": "add9789ccb8d55f028ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以团结与责任为基校正全球人权治理",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855269.html",
+   "id": "956f9793151e012b7a4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+   "id": "7e2caf672ed9e5936eec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+   "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o",
+   "id": "9a483c79c902c4756220",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+   "id": "0aa174b615d321afc67e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+   "id": "c1faf29429d84c1b649c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Two polar bears killed in Iceland after rare sighting in country",
+   "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+   "id": "80e8a0bc943d79943811",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Greenland's PM says plan made in case he was seized by US",
+   "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
+   "id": "fa612d28aa2651c00801",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Why Canada is asking citizens to keep cash on hand",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+   "id": "abc34576b2c21f56729f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+   "id": "a8376205fabc2d615884",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests",
+   "id": "ecbf2fa1e118e98fb83f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+   "id": "c0e7579932699dbc6272",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes",
+   "id": "df55a118742f4f322a64",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case",
+   "id": "d5e0fe3f45369e6ae17c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+   "id": "f4158710b47ead3fdf21",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action",
+   "id": "552d9d320dbac526fe4d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+   "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
+   "id": "bbe89383663f8c0a4fa1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan gold mine collapse kills at least 30 people",
+   "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people",
+   "id": "b529d20b8ad46756abbe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34757288",
+   "id": "64f9621c06c19c6f66a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "安理会通过决议，推荐波拉德担任联合国代理秘书长",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34757278",
+   "id": "c3ecf60b94e8b73150e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-22T17:25+08:00"
+}

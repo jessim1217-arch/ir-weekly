@@ -1,0 +1,319 @@
+{
+ "batch": "f93efaf444ccc0028416",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "缅甸澜湄农业项目启动",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855581.html",
+   "id": "481c57eaf1208dde8827",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本\"安保三文件\"落地 历史警钟再次敲响",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855587.html",
+   "id": "99dd8195466c96bb4144",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "英政府人士匿名批评国王 伯纳姆表示将彻查",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855506.html",
+   "id": "b5a20dead65b11a9fc5a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "厄瓜多尔总统:许多家庭因厄尔尼诺\"失去一切\"",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855493.html",
+   "id": "dd4b710567f8dc20d5d9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "马来西亚国阵重申不再支持团结政府",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855495.html",
+   "id": "8eea741f6aa2f4d3f128",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "法国外长进入加沙地带",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855556.html",
+   "id": "d6c9763342874866d7b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美媒：欧洲对美国隐瞒涉乌克兰作战计划情报",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855588.html",
+   "id": "728f4bae84da1cac51c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "风雪致美国华盛顿州大范围停电和航班取消",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855586.html",
+   "id": "d47e3c543a8dc435abbf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "换届在即 美国会共和党人“批量”批准人事提名",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855584.html",
+   "id": "7d3e192b71ee59813b93",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "阿联酋发生客车与卡车相撞事故致12人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855567.html",
+   "id": "3733cd1aeff6bdcfd3a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "当波兰与中国游戏玩家走进彼此故事",
+   "url": "https://www.news.cn/world/20261222/b2a7dcc765f14bf3ad0e569126f1dcf7/c.html",
+   "id": "7dddd46bcc29f45fc3ba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "安理会向联大推荐联合国副秘书长波拉德为代理秘书长",
+   "url": "https://www.news.cn/world/20261222/b0fe502638c348baa2d2994a727821ef/c.html",
+   "id": "f6c37d911fce73b6acd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
+   "url": "https://www.news.cn/world/20261222/52e499d81ed444f6b4f5e641ea531843/c.html",
+   "id": "b6928dfebe60fc6105d7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国务院批准近135亿美元对沙特、加拿大和英国军售",
+   "url": "https://www.news.cn/world/20261222/c535aa5eed0246869c7cdf9475cad860/c.html",
+   "id": "473e4fab0110b8ebd711",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "墨西哥总统：反对任何针对古巴的军事干预",
+   "url": "https://www.news.cn/world/20261222/dfd55470c0164dcfb824c98f952a22aa/c.html",
+   "id": "d0c2a5507761ac8fff2a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
+   "url": "https://www.news.cn/world/20261222/91c399759e9147d28d072a8c68ea055d/c.html",
+   "id": "4ab42f1be0794c10cf52",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "国防授权法案65年来或将首次受阻 美国两党在争什么？",
+   "url": "https://news.cctv.com/2026/12/22/ARTI4XRIZk1fxPC9qD2dLJO8261221.shtml",
+   "id": "20f5c724314d9acb698c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+   "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+   "id": "4d1d42f4b090c7877762",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
+   "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets",
+   "id": "2d94e08114b3d7a8d975",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+   "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect",
+   "id": "6fd60f9ec1dab86931ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks",
+   "id": "03f7a37af8bea6a57ed6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "New York mass shooter convicted of hate crimes, may face death penalty",
+   "url": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty",
+   "id": "ff76bf1878321f148ae3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN Security Council recommends Catherine Pollard as interim chief",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+   "id": "f55f70611ed482021ca9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+   "id": "c4116d6f547d933a7d05",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-22T17:25+08:00"
+}

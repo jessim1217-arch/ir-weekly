@@ -1,0 +1,319 @@
+{
+ "batch": "063c5eafe58a16df3b96",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Greenland government prepared for the US to capture its prime minister like Venezuela's Maduro",
+   "url": "https://abcnews.com/International/wireStory/greenland-government-prepared-us-capture-prime-minister-venezuelas-139095556",
+   "id": "5d3cb6b360dc954e9b1c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Lawmakers in Libya appoint general's son to replace him as chief of self-styled army",
+   "url": "https://abcnews.com/International/wireStory/lawmakers-east-libya-appoint-powerful-generals-son-replace-139095071",
+   "id": "561f05a6b5fe945d190f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "id": "d77f490d621cfb0096d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+   "url": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+   "id": "1e1d37d51bb2286e50c7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdXlOR0dJU1JtdWlCYnRoQ3lxeHo4ejY2dWFZREpKNTc0MWo0Zjl3Nkp2bGFCNkE4RmF6VXIzY2lVYW9Eb3ZONW01d3hZTmRjZno2clBhNG5GeDBadmV2U19GUGZfeTdiR2g0cHpBOXFaMkRVTTFlS2ZVZ2VNSW03MDVFalF2U25kOEo2ekcza29BYktNTWxUelJUWdIBoAFBVV95cUxPQlc4QTYwSW5Nb1dBY1Rsa3FWVWw0aWlEUUhkU0pKa2VZbENjTHZSai1OeE5IZHVNZTVVTnJYbEZQclNJMHJ3TDVqMWJ1Tk9PTWhvdEVZZUM3c2hITkVpNWZvMlA4bE9fTHNVcjNEUFNsQ1l2YkRSUS1rNkdwQ0hpVUhMNW1iSVQ5RkhkdnlodENWTGJLdEotQ3J3Q2VqOHFf",
+   "id": "cb183c156634f16878ed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "雪茄味还在，文件全没了！以媒曝内塔尼亚胡卸任后办公室被清空",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752715.shtml",
+   "id": "fdd0d0d472755a5ec499",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "主播说联播丨日本“再军事化”狂飙突进，必须遏止！",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752779.shtml",
+   "id": "fd288bcfb3e7f11088c2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml",
+   "id": "227701c57a9339e24134",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml",
+   "id": "e0864555dedd241c490b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日政府规划新增自卫队部队及基地 系列动作危害地区安全",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml",
+   "id": "939d5434810dc50d4566",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "苏丹西南部无人机袭击已致43人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
+   "id": "e73957c7777ef9914868",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752737.shtml",
+   "id": "6700722a5a2879431ab6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美媒：黄仁勋致员工年终信中再次致歉 承诺全力以赴重赢信任",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml",
+   "id": "9f604fabdde6c266e682",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml",
+   "id": "c73feb3f702c7c15a38b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "塞尔维亚前总理武切维奇被捕 是反腐清查还是政坛交锋？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752695.shtml",
+   "id": "9f1678fbfc86eae43c5b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美明尼苏达州候任州长克洛布彻宣布参议院席位继任人选",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752688.shtml",
+   "id": "728d8543c19b1fc97c6d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "安理会通过决议 向联大推荐波拉德为联合国代理秘书长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
+   "id": "2cc41b8c8d439f0d44fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美“星舰”再次实施第16次试飞 发射塔成功捕获助推器",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752670.shtml",
+   "id": "45585936cb7311034a6f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "吉林日记·第三天：“冷”与“暖”",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855595.html",
+   "id": "421bdb3274b51709818b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴西中国浙江商会在里约热内卢维迪加尔贫民社区开展慈善捐赠",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855428.html",
+   "id": "1f9fd4665d853bbc8918",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "印尼卢比与离岸人民币本币交易框架正式启动",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855427.html",
+   "id": "b193ad6009197e5f4696",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "紧张关系缓解？伊拉克中央政府与库区达成妥协",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855583.html",
+   "id": "7c9323fea43d2287a54d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "展现应有担当，为全球治理谋动力",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855625.html",
+   "id": "1c361009e014edcdc02b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中餐出海，如何把好味道做成好生意",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855623.html",
+   "id": "c8c9e7f897baefac70a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-22T17:25+08:00"
+}
