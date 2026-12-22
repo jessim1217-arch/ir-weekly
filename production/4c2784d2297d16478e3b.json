@@ -1,0 +1,151 @@
+{
+  "batch": "4c2784d2297d16478e3b",
+  "records": [
+    {
+      "id": "15614411d09db559f013",
+      "translation": "中国确认3例中东呼吸综合征病例，为十多年来首次",
+      "topics": []
+    },
+    {
+      "id": "89dd86c2ae76757948b3",
+      "translation": "南非两起独立的客车事故造成至少18人死亡",
+      "topics": []
+    },
+    {
+      "id": "609f52527c2ba2df9fc8",
+      "translation": "和平协议落实受阻，南苏丹部分地区面临迫在眉睫的饥荒威胁",
+      "topics": [
+        "冲突与和平",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "0be6c4b549cbc33bc03f",
+      "translation": "教宗良十四世在梵蒂冈会见一级方程式赛车冠军基米·安东内利",
+      "topics": []
+    },
+    {
+      "id": "1e15e00bfa702265bf40",
+      "translation": "塞尔维亚前总理等人因涉嫌腐败被捕",
+      "topics": []
+    },
+    {
+      "id": "af3fc42cc2c8e3b87b9f",
+      "translation": "教宗良十四世敦促梵蒂冈以谦逊态度、更快回应侵害幸存者的需求",
+      "topics": []
+    },
+    {
+      "id": "a2e94d9bfd8c570ec5a4",
+      "translation": "埃及著名歌手穆罕默德·穆尼尔去世，享年72岁",
+      "topics": []
+    },
+    {
+      "id": "0877c98e983a8686c336",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ec23c7fe8665dd99399d",
+      "translation": "刚果首都因暴雨发生山体滑坡，至少20人死亡",
+      "topics": []
+    },
+    {
+      "id": "61073787cc3588833bfb",
+      "translation": "考古学家在埃及发现一处与拉美西斯二世之子有关的竖穴墓",
+      "topics": []
+    },
+    {
+      "id": "383172a3e408528ccad5",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "2e7af6420c6dc7da53ca",
+      "translation": "冰岛警方击毙两只北极熊，可能是一对母子",
+      "topics": []
+    },
+    {
+      "id": "ccf2ca2a3325f1ed4df1",
+      "translation": "炸药厂爆炸致16人死亡，欧洲调查人员赴塞尔维亚调查",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "2d8d1b195f7ca2d9db66",
+      "translation": "针对电子商务的信用卡信息窃取攻击大规模卷土重来",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "53235f2c97685e6ecd7e",
+      "translation": "2026年是‘大到不能解雇’的一年",
+      "topics": []
+    },
+    {
+      "id": "a95a607dfa2230c931bf",
+      "translation": "我见到了华为挑战英伟达的古怪AI机器，它说不定最终真能奏效",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "730f64fa3c9a2de5a593",
+      "translation": "富人已不能像过去那样用钱买下选举",
+      "topics": []
+    },
+    {
+      "id": "b5748c194375d0577470",
+      "translation": "什么是冬至？庆祝活动、科学原理及直播",
+      "topics": []
+    },
+    {
+      "id": "6a1017eeacb7de631181",
+      "translation": "为什么这一次人们讨厌数据中心",
+      "topics": [
+        "科技治理",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "c78e5204321866f0e4f1",
+      "translation": "2026年最糟糕的六项技术",
+      "topics": []
+    },
+    {
+      "id": "18fc63131b58e70c6377",
+      "translation": "“He told Zelensky straight out: He is running for president”",
+      "topics": [
+        "选举政治",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "南苏丹部分地区面临饥荒威胁",
+      "summary": "南苏丹和平协议落实受阻，部分地区面临迫在眉睫的饥荒威胁。",
+      "topics": [
+        "冲突与和平",
+        "发展与援助"
+      ],
+      "ids": [
+        "609f52527c2ba2df9fc8"
+      ]
+    },
+    {
+      "name": "欧洲调查人员赴塞尔维亚调查工厂爆炸",
+      "summary": "欧洲调查人员访问塞尔维亚，就造成16人死亡的工厂爆炸开展调查。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "ccf2ca2a3325f1ed4df1"
+      ]
+    }
+  ]
+}
