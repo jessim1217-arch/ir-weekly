@@ -1,0 +1,270 @@
+{
+ "batch": "c582f3679d2320076aa2",
+ "records": [
+  {
+   "id": "519cad8bd43eba811edb",
+   "translation": "被监禁的阿塞拜疆记者在羁押期间死亡；检察机关展开调查",
+   "topics": []
+  },
+  {
+   "id": "9d8a0d84e2c3333b0570",
+   "translation": "波兰拘留四名涉嫌参与与俄罗斯有关纵火阴谋的人",
+   "topics": [
+    "国际安全",
+    "大国关系"
+   ]
+  },
+  {
+   "id": "7a20efb716064ac65b90",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "baf33c4b3bafa36f7c8b",
+   "translation": "朝鲜采取新措施加强核武库",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "08e2b09d6b5cf9368b44",
+   "translation": "萨达姆·哈夫塔尔是谁？他是利比亚东部新任军事指挥官",
+   "topics": [
+    "军事议题"
+   ]
+  },
+  {
+   "id": "2df3b7ec87f005f3320e",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "f6034fda30379e42cee4",
+   "translation": "Xue Kaihuan: Is the man who most unsettles Zelenskyy coming back?",
+   "topics": [
+    "选举政治"
+   ]
+  },
+  {
+   "id": "669c411a41cabbbd2f17",
+   "translation": "A town in Sicily, Italy, issues a new rule: taking photos at Mafia graves is banned, with fines for violations",
+   "topics": []
+  },
+  {
+   "id": "d4773ee9d882a61111c4",
+   "translation": "U.S. House passes bill banning wagers on events such as wars and assassinations",
+   "topics": [
+    "国际安全"
+   ]
+  },
+  {
+   "id": "19b5b3d622ee537444fd",
+   "translation": "Ecuador’s disaster is severe, president says many families have ‘lost everything’ to El Niño",
+   "topics": [
+    "气候与环境"
+   ]
+  },
+  {
+   "id": "ca8990d4ac6b9dd8d25c",
+   "translation": "The UN could have its first female leader in history: Who is Pollard, nominated as acting secretary-general?",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ]
+  },
+  {
+   "id": "b0c093e7dd31ee2176a4",
+   "translation": "Kim Jong Un: North Korea has entered a state of combat readiness to respond to the latest threats",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "096676af64d6e829c036",
+   "translation": "Israel’s new prime minister makes his first visit to the U.S. today; Israeli officials say he ‘will not make promises he cannot deliver’",
+   "topics": [
+    "外交政策",
+    "大国关系"
+   ]
+  },
+  {
+   "id": "bf42a31cb5bca6b5e916",
+   "topics": [
+    "军事议题"
+   ]
+  },
+  {
+   "id": "7bb253ddac0e501b8d63",
+   "translation": "民主党人谴责政府据报将红十字会总部卖给特朗普图书馆基金会",
+   "topics": []
+  },
+  {
+   "id": "838294687141d334e061",
+   "translation": "在一波网络攻击发生之际，澳大利亚总理阿尔巴尼斯誓言保护供应链",
+   "topics": [
+    "经济安全",
+    "科技治理"
+   ]
+  },
+  {
+   "id": "2ee2c09910d119c99dcf",
+   "translation": "美国芯片限制措施令人工智能市场情绪转弱，亚洲股市走势平淡",
+   "topics": [
+    "经济安全",
+    "科技治理",
+    "金融与投资"
+   ]
+  },
+  {
+   "id": "fcd0c05b390b3db68f8e",
+   "translation": "加密货币交易所币安报告称，2025年盈利30亿美元",
+   "topics": [
+    "金融与投资"
+   ]
+  },
+  {
+   "id": "82f4fc8139e557f537c3",
+   "topics": [
+    "外交政策",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "3ff04d1695abdaaf4ab9",
+   "translation": "美国加息预期施压，金价触及近三周低点",
+   "topics": [
+    "金融与投资"
+   ]
+  },
+  {
+   "id": "e22ccd93c9bf23647373",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "eac112aac7f19f177d79",
+   "translation": "油价高于90美元，印度股市在持续盘整之际低开",
+   "topics": [
+    "金融与投资"
+   ]
+  },
+  {
+   "id": "4d5e5f5c24602a48a965",
+   "translation": "联合国安理会在陷入僵局后推荐内部人士担任临时领导人",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ]
+  },
+  {
+   "id": "ce590b77288f2bc4532d",
+   "translation": "金正恩称朝鲜采取新措施增强核力量",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "联合国临时领导人推荐",
+   "summary": "联合国安理会在僵局后推荐内部人士担任临时领导人，有关报道亦指出代理秘书长人选波拉德可能成为该组织首位女性领导人。",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ],
+   "ids": [
+    "ca8990d4ac6b9dd8d25c",
+    "4d5e5f5c24602a48a965"
+   ]
+  },
+  {
+   "name": "朝鲜核政策调整",
+   "summary": "朝鲜采取新的核力量政策举措，金正恩同时表示朝鲜已进入应对最新威胁的战备态势。",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "ids": [
+    "baf33c4b3bafa36f7c8b",
+    "b0c093e7dd31ee2176a4",
+    "ce590b77288f2bc4532d"
+   ]
+  },
+  {
+   "name": "波兰调查涉嫌跨国勾连的案件",
+   "summary": "波兰拘留四名涉嫌参与案件的人员，报道提及有关嫌疑与俄罗斯的关联，相关指控仍待核实。",
+   "topics": [
+    "国际安全",
+    "大国关系"
+   ],
+   "ids": [
+    "9d8a0d84e2c3333b0570"
+   ]
+  },
+  {
+   "name": "伊朗方面称在科威特采取军事行动",
+   "summary": "报道转述伊朗方面的说法，称其在科威特采取军事行动，没有将这一说法当作独立证实的事实。",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "ids": [
+    "7a20efb716064ac65b90",
+    "e22ccd93c9bf23647373"
+   ]
+  },
+  {
+   "name": "伊拉克调查境内冲突事件",
+   "summary": "伊拉克政府下令调查境内一起与伊朗人员有关的冲突事件，据报道该事件造成伤亡。",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "ids": [
+    "2df3b7ec87f005f3320e"
+   ]
+  },
+  {
+   "name": "以色列新总理访美",
+   "summary": "以色列新任总理首次访问美国，以方官员称其不会作出无法兑现的承诺。",
+   "topics": [
+    "外交政策",
+    "大国关系"
+   ],
+   "ids": [
+    "096676af64d6e829c036"
+   ]
+  },
+  {
+   "name": "澳大利亚回应网络安全风险",
+   "summary": "面对一系列网络安全事件，澳大利亚总理阿尔巴尼斯承诺加强供应链保护。",
+   "topics": [
+    "经济安全",
+    "科技治理"
+   ],
+   "ids": [
+    "838294687141d334e061"
+   ]
+  },
+  {
+   "name": "美国对沙特军售政策",
+   "summary": "美国批准一项对沙特的潜在军售方案，有关决定涉及两国防务合作关系。",
+   "topics": [
+    "外交政策",
+    "军事议题"
+   ],
+   "ids": [
+    "82f4fc8139e557f537c3"
+   ]
+  }
+ ]
+}
