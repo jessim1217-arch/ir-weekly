@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-23T04:29+08:00",
+ "generatedBeijing": "2026-12-23T05:41+08:00",
  "start": "2026-12-17",
  "end": "2026-12-23",
  "firstIndexed": {
   "cn": 7,
   "en": 30,
-  "think": 274,
-  "news": 1446
+  "think": 319,
+  "news": 1570
  },
  "published": {
   "cn": 0,
   "en": 10,
-  "think": 81,
-  "news": 1360
+  "think": 107,
+  "news": 1484
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -28,9 +28,9 @@
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 453,
- "missingTitlesAll": 453,
- "missingAcademicAnalysisAll": 0,
+ "pendingTitles": 284,
+ "missingTitlesAll": 284,
+ "missingAcademicAnalysisAll": 45,
  "topics": {
   "cn": [],
   "en": [
@@ -62,11 +62,11 @@
   "think": [
    [
     "国际安全",
-    20
+    27
    ],
    [
     "外交政策",
-    13
+    14
    ],
    [
     "国内政治与公共政策",
@@ -74,41 +74,41 @@
    ],
    [
     "军事议题",
-    9
+    11
    ],
    [
-    "国际秩序与战略",
-    7
+    "冲突与和平",
+    8
    ],
    [
     "科技治理",
-    7
+    8
    ]
   ],
   "news": [
    [
     "外交政策",
-    295
-   ],
-   [
-    "冲突与和平",
-    223
+    313
    ],
    [
     "国际安全",
-    216
+    239
+   ],
+   [
+    "冲突与和平",
+    231
    ],
    [
     "军事议题",
-    146
-   ],
-   [
-    "选举政治",
-    89
+    161
    ],
    [
     "国际组织",
-    88
+    96
+   ],
+   [
+    "选举政治",
+    93
    ]
   ]
  },
@@ -207,16 +207,51 @@
   {
    "group": "think",
    "source": "Carnegie",
-   "title": "In Continental Asia, The U.S. Needs to Check Strategic Delusions at the Door - Carnegie Endowment for International Peace",
-   "alternate": "美国在亚洲大陆必须摒弃战略幻想",
-   "published": "2026-12-19",
-   "indexed": "2026-12-20",
+   "title": "Türkiye’s Outsized Role in Libya and Implications for U.S. Policy - Carnegie Endowment for International Peace",
+   "alternate": "土耳其在利比亚的超常影响力及其对美国政策的启示",
+   "published": "2026-12-21",
+   "indexed": "2026-12-22",
    "topics": [
-    "外交政策",
-    "国际秩序与战略",
-    "大国关系"
+    "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw"
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Factory setting: How the EU can make its India deal work",
+   "alternate": "工厂布局：欧盟如何使其与印度的协议取得实效",
+   "published": "2026-12-21",
+   "indexed": "2026-12-22",
+   "topics": [
+    "区域一体化"
+   ],
+   "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Overall health of UK reserve forces 'remains poor', military review says - Royal United Services Institute (RUSI)",
+   "alternate": "军事评估称英国预备役部队整体健康状况仍不佳",
+   "published": "2026-12-21",
+   "indexed": "2026-12-22",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3BLNWJqN2R6cHh0cmdzdGl5LVJWeldfdnBJNVk4WnBoWUR4dnRYa2JuWEhVSnNGQW9KUllkQUxUblNOeDhDMFRvNDdJRTM1NzZsd3JyTE8yeVpudkhQcjdCc0lXOVl1eUN3OGRqOTdlVUxFLTNVNUtxNVNTbF9XX3V3d3NSLVZ2NnpDenJzcGhMeEpRMEtmclBkV0FnUlM0T1ZRakRHY0RGSEtRMWdWRmVzdVQ1RTA"
+  },
+  {
+   "group": "think",
+   "source": "SWP",
+   "title": "The Reform of the EU’s Anti-Fraud Architecture - Stiftung Wissenschaft und Politik (SWP)",
+   "alternate": "欧盟反欺诈架构的改革",
+   "published": "2026-12-21",
+   "indexed": "2026-12-22",
+   "topics": [
+    "区域一体化"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFZXd3JnUlgtdjZPOTBJOGxDT3lTWjMwMUhwYVg1elNtSER1MUdRbG45UWlJRjZVeFJmb2ZfbkQyaS04MmVmUmZhS3o4T3RTQl8tLTJYR19NMGtMbDQybGJESXp5SFVEODNVY2s3cU0ta2xmQzJwc21Eb0dqcHhCNEZ1ZmJ1MFdSN1oxUDNtS18"
   },
   {
    "group": "think",
@@ -234,129 +269,91 @@
   {
    "group": "think",
    "source": "CSIS",
-   "title": "What’s Next for U.S. Energy Diplomacy After the NDAA Setback? - CSIS | Center for Strategic and International Studies",
-   "alternate": "《国防授权法案》受挫后，美国能源外交何去何从？",
+   "title": "Sputnik-S: A Counterspace System with Implications for Nuclear Deterrence Strategy - CSIS | Center for Strategic and International Studies",
+   "alternate": "斯普特尼克-S：一个对核威慑战略具有影响的反太空系统",
    "published": "2026-12-18",
-   "indexed": "2026-12-21",
-   "topics": [
-    "能源与资源",
-    "外交政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa25kMHZMSkRMQm9xcmxSbjYyYWRyRkRSeTNERnJlVzBhSVRocGJZUFB5cVZod1V0QXFJMmxYSld3RGNYNmZta0ZRcDdtckxzbmRSMkV2OGpQWVJ2QnhLR2c2SC10X1paT08tMHpXei1jQlpmRi1Ob0ZjSmtsQmNkQjhicHRZQQ"
-  },
-  {
-   "group": "think",
-   "source": "RUSI",
-   "title": "China Wants to Run the World’s Seabeds. Who Will Stop Them? - Royal United Services Institute (RUSI)",
-   "alternate": "中国想主导全球海底，谁会阻止它？",
-   "published": "2026-12-18",
-   "indexed": "2026-12-21",
-   "topics": [
-    "海洋治理",
-    "能源与资源"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzhQV2lOejRaNGg0ZE45ZEVGSVV0S3RzWE94bjJxbXpHMU5kcGVJWlhMYWtlM2hpbkxTVFRnbVA4Ty1GQ0h2UUotdjJWb0g3aVVvd2Z5LTBqUThHUDl1WGxld1ZkczRqb0QtQXZmNENnQ0Q2cDdmdmFLc09lUW9VMW9GUXJHRDNBcGhwT1l4eklNZ3BWWGhabWFRY29FZldlUkxZUGhQYmt4amxDTmNXa1hJWGpnUQ"
-  },
-  {
-   "group": "think",
-   "source": "Chatham House",
-   "title": "China and the US: The World in 2027 - Chatham House",
-   "alternate": "中国与美国：2027年的世界",
-   "published": "2026-12-18",
-   "indexed": "2026-12-20",
-   "topics": [
-    "大国关系",
-    "国际秩序与战略"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZdHZjYVpUWVNHc21zRWxHRzhuQVozR05zclQwbk8zV0YwQzROd1JDV1p4RUxabDZEZDV0NjViWkhnNU1BUTJnMGI2RzFVSjQ3RHZoV2NicUxRQWlnWE9ScGdJMVFqdURNUTFEWA"
-  },
-  {
-   "group": "think",
-   "source": "ECFR",
-   "title": "Hold the applause: How Europeans should approach Eisenkot’s government in Israel",
-   "alternate": "且慢喝彩：欧洲应如何与以色列艾森科特政府打交道",
-   "published": "2026-12-18",
-   "indexed": "2026-12-19",
-   "topics": [
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Serbian police arrest former PM and eight others over corruption",
-   "alternate": "塞尔维亚警方因腐败案逮捕前总理及另外八人",
-   "published": "2026-12-22",
    "indexed": "2026-12-22",
    "topics": [
-    "国际组织"
+    "国际安全"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption"
-  },
-  {
-   "group": "news",
-   "source": "The New York Times",
-   "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
-   "alternate": "伊朗军方控制了本国石油财富，为战争体系提供资金",
-   "published": "2026-12-22",
-   "indexed": "2026-12-22",
-   "topics": [
-    "国际安全",
-    "经济安全"
-   ],
-   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html"
-  },
-  {
-   "group": "news",
-   "source": "澎湃新闻",
-   "title": "日本据称将在冲绳新建雷达基地",
-   "alternate": "Japan reportedly plans to build a new radar base in Okinawa",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34750272"
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHdFZXl2QUQzSWR5Sm1BRkt1TmtlMEtuTlczaGJOTGptamFpRTJsWk9sZTFwaHV5bl9BMzRfQW9NOUZEbXQ1RGoyc2Iwc3l1QXFOVExaQWRlMFYzdVdYV0VYSlo3SzQ2N1duazhXWTRsZ1J6dGw4NFByT1h6UXlmSGZ6T0RuZV9vSnR2V2ZNNV9oOWhscHQ4eGh0Znp2RHUteUE"
   },
   {
    "group": "news",
    "source": "中国新闻网",
-   "title": "哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人",
-   "alternate": "Armed attack in west-central Colombia leaves eight dead, including two minors",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
+   "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
+   "alternate": "Deadlock over the next UN secretary-general: Security Council recommends an acting secretary-general",
+   "published": "2026-12-22",
+   "indexed": "2026-12-22",
    "topics": [
-    "冲突与和平"
+    "全球治理",
+    "国际组织"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml"
-  },
-  {
-   "group": "news",
-   "source": "新华网",
-   "title": "以防长：若哈马斯三个月内未解除武装 以方将采取行动",
-   "alternate": "Israeli Defense Minister: Israel will take action if Hamas does not disarm within three months",
-   "published": "2026-12-21",
-   "indexed": "2026-12-21",
-   "topics": [
-    "冲突与和平",
-    "军事议题"
-   ],
-   "url": "https://www.news.cn/world/20261221/d8f0d9cfd0dd4733bf7fc713453d2b7c/c.html"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml"
   },
   {
    "group": "news",
    "source": "人民网",
-   "title": "中国驻日本大使馆举办西藏和平解放75周年图片展",
-   "alternate": "Chinese Embassy in Japan holds photo exhibition marking the 75th anniversary of the peaceful liberation of Tibet",
-   "published": "2026-12-21",
+   "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
+   "alternate": "The United States' new Starship V3 booster is caught and recovered by the launch tower for the first time",
+   "published": "2026-12-22",
    "indexed": "2026-12-22",
    "topics": [
-    "外交政策"
+    "前沿科技治理"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855149.html"
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855324.html"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "alternate": "英伟达丑闻后，美国国会通过人工智能芯片出口限制",
+   "published": "2026-12-22",
+   "indexed": "2026-12-22",
+   "topics": [
+    "经济安全",
+    "国际贸易",
+    "科技治理"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+   "alternate": "以色列加强对一名部长的保护，该部长警告称出现“内塔尼亚胡的起义”",
+   "published": "2026-12-22",
+   "indexed": "2026-12-22",
+   "topics": [
+    "国际安全"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "alternate": "英伟达丑闻之际，美国众议院投票决定收紧对华人工智能芯片出口",
+   "published": "2026-12-22",
+   "indexed": "2026-12-22",
+   "topics": [
+    "经济安全",
+    "国际贸易",
+    "科技治理"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船",
+   "alternate": "US Starship again attempts launch-tower recovery of its booster and spacecraft",
+   "published": "2026-12-22",
+   "indexed": "2026-12-22",
+   "topics": [
+    "前沿科技治理"
+   ],
+   "url": "https://www.thepaper.cn/newsDetail_forward_34757288"
   }
  ],
  "books": {

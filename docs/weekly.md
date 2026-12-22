@@ -5,8 +5,8 @@
 |---|---:|---:|
 | 中文期刊 | 7 | 0 |
 | 外文期刊 | 30 | 10 |
-| 智库 | 274 | 81 |
-| 新闻 | 1446 | 1360 |
+| 智库 | 319 | 107 |
+| 新闻 | 1570 | 1484 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -29,25 +29,25 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 20 条、外交政策 13 条、国内政治与公共政策 12 条、军事议题 9 条、国际秩序与战略 7 条、科技治理 7 条
+按发表日统计，议题可以重叠。国际安全 27 条、外交政策 14 条、国内政治与公共政策 12 条、军事议题 11 条、冲突与和平 8 条、科技治理 8 条
 
-- [美国在亚洲大陆必须摒弃战略幻想](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw) · Carnegie · 2026-12-19
+- [土耳其在利比亚的超常影响力及其对美国政策的启示](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E) · Carnegie · 2026-12-21
+- [工厂布局：欧盟如何使其与印度的协议取得实效](https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/) · ECFR · 2026-12-21
+- [军事评估称英国预备役部队整体健康状况仍不佳](https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3BLNWJqN2R6cHh0cmdzdGl5LVJWeldfdnBJNVk4WnBoWUR4dnRYa2JuWEhVSnNGQW9KUllkQUxUblNOeDhDMFRvNDdJRTM1NzZsd3JyTE8yeVpudkhQcjdCc0lXOVl1eUN3OGRqOTdlVUxFLTNVNUtxNVNTbF9XX3V3d3NSLVZ2NnpDenJzcGhMeEpRMEtmclBkV0FnUlM0T1ZRakRHY0RGSEtRMWdWRmVzdVQ1RTA) · RUSI · 2026-12-21
+- [欧盟反欺诈架构的改革](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFZXd3JnUlgtdjZPOTBJOGxDT3lTWjMwMUhwYVg1elNtSER1MUdRbG45UWlJRjZVeFJmb2ZfbkQyaS04MmVmUmZhS3o4T3RTQl8tLTJYR19NMGtMbDQybGJESXp5SFVEODNVY2s3cU0ta2xmQzJwc21Eb0dqcHhCNEZ1ZmJ1MFdSN1oxUDNtS18) · SWP · 2026-12-21
 - [2026年春季教师在数学和科学教学中使用生成式人工智能的情况](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw) · RAND · 2026-12-19
-- [《国防授权法案》受挫后，美国能源外交何去何从？](https://news.google.com/rss/articles/CBMihgFBVV95cUxQa25kMHZMSkRMQm9xcmxSbjYyYWRyRkRSeTNERnJlVzBhSVRocGJZUFB5cVZod1V0QXFJMmxYSld3RGNYNmZta0ZRcDdtckxzbmRSMkV2OGpQWVJ2QnhLR2c2SC10X1paT08tMHpXei1jQlpmRi1Ob0ZjSmtsQmNkQjhicHRZQQ) · CSIS · 2026-12-18
-- [中国想主导全球海底，谁会阻止它？](https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzhQV2lOejRaNGg0ZE45ZEVGSVV0S3RzWE94bjJxbXpHMU5kcGVJWlhMYWtlM2hpbkxTVFRnbVA4Ty1GQ0h2UUotdjJWb0g3aVVvd2Z5LTBqUThHUDl1WGxld1ZkczRqb0QtQXZmNENnQ0Q2cDdmdmFLc09lUW9VMW9GUXJHRDNBcGhwT1l4eklNZ3BWWGhabWFRY29FZldlUkxZUGhQYmt4amxDTmNXa1hJWGpnUQ) · RUSI · 2026-12-18
-- [中国与美国：2027年的世界](https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZdHZjYVpUWVNHc21zRWxHRzhuQVozR05zclQwbk8zV0YwQzROd1JDV1p4RUxabDZEZDV0NjViWkhnNU1BUTJnMGI2RzFVSjQ3RHZoV2NicUxRQWlnWE9ScGdJMVFqdURNUTFEWA) · Chatham House · 2026-12-18
-- [且慢喝彩：欧洲应如何与以色列艾森科特政府打交道](https://ecfr.eu/article/hold-the-applause-how-europeans-should-approach-eisenkots-government-in-israel/) · ECFR · 2026-12-18
+- [斯普特尼克-S：一个对核威慑战略具有影响的反太空系统](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHdFZXl2QUQzSWR5Sm1BRkt1TmtlMEtuTlczaGJOTGptamFpRTJsWk9sZTFwaHV5bl9BMzRfQW9NOUZEbXQ1RGoyc2Iwc3l1QXFOVExaQWRlMFYzdVdYV0VYSlo3SzQ2N1duazhXWTRsZ1J6dGw4NFByT1h6UXlmSGZ6T0RuZV9vSnR2V2ZNNV9oOWhscHQ4eGh0Znp2RHUteUE) · CSIS · 2026-12-18
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 295 条、冲突与和平 223 条、国际安全 216 条、军事议题 146 条、选举政治 89 条、国际组织 88 条
+按发表日统计，议题可以重叠。外交政策 313 条、国际安全 239 条、冲突与和平 231 条、军事议题 161 条、国际组织 96 条、选举政治 93 条
 
-- [塞尔维亚警方因腐败案逮捕前总理及另外八人](https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption) · Al Jazeera · 2026-12-22
-- [伊朗军方控制了本国石油财富，为战争体系提供资金](https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html) · The New York Times · 2026-12-22
-- [日本据称将在冲绳新建雷达基地](https://www.thepaper.cn/newsDetail_forward_34750272) · 澎湃新闻 · 2026-12-21
-- [哥伦比亚中西部发生武装袭击已致8人死亡 包括2名未成年人](https://www.chinanews.com.cn/gj/2026/12-21/10752231.shtml) · 中国新闻网 · 2026-12-21
-- [以防长：若哈马斯三个月内未解除武装 以方将采取行动](https://www.news.cn/world/20261221/d8f0d9cfd0dd4733bf7fc713453d2b7c/c.html) · 新华网 · 2026-12-21
-- [中国驻日本大使馆举办西藏和平解放75周年图片展](https://world.people.com.cn/n1/2026/1221/c1002-40855149.html) · 人民网 · 2026-12-21
+- [下任联合国秘书长“难产” 安理会推荐代理联合国秘书长](https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml) · 中国新闻网 · 2026-12-22
+- [美“星舰”V3版新型助推器首次被发射塔捕获回收](https://world.people.com.cn/n1/2026/1222/c1002-40855324.html) · 人民网 · 2026-12-22
+- [英伟达丑闻后，美国国会通过人工智能芯片出口限制](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o) · BBC · 2026-12-22
+- [以色列加强对一名部长的保护，该部长警告称出现“内塔尼亚胡的起义”](https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests) · The Guardian · 2026-12-22
+- [英伟达丑闻之际，美国众议院投票决定收紧对华人工智能芯片出口](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal) · Al Jazeera · 2026-12-22
+- [美“星舰”再次尝试发射塔捕获回收助推器和飞船](https://www.thepaper.cn/newsDetail_forward_34757288) · 澎湃新闻 · 2026-12-22
 
 ## 学术书籍
 
@@ -56,6 +56,6 @@
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-22，新闻采集时间 2026-12-23 04:13。
-全库待补译题名 453 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 284 条，待分类学术和智库记录 45 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
 原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1900 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
