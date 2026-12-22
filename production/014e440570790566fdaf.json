@@ -1,0 +1,231 @@
+{
+  "batch": "014e440570790566fdaf",
+  "records": [
+    {
+      "id": "6d3bac4f33f0b119c470",
+      "translation": "塞尔维亚警方因腐败案逮捕前总理及另外八人",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "100bbf57ffd434b0e502",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "9f5daa92ba6f37617ebb",
+      "translation": "伊朗军方控制了本国石油财富，为战争体系提供资金",
+      "topics": [
+        "国际安全",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "1ad728538813953739ce",
+      "topics": []
+    },
+    {
+      "id": "f64c53f9a05e5fa82766",
+      "translation": "Civic groups in Nagasaki, Japan, rally against a shift in security policy",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6b7d5c4763e6a407d51f",
+      "translation": "Global Voices: Japan’s Military Expansion Intertwines with Undercurrents of Historical Revisionism; Experts Warn It Is Eroding Mutual Trust in Asia",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "cf9f010d6ac8f3a3a5b4",
+      "translation": "Italian scholar: Hainan Free Trade Port has gained momentum in its first year of island-wide special customs operations",
+      "topics": [
+        "国际贸易",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "e93b141d811156f78dbd",
+      "translation": "Global Media Spotlight | Foreign media: Green industries not only drive China’s economic growth but also help other countries cut carbon emissions",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "bf1b8aaced82c49f7bb7",
+      "translation": "Malaysia’s prime minister announces a cabinet reshuffle",
+      "topics": []
+    },
+    {
+      "id": "1f41cc4e0e3a2c4d4228",
+      "translation": "Truck and bus collide in the United Arab Emirates, killing 12 people",
+      "topics": []
+    },
+    {
+      "id": "1ec7e382de52d20344f0",
+      "translation": "French Foreign Minister Barrot enters the Gaza Strip",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "33dc303d37d6ce2f16cf",
+      "translation": "As the New Year approaches, Kazakhstan takes multiple steps to stabilize food prices",
+      "topics": []
+    },
+    {
+      "id": "3b04c3d65fc61be0cdd3",
+      "translation": "South Korea’s Defense Ministry: Seoul and Washington have never discussed withdrawing or reducing U.S. forces stationed in South Korea",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "80e3843729c68d02c1a7",
+      "translation": "South Korea’s exports in the first 20 days of December reach a record for the period",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "4023d94081613260640a",
+      "translation": "Foreign media: Former Serbian Prime Minister Vučević arrested",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "0edf2008bca6ae775d61",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "2b66a147e8959b87eb6f",
+      "translation": "Reporter’s Notebook | From ‘Traveling in China’ to ‘Shopping in China’: A New Consumption Option for South Koreans",
+      "topics": []
+    },
+    {
+      "id": "aa6e373d413bb841a414",
+      "translation": "British media: AI drives rapid advances in China’s wastewater treatment technology",
+      "topics": [
+        "科技治理",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "eb160cd49098758ea046",
+      "topics": []
+    },
+    {
+      "id": "72c6631205cc5f1b44df",
+      "translation": "World Bank raises its 2026 growth forecast for China’s economy",
+      "topics": [
+        "国际组织",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "a2f24bdd14ed82938743",
+      "translation": "Israel’s new prime minister, Eisenkot, to meet Trump in the United States and seek U.S. support",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0718ddabe74cea7d0202",
+      "translation": "A New York hospital reportedly prescribed a risky drug to 46 pregnant patients without their consent; the doctor involved was fired",
+      "topics": []
+    },
+    {
+      "id": "53c4ee4c94e71c08d5d1",
+      "translation": "Chinese Embassy in Japan holds photo exhibition marking the 75th anniversary of the peaceful liberation of Tibet",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a74af4e081d5873a3387",
+      "translation": "The Korea–China Studies Association holds a series of events in South Korea",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "塞尔维亚前总理因涉腐被捕",
+      "summary": "据媒体报道，塞尔维亚警方因腐败案逮捕该国前总理武切维奇，以及另外八名涉案人员。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "6d3bac4f33f0b119c470",
+        "4023d94081613260640a"
+      ]
+    },
+    {
+      "name": "法国外交部长进入加沙地带",
+      "summary": "法国外长巴罗进入加沙地带。有关报道未说明此次进入加沙的具体行程安排。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "1ec7e382de52d20344f0"
+      ]
+    },
+    {
+      "name": "韩国国防部否认讨论驻韩美军撤离或裁减",
+      "summary": "韩国国防部表示，韩国与美国从未讨论撤离驻韩美军，也从未讨论裁减驻韩美军人员。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "3b04c3d65fc61be0cdd3"
+      ]
+    },
+    {
+      "name": "世界银行上调中国经济增长预期",
+      "summary": "世界银行上调对中国二〇二六年经济增速的预测，相关报道未列出调整前后的具体数值。",
+      "topics": [
+        "国际组织",
+        "金融与投资"
+      ],
+      "ids": [
+        "72c6631205cc5f1b44df"
+      ]
+    },
+    {
+      "name": "以色列新总理拟访美会晤特朗普",
+      "summary": "以色列新任总理艾森科特将赴美国会晤特朗普，报道指此次访问旨在寻求美国支持。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "a2f24bdd14ed82938743"
+      ]
+    },
+    {
+      "name": "日本长崎市民团体反对安保政策转向",
+      "summary": "日本长崎的市民团体举行集会，就日本安全保障政策的转向表达反对意见。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "f64c53f9a05e5fa82766"
+      ]
+    }
+  ]
+}
