@@ -1,0 +1,74 @@
+{
+  "batch": "f132e048e573eee8bc02",
+  "records": [
+    {
+      "id": "d4056401ab0f33fbf01e",
+      "status": "verified",
+      "date": "2026-10-30",
+      "publisherPage": "https://www.cambridge.org/highereducation/books/african-american-political-thought/4A0508DB0EC3A4FE194228015CB5BAC8",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "非裔美国政治思想：历史、政治与观念",
+      "summary": "扎马林以美国历史的不同阶段组织教材，结合思想史、人物传记和政治哲学，说明非裔美国思想家如何围绕种族主义、民主和公民身份形成各自的观念与行动策略。书中将思想家置于其历史处境，并配合原始文献及讨论题，帮助读者比较过去与当下的种族政治。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "b15499fcd8f5bc877b25",
+      "status": "verified",
+      "date": "2026-10-14",
+      "publisherPage": "https://academic.oup.com/book/63499",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系"
+      ],
+      "translation": "分片的地球：生态系统与世界秩序",
+      "summary": "罗以跨越国境的共同生态系统为切入点，追问全球环境挑战能否通过低于全球层次的合作得到治理。书中比较以生态系统为依据、兼涉多个议题的跨境合作，讨论共享的自然环境如何为协作提供理由，并以北极及白鲸相关案例探索这种协作与秩序形成的关系。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "99dbc58f76742f2732ec",
+      "status": "verified",
+      "date": "2025-11-17",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783110715491/html",
+      "edition": "在线出版",
+      "subjects": [
+        "国际政治经济学"
+      ],
+      "translation": "批判性公司治理与企业社会责任：非洲采掘业视角",
+      "summary": "哈立德以加纳采矿业为研究对象，先交代当地政治经济和社会背景，再讨论公司治理、利益相关方问责以及社会、伦理与环境报告之间的关系。全书在此基础上提出一套分析框架，将透明度和问责放回采掘行业的具体制度环境中考察。",
+      "basis": "出版社目录"
+    },
+    {
+      "id": "d829495ff6437b376788",
+      "status": "verified",
+      "date": "2026-03-10",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691229713/answering-to-us-pdf",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "向我们负责：民主为何要求问责",
+      "summary": "作者以当选领导人打压少数群体和反对力量的现象为起点，质疑把民主直接等同于实现人民意志的观点。他提出以平等问责来理解民主，关注不同群体能否以平等地位要求统治者说明并承担责任，并借此解释选举为何并不足以阻止威权化。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "00c5cef58bf28dd6a1ed",
+      "status": "verified",
+      "edition": "在线出版",
+      "basis": "出版社书介",
+      "date": "2026-01-06",
+      "publisherPage": "https://cup.columbia.edu/book/beauty-and-the-nation/9780231208871/",
+      "translation": "美与民族：两次世界大战之间越南的女性、文化与民族形象",
+      "subjects": [
+        "政治学"
+      ],
+      "summary": "菲尔波借助越南语与法语资料，研究两次世界大战之间越南女性的审美如何改变。书中从服装、妆容与生活方式的变化出发，讨论女性的身体和外表如何成为建构现代越南民族形象的争论场所，并将看似私人的审美选择与当时的文化政治联系起来。"
+    },
+    {
+      "id": "d74c13e5c11937acc468",
+      "status": "unavailable"
+    }
+  ]
+}
