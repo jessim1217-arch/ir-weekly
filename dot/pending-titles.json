@@ -2,6 +2,649 @@
  "papers": [],
  "items": [
   {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753220.shtml",
+   "title": "韩国忠清南道发生3.6级地震",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+   "title": "Six members of Maradona's medical team guilty of contributing to his death",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际贸易"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "外交政策"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834",
+   "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800",
+   "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm",
+   "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions",
+   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "经济安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case",
+   "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next",
+   "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org",
+   "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon",
+   "title": "France’s Macron proposes new multinational force in Lebanon",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals",
+   "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34764933",
+   "title": "美“星舰”首次在同一次任务中实现两级完整回收",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34764702",
+   "title": "塞尔维亚法院决定对前总理武切维奇实施最长30天羁押",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34764172",
+   "title": "俄方希望新年后举行新一轮俄美乌三方谈判",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "TWZ",
+   "url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+   "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c",
+   "title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "区域一体化",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYWxGSXZyclpZY0lhODBBSllqek1KVE9nOU9xTUdvQktlMDVCLVFtajZ0U2FtejhqUzJSSHJDYm5UVFlRNUo4QWlvSG9SZDYzN0YxM2VhSEtMYmlKMXZEX3VaeFBEX2JGNjJacUtXTG1LWFROY2F0UXdQMi1NcnlhSU0yd3JMNzR5ZUFyd2NxUWtEbmVhUWFJNGNDOVFkUE1mSkk2eks1c0FzUQ",
+   "title": "Man convicted of threatening King Charles' younger brother Andrew",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW54SEp6S1dUVWhKNkdHZm0xem45cEJzUVltVW1pbVFCcmN4WjBHYzhsSFhCYTJONDRJaHJUdlpEWUFUcWo5NzJFWjBQNW1IUzY0QXNiQmRVekUwOTZoYXRxcFRiNjF6T1Zfd1BDbXlMTlpfOVhVb0lCV0ZLbzBqWnAzdnBYcDlTZHNsVTFDellneFRua29IcGJVcGVDOW1aT1lQYk1zZ0RkcmRkQjlsem1sXzhmM3lD",
+   "title": "Italy's Conte plots return to power with opposition to Ukraine military aid",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjBFRW9RQVFrYmtfTnp4WE5QTjNrdXVibkVYTnpkSDVBOEdyQUc0bE14bktsVnRwanBONkRkdVVMNkRELWRUZEtmLVZ5OFJvazNXX1ViSWplM2lxVUZXS2FLZTFrbTJ4TVUxZG9mOFZPS0tyNVpENEdDZzVOMnNOOWxwbk5wUWgxaks1clFLTjV4TUF2UVA3V2djMzVTRWF2S2k5dDlwbUdGYzU0NWNSTnZnMEZJb0k",
+   "title": "Chile files criminal complaint against Anglo American executives for environmental damage",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "气候与环境"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt",
+   "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际贸易"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ",
+   "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRSR0YyOEVDN2hZUDFRWWM0bmxsa1BORWNoVEIzRzNIZUthOEhJT1ZOaWJ3TnFKTWRFdDVxbzVXbWVkN1pwRWdSeWVyWU9lM0RXSVBmRG5VV2hVaUN0dGhpRGJkeTBndzJraEthMkNYZ2hsendOZHpWNzlIbnI4amtNeWkwbXdnb0NNMC1aa19IMXhXX2JSbU05SG0ydGtWU2h5Zm9vSGhNdUZON285dWFQYUxDNzlRWGc",
+   "title": "Israeli-occupied south Lebanon on edge as UN force exits after decades",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+   "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+   "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
+   "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+   "title": "Small Solar Hits a Big Roadblock",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
+   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium",
+   "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/conservative-french-mayor-likened-milei-shakes-up-race-succeed-macron",
+   "title": "Conservative French mayor likened to Milei shakes up race to succeed Macron",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392",
+   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/thai-court-sentences-2-men-death-murders-russian-139125619",
+   "title": "Thai court sentences 2 men to death for murders of Russian siblings and 3 Thais",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+   "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
    "title": "At least three killed after Israel shells UNRWA building in Gaza",
@@ -3763,6 +4406,666 @@
    "seen": "2026-12-22"
   },
   {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753213.shtml",
+   "title": "英教授：“封杀”中国汽车只能拖慢美国产业升级",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753212.shtml",
+   "title": "东观军情 | 先装“垂发”再“谋核” 日本潜艇扩军野心浮现",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml",
+   "title": "新版“安保三文件”遭日本国内各界强烈批评与反对",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml",
+   "title": "日本民众集会 反对政府加速推进军事扩张",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753204.shtml",
+   "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+   "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+   "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793",
+   "title": "Can West fend off North Korea's cryptocurrency hackers?",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
+   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia",
+   "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50aEN0NEFTb2RoLVZQSGY5T0hSQlRzdlBKTjJwaER1aHVIZHBGelo2Vm5TQzMyUnBkaExUbGZBcnVpMHViZWttV1VyYmRRRno0RTFidFl0T0NURjFhZ3l3ckhtSVdkRlo4YTA4MTJiNWVFekk",
+   "title": "“霉菌肆虐”，5000名美军士兵紧急撤离",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlWGJXZzQyYXpDR2FVSUJmUVZoZUNyVUZuZ2Y0dWNWYXBBaG5tLVNkR25MS3VfVkNGaURKc1I0VEhzRFlTNWk5R0xZYUVVRklXbnkwZUpINEhtVFZKQXRQM0xQYV9EWTZ5cVlMSy1oeko0Rnc",
+   "title": "法国企业押注太空数据中心：拟利用机器人自主组装",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdlNVQTM0eXliQXI1R0VvZHRPYzhrSEhEMWd4UkFxUTVJdExNd2s5LUFtUTZ4clhsaGctbTVxUlZVTGxrcDdvZlo1anB1SmpDSUU5R2pNRktpOHN0T1FFOVY5T04tdw",
+   "title": "百万元“抗癌针”，纳入医保支付",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5ZEtXV1lQb0oxa3l2OGZJYjFYQmNSTUFheTZHeFM3cTJJeHppZ1R5cGdtZHRZR1d3VVpiOU5lVWwwcjBYVTFnbTJWWFlDMFlESmlRbTh2Q0xKeVNiMmhWSDB1RUExMU03ajBScFItenlVVjg",
+   "title": "最高索赔15万美元/篇，OpenAI遭新闻业首次集体诉讼",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc3BsYjNINjRPYW1VVkJhNG5XQ2xDSVlQWElvZDRCd1pUOHU2SVMyZnRJN1pBdjd6eFgxaTdGMkN4RW9ldWZrcDV1anJWX2R4YXVTT1RiOU13c1ljNDdfa2tzMEs2QjVPWWlOYTF1OEozSUU",
+   "title": "黄仁勋最新发声：我让你们失望了",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zQ2xab2tZQ2NxTk5Pb19vTHBMVWVvTHJLcnBmS2YtY0s0ZmVLVzRSQlZjcFRGX3l3aHdyZnRDNHJ1bm94U0NONHByTzF5MkcxMHFYNUVCR1NYZ29uRGRpd2tZSQ",
+   "title": "袁冰妍片酬到手684万，赔款要2550万元，影视剧换掉劣迹主演得多贵？",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNllxanh4SGZwNF9mcHJ0T01WT3ZaUFk0WmtYRk93bW84TW53TFIzQUZWZkd5NHRNZjcyT1pXd3dFNjRfTGJXMkQ1eFBCRUprRUp5emQwc0ZpWWRramNEbWE4eGxKdGwwOUhXVkUwdlBHQlg4b3gzV3ZjTm9oZnk4T2NvWQ",
+   "title": "外资大铜金矿遇袭，巴基斯坦：印度直接参与，有“确凿证据”",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BZUdfcDd2NVlITFF4WmtGWHh1YnFyMVhWTWtPMk9kNlpzZmllTVM0dFVsSlAtc3RmelhFdXA4X29PTW5FNFZmaWNpeG5HbXg1MFI0bWVMUEx0dTZFTXVOQ1QwSTJHN19MNDdhanp5bDVpS00",
+   "title": "商务部：如美方一意孤行，中方必将坚决采取措施予以反制",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CSGRNdEtmYUk2ZlRZQVRKWkNmSGF2ZGd1blJYaDY2Sm1hR3ItWTk5ZFdGMElwcmhyNW5HMmM5bkh5ajRPTzNUR3RwYmtFczZRaWRWWFNoVWcwVFliS1BBcXZMQ0o4Njl3SXRSRy05alBVdlk",
+   "title": "中国半导体行业协会：恳请政府采取必要、有力的反制措施",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "经济安全",
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtaVVXcXRCN1VsRnFiSmpGeEtTYXMwZ29VUW9jN09zaldpb2p6T1lBTXBwQWFsa0tjSTVaOWpCTE9UMXBzb1AzRE1QenAwNkh4M0pmMUdwRUY5THZ6Y2RiNTIxT2FVdEpnaUl2YzJmdWM3YkE",
+   "title": "欧盟外长：期待赴华举行新一轮欧中高级别战略对话",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "区域一体化"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NTzgtMXNDeFVWaEVnNGh5RlU2cmIxQmx4WmNIRHM1aHo4NWZsY09ldDkwMjdQMnR6MkFDM18zLWk4T0czYjZLZnFMTm0tYl9KWEVBQWJfcXkyZk83VC00M1l3",
+   "title": "抓“内鬼”！亏损翻倍之际，印度航空又曝航材失窃",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34763121",
+   "title": "报告显示本轮厄尔尼诺现象“史上最强”，将接近顶峰",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn",
+   "title": "Argentine court convicts members of Maradona's medical team in homicide trial",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDlsR2JHd3V3WHU5aFVNVHltSnV3bDVQcUVPamg3cXhnbjNERGlyVlFTTERaRERyUEZNSzVDWVgxWGxiOXQ3dWpVX01uQVpsdHpEZ0xHQU9SS3hYOENEOFE1U2tPNFFXUFhkN25ySUNxYXl3LWR0TFlKcXlvQzFKaE9FYVRlbzZpWTc3WWs4eXloR1lMOTlYUDZCRHBzcHdjSVVhMlBLNnNXdw",
+   "title": "Troubled UN faces uncertain future after succession crisis",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM",
+   "title": "Chinese semiconductor body calls for countermeasures against US action",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTNzWTJTNnk2TkZKQ2R2Q0R6eDJ4Q1owN0VyVUdZd2FaeUJpM2wxNXd2eWVtLVNwMFdmcjB0NnJIRTBOQV9fR1VBaGo2SC1aWktWMjM2X3U3cUhnSUNWeHh1eWJnWDFRcDNDczBVQjZyUmNsbFNaVEwyZmlCSHQ5eTkxeXc5OTk1Z2tSMnZXLXNDbDZFXzFFX0gwU3cxd01jMHd2NW1ySGNra3ZRUmN4V2VNaDhEWjhCMWtQZA",
+   "title": "Libya's Tripoli parliament rejects rival chamber's appointment of army chief",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkF2dnROTzdieEtESTBTX0dGRUZFS0x6ejlpV3drMlZaQUxudUpBZ010T2U0SG10QnZKR01xWjNsMk0ycjh6SGpNNVNTZDEtdzNiY0dYaXdpZmhOZHFjZnBjMmFMbURCLTR3UVplZ0hyZHJrdVZzVWRDdFV2UE9zYXZqSVNfdFJyOVlSa2pOZ3Fma20xdlJCNVk0SEJnaUE",
+   "title": "EU ready to act in response to US Match Act, Commission says",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "区域一体化"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVJuZ1dnejJlT1NvU2RMZ25COFFPcmpTcGJrRWR3cE9WbS1fcjRxd2FOTmdacGVlaEJBb3QzajFXQWxEbUxoOVlta0tialF5aWN6NVBUU2lnaTJuSzh1VlBVdXpGYXM2QWhXZ2hHUV9wT2R2Qm8zRUl1QWduNm56TzhLLWxBbkpHQVNPS1U2Skd2T0hyQy1uck1lZFhlZzByamhLbmtmUVpZUnZKQlYydQ",
+   "title": "China's foreign minister urges EU to view Beijing as partner, not rival",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "区域一体化"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHRacjd0NE56R0ZuNks5M2lFOGNUam1pbmZiWVdwb0tueWxyUmxZaG1ua0lzNTA4NW55NXZiMnY5cTQ1UkNvS2xEMGxFaFF6N0ZlT2huYkZpb3ozQUdGSnNDY1NUTmhUZWZ5eG1hMjdGVTY3SXVaSkdWM08xVGgzYnJmaHAzMDJkZXBwa2piX1dDQ1AwUFQ5Y3JabjFEVkw3V0NCcXJRWQ",
+   "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ",
+   "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+   "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+   "title": "What to Know About the Mysterious New MERS Cases in China",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
+   "title": "Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/german-authorities-thwart-potential-arson-attack-drone-component-139121163",
+   "title": "German authorities thwart a potential arson attack on a drone component manufacturer",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165",
+   "title": "Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/serbia-detains-belgrade-mayor-suspicion-failing-disclose-assets-139117478",
+   "title": "Serbia detains Belgrade mayor on suspicion of failing to disclose all his assets",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099",
+   "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/dumplings-ancient-traditions-mark-winter-solstice-northern-china-139116627",
+   "title": "Dumplings and ancient traditions mark the winter solstice in northern China",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
+   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF",
    "title": "Two killed in vehicle explosion near Iran's capital",
@@ -5139,6 +6442,23 @@
    "seen": "2026-12-22"
   },
   {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EeHJjWUlRNEQ2SmRjLTBUZWU5VXI0T2Z2RFFRdW5TTmpIT0R2VjlwMUpvTGlHVkhzOU1xWUVQVlhVY3BTRUtLbWFrQWhSenBRY0d5WDJvWHllWHQ5WDdmVmVRemFDWlhyZkE",
+   "title": "逾270万金融结案背后：金融消费投诉处理新规单列专章推小额快处",
+   "month": "2026-12",
+   "date": "2026-12-21",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  },
+  {
    "source": "中国新闻网",
    "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
    "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
@@ -5399,6 +6719,21 @@
     []
    ],
    "seen": "2026-12-22"
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndWlQTjJwYjljekI0ZnNnZlU3cEExRk5ISk1rQXU0QzEtQk5qYWVNcDU3QTVOaDQ0c09uSk5Jc1VHZWhGY2xPS0QzSHFodGo4UVR4TWRncUpZMmMzbUdvc3NmdkdZdlYz",
+   "title": "2026 Year in Review",
+   "month": "2026-12",
+   "date": "2026-12-20",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
   },
   {
    "title": "'Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ - Royal United Services Institute (RUSI)",
