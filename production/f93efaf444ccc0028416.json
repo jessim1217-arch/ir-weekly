@@ -1,0 +1,313 @@
+{
+ "batch": "f93efaf444ccc0028416",
+ "records": [
+  {
+   "id": "481c57eaf1208dde8827",
+   "translation": "Lancang-Mekong Agricultural Project Launched in Myanmar",
+   "topics": [
+    "发展与援助",
+    "区域一体化"
+   ]
+  },
+  {
+   "id": "99dd8195466c96bb4144",
+   "translation": "Japan Implements Its Three Security Documents, Sounding the Alarm of History Once Again",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "b5a20dead65b11a9fc5a",
+   "translation": "UK Government Insider Anonymously Criticizes the King; Burnham Says There Will Be a Thorough Investigation",
+   "topics": []
+  },
+  {
+   "id": "dd4b710567f8dc20d5d9",
+   "translation": "Ecuadorian President: Many Families Have Lost Everything Because of El Niño",
+   "topics": [
+    "气候与环境"
+   ]
+  },
+  {
+   "id": "8eea741f6aa2f4d3f128",
+   "translation": "Malaysia’s Barisan Nasional Reiterates That It No Longer Supports the Unity Government",
+   "topics": []
+  },
+  {
+   "id": "d6c9763342874866d7b9",
+   "translation": "French Foreign Minister Enters Gaza Strip",
+   "topics": [
+    "外交政策",
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "728f4bae84da1cac51c1",
+   "translation": "US Media: Europe Is Withholding Intelligence on Ukraine-Related Operational Plans from the United States",
+   "topics": [
+    "大国关系",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "d47e3c543a8dc435abbf",
+   "translation": "Snow and Wind Cause Widespread Power Outages and Flight Cancellations in Washington State, US",
+   "topics": []
+  },
+  {
+   "id": "7d3e192b71ee59813b93",
+   "translation": "US Congressional Republicans Approve Personnel Nominations in Batches Ahead of Transition",
+   "topics": []
+  },
+  {
+   "id": "3733cd1aeff6bdcfd3a9",
+   "translation": "Bus and Truck Collision in the UAE Leaves 12 Dead",
+   "topics": []
+  },
+  {
+   "id": "7dddd46bcc29f45fc3ba",
+   "translation": "When Polish and Chinese Gamers Enter One Another’s Stories",
+   "topics": []
+  },
+  {
+   "id": "f6c37d911fce73b6acd1",
+   "translation": "Security Council Recommends UN Under-Secretary-General Pollard to the General Assembly as Acting Secretary-General",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ]
+  },
+  {
+   "id": "b6928dfebe60fc6105d7",
+   "translation": "Kim Jong Un: North Korea Has Entered a State of Combat Readiness to Respond to the Latest Threats",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "473e4fab0110b8ebd711",
+   "translation": "US State Department Approves Nearly $13.5 Billion in Arms Sales to Saudi Arabia, Canada and the UK",
+   "topics": [
+    "军事议题",
+    "外交政策"
+   ]
+  },
+  {
+   "id": "d0c2a5507761ac8fff2a",
+   "translation": "Mexican President: Opposed to Any Military Intervention Against Cuba",
+   "topics": [
+    "外交政策",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "4ab42f1be0794c10cf52",
+   "translation": "US Starship V3’s New Booster Is Caught and Recovered by the Launch Tower for the First Time",
+   "topics": [
+    "前沿科技治理"
+   ]
+  },
+  {
+   "id": "20f5c724314d9acb698c",
+   "translation": "The National Defense Authorization Act May Be Blocked for the First Time in 65 Years: What Are the Two US Parties Fighting Over?",
+   "topics": [
+    "军事议题"
+   ]
+  },
+  {
+   "id": "4d1d42f4b090c7877762",
+   "translation": "逃离战乱的埃塞俄比亚难民被要求离开肯尼亚的学校避难所",
+   "topics": [
+    "移民与难民",
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "2d94e08114b3d7a8d975",
+   "translation": "美国国家航空航天局负责人称存在‘具有威胁性的资产’，敦促太空军提供保护",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "6fd60f9ec1dab86931ee",
+   "translation": "特朗普将在佛罗里达州会见以色列总理艾森科特：有哪些值得期待的内容",
+   "topics": [
+    "外交政策"
+   ]
+  },
+  {
+   "id": "03f7a37af8bea6a57ed6",
+   "translation": "澳大利亚情报机构将网络攻击归因于‘见机行事’的犯罪分子",
+   "topics": [
+    "科技治理",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "ff76bf1878321f148ae3",
+   "translation": "纽约大规模枪击案枪手被判犯有仇恨犯罪罪名，可能面临死刑",
+   "topics": []
+  },
+  {
+   "id": "f55f70611ed482021ca9",
+   "translation": "联合国安理会推荐凯瑟琳·波拉德担任代理负责人",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ]
+  },
+  {
+   "id": "c4116d6f547d933a7d05",
+   "topics": [
+    "冲突与和平"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "缅甸启动澜湄农业项目",
+   "summary": "缅甸启动澜沧江—湄公河农业合作项目，涉及该区域的农业发展与合作安排。",
+   "topics": [
+    "发展与援助",
+    "区域一体化"
+   ],
+   "ids": [
+    "481c57eaf1208dde8827"
+   ]
+  },
+  {
+   "name": "日本安保文件实施",
+   "summary": "报道称日本新版安保三文件正式落地，围绕其防卫政策与历史问题的讨论受到关注。",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "ids": [
+    "99dd8195466c96bb4144"
+   ]
+  },
+  {
+   "name": "法国外交部长访问加沙",
+   "summary": "法国外交部长进入加沙地带，这一外交动向发生在加沙问题持续受到国际关注的背景下。",
+   "topics": [
+    "外交政策",
+    "冲突与和平"
+   ],
+   "ids": [
+    "d6c9763342874866d7b9"
+   ]
+  },
+  {
+   "name": "美媒称欧美存在涉乌情报分歧",
+   "summary": "美国媒体称，欧洲方面未将部分涉及乌克兰的情报与美国共享，该说法尚不能据此得到独立证实。",
+   "topics": [
+    "大国关系",
+    "国际安全"
+   ],
+   "ids": [
+    "728f4bae84da1cac51c1"
+   ]
+  },
+  {
+   "name": "安理会推荐联合国代理秘书长",
+   "summary": "联合国安理会向联合国大会推荐现任副秘书长凯瑟琳·波拉德担任代理秘书长。",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ],
+   "ids": [
+    "f6c37d911fce73b6acd1",
+    "f55f70611ed482021ca9"
+   ]
+  },
+  {
+   "name": "朝鲜宣布战备政策动向",
+   "summary": "金正恩表示，朝鲜已进入应对最新威胁的战备状态，报道反映其公布的安全立场。",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "ids": [
+    "b6928dfebe60fc6105d7"
+   ]
+  },
+  {
+   "name": "美国批准对多国军售",
+   "summary": "美国国务院批准向沙特阿拉伯、加拿大与英国出售总值近一百三十五亿美元的军事物资。",
+   "topics": [
+    "军事议题",
+    "外交政策"
+   ],
+   "ids": [
+    "473e4fab0110b8ebd711"
+   ]
+  },
+  {
+   "name": "墨西哥反对军事干预古巴",
+   "summary": "墨西哥总统明确表示反对任何针对古巴的军事干预，重申了墨西哥方面的外交立场。",
+   "topics": [
+    "外交政策",
+    "国际安全"
+   ],
+   "ids": [
+    "d0c2a5507761ac8fff2a"
+   ]
+  },
+  {
+   "name": "美国国防授权法案面临受阻风险",
+   "summary": "报道指出美国国防授权法案可能遭遇六十五年来首次受阻，国会两党间仍存在分歧。",
+   "topics": [
+    "军事议题"
+   ],
+   "ids": [
+    "20f5c724314d9acb698c"
+   ]
+  },
+  {
+   "name": "埃塞俄比亚难民面临安置困难",
+   "summary": "逃离冲突的埃塞俄比亚难民被要求离开在肯尼亚的学校避难所，涉及跨境难民安置问题。",
+   "topics": [
+    "移民与难民",
+    "冲突与和平"
+   ],
+   "ids": [
+    "4d1d42f4b090c7877762"
+   ]
+  },
+  {
+   "name": "美以领导人将举行会晤",
+   "summary": "报道指美国总统特朗普将与以色列总理艾森科特会面，各方关注此次外交会晤的内容。",
+   "topics": [
+    "外交政策"
+   ],
+   "ids": [
+    "6fd60f9ec1dab86931ee"
+   ]
+  },
+  {
+   "name": "澳大利亚情报机构回应网络攻击",
+   "summary": "澳大利亚情报机构将网络攻击归因于伺机行动的犯罪分子，此为该机构的公开说法。",
+   "topics": [
+    "科技治理",
+    "国际安全"
+   ],
+   "ids": [
+    "03f7a37af8bea6a57ed6"
+   ]
+  },
+  {
+   "name": "刚果民主共和国冲突",
+   "summary": "报道指出刚果民主共和国境内冲突仍在持续，相关报道中的武装行动消息有待进一步核实。",
+   "topics": [
+    "冲突与和平"
+   ],
+   "ids": [
+    "c4116d6f547d933a7d05"
+   ]
+  }
+ ]
+}
