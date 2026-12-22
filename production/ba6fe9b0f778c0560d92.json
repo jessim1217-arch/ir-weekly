@@ -1,0 +1,39 @@
+{
+  "batch": "ba6fe9b0f778c0560d92",
+  "records": [
+    {
+      "id": "db0bc918107bf1fce8a7",
+      "status": "unavailable"
+    },
+    {
+      "id": "e63915a078cd127a516f",
+      "status": "unavailable"
+    },
+    {
+      "id": "e90b28c79ee07f20edff",
+      "status": "verified",
+      "date": "2025-09-30",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300269383/demosthenes/",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系史"
+      ],
+      "translation": "德摩斯梯尼：民主的捍卫者",
+      "summary": "罗姆以德摩斯梯尼的生涯为线索，把雅典民主的内部争论放在马其顿扩张的背景下。传记从他早年为诉讼撰写演说讲起，追踪他怎样进入公共政治并主张抵抗腓力，随后记述雅典战败及其个人结局，展现城邦自治与地区强权之间的紧张。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "faeafdf68625289741f6",
+      "status": "unavailable"
+    },
+    {
+      "id": "52bc7f5932a7d422a61c",
+      "status": "unavailable"
+    },
+    {
+      "id": "aa69adb200c3f21f9bec",
+      "status": "unavailable"
+    }
+  ]
+}
