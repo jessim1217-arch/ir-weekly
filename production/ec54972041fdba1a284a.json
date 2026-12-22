@@ -1,0 +1,87 @@
+{
+ "batch": "ec54972041fdba1a284a",
+ "records": [
+  {
+   "id": "47a471848fe762b33481",
+   "topics": [
+    "能源与资源",
+    "外交政策"
+   ],
+   "concepts": [],
+   "methods": [],
+   "regions": [],
+   "countries": [
+    "US=U.S."
+   ],
+   "kind": 0
+  },
+  {
+   "id": "2d994b26da0a9be6d0a3",
+   "topics": [
+    "国际秩序与战略",
+    "国际安全"
+   ],
+   "concepts": [],
+   "methods": [],
+   "regions": [],
+   "countries": [
+    "US=America"
+   ],
+   "kind": 0
+  },
+  {
+   "id": "10e1e04b375e79743eab",
+   "topics": [
+    "海洋治理",
+    "能源与资源"
+   ],
+   "concepts": [],
+   "methods": [],
+   "regions": [],
+   "countries": [
+    "CN=China"
+   ],
+   "kind": 0
+  },
+  {
+   "id": "963ed62e3ac9e946d353",
+   "topics": [
+    "科技治理",
+    "国际安全"
+   ],
+   "concepts": [],
+   "methods": [],
+   "regions": [],
+   "countries": [
+    "US=America"
+   ],
+   "kind": 0
+  },
+  {
+   "id": "3334cecafbefd3f95dc9",
+   "topics": [
+    "前沿科技治理",
+    "国际安全"
+   ],
+   "concepts": [],
+   "methods": [],
+   "regions": [],
+   "countries": [],
+   "kind": 2
+  },
+  {
+   "id": "268526077ec5edd1e531",
+   "topics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "concepts": [],
+   "methods": [],
+   "regions": [],
+   "countries": [
+    "JP=Japan"
+   ],
+   "kind": 0
+  }
+ ]
+}
