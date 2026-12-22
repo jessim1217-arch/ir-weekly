@@ -1,0 +1,261 @@
+{
+ "batch": "0fe427f2668b54f43f1c",
+ "records": [
+  {
+   "id": "0d412d22c39ac5ff1556",
+   "translation": "美元在美国关键通胀数据公布前维持稳定",
+   "topics": [
+    "金融与投资"
+   ]
+  },
+  {
+   "id": "de607d9dbf09868b10a2",
+   "translation": "印度煤矿救援进入第十天，家属渐失耐心",
+   "topics": []
+  },
+  {
+   "id": "903e3445d706fd4d9e40",
+   "topics": [
+    "外交政策",
+    "军事议题"
+   ]
+  },
+  {
+   "id": "8f94a0462d583ac9b0ce",
+   "topics": [
+    "外交政策",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "7affaadad1cb652ba734",
+   "translation": "伊朗将向女性摩托车骑手发放驾照，她们早已开动了摩托车",
+   "topics": []
+  },
+  {
+   "id": "8e7225efc2a7acc7f97b",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "a2b2abbbeb0e84d2c969",
+   "translation": "能源短缺和天然气危机引发停电，伊朗下令第三次全国停摆",
+   "topics": [
+    "经济安全"
+   ]
+  },
+  {
+   "id": "01d3941f7efcfcdf4685",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "8ef9f3455efd0c02d47d",
+   "translation": "牙买加凶杀案数有望自1989年以来首次降至500起以下",
+   "topics": []
+  },
+  {
+   "id": "754941373c0de358c599",
+   "translation": "‘AI + gaming’ empowers the digitization of ancient books and cultural relics, with content coordination being the key",
+   "topics": [
+    "科技治理"
+   ]
+  },
+  {
+   "id": "3f89551b2cee4b89ac0b",
+   "translation": "西班牙人民党与极右翼呼声党达成协议后，将领导议会两院",
+   "topics": [
+    "选举政治"
+   ]
+  },
+  {
+   "id": "669aac23a707fe9ee37e",
+   "translation": "Israeli media: Netanyahu did not even leave Eisenkot a folder",
+   "topics": []
+  },
+  {
+   "id": "96371562904868162f6b",
+   "translation": "Chinese navy’s Jixiang Fangzhou (Auspicious Ark) hospital ship visits Kenya",
+   "topics": [
+    "外交政策",
+    "发展与援助"
+   ]
+  },
+  {
+   "id": "680e77d1d54825257e23",
+   "translation": "Xinhua Dispatch | African diplomatic envoys to China visit Anhui to explore broad opportunities for China–Africa cooperation",
+   "topics": [
+    "外交政策",
+    "发展与援助"
+   ]
+  },
+  {
+   "id": "8d111b3fd17ab8d255b0",
+   "translation": "Russian foreign intelligence chief: Britain and France are preparing for war against Russia",
+   "topics": [
+    "国际安全",
+    "大国关系"
+   ]
+  },
+  {
+   "id": "c767913fe671ae4de30b",
+   "translation": "Malaysian Prime Minister Anwar announces a cabinet reshuffle",
+   "topics": []
+  },
+  {
+   "id": "5e51a4a537d30c0e5bcc",
+   "topics": [
+    "政治暴力与恐怖主义"
+   ]
+  },
+  {
+   "id": "296d8fc8775249c342a7",
+   "translation": "Lebanese judge issues arrest warrants for former prime minister and others over Beirut port explosion case",
+   "topics": []
+  },
+  {
+   "id": "71ea95ad93f807cbd27c",
+   "translation": "News Analysis | Can AI stock trading really ‘guarantee profits without losses’?",
+   "topics": [
+    "金融与投资",
+    "科技治理"
+   ]
+  },
+  {
+   "id": "1c552733316a5945f45c",
+   "translation": "Seeking talks with China, a delegation from Japan’s Kansai business community arrives in Beijing",
+   "topics": [
+    "外交政策",
+    "国际贸易"
+   ]
+  },
+  {
+   "id": "f6fd64f537b5a4a8bf37",
+   "translation": "部长称，阿根廷从与中国的货币互换中获得18亿美元",
+   "topics": [
+    "金融与投资",
+    "大国关系"
+   ]
+  },
+  {
+   "id": "2c3d7ec1c0ce2b8e854b",
+   "translation": "雄狮队凭借防守以27比24击败维京人队，与熊队并列第一",
+   "topics": []
+  },
+  {
+   "id": "4397207055e31d314568",
+   "translation": "Nearly 800,000 cases in one year: School bullying in Japan hits a record high",
+   "topics": []
+  },
+  {
+   "id": "a7188a9128c9aeb68b0a",
+   "translation": "Spending $2 billion to build a factory in Shanghai, Toyota is ‘learning from’ Chinese automakers",
+   "topics": [
+    "金融与投资",
+    "国际贸易"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "伊朗能源危机",
+   "summary": "伊朗面临能源供应紧张和停电问题，政府因此下令实施第三次全国停摆。",
+   "topics": [
+    "经济安全"
+   ],
+   "ids": [
+    "a2b2abbbeb0e84d2c969"
+   ]
+  },
+  {
+   "name": "伊拉克境内冲突事件",
+   "summary": "媒体报道伊拉克境内发生冲突事件并造成伊朗人员伤亡，新闻题名未说明事件的其他情况。",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "ids": [
+    "8e7225efc2a7acc7f97b"
+   ]
+  },
+  {
+   "name": "伊朗方面称在科威特采取军事行动",
+   "summary": "报道转述伊朗方面的说法，称其在科威特采取军事行动，没有将这一说法当作独立证实的事实。",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "ids": [
+    "01d3941f7efcfcdf4685"
+   ]
+  },
+  {
+   "name": "西班牙议会政治调整",
+   "summary": "西班牙人民党与极右翼呼声党达成协议，据报道人民党将因此领导议会两院。",
+   "topics": [
+    "选举政治"
+   ],
+   "ids": [
+    "3f89551b2cee4b89ac0b"
+   ]
+  },
+  {
+   "name": "中国医院船访问肯尼亚",
+   "summary": "中国海军医院船访问肯尼亚，相关消息涉及两国之间的公共服务与军事交流。",
+   "topics": [
+    "外交政策",
+    "发展与援助"
+   ],
+   "ids": [
+    "96371562904868162f6b"
+   ]
+  },
+  {
+   "name": "非洲驻华使节安徽行",
+   "summary": "非洲驻华外交使节赴安徽访问，探寻中非进一步合作与交流的广阔机遇。",
+   "topics": [
+    "外交政策",
+    "发展与援助"
+   ],
+   "ids": [
+    "680e77d1d54825257e23"
+   ]
+  },
+  {
+   "name": "中日经济交流",
+   "summary": "日本关西经济界代表团抵达北京，希望与中方开展对话，推动双边经济交流。",
+   "topics": [
+    "外交政策",
+    "国际贸易"
+   ],
+   "ids": [
+    "1c552733316a5945f45c"
+   ]
+  },
+  {
+   "name": "阿根廷与中国货币互换",
+   "summary": "阿根廷部长表示，阿方通过与中国的货币互换安排获得了十八亿美元资金。",
+   "topics": [
+    "金融与投资"
+   ],
+   "ids": [
+    "f6fd64f537b5a4a8bf37"
+   ]
+  },
+  {
+   "name": "美加潜在军售",
+   "summary": "美国批准一项价值十三亿美元的对加拿大潜在军售事项，涉及两国防务合作。",
+   "topics": [
+    "外交政策",
+    "军事议题"
+   ],
+   "ids": [
+    "903e3445d706fd4d9e40"
+   ]
+  }
+ ]
+}
