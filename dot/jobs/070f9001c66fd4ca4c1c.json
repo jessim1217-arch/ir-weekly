@@ -1,0 +1,108 @@
+{
+ "batch": "070f9001c66fd4ca4c1c",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009777889",
+   "source": "Cambridge University Press",
+   "title": "Liberalism and Liberation: The World Council of Churches and the Global Politics of Human Rights",
+   "author": "Bastiaan Bouwman",
+   "isbn": [
+    "9781009777889",
+    "9781009777902",
+    "9781009777872"
+   ],
+   "registered": "2026-10-26",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009777889/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "23ef22aa791c4b0bccc7"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780198981954.001.0001",
+   "source": "Oxford University Press",
+   "title": "EU Data Protection and International Organisations: Bridging EU law and International Law",
+   "author": "Zuzanna Gulczynska",
+   "isbn": [
+    "9780198981954",
+    "9780198981947"
+   ],
+   "registered": "2026-10-08",
+   "publisherPage": "https://academic.oup.com/book/63438",
+   "tasks": [
+    "book"
+   ],
+   "id": "8954628b39924506edcb"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111519869",
+   "source": "De Gruyter",
+   "title": "De Gruyter Handbook of Global Security Challenges",
+   "author": "M. L. R. Smith, Alex Tan, Andrew Tian Huat Tan",
+   "isbn": [
+    "9783111519364",
+    "9783111519869",
+    "9783111520445"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111519869/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "155c6922f9717a43762c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691279855",
+   "source": "Princeton University Press",
+   "title": "Political Philosophy: The Puzzle of Legitimate Injustice",
+   "author": "Jonathan Quong",
+   "isbn": [
+    "9780691279855"
+   ],
+   "registered": "2026-03-03",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "58d3278d6ce7ed8e9e0b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501784965",
+   "source": "Cornell University Press",
+   "title": "Winning It Back: Restoration Presidents and the Cycle of American Politics",
+   "author": "David A. Crockett",
+   "isbn": [
+    "9781501784965"
+   ],
+   "registered": "2026-01-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "7dee24b5bd7b9934ed4a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/shal21865",
+   "source": "Columbia University Press",
+   "title": "Varieties of Power: Women’s Political Representation in Arab Parliaments",
+   "author": "Marwa Shalaby",
+   "isbn": [
+    "9780231562393"
+   ],
+   "registered": "2025-11-14",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "8a184d5a155655f658c0"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

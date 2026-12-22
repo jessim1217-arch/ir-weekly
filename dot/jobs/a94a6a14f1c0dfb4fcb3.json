@@ -1,0 +1,205 @@
+{
+ "batch": "a94a6a14f1c0dfb4fcb3",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+   "id": "97ca835e649396b36742",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+   "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+   "id": "211e25594b9cfb20af32",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two killed in vehicle explosion near Iran's capital",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF",
+   "id": "c8658a2b07fc7775e51e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329",
+   "id": "06de8d5a78b2a924cbb2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+   "url": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
+   "id": "d12415b7e8a969be66a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "id": "354a9fb1081428475f36",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+   "id": "18359ff5e4879caf96c8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+   "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+   "id": "8b5a31b1dde89e1d8258",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "一艘油轮在伊拉克领海遭不明来源无人机袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752194.shtml",
+   "id": "d3831555286176d19606",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "西线枪击、东线挖壕，印度两头戒备",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUmx1VHJOQjBDUEtVaUYtQ0s4SmZ3TlZOVlJZRjcwRHR3WlFxbjlVeXU3LTVfLWhyQlVPX0RnQXJQZm1mMS05Sjk5R19vcnhFQ2d2NDZuVFZEWDdrckNCMkhzdXBZVEx5YzMyM0xnZkUyMlU",
+   "id": "91e764d1d87bb786f628",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM",
+   "id": "ba2492626ee760d08a8f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+   "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+   "id": "bdb502973dfa06fdece1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
+   "id": "0550b1d994c351f23c90",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "纽约再发暴力抢劫：一华裔外卖员遭多名蒙面男子围殴，摩托车被抢",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752422.shtml",
+   "id": "90f1d659504bc87dd96b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "沙特称吉赞港口遭袭已致一人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855155.html",
+   "id": "8774c7c3c5711488cdde",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o",
+   "id": "d6be73e50e71a0c16791",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+   "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+   "id": "a9e8cb85a48677bd5e89",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised",
+   "id": "ef02478b44bfd5337fbe",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

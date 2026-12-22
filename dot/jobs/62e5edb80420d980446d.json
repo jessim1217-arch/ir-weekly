@@ -1,0 +1,33 @@
+{
+ "batch": "62e5edb80420d980446d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "逾270万金融结案背后：金融消费投诉处理新规单列专章推小额快处",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EeHJjWUlRNEQ2SmRjLTBUZWU5VXI0T2Z2RFFRdW5TTmpIT0R2VjlwMUpvTGlHVkhzOU1xWUVQVlhVY3BTRUtLbWFrQWhSenBRY0d5WDJvWHllWHQ5WDdmVmVRemFDWlhyZkE",
+   "id": "b1059503073917c3bb70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "2026 Year in Review",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ndWlQTjJwYjljekI0ZnNnZlU3cEExRk5ISk1rQXU0QzEtQk5qYWVNcDU3QTVOaDQ0c09uSk5Jc1VHZWhGY2xPS0QzSHFodGo4UVR4TWRncUpZMmMzbUdvc3NmdkdZdlYz",
+   "id": "af47c5605257457113a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

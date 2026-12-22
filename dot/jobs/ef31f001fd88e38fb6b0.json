@@ -1,0 +1,319 @@
+{
+ "batch": "ef31f001fd88e38fb6b0",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Chile files criminal complaint against Anglo American executives for environmental damage",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjBFRW9RQVFrYmtfTnp4WE5QTjNrdXVibkVYTnpkSDVBOEdyQUc0bE14bktsVnRwanBONkRkdVVMNkRELWRUZEtmLVZ5OFJvazNXX1ViSWplM2lxVUZXS2FLZTFrbTJ4TVUxZG9mOFZPS0tyNVpENEdDZzVOMnNOOWxwbk5wUWgxaks1clFLTjV4TUF2UVA3V2djMzVTRWF2S2k5dDlwbUdGYzU0NWNSTnZnMEZJb0k",
+   "id": "f1c6968640efc39d23fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt",
+   "id": "f1e9219c13779619bf85",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Chastened by the US midterms, data center industry tries to win over wary Americans",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTVIQW9jSTJuR1l1M1dIdi1pUFlGNWR1YW5iZFYtcU9NcnF2c1FSNG9hNjJ1dndhQWFDQVlRdWNGa2dmSXg3U0gxYmF2S1ZjZjVaTEhQaEZHU2dGdzk2YmVFQmQyV2YwUjh5ZV9Db0ViT2V0QU01M05KRVRvemdLblhvemQzaUo1N2xOY19mbEJfbUJkMGVDWVI3WkI1eFpQV2JSWkN6anVIcVJBUU1qVU9iTjRlbGlqM3ZkcQ",
+   "id": "9ec71549071c7e48e830",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli-occupied south Lebanon on edge as UN force exits after decades",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRSR0YyOEVDN2hZUDFRWWM0bmxsa1BORWNoVEIzRzNIZUthOEhJT1ZOaWJ3TnFKTWRFdDVxbzVXbWVkN1pwRWdSeWVyWU9lM0RXSVBmRG5VV2hVaUN0dGhpRGJkeTBndzJraEthMkNYZ2hsendOZHpWNzlIbnI4amtNeWkwbXdnb0NNMC1aa19IMXhXX2JSbU05SG0ydGtWU2h5Zm9vSGhNdUZON285dWFQYUxDNzlRWGc",
+   "id": "e040a95be0aa2ed06328",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "id": "a0d49d74d7c6f78176dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+   "id": "e9fe91210c1093ef8e4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What to Know About the Anti-Government Protests in Israel",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+   "id": "7a8c2eb6e2985d35a978",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+   "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+   "id": "f321c5ed827c3ac62d1f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
+   "id": "2043fff02b02f31e9b77",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Small Solar Hits a Big Roadblock",
+   "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+   "id": "98eb3adde47c8ee79b0e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
+   "id": "df2943b8f9b365da8cb2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
+   "url": "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium",
+   "id": "d8bf09893165e30cb3a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Conservative French mayor likened to Milei shakes up race to succeed Macron",
+   "url": "https://www.foxnews.com/world/conservative-french-mayor-likened-milei-shakes-up-race-succeed-macron",
+   "id": "746f074cb113bcd37d54",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+   "url": "https://abcnews.com/International/wireStory/landslide-kills-23-peru-el-nio-brings-heavy-139127392",
+   "id": "60663fefb107315b1ac7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Thai court sentences 2 men to death for murders of Russian siblings and 3 Thais",
+   "url": "https://abcnews.com/International/wireStory/thai-court-sentences-2-men-death-murders-russian-139125619",
+   "id": "36dec1a06313ac018fe9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "id": "4fb7f60387de1cb4507e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+   "url": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+   "id": "ce1297785265cfd94371",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日媒：日本2027财年防卫预算将创新高",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753131.shtml",
+   "id": "d750d6bd12ca32014f32",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "哈媒：前三季度赴哈萨克斯坦首都的中国游客同比增长32%",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753100.shtml",
+   "id": "71c99d5ad3521410949c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "近四千无人陪伴的未成年非法移民滞留西班牙“飞地”休达",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753025.shtml",
+   "id": "05037674aafb733bbbc5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753048.shtml",
+   "id": "32ed3cc6725a5e5c2ff1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "朱昌日被推荐为朝鲜最高人民会议常任委员会委员长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753040.shtml",
+   "id": "e25200f31a902a834637",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "沙特反对苏丹“平行政府” 呼吁实现永久停火",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752895.shtml",
+   "id": "acd18f5197c2fdbc411f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗媒体公开穆杰塔巴罕见少年照片",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752979.shtml",
+   "id": "a1429599caeb29b1a4ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

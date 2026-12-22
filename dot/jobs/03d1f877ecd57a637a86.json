@@ -1,0 +1,205 @@
+{
+ "batch": "03d1f877ecd57a637a86",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+   "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+   "id": "6a29b5d04286cf436091",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "现场画面！外方舰机抵近辽宁舰编队",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01d1ZqRWE2empCUE5IRWpYMHVKeHVfY0lnT3BaOEl2RXJyZ2hXamFfWDI4SmNHd1pSTVJkbFdSVzdmeHNaYlBHNklicmhWemhPMnBFc0RheURrcHUyVzdCSWt2QQ",
+   "id": "168cfb50e6af7a0f211a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗称地区国家为其打击美军基地提供帮助",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34756046",
+   "id": "f7ea6b66f1a1d0f56e22",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGhqTHZucTU5V2RLX0dxSU1IXzdHZWwtVGJsX1ptbDFKMWVrOG1UZXg2b2ZEdUNjQmE5Vk42LTZ3QllHZmQ1dzg4bkUxU3VwSjJUWUZlM0JkaXQ2VFpWeWdNcGwwbm0tRDNOeWRCREtYai1iMDJzenBZaW1aUG52UlZCSzFMZzBUaWQ1bXFXX0JuMXE1Wl93d0UtUnlrWHBuZTVKOVRRR1RkdTBIa2Uxei1TSGdMVTJwUm9WQjV0NkV4cnBDd0JF",
+   "id": "aff8e6fc693d85da1450",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Rwanda-backed rebels renew push towards strategic city in eastern Congo",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUmE2a1U2eC11ZFgtX1FtRXo3V3dpX2tTRjZIOGhZNjRFQ0RHd3B0Zm95UEp1Wm00REc2Nzg3UzMtOGRZQ1diVndUdWtQVmQ4RUNTTnE5SVRVX21GcjRfYnlVbm92NEZoY3plWXpOOVZic3BPd1BlS3BfSTlEUHI5UzY5UG1XRUJRYlNHVlgxNDhGNjJTLXVMUldVWEE3NXZkVURFUzhlakVIam1oNkdQSmJBeEozTDBu",
+   "id": "d5a06edf5424e84705ba",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia says it will ferry passengers to and from Crimea by boat after Ukrainian bridge strike",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZU5Sem5JSXdyWmg3WDRDVUYzOXZDR1puZHVPRDlzOVlnWFB3X1ZvVDMzSGJoOWI5ZjlUendHMVlvaVV0Tl9GYmRLSWZMUVhNT1k2ZWdjQ19mMFBtWjBxOE5PUkxwUTZ3cG9kdzhQellMYVdZcXNsRWtZY3VjYkF2ZGs2cmZDa1ctUGZmY1ZpUl9YZzlPNHJIZ0JvZDM3WlQwMlhZbmtpRmVKU3p5VHpKOEZzR09DekJOUWRVVEwtWWpNSHZN",
+   "id": "f07828fcdd329aa2dd05",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Poland foils Russian-ordered arson plot in Gdansk",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcGt4MXlIMFJleDFyMndzajROd3AwWWYxNE5YaDFLNk4tRU83Ym9QTmsxa3NndzBMTXJSVzBGNks4MkM4dU1Ndm1YUVhDTUEtTktreEJ5bnVfWl9nd0UxbDFPMTVUNXgxY3Y3SFFYYm9KckhITFpxdlRxemRSdUJWNEVJdlRQWVVKYkhkZG4zZ0Vqdw",
+   "id": "786cdd8acf0bdc39bf2c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi Arabia says one killed, two wounded in attack on Jazan port",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0Q3Y2cwcGo5cmhMdm1CazBlQ0NWLWFOQkhmUjhWd21wMW04UXFfQkJlWi1QdGtSZ0lZeTdJZG4xNnZLSXVoVFF1SnJzemNaZVNBN1R4ODU5Z0l3SHFuUkhOeUVWX3Z1RHhRTEFUTFpwYW9kLUxSTVljOU5lUUdmS1RqRWJKYWNrMkxCZlA2ZmpuUUpLSGw5N1E4U3h2S1Y2eFE",
+   "id": "1133ff25938d1a6d9811",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "French prosecutor says 2 arrested over a foiled attack plot; targets included politicians",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWl6RGp2TWEyd1B5a2l6SlNob0NJQ0ZsQWFEdmJwRjFQQm92aUV4UllodHUtaHdZYTVRQ2JMWFEwYi1rRnFiLUhFN0dMSUwzd2FDX0ZHWi1mZ3lkbi0zT1NaUlFjYlM3eHh0ZEFHMzJKczBiTHhIYWR1SzlLNkxqMlRNREJ2ZGd6M2VydTJKVUtyM3JBaGY1c3RpaG9Jbm1mN0ZnaURDU3BHTW05RWNCUXBGWWJsZw",
+   "id": "2cb27cc0b148878163ae",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
+   "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
+   "id": "10d60d14b3a192433667",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "French prosecutor says 2 arrested over foiled plot; targets included politicians",
+   "url": "https://abcnews.com/International/wireStory/french-prosecutor-2-arrested-foiled-attack-plot-targets-139086476",
+   "id": "3e0e1f1d37df8e7768e4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
+   "id": "ec0095b9b19a61ab20fd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+   "id": "2b8b0e880d46c71488c6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "id": "72ef53a5ff9f72e08161",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+   "id": "cbae129690101ce950cd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+   "id": "4962f367e3ba854dda59",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng",
+   "id": "cc95879e1e09a0f58a03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw",
+   "id": "af8a2c14731b2feb7a03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-22T23:18+08:00",
- "start": "2026-12-16",
- "end": "2026-12-22",
+ "generatedBeijing": "2026-12-23T04:29+08:00",
+ "start": "2026-12-17",
+ "end": "2026-12-23",
  "firstIndexed": {
-  "cn": 70,
-  "en": 276,
-  "think": 275,
-  "news": 1852
+  "cn": 7,
+  "en": 30,
+  "think": 274,
+  "news": 1446
  },
  "published": {
   "cn": 0,
-  "en": 26,
-  "think": 119,
-  "news": 1665
+  "en": 10,
+  "think": 81,
+  "news": 1360
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,122 +22,97 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-22 21:29",
+ "newsCheck": "2026-12-23 04:13",
  "thinkCheck": "2026-12-22",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 368,
- "missingTitlesAll": 368,
+ "pendingTitles": 453,
+ "missingTitlesAll": 453,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [
    [
     "全球治理",
-    5
+    3
    ],
    [
     "气候与环境",
-    4
+    3
    ],
    [
-    "国际安全",
-    4
+    "移民与难民",
+    2
    ],
    [
-    "国内政治与公共政策",
-    4
+    "社会与不平等",
+    2
    ],
    [
     "冲突与和平",
-    3
+    2
    ],
    [
-    "历史与思想",
-    3
+    "传播与舆论",
+    2
    ]
   ],
   "think": [
    [
     "国际安全",
-    28
+    20
    ],
    [
     "外交政策",
-    15
-   ],
-   [
-    "国内政治与公共政策",
-    15
-   ],
-   [
-    "科技治理",
     13
    ],
    [
-    "军事议题",
-    11
+    "国内政治与公共政策",
+    12
    ],
    [
-    "大国关系",
-    10
+    "军事议题",
+    9
+   ],
+   [
+    "国际秩序与战略",
+    7
+   ],
+   [
+    "科技治理",
+    7
    ]
   ],
   "news": [
    [
     "外交政策",
-    354
+    295
    ],
    [
     "冲突与和平",
-    271
+    223
    ],
    [
     "国际安全",
-    258
+    216
    ],
    [
     "军事议题",
-    166
-   ],
-   [
-    "国际组织",
-    103
+    146
    ],
    [
     "选举政治",
-    95
+    89
+   ],
+   [
+    "国际组织",
+    88
    ]
   ]
  },
  "reading": [
-  {
-   "group": "cn",
-   "source": "太平洋学报",
-   "title": "中国周边板块中的南亚:整体观察、区域特质与合作导向",
-   "alternate": "South Asia within China’s Peripheral Region: A Holistic Overview, Regional Characteristics, and Cooperation-Oriented Directions",
-   "published": "",
-   "indexed": "2026-12-16",
-   "topics": [
-    "区域一体化",
-    "外交政策"
-   ],
-   "url": "https://shisu.dps.qikan.cn/pc/maga/text-read?id=d8d020261001"
-  },
-  {
-   "group": "cn",
-   "source": "政治学研究",
-   "title": "政治主体性视角下党的领导新阐释",
-   "alternate": "A New Interpretation of the Party’s Leadership from the Perspective of Political Subjectivity",
-   "published": "",
-   "indexed": "2026-12-16",
-   "topics": [
-    "国内政治与公共政策"
-   ],
-   "url": "https://ncpssd.org/Literature/articleinfo?id=ZZXYJ2026005001&type=journalArticle&nav=1&langType=1"
-  },
   {
    "group": "cn",
    "source": "东北亚论坛",
@@ -218,16 +193,16 @@
   },
   {
    "group": "en",
-   "source": "Cooperation and Conflict",
-   "title": "At peace? An exploration of the reasoning behind the construals of peaceful relations",
-   "alternate": "处于和平之中？探究人们如何推断何为和平关系",
-   "published": "2026-12-16",
+   "source": "Review of International Organizations",
+   "title": "Global governance unbound? Measuring the scope of IO activities",
+   "alternate": "全球治理无边界？衡量国际组织的活动范围",
+   "published": "2026-12-17",
    "indexed": "2026-12-18",
    "topics": [
-    "冲突与和平",
-    "民族与宗教"
+    "全球治理",
+    "国际组织"
    ],
-   "url": "https://doi.org/10.1177/00108367261515023"
+   "url": "https://doi.org/10.1007/s11558-026-09661-3"
   },
   {
    "group": "think",
@@ -387,7 +362,7 @@
  "books": {
   "checked": "2026-12-16",
   "total": 127,
-  "firstIndexed": 127,
+  "firstIndexed": 69,
   "published": 0,
   "failedPrefixes": [],
   "pending": 1804

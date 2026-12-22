@@ -1,0 +1,319 @@
+{
+ "batch": "35b8503bd697221426fa",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Revolutionary Guards, Iraq militia commander killed in Iraq attack, regional officials and Iranian media say",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE",
+   "id": "4bd681bceb7d4dc7f67a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M",
+   "id": "e4bc5ca7a24d023795bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Megadeals to drive global M&A surge into 2027, bankers say",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTNJNWdNaFpFNFRJcWsxYTZGbjhMZC1qVjZPQm9NU3drcUljcGZibm8yb1ZiemJSOWRvSlN4ckdSNkJQWExPZnBfWFh2R0QyZl9YWWU4YlF2S0JOUEcxLTdpNFJUU2NUcm5HQmUxRGgwbWY2dlk0ZUdmNzlKS3V6UzRnWHNVXy0xTlZPbkRQc2ZsLXhHQ3lEbi1TTQ",
+   "id": "879200a86186aedfa8d5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Japan defence minister faces scrutiny over death of soldier in suspected beating",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2dHX1ZRZFd4N2YweE1VeVlUWnprb2xsSlRlR1g0dzdRSE1PbXpPYzZzRk9VVjljT0F4X1pQdWR0S3FlYnMzOGZDZk5hSV84LV9VUVNlVW1OSDFCYkZreHc5TEFMVFpCSmR5VmdZQWpKTWU1LXhrWjk3NGxTeVFrcnNMSmNTcVlQVmsxSTI4M2NVcG0zRVhzaHZUVFpCN2pXcU8wSm1yQ0xrWVhGZ1JBNHFFS0ZpbnM",
+   "id": "95beb26278bf6de52dd2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Brazil police carry out searches in money-laundering probe involving Flavio Bolsonaro, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3VidWNNM1VoSEc1QWhSLUZRb1E1SjJId2tobGxNTTRVVmwtUTZQejJOMFNDNi1TS3BYMzJ5R1N2b3FNbHhwYldDc0t6S1BadGtZTUF5bjBUZFlybXJYbEVZTDY3T2FoQVFVMHpBTWZOYXpfVTc1MU5LRnY2aThLSHp4cEc3WkFCNTBSTjJDQ1oxVWtUcWw4NTJmZENjR3ljX0hvdEJLODNJaE44N0NkX25IR3Q1Tlk1NE1MSV9tRXg",
+   "id": "9aad654f83600b98003b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+   "id": "7397ef5ea1125dd6da99",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+   "id": "59aac5e6f27c94a5b6e0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+   "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+   "id": "dc4c40796004fe16294b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
+   "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+   "id": "0fc623413623b9d716f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+   "id": "bac38cbd84541ed411b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+   "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+   "id": "4927a18bd658963dd5ae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+   "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+   "id": "7e0fe847d8b4af61a6ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+   "url": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+   "id": "87a839266fb17614729f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Mykonos celebrates the enduring legacy of Petros the Pelican",
+   "url": "https://abcnews.com/International/wireStory/mykonos-celebrates-enduring-legacy-petros-pelican-famous-resident-139113313",
+   "id": "568b04c0d3152d29e540",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+   "url": "https://abcnews.com/International/wireStory/north-korean-leader-kim-calls-expansion-nuclear-forces-139108560",
+   "id": "3e32fd80260446472285",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "European Union pushes back on new US chip restrictions in latest trade dispute",
+   "url": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
+   "id": "3ca413a453f1ed9f6634",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
+   "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-climbs-20-139115800",
+   "id": "36160c8933e06a2f06ae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+   "url": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
+   "id": "701dfb99ae4be8664165",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+   "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+   "id": "1d2bc7b6aaf3b338ed1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "MIT Technology Review’s most popular stories of 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbm9kcjZxOGpNVlFCaTB3SlZJTW5UVnhnUFlVak54RDUzeFFual9BOE8wSXB1bVVUZDgwX0QxQ1llRjhVMmRpVEVGcnNaRUQxVUdiSUhiOWlFTWtKb2tnbFpGdnhrWUZXYWRiYjNWLTFYeHBvYXN4MmQ3NVhOZncwQnB3RGdSZjhIQzVna1dPd3hfSFQwY3dXVEt3UWE1TlRUM0Uw0gGoAUFVX3lxTFByOG5WcXFlM0dqNTJyejc1VXJhWFBLdHBIRVhUYXJWTGlnRk9LVW1BbDZiR3hvNEVxbHZWOEpOLUpYNkpWX3R6YlZOQ0NyTDFEVFRiN1I4OHhIZGpFcC1QTWM5LVlGSHIxS2dGdlZiWVJhNVZaSTBDdi10STlxWnUtRUF4a2ZoakZqclpGRWZIUUVHd0o2ZV9FQ2RmZWZqaFBaOURuS0Vydw",
+   "id": "5b7063c9dd38e258cd3c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnJWMUJfRlJXN2dYbjhxVkpqY1BEcHc0M1JJbnBzWjE1aHd5UkhOWGlKMmVETWRhMVVXTlZ2dzdxZGk3MEp1UzRnZnJielkySU5jdW5WTGNHMzZOWHBwQ0lJOUFjVWNFaFA5QlhCUkdTcUR0ck9ubm1Tcm1UdTdackZaRTBQQXlVOUt5VWRnWlFCU1hpWGxLZHREd1nSAaIBQVVfeXFMUGVrRGFGZUVaQWM0cm1DZjRDOUpxTEJVNkg5Zm00aWRZZWJkSUhrTmhFYzFhTGhSWmtKZ2NRUnJjQWtiR2hCZ3FZUUh3ME1EU3lxRUhWWjFlVnhRaHpwSWtKM3VjX3B6cGxGZW03REZuSWhPdGlvLXRfMGhwVnp5Ti0wU2duSGtDdERvWlJOSWhSU0pGUmlFODlDSkRfZlFnZDBn",
+   "id": "90e1c938e3eec9f4566d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "英教授：“封杀”中国汽车只能拖慢美国产业升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753213.shtml",
+   "id": "82aafe29342fc31e3f51",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "东观军情 | 先装“垂发”再“谋核” 日本潜艇扩军野心浮现",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753212.shtml",
+   "id": "32b4e67220bd80c1a6c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "新版“安保三文件”遭日本国内各界强烈批评与反对",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml",
+   "id": "6be0ba716445058810da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

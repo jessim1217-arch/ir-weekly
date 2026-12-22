@@ -1,0 +1,319 @@
+{
+ "batch": "5cdc3051f898c21e438c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本民众集会 反对政府加速推进军事扩张",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753208.shtml",
+   "id": "a7e8dcec29ee47d4e7da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦 | 外媒热议中国—中亚合作再上新台阶",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753204.shtml",
+   "id": "6ec791df38dad0910807",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+   "id": "e250bf5ea6b099de58e0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+   "url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+   "id": "b64e37f2535ae9fad946",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+   "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+   "id": "409949e8da0e091d0ab4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Can West fend off North Korea's cryptocurrency hackers?",
+   "url": "https://www.dw.com/en/can-west-fend-off-north-korea-s-cryptocurrency-hackers/a-80277793",
+   "id": "70c8c4f0f8e8c3dfccdb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
+   "id": "b2c126f4af84177a30a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
+   "url": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041",
+   "id": "2df6a6e770b4ccd915af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "India’s coal mine disaster: Families clash with government over delays",
+   "url": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays",
+   "id": "386b86dfd4f51a0f6868",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia",
+   "id": "8ce99358896f52d7ebf6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“霉菌肆虐”，5000名美军士兵紧急撤离",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50aEN0NEFTb2RoLVZQSGY5T0hSQlRzdlBKTjJwaER1aHVIZHBGelo2Vm5TQzMyUnBkaExUbGZBcnVpMHViZWttV1VyYmRRRno0RTFidFl0T0NURjFhZ3l3ckhtSVdkRlo4YTA4MTJiNWVFekk",
+   "id": "fdc54712054fdc98c130",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "法国企业押注太空数据中心：拟利用机器人自主组装",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlWGJXZzQyYXpDR2FVSUJmUVZoZUNyVUZuZ2Y0dWNWYXBBaG5tLVNkR25MS3VfVkNGaURKc1I0VEhzRFlTNWk5R0xZYUVVRklXbnkwZUpINEhtVFZKQXRQM0xQYV9EWTZ5cVlMSy1oeko0Rnc",
+   "id": "fd94b8c95bc4bf4e2ea9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "百万元“抗癌针”，纳入医保支付",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kdlNVQTM0eXliQXI1R0VvZHRPYzhrSEhEMWd4UkFxUTVJdExNd2s5LUFtUTZ4clhsaGctbTVxUlZVTGxrcDdvZlo1anB1SmpDSUU5R2pNRktpOHN0T1FFOVY5T04tdw",
+   "id": "6374c5f6be20e7b138d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "最高索赔15万美元/篇，OpenAI遭新闻业首次集体诉讼",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA5ZEtXV1lQb0oxa3l2OGZJYjFYQmNSTUFheTZHeFM3cTJJeHppZ1R5cGdtZHRZR1d3VVpiOU5lVWwwcjBYVTFnbTJWWFlDMFlESmlRbTh2Q0xKeVNiMmhWSDB1RUExMU03ajBScFItenlVVjg",
+   "id": "88b11ca501d07f9178af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "黄仁勋最新发声：我让你们失望了",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc3BsYjNINjRPYW1VVkJhNG5XQ2xDSVlQWElvZDRCd1pUOHU2SVMyZnRJN1pBdjd6eFgxaTdGMkN4RW9ldWZrcDV1anJWX2R4YXVTT1RiOU13c1ljNDdfa2tzMEs2QjVPWWlOYTF1OEozSUU",
+   "id": "01f8cd5ae1160f67c907",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "袁冰妍片酬到手684万，赔款要2550万元，影视剧换掉劣迹主演得多贵？",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zQ2xab2tZQ2NxTk5Pb19vTHBMVWVvTHJLcnBmS2YtY0s0ZmVLVzRSQlZjcFRGX3l3aHdyZnRDNHJ1bm94U0NONHByTzF5MkcxMHFYNUVCR1NYZ29uRGRpd2tZSQ",
+   "id": "8486c07eb2bbecae3d66",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "外资大铜金矿遇袭，巴基斯坦：印度直接参与，有“确凿证据”",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNllxanh4SGZwNF9mcHJ0T01WT3ZaUFk0WmtYRk93bW84TW53TFIzQUZWZkd5NHRNZjcyT1pXd3dFNjRfTGJXMkQ1eFBCRUprRUp5emQwc0ZpWWRramNEbWE4eGxKdGwwOUhXVkUwdlBHQlg4b3gzV3ZjTm9oZnk4T2NvWQ",
+   "id": "5aa43826217831b4ea24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "商务部：如美方一意孤行，中方必将坚决采取措施予以反制",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BZUdfcDd2NVlITFF4WmtGWHh1YnFyMVhWTWtPMk9kNlpzZmllTVM0dFVsSlAtc3RmelhFdXA4X29PTW5FNFZmaWNpeG5HbXg1MFI0bWVMUEx0dTZFTXVOQ1QwSTJHN19MNDdhanp5bDVpS00",
+   "id": "46a29ddafa44b13f83ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国半导体行业协会：恳请政府采取必要、有力的反制措施",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CSGRNdEtmYUk2ZlRZQVRKWkNmSGF2ZGd1blJYaDY2Sm1hR3ItWTk5ZFdGMElwcmhyNW5HMmM5bkh5ajRPTzNUR3RwYmtFczZRaWRWWFNoVWcwVFliS1BBcXZMQ0o4Njl3SXRSRy05alBVdlk",
+   "id": "63bf94c0ee8f63a5cb9f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "欧盟外长：期待赴华举行新一轮欧中高级别战略对话",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtaVVXcXRCN1VsRnFiSmpGeEtTYXMwZ29VUW9jN09zaldpb2p6T1lBTXBwQWFsa0tjSTVaOWpCTE9UMXBzb1AzRE1QenAwNkh4M0pmMUdwRUY5THZ6Y2RiNTIxT2FVdEpnaUl2YzJmdWM3YkE",
+   "id": "cd6fc2e8bff6b4cae344",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "抓“内鬼”！亏损翻倍之际，印度航空又曝航材失窃",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NTzgtMXNDeFVWaEVnNGh5RlU2cmIxQmx4WmNIRHM1aHo4NWZsY09ldDkwMjdQMnR6MkFDM18zLWk4T0czYjZLZnFMTm0tYl9KWEVBQWJfcXkyZk83VC00M1l3",
+   "id": "e4246fd5fd931966fd80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "报告显示本轮厄尔尼诺现象“史上最强”，将接近顶峰",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34763121",
+   "id": "3e5f8f6687ddbfd8ba4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Argentine court convicts members of Maradona's medical team in homicide trial",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn",
+   "id": "b2f38e6f4a5497a9e52a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Troubled UN faces uncertain future after succession crisis",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDlsR2JHd3V3WHU5aFVNVHltSnV3bDVQcUVPamg3cXhnbjNERGlyVlFTTERaRERyUEZNSzVDWVgxWGxiOXQ3dWpVX01uQVpsdHpEZ0xHQU9SS3hYOENEOFE1U2tPNFFXUFhkN25ySUNxYXl3LWR0TFlKcXlvQzFKaE9FYVRlbzZpWTc3WWs4eXloR1lMOTlYUDZCRHBzcHdjSVVhMlBLNnNXdw",
+   "id": "eb6d48f26dd042d02b81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

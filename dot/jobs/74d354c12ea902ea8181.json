@@ -1,0 +1,319 @@
+{
+ "batch": "74d354c12ea902ea8181",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Chinese semiconductor body calls for countermeasures against US action",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU1NCcTJuYTRiOHBiaWUwQjVwYkFSbEFLQzQ0OXhLQXhFR2drV2xpeW9LMmdMQ3FfVmx6TWhnMEZteFNYSXltM2MzMUxjbm1sTXhidHhyM05fbHllWE9FU0Y3eE8xX3BpWVhWSm5WT0JnNmRpbFJCMHVGTlRDd3hLR0w5OElfZXk4NjRha0ZVQ0wtbW1sUmtyYThELVZNaXVtUkxNLTd2TGdsMDVfWXR0eVI5ajM",
+   "id": "ba230a8d52889ef1ebe8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Libya's Tripoli parliament rejects rival chamber's appointment of army chief",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTNzWTJTNnk2TkZKQ2R2Q0R6eDJ4Q1owN0VyVUdZd2FaeUJpM2wxNXd2eWVtLVNwMFdmcjB0NnJIRTBOQV9fR1VBaGo2SC1aWktWMjM2X3U3cUhnSUNWeHh1eWJnWDFRcDNDczBVQjZyUmNsbFNaVEwyZmlCSHQ5eTkxeXc5OTk1Z2tSMnZXLXNDbDZFXzFFX0gwU3cxd01jMHd2NW1ySGNra3ZRUmN4V2VNaDhEWjhCMWtQZA",
+   "id": "76e8a3004cdd05fa9afe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EU ready to act in response to US Match Act, Commission says",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkF2dnROTzdieEtESTBTX0dGRUZFS0x6ejlpV3drMlZaQUxudUpBZ010T2U0SG10QnZKR01xWjNsMk0ycjh6SGpNNVNTZDEtdzNiY0dYaXdpZmhOZHFjZnBjMmFMbURCLTR3UVplZ0hyZHJrdVZzVWRDdFV2UE9zYXZqSVNfdFJyOVlSa2pOZ3Fma20xdlJCNVk0SEJnaUE",
+   "id": "a349d0d9df41ce2f3504",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China's foreign minister urges EU to view Beijing as partner, not rival",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVJuZ1dnejJlT1NvU2RMZ25COFFPcmpTcGJrRWR3cE9WbS1fcjRxd2FOTmdacGVlaEJBb3QzajFXQWxEbUxoOVlta0tialF5aWN6NVBUU2lnaTJuSzh1VlBVdXpGYXM2QWhXZ2hHUV9wT2R2Qm8zRUl1QWduNm56TzhLLWxBbkpHQVNPS1U2Skd2T0hyQy1uck1lZFhlZzByamhLbmtmUVpZUnZKQlYydQ",
+   "id": "387671a458070f31e7c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHRacjd0NE56R0ZuNks5M2lFOGNUam1pbmZiWVdwb0tueWxyUmxZaG1ua0lzNTA4NW55NXZiMnY5cTQ1UkNvS2xEMGxFaFF6N0ZlT2huYkZpb3ozQUdGSnNDY1NUTmhUZWZ5eG1hMjdGVTY3SXVaSkdWM08xVGgzYnJmaHAzMDJkZXBwa2piX1dDQ1AwUFQ5Y3JabjFEVkw3V0NCcXJRWQ",
+   "id": "00878b885eb3ef7097c0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOXRLdG1vaUM0NEpjT29ZZ1dyV0RXZFJLdkdrU3h6ODNpTFJOZzVlc3d2cDd5c2NaLWY3Y05TOTNhWVJGT3Z5dHFGdlRyWlNhTUtsdmctYlhNcVNqMnJMLWFfaV93alp2VDFZdHJSVWF3YVREWjJwb3BZVkU1cHl4T0haZUJpQ0I0blAzU2dPdEFLcTloX2dlbmhwY2JDLXJIRWZDaW5aN3Yzc3pCaFRYVjg5TU5nSFBtV19CX2doc1VGTFhWaEJPVkVFZ2xmQQ",
+   "id": "7f99e0fc17d3b88f9c2b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+   "id": "9ac2cb173e734fb024aa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What to Know About the Mysterious New MERS Cases in China",
+   "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+   "id": "666da0feb25d2de68bf4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says",
+   "url": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
+   "id": "00532e82396adf8b57b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "German authorities thwart a potential arson attack on a drone component manufacturer",
+   "url": "https://abcnews.com/International/wireStory/german-authorities-thwart-potential-arson-attack-drone-component-139121163",
+   "id": "f31289b8122d8476b171",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Thousands cheer as sun rises over Stonehenge, marks return of longer daylight hours",
+   "url": "https://abcnews.com/International/wireStory/thousands-cheer-sun-rises-stonehenge-marks-return-longer-139119165",
+   "id": "0cd21a08af2b84f6d369",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Serbia detains Belgrade mayor on suspicion of failing to disclose all his assets",
+   "url": "https://abcnews.com/International/wireStory/serbia-detains-belgrade-mayor-suspicion-failing-disclose-assets-139117478",
+   "id": "e15af2e7dcdbd0091870",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Archaeologists uncover mosaic at site where Aristotle taught Alexander the Great",
+   "url": "https://abcnews.com/International/wireStory/archaeologists-greece-uncover-ancient-mosaic-site-aristotle-taught-139117099",
+   "id": "50125bbf010ac59066d0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Dumplings and ancient traditions mark the winter solstice in northern China",
+   "url": "https://abcnews.com/International/wireStory/dumplings-ancient-traditions-mark-winter-solstice-northern-china-139116627",
+   "id": "4307dd41cfbd550fe4ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
+   "id": "d7e4ef1b03e1a0bbbb49",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "前喜剧演员被提名为菲律宾副总统，什么来头？ 评论 41",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yTkpTaWFzWkZYLVJjOWIwMl80dTd5bExvOV9zVThjc1AxbmlETFFKMlpmNzRhM0hjMS03Z1hQMHdONTBSSm1vMVJUTXRLODNacGQ2UFdGNXZPMV96ME8xZDltMmoydWxTV19KaXppcm44NFpJeWczRjBrOVgtUQ",
+   "id": "2b346e3bc5ddbb20a101",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩国央行与李在明政府正面交锋：酝酿76年来首次大罢工",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wNWp2OXhwM1ctQjgySURQdUl5QUE1Y2h2TnZldHVlaWlJaHUwQlFac0NuMTBkQXVYRVRpdW9KWlkyTjBSUHQyM2NQbW55ZHFnVEwwcVhSS3l3ZTRFMUxWbWVGTDNRWG9zNmdmcUY5RlJkdkU",
+   "id": "7dbd60926fa875b63d8d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "商务部：自阿根廷进口的牛肉已达到规定数量的90%",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fcjVjNlVnejgtdnRmNTdFYWl1V0hLRHlJX1loRm1RVlhiNUtZeWFSQks4NWg4b2Y4cDg4dTh2dkhZbzc3RlQ3TXdVc3loOXFZMVVLaVJmNzVDaUgtcUY0R3V2T3NJUQ",
+   "id": "194b0c7328fbd3d93933",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "12月LPR维持不变；香港金管局要求银行开展网络安全复查 | 羽扇观金早报",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41TkRuWDNpN1BDeWpOa3E1a3Q2V1JPLTJuUUoxSlJIRzFFTXo5aTA2SVQwaFhrZ1RTTlRESFBMSkJZVno2UjR1Q0V1TlRIenNOd2d4aXZGb0VOcTNENjNHOEVMd0JWNDBJYUE",
+   "id": "96c919668551bec3467c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "观健康周报｜*ST康乐2.2亿元“救命钱”未到账；分娩镇痛全面纳入医保",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BWV9XcjdUaVQwb3lrblYxS2duLXk0VEtjdUhEMFB5UVhXS1FGT29BcUtXdXlRQUh3b2RnYlJYeDVyV3pCUm9GYmVjYWJUZ1JXUU9adHFqOEFUbzJIbWlTZWJidTctWXVKdENF",
+   "id": "7c7317f1e4a1a4716680",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "从佩特拉到北京，约旦忙着“圈粉”中国游客",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxblhJa0NTTjZHSHdvUjVRdjZ1Z0tOUzEwLWxNR0t4RnFyTWxRT2FSTXVfcUZxWGt1ZEVsa3pCZzhmYXNrUkNSMTlHQklMSGJiUXlrVXk0WC1zOWdIS29xUjFR",
+   "id": "063793cc6ce13eda968d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "前喜剧演员被提名为菲律宾副总统，什么来头？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IS1U0TXdmekpCbFZpOGVYY1Fpd1BMelVwTVBvWm1BSld4Nk5lOEdVb2lfSWE1b0NRR3pUNnhqc1drMGRJX2lNdlZ2TlA3SmY3bG1Zc05EdWRyUlJ2TGNtTlY5ZldEYjNJeEFmZk1WTUtrY28",
+   "id": "090a9f06c7da0407a461",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "华为联合崖州湾国家实验室发布“繁 | 未来农业智能枢纽”",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhOFZhOXN2VlNqbkhfbEdoV3JYVWp5VlU3anY3c3ZoQm5BRHY0NEdWNXQ2VXNVUVBvc1RuRkhfYkRzandoMWM4VHE1czFMQTFOSmlHdm1XanN4UzJpZFhIUHJJLXA",
+   "id": "7a320cc163955ce1cc58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "蒂亚戈·诺加拉：怒怼米莱，卢拉为何如此捍卫区域一体化？",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjNTZJbDBJNkFpWkUwWUtkWUlvd0hKdm9WN0xGUTBmNFlaTk9iMTFVZnB4R1d3MXhBTU9UOFMydUVETFR3T0R2TVVGeWx3cnZnZVBTMi1XRnZtRm5NWHF1aGFra1VUd1hiYnc",
+   "id": "ef11dd136f91473b7097",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}

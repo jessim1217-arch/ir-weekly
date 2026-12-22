@@ -1,12 +1,12 @@
 # IR Weekly · 最近七天
-2026-12-16 至 2026-12-22（北京时间）
+2026-12-17 至 2026-12-23（北京时间）
 
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
-| 中文期刊 | 70 | 0 |
-| 外文期刊 | 276 | 26 |
-| 智库 | 275 | 119 |
-| 新闻 | 1852 | 1665 |
+| 中文期刊 | 7 | 0 |
+| 外文期刊 | 30 | 10 |
+| 智库 | 274 | 81 |
+| 新闻 | 1446 | 1360 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -14,24 +14,22 @@
 
 ## 中文期刊
 
-- [中国周边板块中的南亚:整体观察、区域特质与合作导向](https://shisu.dps.qikan.cn/pc/maga/text-read?id=d8d020261001) · 太平洋学报 · 收录于 2026-12-16
-- [政治主体性视角下党的领导新阐释](https://ncpssd.org/Literature/articleinfo?id=ZZXYJ2026005001&type=journalArticle&nav=1&langType=1) · 政治学研究 · 收录于 2026-12-16
 - [破解亚洲安全困境的中国方案：探索区域安全新模式](https://dbyl.cbpt.cnki.net/portal/journal/portal/client/paper/b263dbfbff008e87f86f9c7d88e0739e) · 东北亚论坛 · 收录于 2026-12-18
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。全球治理 5 条、气候与环境 4 条、国际安全 4 条、国内政治与公共政策 4 条、冲突与和平 3 条、历史与思想 3 条
+按发表日统计，议题可以重叠。全球治理 3 条、气候与环境 3 条、移民与难民 2 条、社会与不平等 2 条、冲突与和平 2 条、传播与舆论 2 条
 
 - [国家与人民：评估欧盟人口迁出国的个人自由与集体责任](https://doi.org/10.1111/jcms.70206) · JCMS-Journal of Common Market Studies · 2026-12-17
 - [气候危机与战争的正义性](https://doi.org/10.1080/09636412.2026.2706020) · Security Studies · 2026-12-17
 - [美国削减媒体资助后，澳大利亚能为太平洋地区的新闻生态提供哪些支持？](https://doi.org/10.1080/10357718.2026.2780195) · Australian Journal of International Affairs · 2026-12-17
 - [《第九区》与移民政治：从阿甘本到阿伦特](https://doi.org/10.1017/s0260210526102563) · Review of International Studies · 2026-12-17
 - [全球环境危机威胁人类福祉与繁荣：降低环境议题的优先级既不“务实”也不“现实”](https://doi.org/10.1111/1758-5899.70264) · Global Policy · 2026-12-17
-- [处于和平之中？探究人们如何推断何为和平关系](https://doi.org/10.1177/00108367261515023) · Cooperation and Conflict · 2026-12-16
+- [全球治理无边界？衡量国际组织的活动范围](https://doi.org/10.1007/s11558-026-09661-3) · Review of International Organizations · 2026-12-17
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 28 条、外交政策 15 条、国内政治与公共政策 15 条、科技治理 13 条、军事议题 11 条、大国关系 10 条
+按发表日统计，议题可以重叠。国际安全 20 条、外交政策 13 条、国内政治与公共政策 12 条、军事议题 9 条、国际秩序与战略 7 条、科技治理 7 条
 
 - [美国在亚洲大陆必须摒弃战略幻想](https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEk4WG5XWGEtamtSVHVIcmN0alF1bWh1Q0RKNW1NR2p1UlBzOUFFOGFlb21rc2ZGZFVsaEt1OGltdlFzaDRvRnM4SVAwZ0VsbVY0bmM3di1pNTJ0c0JSa2kyUDY0WmVqN0RqVVpmdndSYmVORmM3aTJwV1BYd19teTluU3hOZzVvMFAyUGQtQTVpTVRkX1Z1V2NfNEJTYWxNNUdadWNJUFBkT2J0dDJoYmdzLVJuenpUQkhjVw) · Carnegie · 2026-12-19
 - [2026年春季教师在数学和科学教学中使用生成式人工智能的情况](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw) · RAND · 2026-12-19
@@ -42,7 +40,7 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 354 条、冲突与和平 271 条、国际安全 258 条、军事议题 166 条、国际组织 103 条、选举政治 95 条
+按发表日统计，议题可以重叠。外交政策 295 条、冲突与和平 223 条、国际安全 216 条、军事议题 146 条、选举政治 89 条、国际组织 88 条
 
 - [塞尔维亚警方因腐败案逮捕前总理及另外八人](https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption) · Al Jazeera · 2026-12-22
 - [伊朗军方控制了本国石油财富，为战争体系提供资金](https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html) · The New York Times · 2026-12-22
@@ -53,11 +51,11 @@
 
 ## 学术书籍
 
-已核实 127 本，本周入库 127 本，按出版日计算本周出版 0 本。另有 1804 条候选书目待核。
+已核实 127 本，本周入库 69 本，按出版日计算本周出版 0 本。另有 1804 条候选书目待核。
 
 ## 数据状态
 
-期刊核对日 2026-12-18，智库核对日 2026-12-22，新闻采集时间 2026-12-22 21:29。
-全库待补译题名 368 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+期刊核对日 2026-12-18，智库核对日 2026-12-22，新闻采集时间 2026-12-23 04:13。
+全库待补译题名 453 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
 原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1900 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。

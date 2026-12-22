@@ -1,0 +1,103 @@
+{
+ "batch": "75a0b815d22c739502a1",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/kris22086",
+   "source": "Columbia University Press",
+   "title": "Nations Without Nationalism",
+   "author": "Julia Kristeva",
+   "isbn": [
+    "9780231563727"
+   ],
+   "registered": "2025-12-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "244d829491e3711ee461"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503644588",
+   "source": "Stanford University Press",
+   "title": "From Dominance to Parity: America’s Political Parties and the New Era of Electoral Instability",
+   "author": "David W. Brady, Brett Parker",
+   "isbn": [
+    "9781503644588"
+   ],
+   "registered": "2025-11-05",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "f25a2b2a6a0d3b509a2e"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7551/mitpress/13675.001.0001",
+   "source": "The MIT Press",
+   "title": "Corporations at Climate Crossroads: Multilevel Governance, Public Policy, and Global Climate Action",
+   "author": "Lily Hsueh",
+   "isbn": [
+    "9780262384469"
+   ],
+   "registered": "2025-09-02",
+   "publisherPage": "https://direct.mit.edu/books/book/6016/Corporations-at-Climate-CrossroadsMultilevel",
+   "tasks": [
+    "book"
+   ],
+   "id": "228a38155f3453d9e1e9"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300286052",
+   "source": "Yale University Press",
+   "title": "Strategies for Approval: Building Support for Military Intervention at the UN Security Council",
+   "author": "Stefano Recchia",
+   "isbn": [
+    "9780300286052"
+   ],
+   "registered": "2025-09-02",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "764408ec01db9e6486d6"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674300538",
+   "source": "Harvard University Press",
+   "title": "Reinventing Protestant Germany: Religious Nationalists and the Contest for Post-Nazi Democracy",
+   "author": "Brandon Bloch",
+   "isbn": [
+    "9780674300538"
+   ],
+   "registered": "2025-06-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "a37c489bf4351ff98813"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003599500",
+   "source": "Routledge",
+   "title": "Future Warfare: An Introduction",
+   "author": "Mark Lacy",
+   "isbn": [
+    "9781003599500"
+   ],
+   "registered": "2026-12-03",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003599500",
+   "tasks": [
+    "book"
+   ],
+   "id": "7de12937b1cb5588d90f"
+  }
+ ],
+ "created": "2026-12-23T04:29+08:00"
+}
