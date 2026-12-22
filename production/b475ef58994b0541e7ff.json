@@ -1,0 +1,238 @@
+{
+  "batch": "b475ef58994b0541e7ff",
+  "records": [
+    {
+      "id": "67321e6ad7f641f323c5",
+      "translation": "Anhui's Huoqiu County Reports Illicit Resales of Farm Machinery to Fraudulently Obtain Agricultural Subsidies",
+      "topics": []
+    },
+    {
+      "id": "7ec0d8f51b1ae25fb0e1",
+      "translation": "Former Hebei Provincial CPPCC Vice Chairman Jiang Deguo Sentenced to Life in Prison at First Instance",
+      "topics": []
+    },
+    {
+      "id": "a4e7bcb7e3a444e10dbf",
+      "translation": "Several Brokerages Suspected of Being Hacked; Hong Kong Securities and Futures Commission Issues Urgent Letter",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "f07c7fcbdc809aaf036a",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "aa432d0567ac807e897c",
+      "translation": "Former Serbian Prime Minister Vučević Arrested",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "b62deef9104ae6df642c",
+      "translation": "Airport Express Built for the 2024 Paris Olympics Still Hasn't Opened, but the Tax Is Already Here!",
+      "topics": []
+    },
+    {
+      "id": "0170528989a9d2879317",
+      "translation": "“First in Over Three Years, Stayed Only a Few Minutes”: French Foreign Minister Enters Gaza",
+      "topics": [
+        "外交政策",
+        "冲突与和平",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "2b6cd137ad76d678b7e8",
+      "translation": "Charles III Criticized for Political Intervention; Burnham Rushes to His Defense",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "7dab8eba176ced6fad30",
+      "translation": "Who Is Making Money from Geopolitics? A Market That “Shouldn't Exist” Is Taking Shape",
+      "topics": [
+        "金融与投资",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "cdaf95364a7c024e9513",
+      "translation": "Israeli Media: Netanyahu Didn't Even Leave Eisenkot a Folder",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "5667990dbf4b7064d11b",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "3c5bc45b820352b512c4",
+      "translation": "US Congress Fails to Pass Defense Budget for First Time in 65 Years: Has Trump Become a Lame Duck Early?",
+      "topics": [
+        "军事议题",
+        "选举政治"
+      ]
+    },
+    {
+      "id": "c1fd1bab5eabe504718e",
+      "translation": "Former Serbian Prime Minister Vučević Arrested",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "75ea2e6b1e847af2cdb5",
+      "translation": "South Korea Unveils Coal Power Phaseout Roadmap: Most Plants to Close Before 2040, with Power Supply and Employment Challenges Still Unresolved",
+      "topics": [
+        "气候与环境",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "76d068e13697e8ea3e87",
+      "translation": "US Senate Passes New Rule Banning Sexual Relations Between Senators and Staff",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "afb098f8e3cddd98ce51",
+      "translation": "苏丹东部金矿发生坍塌，30多名矿工死亡",
+      "topics": []
+    },
+    {
+      "id": "5c3e1253d9f7496cdd1b",
+      "translation": "欧盟关于“欧洲制造”规则和汽车二氧化碳排放目标的谈判破裂",
+      "topics": [
+        "国际贸易",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "db0e4b1ff1626a450672",
+      "translation": "格陵兰领导人称，特朗普对格陵兰表现出兴趣时，他曾担忧美军夺取当地",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "daf53aa9d1c5ffd87514",
+      "translation": "葡萄牙储蓄总行遭网络攻击",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "55f70be63cdd53f1cf64",
+      "translation": "英国的安德鲁·蒙巴顿-温莎出庭作证，称担心受到一名男子的“敌意威胁”",
+      "topics": []
+    },
+    {
+      "id": "4f8d747c26c2823f13db",
+      "topics": [
+        "冲突与和平",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "07bf604f479dfa9772fb",
+      "translation": "黎巴嫩法官就2020年港口爆炸发布期待已久的起诉书",
+      "topics": [
+        "国际法"
+      ]
+    },
+    {
+      "id": "2ef5a217c4ef24018fb7",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a8fd8c55f69a2714510c",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "塞尔维亚前总理武切维奇被捕",
+      "summary": "塞尔维亚前总理武切维奇被捕，相关题名未交代被捕原因或之后的司法程序。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "aa432d0567ac807e897c",
+        "c1fd1bab5eabe504718e"
+      ]
+    },
+    {
+      "name": "法国外交部长进入加沙",
+      "summary": "据报道，法国外交部长进入加沙，是三年多来首位到访者，此次进入仅持续数分钟。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "0170528989a9d2879317"
+      ]
+    },
+    {
+      "name": "韩国公布煤电退出路线图",
+      "summary": "韩国计划在2040年前基本关闭燃煤发电设施；电力供应和就业问题仍待解决。",
+      "topics": [
+        "气候与环境",
+        "经济安全"
+      ],
+      "ids": [
+        "75ea2e6b1e847af2cdb5"
+      ]
+    },
+    {
+      "name": "欧盟产业与汽车排放规则谈判破裂",
+      "summary": "欧盟围绕“欧洲制造”规则及汽车二氧化碳排放目标的谈判破裂，题名未说明下一步。",
+      "topics": [
+        "国际贸易",
+        "气候与环境"
+      ],
+      "ids": [
+        "5c3e1253d9f7496cdd1b"
+      ]
+    },
+    {
+      "name": "格陵兰领导人谈及安全担忧",
+      "summary": "格陵兰领导人表示，特朗普表现出对格陵兰的兴趣时，他曾担忧美国采取军事行动。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "db0e4b1ff1626a450672"
+      ]
+    },
+    {
+      "name": "黎巴嫩法官就2020年港口爆炸发布起诉书",
+      "summary": "黎巴嫩法官就2020年发生的港口爆炸发布了备受期待的起诉书，题名未列明起诉内容。",
+      "topics": [
+        "国际法"
+      ],
+      "ids": [
+        "07bf604f479dfa9772fb"
+      ]
+    }
+  ]
+}
