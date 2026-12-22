@@ -940,5 +940,44 @@
    ],
    "seen": "2026-12-21"
   }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "title": "- Center for a New American Security | CNAS",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFZTWnJOQjhDRjlJVUs5NDQ1VDV3OVlKOTJ5UlN0akZGYmNWcnlqXzh1U2lDYjhORzJsN29WYkotYXlnYWFBVFRrYk5sSjQ3WVJRUGdSV1NlWVhyZEh1b21RZHhfT0t3QkJZU3kwMkdQT003c1hBQ2UtVlE2aVZNT2F0MnJuQ0FvNXdmT3BDeGVHb1pwVi1tdE02SlQwLXBZbEhZYVNweXJhbVNQR0g4",
+   "source": "CNAS",
+   "month": "2026-12",
+   "date": "2026-12-21",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-22"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIN19NY2hVU21tMDJwb1I5M1dnckhOX2p1VTFlY0ZHN1pSSGN4Y1lFc1VubHlpaHJKTHdaaUZsVkhPc21lc2VVUmV3R2lqdlU5aE1jZE9VdjhOVllrbWtBSVFObzdibVNfRU5HRGdSUl9LVFMxWS05T1N6U08",
+  "row": {
+   "title": "Supporting Aging Veterans After Homelessness: Lessons from a New California Pilot - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UVzdTZHJOa0FZeUJHQ3p0WktmYlcxUWlfMkFKb2IyblJKUnY2a2JCdXY5YlkzYjdGZDNST1RVdDQ3b2F3MnlfNHByWmk3dTMtS2pldDBlcjNQZmlIVFpCdXdMWnI",
+   "source": "RAND",
+   "month": "2026-12",
+   "date": "2026-12-21",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-22"
+  }
  }
 ]
