@@ -1,0 +1,175 @@
+{
+  "batch": "eeb64018686f6fe733aa",
+  "records": [
+    {
+      "id": "4e32a2f955aa98bc8d2c",
+      "translation": "新西兰一名市长因涉嫌威胁记者而受到谴责",
+      "topics": []
+    },
+    {
+      "id": "f44857948020166ac9b1",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "f42097aca29f5e87897a",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "471b0e946b64e77cb7a3",
+      "translation": "东京早高峰通勤列车脱轨，至少5人受伤",
+      "topics": []
+    },
+    {
+      "id": "9007d53af191ce672b76",
+      "translation": "认识这位欧盟对俄强硬派：他希望以加密货币为目标向普京施压",
+      "topics": [
+        "经济安全",
+        "大国关系",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "c99c3b38078699c78bc9",
+      "translation": "International observation | The specter of Japan’s former military behind the suspected death of a Self-Defense Force member from abuse",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "6e9af29f5ac82dc76c58",
+      "translation": "Iran condemns US attacks on Iraq that killed Iranian citizens",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "494eb94d37dc00b52fe7",
+      "translation": "News analysis | Why the British prime minister’s push to reform the House of Lords has sparked controversy",
+      "topics": []
+    },
+    {
+      "id": "e9db86504eb47cf5fb8b",
+      "translation": "Japan's Liberal Democratic Party hit by another scandal: multiple individuals squandered public funds on golf",
+      "topics": []
+    },
+    {
+      "id": "de612654a214d6042bf7",
+      "translation": "A 24-fold surge! South Korean students use AI to forge leave notes, prompting the education ministry to tighten controls",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "1746ffd616e14e2299e7",
+      "translation": "Breaking into the ‘toughest market’: Chinese automakers begin a long march upmarket in Europe",
+      "topics": [
+        "国际贸易",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "440eb303ec20b7104046",
+      "translation": "Zheng Qinwen invests in embodied AI",
+      "topics": []
+    },
+    {
+      "id": "c66f68221d2b9c34cf4e",
+      "translation": "英国佩利科式强奸案第六名男子被判入狱",
+      "topics": []
+    },
+    {
+      "id": "8c09e4c404c50c89c433",
+      "translation": "The third China-Brazil badminton friendship tournament takes place in Rio de Janeiro, Brazil",
+      "topics": []
+    },
+    {
+      "id": "1ff600e0f4ab8b77843a",
+      "translation": "Netanyahu says he ordered attacks on Iran before leaving office",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b7f6a23db21d6006021e",
+      "translation": "Naturalized Chinese men's basketball player Kyle Anderson speaks out: my naturalization was open, legal and subject to strict approval",
+      "topics": []
+    },
+    {
+      "id": "ae8928ae8031d193e863",
+      "translation": "埃及公布2020年以来首次完整调查结果，贫困率升至36.6%",
+      "topics": []
+    },
+    {
+      "id": "9678eead659e4dff6b24",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "巴阿冲突",
+      "summary": "阿富汗方面称巴基斯坦近期军事行动造成伤亡，相关报道反映两国间的安全紧张局势。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "f42097aca29f5e87897a"
+      ]
+    },
+    {
+      "name": "欧盟对俄经济施压讨论",
+      "summary": "报道称欧盟一名对俄强硬人士主张针对加密货币采取措施，以向俄罗斯总统普京施压。",
+      "topics": [
+        "经济安全",
+        "大国关系",
+        "金融与投资"
+      ],
+      "ids": [
+        "9007d53af191ce672b76"
+      ]
+    },
+    {
+      "name": "伊朗谴责美国在伊拉克的行动",
+      "summary": "伊朗谴责美国在伊拉克的军事行动并称其造成伊朗公民死亡，事件涉及地区安全和外交争议。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "6e9af29f5ac82dc76c58"
+      ]
+    },
+    {
+      "name": "韩国教育部门加强AI治理",
+      "summary": "韩国学生使用人工智能伪造请假证明的现象增加，据报道韩国教育部已加强相关管控。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "de612654a214d6042bf7"
+      ]
+    },
+    {
+      "name": "中国汽车企业进军欧洲市场",
+      "summary": "据报道，中国汽车企业正寻求在欧洲市场拓展高端业务，面对该市场的竞争和经营挑战。",
+      "topics": [
+        "国际贸易",
+        "金融与投资"
+      ],
+      "ids": [
+        "1746ffd616e14e2299e7"
+      ]
+    }
+  ]
+}
