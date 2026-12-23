@@ -1,0 +1,58 @@
+{
+  "batch": "6f217c0ad80db0324a60",
+  "records": [
+    {
+      "id": "d3b824f826ac82834d34",
+      "status": "unavailable"
+    },
+    {
+      "id": "1719a0bc219fe3039892",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/the-origins-of-war-and-peace-in-the-human-species/9B75A6DF41D933377FA72C7109A2AD53",
+      "date": "2026-10-28",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "人类战争与和平的起源",
+      "summary": "本书追问人类为何同时具有群际冲突和和平合作的倾向，以及这些倾向在何时形成。作者综合生物学、考古学、心理学等十三个学科的证据，开展跨物种比较，认为战争与和平的相关能力在漫长演化过程中逐渐形成，生物、文化和环境之间的反馈关系共同作用于这一过程。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "3954b50acb0f72e243c9",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63489",
+      "date": "2026-10-12",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史"
+      ],
+      "translation": "西班牙内战：极简导论（第二版）",
+      "summary": "本书以最新历史研究和个人叙事为基础，梳理西班牙内战的国内政治根源、国际化过程及长期影响。作者将战争放在二十世纪欧洲政治变迁中考察，并讨论胜负之后的社会延续性问题，说明这场冲突及其历史记忆为何在当代西班牙和更广泛的欧洲仍引发争议。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "e27e7cbdbdc58161021e",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112218976/html",
+      "date": "2026-11-30",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际政治经济学"
+      ],
+      "translation": "重新思考殖民主义与发展：概念、地理、行动者及遗产",
+      "summary": "本书汇集关于殖民发展史的研究，考察发展观念、制度、政策实践及其不同主体如何随历史条件演变。诸篇将二十世纪殖民政策与非殖民化、国际组织的形成及冷战联系起来，分析发展计划的跨地域传播、殖民时期与独立后制度的关联，以及计划产生的预期和非预期后果。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "bbe5332b62ad87949838",
+      "status": "excluded"
+    },
+    {
+      "id": "74ac16b7b44c5f94aafc",
+      "status": "unavailable"
+    }
+  ]
+}
