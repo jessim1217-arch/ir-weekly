@@ -1,0 +1,231 @@
+{
+  "batch": "d8b275623b1a795fa67e",
+  "records": [
+    {
+      "id": "df6e9336e43137e58ca7",
+      "translation": "Musk praises China again: 'I have enormous respect for China'",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "def2f2dda9a05b0c2b78",
+      "translation": "'Uphold openness and cooperation, and build consensus through dialogue and consultation'",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "34172a9c6812e57f88a3",
+      "translation": "'Autumn of anger' tests governance in European countries",
+      "topics": []
+    },
+    {
+      "id": "df42aef96bb16a704b6e",
+      "translation": "Russian foreign ministry: Japan's aid to Ukraine obstructs normalization of Russian-Japanese relations",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f29469bdc505a8002ed0",
+      "translation": "Former Serbian prime minister Vučević to be detained for 30 days",
+      "topics": []
+    },
+    {
+      "id": "6f70371f13af2ad84a22",
+      "translation": "Brazil formally apologizes for persecution of nine Chinese citizens under the military government in 1964",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e5ae277c5674bd5633d3",
+      "translation": "Japanese media: Train derails in Tokyo, reportedly injuring several people",
+      "topics": []
+    },
+    {
+      "id": "6627f40a2fc28d688d86",
+      "translation": "Lebanese prime minister: There should be no exceptions to accountability for the Beirut port explosion",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "303c1f5c0bee5d2a8268",
+      "translation": "UK: Stonehenge welcomes the winter solstice",
+      "topics": []
+    },
+    {
+      "id": "9d1a178efaf7974cb7bd",
+      "translation": "Moscow: Dazzling lights usher in the New Year",
+      "topics": []
+    },
+    {
+      "id": "6753d4909b05a61b2bd9",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "357400b95b35a500b5fc",
+      "translation": "South Africa's Mpumalanga province: Wildlife sanctuary behind a petrol station",
+      "topics": []
+    },
+    {
+      "id": "a2bd5f9e742df8103892",
+      "translation": "Trump meets Israel's new prime minister, says there are currently no military plans against Iran",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "326dc6825480bca965ac",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "ff5af47b83a42ae2cd6c",
+      "translation": "Trump appoints new White House communications director",
+      "topics": []
+    },
+    {
+      "id": "5c8a48173ca71b3de3b4",
+      "translation": "South Korea plans to move 174 institutions, including its central bank, out of Seoul",
+      "topics": []
+    },
+    {
+      "id": "5ed1600974625e388200",
+      "translation": "特朗普在与艾森科特会谈后称，目前没有对伊朗进一步采取军事行动的计划",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b53d68c96b88057ba0d6",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "346b32323c78bb2f0cb9",
+      "translation": "武契奇下台两个月后，塞尔维亚学生运动终于就总理人选达成一致",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "cd51b298d708bf897cbc",
+      "translation": "巴西亚马孙地区出现一个未曾与外界接触的部落。接下来该怎么办？",
+      "topics": []
+    },
+    {
+      "id": "5f76a6a134c2ca30074b",
+      "translation": "哈西娜表示有意回国之际，印度和孟加拉国关系持续紧张",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a88ddf81741f15cea897",
+      "translation": "有报道称黎智英住院后，英国再次呼吁释放他",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0464c60853d4b4e6409b",
+      "translation": "索马里国家航空公司恢复运营，但还能维持多久？",
+      "topics": []
+    },
+    {
+      "id": "200c6d464a3af57472a9",
+      "translation": "“沙丘末日”推动好莱坞票房自疫情以来首次突破100亿美元",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "俄日关系与日本援乌政策",
+      "summary": "俄罗斯外交部表示，日本向乌克兰提供援助的相关举措阻碍了俄罗斯与日本关系正常化。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "df42aef96bb16a704b6e"
+      ]
+    },
+    {
+      "name": "巴西为历史迫害事件道歉",
+      "summary": "巴西正式就一九六四年军政府时期九名中国公民遭受迫害一事作出道歉。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "6f70371f13af2ad84a22"
+      ]
+    },
+    {
+      "name": "黎巴嫩总理谈贝鲁特港爆炸问责",
+      "summary": "黎巴嫩总理表示，贝鲁特港口爆炸案的责任追究工作不应对任何人作出例外处理。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "6627f40a2fc28d688d86"
+      ]
+    },
+    {
+      "name": "特朗普与以色列新总理会谈",
+      "summary": "与以色列新总理艾森科特会晤后，特朗普表示目前没有对伊朗采取进一步军事行动的计划。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "a2bd5f9e742df8103892",
+        "5ed1600974625e388200"
+      ]
+    },
+    {
+      "name": "塞尔维亚学生运动就总理人选达成一致",
+      "summary": "据报道，在武契奇下台两个月后，塞尔维亚学生运动已就其总理人选达成一致。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "346b32323c78bb2f0cb9"
+      ]
+    },
+    {
+      "name": "印度与孟加拉国关系持续紧张",
+      "summary": "在哈西娜表示有意回国之际，据报道印度和孟加拉国之间的关系仍然处于紧张状态。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "5f76a6a134c2ca30074b"
+      ]
+    },
+    {
+      "name": "英国再次呼吁释放黎智英",
+      "summary": "媒体报道称黎智英住院后，英国方面再次公开提出释放黎智英的要求。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "a88ddf81741f15cea897"
+      ]
+    }
+  ]
+}
