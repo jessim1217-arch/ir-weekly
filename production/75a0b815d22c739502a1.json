@@ -1,0 +1,50 @@
+{
+  "batch": "75a0b815d22c739502a1",
+  "records": [
+    {
+      "id": "244d829491e3711ee461",
+      "status": "excluded"
+    },
+    {
+      "id": "f25a2b2a6a0d3b509a2e",
+      "status": "unavailable"
+    },
+    {
+      "id": "228a38155f3453d9e1e9",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262553186/corporations-at-climate-crossroads/",
+      "date": "2025-09-02",
+      "edition": "正式出版",
+      "subjects": [
+        "国际政治经济学",
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "气候十字路口的企业：多层次治理、公共政策与全球气候行动",
+      "summary": "本书研究《巴黎协定》前后企业主动采取气候行动的条件。作者对2011至2020年不同国家和行业的大型企业开展统计分析，并利用企业案例解释减排决策，指出企业内部领导与能力、监管制度、全球治理及其激励相互作用，从而影响企业对气候风险的响应。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "764408ec01db9e6486d6",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300286052/strategies-for-approval/",
+      "date": "2025-09-02",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "争取授权的策略：在联合国安全理事会建立对军事干预的支持",
+      "summary": "作者通过分析数百份解密文件并访谈多国外交官，考察大国在联合国安理会面对常任理事国反对时争取军事干预授权的外交过程。本书强调国际规范、制度约束和多边监督对军事行动合法性及大国间合作的影响，并讨论国际竞争背景下安理会授权的政治困境。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a37c489bf4351ff98813",
+      "status": "unavailable"
+    },
+    {
+      "id": "7de12937b1cb5588d90f",
+      "status": "unavailable"
+    }
+  ]
+}
