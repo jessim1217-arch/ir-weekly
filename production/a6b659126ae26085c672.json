@@ -1,0 +1,100 @@
+{
+  "batch": "a6b659126ae26085c672",
+  "records": [
+    {
+      "id": "146fd5ba59c89b5dd3bb",
+      "topics": [
+        "国际安全",
+        "国际秩序与战略",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "JP=Japan"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "2664c200fad7e40cc947",
+      "topics": [
+        "能源与资源",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "c1bcfe102d9a7b168c1e",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东",
+        "非洲",
+        "北美"
+      ],
+      "countries": [
+        "TR=Türkiye",
+        "LY=Libya",
+        "US=U.S."
+      ],
+      "kind": 0
+    },
+    {
+      "id": "cbfca950e57c2206b0b6",
+      "topics": [
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "全球与跨区域"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "beffad6c074e1c976ce2",
+      "topics": [
+        "科技治理",
+        "社会与不平等",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "c49d2b4176a43cdb1b31",
+      "topics": [
+        "民族与宗教",
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "身份与认同"
+      ],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "LB=Lebanon"
+      ],
+      "kind": 0
+    }
+  ]
+}
