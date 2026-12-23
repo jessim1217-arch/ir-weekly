@@ -1,0 +1,304 @@
+{
+  "batch": "09cbc85155d05150d562",
+  "records": [
+    {
+      "id": "2cb44f7ad3f617a4bdc5",
+      "translation": "Yonghui Superstores subsidiary barred from military procurement for submitting false bidding materials",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "23b97b1e55f3265362af",
+      "translation": "China successfully launches satellites 01 and 02 of Group 07 of the CentiSpace low-Earth-orbit satellite system",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "e663f390ac61a41b922a",
+      "translation": "Japanese media: Japan’s defense budget set to hit a record high for the 15th consecutive year",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "a2f45af166c587b9a558",
+      "translation": "Winter storm hits the United States, causing travel chaos and power outages",
+      "topics": []
+    },
+    {
+      "id": "a7baea1d7e080999777f",
+      "translation": "Trump administration invests $10 billion in stakes in 42 companies, on a scale rarely seen since World War II",
+      "topics": [
+        "经济安全",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "69be20489a9bb82c8e9a",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e78c296b39e161289480",
+      "translation": "塞尔维亚爆炸事故死亡人数升至20人，俄罗斯否认参与",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f5ee6e447b254c063677",
+      "translation": "独家：WhatsApp因阻止竞争对手的AI智能体而在印度受到反垄断审查",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "6f5b365b22ecf0c2d213",
+      "translation": "日本海军规模预计将缩小，无人机能否填补缺口？",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "07a8d18f12591e221e36",
+      "translation": "斯泰兰蒂斯将延长法国工厂停产时间以削减过剩库存",
+      "topics": []
+    },
+    {
+      "id": "98798c231c2513bc84f7",
+      "translation": "意大利反对派就共同纲领达成一致，拟在2027年选举中挑战梅洛尼",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "e62f6efb6bf4c4abac4e",
+      "translation": "格陵兰希望从美国和丹麦的军事扩张中获得经济繁荣回报",
+      "topics": [
+        "军事议题",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "c48e6008560b2f11b06b",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "dc613a702cff56c29a40",
+      "translation": "尽管美国出台涉及对华销售的新法案，阿斯麦仍将继续推进扩张计划",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "ab03a91a1f619b6be43f",
+      "translation": "签证被撤销后，中国警告美国停止破坏中拉关系",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "055c35a0b813792ee932",
+      "translation": "欧盟向乌克兰转移近100亿欧元",
+      "topics": [
+        "发展与援助",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "541ac4147ea62b273520",
+      "translation": "伊朗安全负责人承诺为所谓的“草率暗杀”实施报复",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "eee9e9d4370e21fff4a4",
+      "translation": "独家：英特尔获中国人工智能芯片大额采购承诺，英伟达受挫",
+      "topics": [
+        "科技治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "ddaf736a40fa1c12c3c8",
+      "translation": "难民涌入，尼日利亚关闭部分尼日尔边境口岸",
+      "topics": [
+        "移民与难民",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c7a9556837687d6d8cda",
+      "translation": "特朗普将与以色列的艾森科特首次会晤，议程包括伊朗和加沙问题",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a1e4f25be109c9829a9e",
+      "translation": "马来西亚总理称盟友退出后仍获得推进改革议程的支持",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "f2459edc734d0498f6cb",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c3836935ae86a609f0c6",
+      "translation": "英国《金融时报》：面对美国新出口管制带来的威胁，中国召集芯片制造商",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "7386812a2797ded2f44a",
+      "translation": "早盘市场观察：美国国会加大对人工智能交易的压力",
+      "topics": [
+        "科技治理",
+        "金融与投资"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "日本防卫预算预计再创新高",
+      "summary": "日本媒体报道，日本防卫预算预计连续第十五年刷新历史纪录，国防支出进一步扩大。",
+      "topics": [
+        "军事议题"
+      ],
+      "ids": [
+        "e663f390ac61a41b922a"
+      ]
+    },
+    {
+      "name": "特朗普政府大规模入股企业",
+      "summary": "特朗普政府斥资一百亿美元获得四十二家企业的股权，报道指出其投资规模在二战后罕见。",
+      "topics": [
+        "经济安全",
+        "金融与投资"
+      ],
+      "ids": [
+        "a7baea1d7e080999777f"
+      ]
+    },
+    {
+      "name": "印度审查WhatsApp竞争行为",
+      "summary": "印度对WhatsApp展开反垄断审查，审查对象是该平台阻止竞争对手人工智能智能体的行为。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "f5ee6e447b254c063677"
+      ]
+    },
+    {
+      "name": "格陵兰寻求军事扩张经济回报",
+      "summary": "格陵兰希望从美国与丹麦的军事扩张中获得经济利益，将安全投入与当地繁荣联系起来。",
+      "topics": [
+        "军事议题",
+        "经济安全"
+      ],
+      "ids": [
+        "e62f6efb6bf4c4abac4e"
+      ]
+    },
+    {
+      "name": "阿斯麦继续扩张计划",
+      "summary": "尽管美国提出涉及对华销售的新法案，荷兰半导体设备企业阿斯麦仍计划推进其扩张。",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ],
+      "ids": [
+        "dc613a702cff56c29a40"
+      ]
+    },
+    {
+      "name": "中方要求美国停止干扰中拉关系",
+      "summary": "在签证撤销事件后，中方警告美国停止干扰中国同拉丁美洲国家之间的关系。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "ab03a91a1f619b6be43f"
+      ]
+    },
+    {
+      "name": "欧盟向乌克兰提供资金",
+      "summary": "欧盟向乌克兰转移近一百亿欧元资金，此次资金转移涉及欧盟对乌克兰的支持。",
+      "topics": [
+        "发展与援助",
+        "冲突与和平"
+      ],
+      "ids": [
+        "055c35a0b813792ee932"
+      ]
+    },
+    {
+      "name": "伊朗安全负责人发出报复警告",
+      "summary": "伊朗安全负责人承诺针对其所称暗杀事件实施报复，尚未见题名提供后续行动信息。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "541ac4147ea62b273520"
+      ]
+    },
+    {
+      "name": "尼日利亚关闭部分边境口岸",
+      "summary": "由于难民涌入，尼日利亚关闭了部分与尼日尔接壤的边境口岸，应对跨境人口流动。",
+      "topics": [
+        "移民与难民",
+        "国际安全"
+      ],
+      "ids": [
+        "ddaf736a40fa1c12c3c8"
+      ]
+    },
+    {
+      "name": "特朗普拟与艾森科特会晤",
+      "summary": "特朗普拟与以色列的艾森科特举行首次会面，计划讨论伊朗和加沙相关问题。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "c7a9556837687d6d8cda"
+      ]
+    },
+    {
+      "name": "中国召集芯片制造商",
+      "summary": "据英国金融时报报道，中国召集芯片制造商，应对美国新出口管制措施带来的威胁。",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ],
+      "ids": [
+        "c3836935ae86a609f0c6"
+      ]
+    }
+  ]
+}
