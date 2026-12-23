@@ -1,0 +1,319 @@
+{
+ "batch": "c22330da2776cf2e8004",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "id": "aec48af4f68322168786",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+   "id": "407d03454f87f8b8b3b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193",
+   "id": "eae18e6561e8f00af10f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Christmas comes early for Spain's El Gordo lottery winners",
+   "url": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974",
+   "id": "2bece7a8fbf8cf15b1f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+   "id": "4768f1bfa1870e610433",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+   "id": "12e756bcd8c0511d0afd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know",
+   "id": "807d9b77eff856a77261",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+   "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+   "id": "4233164bb8534a0f803b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs",
+   "id": "592da0304d28825ae359",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january",
+   "id": "da7f2d32f1531cafcd6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+   "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director",
+   "id": "bd9bae4cb8b0f28defdb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄罗斯：积极向乌提供资金支持，日本这是公然不友好",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xWmFEa2phcE1FSWdXR3BvS054YWs4WDdudV9NaWhTMmtpT0F1MUw3NUNzWVU5dkMtMHFtU05RbGNsWEtzN0hsRWZoZXF5MG53Ym55MzlqQlRUVkJULTVuSEVTOUFZQzZCRU8yb3gzTXJBNFU",
+   "id": "0068e81beb1482f53815",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "全球HBM市场竞争格局或将迎来新一轮洗牌",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByeTlDZ0JtbFlocFpzaDJCaTdMQko2cURRZWo0OEtmYTFiQ185MHplX3lsSm9Rb3dSVDNKRnRtYnRtTExhUVc3ZkF4Qnk3T3d2dUt1S3pwOGUxa1AtRnFzVnpXSmM",
+   "id": "c6bea66c00110e87e53f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "马拉多纳死亡案宣判：6人有罪，最高判10年",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Gb3NBaGNyY0xxZUQ3MzFoNXBkakJ3RWpjRTM2VzlkTmRfMS1vbjhFUmJuTVVkeTduWlhmWkx4UW9RbVl0dVNDSVVyVEZtNHhyZHlJVHJYR0dVV0x5VWRVNg",
+   "id": "bfa79a7c8419165c5ed0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“谨慎考虑从沙特转机”，中使馆发领事提醒",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iZEhmNXJTRFFCWW1RbjRDb256WlIxRnRVM0NiRjJoazZmbHk2endfY3NiaVdaRkEyU3l1dml0anJxUTZUUjNDM0JRWlZfdGhzS2dzc0s0dlpqOGR6VGxmcm8tTkdmbHRVR0p1SHQtZFdUQW8",
+   "id": "5e3ea342b06c7d4a2311",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普：以色列今后不再需要美国援助",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34766101",
+   "id": "bfd455510fe72bd15926",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普与以色列新任总理埃森科特举行首次面对面会谈",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34765413",
+   "id": "80e8b0bb892068e35e65",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
+   "url": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
+   "id": "d32670cc5cef6e0dc6fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
+   "url": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
+   "id": "7a4fc38d0a9df10c93b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump appoints Jarrod Agen as White House communications director",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk",
+   "id": "0102e3c0364dc477912a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw",
+   "id": "295b48cb5e5a4af88a42",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Beirut blast indictment accuses former PM Diab, over 50 officials of murder",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzJNRzdIOWpJTUNBZHg4ZlVVazNEaTI0MU5POFNIUjN1S3ZnNzZ5Wl9nbHdMOVM0N1FMSUdDMEFwbGNDckRXYnJHRkUzdlZfMmZRVTZSbWdSMVNXUTJWQXRZcUY3UFg5XzR1N1RjZDA0MFN5UDViV0VBVEpIbWdzMFR3Z3NRS2RXNUI1ajFxR0pVdmxJdUZsMU1nbEctbDNRSy1Lbm9CV2ZBNnlfMDFB",
+   "id": "42b8593e4cf1be14db79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ",
+   "id": "64d12f5782a10f5b5677",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Latest landslide in southern Peru kills at least 23 people",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZ3UDRNc1JKeDYtbU50WnFzS3hzRkpwdHRPa19NZzdzbUQzRXV3WTkxX1lQUzRKQnpjUVBRZUM3Q0hvTjl6TDM0RllGM3BPMndBVE1hcjNOaE0zNGhQNmtsRTA2OWdIZDVGTEJDV0lCRFFTMUg5dXl4U2pkdFA5SVdWRjBpVG1WQXlJRlozZ3E3ay1CR2hLdG11SWc",
+   "id": "fb5e4eb4819fa7fc8915",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

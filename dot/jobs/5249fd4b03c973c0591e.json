@@ -1,0 +1,51 @@
+{
+ "batch": "5249fd4b03c973c0591e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVFMtUW15VWZtMGk0RzhHX2pYUS16WXYxck5JRXR0YUxFeGttcVJySTI1ampPZ29lQWZRbG5tREpISVFtWXkxb3otRGRvdkFsd1BubXN4d2NSczhrVnBrUG9iWUczbVZ0MjlrYW1IOW9UOUVYUkc3U0RZZ1M4dGVPZUFGVG13LTVaZVRHRmE5UFdjMnl4T0gwSkxtd0lLckE",
+   "id": "8a70345fed5313fcba53",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drone Strike in Iraq Kills Several Iranians",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "id": "a1b23efc1e56e588b6ef",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+   "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+   "id": "856029e1bc6ba9bbd57c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "遭内塔尼亚胡点名抨击 以新任安全部长成刺杀目标",
+   "url": "https://www.news.cn/world/20261221/5fa1633a7de846f7af53032c65a2d4f7/c.html",
+   "id": "9ce8ac7afa4881cbd571",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "9b13006c433a4dbad035",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Five facts about the American Red Cross headquarters building in Washington",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTUyTTZQRHpKZDlPVndvWURFRmt3cktaWTRxZEpveGxxdUcyZTBUR0g5VXpaeE1QZk5MSjRHa21RMWphMTE5VF9BOVNOMGtsRURtY0w3Z2RjOUZWRGxMeG5xVzcyMi1fTlFjeEtmRFhrZDVDUno1ejFkd214S2F5T2ZDSFdyRXJ4VWhfSUpjTEk0LXFPYnBPTnpyS2VhZWxHcDVlTktHV0FwQXZuRGludWE4dw",
+   "id": "cf24ccb7152d5ec0617b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Court limits Texas lawsuit over Tylenol's alleged autism risk",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGZkU0JmajBHOVhRQXc4R3dUY3RuWVduaTg2NGtrSXBKY1dveUs4RXJsdnM0NjA4UTdRdklfVk5aN2YxMmNSZ1NpVy1LcDhsUHlLTTNzaUkza2pQUDR4TU5tZExEU3psSEJCSmlNc2Y4eHZFM1R3bVdEMzZXdC13YzlETGo1Z3NKanFtSVFCZ1NhdmZmTm5Ba2ZnRVVWakVwVnowRw",
+   "id": "710b853ed1d2a70c720b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J",
+   "id": "ef1e4f5b18022c9e9226",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+   "id": "36959e07819f9d0226d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "id": "74b952dd93fb93166e0a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "A.I. vs. a Killer Disease",
+   "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+   "id": "f3670cc605c190db9cfa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+   "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+   "id": "5231286e72d1f585df55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+   "url": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+   "id": "7088272f5c55edbb1028",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+   "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+   "id": "3eccb812c01feabb6bc1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+   "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+   "id": "e23230f3c483960a4974",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+   "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+   "id": "9e04f00992dc279d05e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
+   "url": "https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278",
+   "id": "63b79a3e660f5a70c807",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：维森特·索托成为菲律宾副总统",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753519.shtml",
+   "id": "f9417704f9eef33068c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2026年韩国前10个月出生人口同比增长13.9%",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753483.shtml",
+   "id": "258e01f146cdd2b33da0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2027年全韩中国学人学者迎新年文艺联欢会在首尔举办",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753452.shtml",
+   "id": "49133635f4b38e86dfc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "携手构建中国特色巴西学 中国巴西研究网络在京启动",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753490.shtml",
+   "id": "4f7a633d7a42471d4443",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾坎拉翁火山喷发风险上升 警戒级别升至3级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753475.shtml",
+   "id": "f582f2b153a4484efab0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "世界气象组织：厄尔尼诺现象预计明年1月达峰",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753435.shtml",
+   "id": "20624d68a4ead85d9f0d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "泽连斯基公布乌克兰驻美英法三国大使拟任人选",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753473.shtml",
+   "id": "8ee4f85657ee7595e153",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml",
+   "id": "647d0c0c83742a72b1f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军宣布：打死一名哈马斯军事指挥人员",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753462.shtml",
+   "id": "cac6ecf2837aa2c101e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "与特朗普通话后 泽连斯基预计乌克兰将获新一批防空弹药",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753454.shtml",
+   "id": "6009159cd82aa3fbbc33",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军称在加勒比海打击“贩毒船” 已致2人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753419.shtml",
+   "id": "b4cff4b168fd4c398af5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴西就1964年军政府时期9名中国公民遭迫害正式道歉",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753398.shtml",
+   "id": "4e46f92d751e41c27836",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

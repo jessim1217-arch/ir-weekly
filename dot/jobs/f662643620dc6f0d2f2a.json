@@ -1,0 +1,205 @@
+{
+ "batch": "f662643620dc6f0d2f2a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+   "id": "eca96685590c9b3f8d72",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended",
+   "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+   "id": "53da457b37fb044b20e3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
+   "url": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+   "id": "c71239290c9e2950000e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall",
+   "url": "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall",
+   "id": "fb708ea0d4ed2e81f835",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG5UUUg3cHhsTi1OQW1URi1yODNZLTFrRUxNbGpDaEJlQmd1dVZkN0ZGOVF1T0Q0anVmRUw1ZzA0YVhpQnNKMVZVOTVZeFNjbVhjUW9iOUNuU0xmbDEycW8wTlNTNnI3Ymc4WVpYaE8wV2IyaTE5bTlHcVN3QW1WZUxUbjFHendJNmhaSzBwWVl3UW1aVHFLcDJiUlp2NTliaVdwQUNNSURfMnZHTHZj",
+   "id": "738674184f65c0aba7c7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk",
+   "id": "c972f6c5ed399d25d7e1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
+   "url": "https://www.foxnews.com/world/netanyahu-warns-iran-buying-time-wmds-irgc-vows-multifaceted-hormuz-operation",
+   "id": "820ce703632e54dc200e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+   "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+   "id": "17c3de7d30d4cc6757a8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
+   "url": "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
+   "id": "a5fbc1c81dce129be822",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
+   "url": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+   "id": "8ab3bac12fc57425aca1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "苏丹西南部无人机袭击已致43人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
+   "id": "f1cbf44fe6d951ad19ce",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+   "id": "19bc355643f21257dac6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+   "id": "e465720a3a635e120621",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+   "id": "385eb49f5509c6c950a1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
+   "url": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+   "id": "79c82df27dfc0b9cd17d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTkpSa3ZfSndLejktNDd0YVR6dE14SWFLdU9yN2pHdTVGSXRtY25TV0V3N3AzUGZMdXloTE94b1B1eXdpeDVFMEcyZDhmQUtjWkNrZnB4V0pLVk9MUndJQnBCa0lqVDVDWWNWQ25hNGlWbk13WEJSeDBNc3V1eVFoWm55YUNBb3Y1NlhacHJ5dV9URkhWUTlMclVZMTJ1UHd4RHN6cXZLcmd4dll0WGxKeVNuZDJ1c3pxZm5HRUZ3",
+   "id": "21a3e32bd89e50dc8941",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE",
+   "id": "fd9b6c8e0903233abf4b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US approves possible sale of 16 Black Hawk helicopters to Canada for $1.3 billion",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNkF0X3hWRUR5SWVoVldrZndYZGdtWHE3Sl9OR0ppSXJmVHY0ZE40QnRYRnBYMk40S1Vja2Q1b1V2aTk3RnpHNkpwR3h1Y0pjdjBFVEF6Mm9wQjd0bHBJSnhKSjkzeVhJRW1COGV6bGxqc3FZM01Ja0tPNUs4eGlNRGRqX1Z6cTZtNzhUZzJuN2owRnZzRXBWc3hmeF9HNVJJRGNmazc2TWs3Sl9uNHUxcw",
+   "id": "1eeed5e088ca303b9362",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

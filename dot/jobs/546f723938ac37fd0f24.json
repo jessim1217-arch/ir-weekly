@@ -1,0 +1,319 @@
+{
+ "batch": "546f723938ac37fd0f24",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+   "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o",
+   "id": "4784d37d8e4da668485b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+   "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+   "id": "8d8f158581002ab2d77b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Hollywood monument Clint Eastwood has died",
+   "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173",
+   "id": "fe992404a75f9d12bfda",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+   "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027",
+   "id": "f60957d0fb744629e2df",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pakistan launches deadly air raids on Afghanistan",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+   "id": "14f4242f608c9581f98d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean",
+   "id": "2404852b55bc818ae177",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+   "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely",
+   "id": "f5703ae9acb6e997d125",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+   "id": "150a0fc92c673559c61b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+   "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+   "id": "e435ad7979540b0f0212",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+   "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm",
+   "id": "941e14bbb0cb6e0726ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US says all Somali refugees must leave by February 15 or face deportation",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation",
+   "id": "1cd529f6944a3f1eab7a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+   "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong",
+   "id": "079fef273f237473dc2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+   "id": "e969381fb1459e487fda",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+   "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast",
+   "id": "5fe701b56c3aa9c8209e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "迟到60多年的正义，巴西向中方递交道歉文书，所为何事？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oeUh5cVo3SGpOSXo2empkV2Y0MElGclNFREJyYnlsQ1dnS3VfX0N4VHJiOEZwMTZmV0JwWFJ1U25vVlY5akh4OVpjMUR3RTlYWkpWbGlUWTd3c3ZEWUpub1BIdEVDQVBsZUwwVG9rYkljc28",
+   "id": "aa8c708f8799c3608aa3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "琉球这笔牵涉180万人的账，五角大楼不敢认，东京不会讨",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HYTFtRS04MW5kM3UwcDFXNGx3SUZBWno2dWRKb3JHV1duRHVSZlRneEdLbEZVbFZvRmtnTzcwaE1Oc1R5Z3lsUlhZNEVUdTFHaVF0X0VwM1pSYmp4Szc4dDJqbjV4SlY5X1BJbUFVMUtMOWs",
+   "id": "3ed5d4ce1dd401e9e894",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "半年不到，王虹再获一项国际大奖",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9keVdzR0FsdENHdVo5c3ZRQkdBZmhVQWZ5NnZjeE8zTVZPWmNlcW1uaGxsNVh2WF9xQWNUbjB3Q00xWS1PcFpNUjdhdE9UNEhkUmlwVWVQaTVQS3hJSGhNSWVGYTc4NVZRUVlTRlhHNnI",
+   "id": "aa91a32dc6bf581da01e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "西安警方：3人编造中金公司谣言被罚，其中1人被行拘",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qRl90dnBma2Z6RV9odkJFQTVNTUk3QWFPU2hhNGVPbDZxc2hNdzhDUGM5X3NnOHBYbHlKYmhrY1B2SV91dEtUWUFDSkJ5R2pwSmVfRG1uOXBMOS1yeUpTbHpJS0JfZw",
+   "id": "18db6cc5c72ae837111c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普表示芯片在中国制造，民进党当局称是“错误言论”，国台办回应",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3LVVQRUNJbHJ5TkptRm9kaHY5NTZWWGw3dTBoSURJYjF6Slk2ZnBZUHZjRzFJZG1pdkZVSEY5amVTQ01uVXkxNjktbVR4dndyOEhsTUgwQVI3UVVmVDBneUd1RnZqQ04zVl8ySWtRY3pFYUk",
+   "id": "b4158f39f399cb938ae7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "武契奇：我就是下一个被抓的，那又怎样？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kVnN0d05GdGtaNHhBMWdXRl9PbzhoVXZFZzBpbHRsMFZvdGRMbXEtQUZpRHFxZWo1blRjSWMwdjd1NWxrR1FsdTNESWpiSlM0Ml91ckhlQ0VRWjRFaE01TFJtUTBDRTRYUDNreVRjYUhIUkE",
+   "id": "b2732b855c53bb4c985a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "赛力斯申请问界E系列商标，或对应首批轿车产品",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxZnZEOW5OWWJjSFp4cFUwNzRqTmJMWFVETzlPRTl5Uk1wbV9JOUlVMlJaTUVKSWE3VjR3dW1hbjE3OXA2dWxlS0FlMjlNa01PM0Z6dTk0Z3JMSG5QSmplVEVB",
+   "id": "efc355331840c9eb7ae1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "以色列学生说“自豪是纳粹”，并于课堂上声称在押巴勒斯坦人是动物",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NbVRFZGY5LTZtUzVmNk5PRlV4MUxnNHdTcjdBVXpiU1UzZ0szaGMtZVZPQlFtcy1qOG1SSHNUZEJYTXVRSU4yODByS0hJMTVsa3RraHJjY0haNW4wa0VXWmpPY0lwbW9iX3ZJd2tjdW1zU0E",
+   "id": "9951f9d89747cc7e949a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "年营收70亿，“运动耳机一哥”韶音被传裁员",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tYnhLRmJDbVZ3WF8wZEljRHNCVVhBRkQzV25TNHE0Ykxic3AzUGROd04wUVdzRzBITmRYVEhVdlJRc21yWW51WWpXQ3VIYVVrMUZrTW9HOXAzUGV6ZmxIWU5TWEY",
+   "id": "03884f55b704cfbbb1f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "干旱、暴雨、台风、洪水，本轮厄尔尼诺强度2027年1月将接近峰值",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34768880",
+   "id": "089406edb1b2a3436f86",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

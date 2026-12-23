@@ -1,0 +1,241 @@
+{
+ "batch": "eeb64018686f6fe733aa",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "New Zealand mayor is censured for allegedly threatening a reporter",
+   "url": "https://abcnews.com/International/wireStory/new-zealand-mayor-censured-auckland-council-allegedly-threatening-139141161",
+   "id": "4e32a2f955aa98bc8d2c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Bomb kills a marine and wounds a second outside a southern Philippines church",
+   "url": "https://abcnews.com/International/wireStory/bomb-kills-marine-wounds-southern-philippines-church-139140648",
+   "id": "f44857948020166ac9b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Pakistani airstrikes have killed 12 people, mostly women and children: Afghanistan",
+   "url": "https://abcnews.com/International/wireStory/afghan-officials-new-pakistani-airstrikes-killed-12-people-139139934",
+   "id": "f42097aca29f5e87897a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+   "url": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
+   "id": "471b0e946b64e77cb7a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+   "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+   "id": "9007d53af191ce672b76",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "国际观察｜日本自卫队员疑被虐致死背后的旧日军“魅影”",
+   "url": "https://www.news.cn/world/20261222/7d4ad73f9e774f81a7f35eb1e0cd152f/c.html",
+   "id": "c99c3b38078699c78bc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗谴责美国对伊拉克发动袭击致伊朗公民死亡",
+   "url": "https://www.news.cn/world/20261222/a543b82c345848f0a31a593ab5f1c6b2/c.html",
+   "id": "6e9af29f5ac82dc76c58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新闻分析｜英首相欲改革议会上院为何引发风波",
+   "url": "https://www.news.cn/world/20261222/281c4839d9454b3eb9c815d7b300ea74/c.html",
+   "id": "494eb94d37dc00b52fe7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本自民党再曝丑闻 多人挥霍公款打高尔夫球",
+   "url": "https://www.news.cn/world/20261222/b047eeab6a08419c9d3d11b7a7909f94/c.html",
+   "id": "e9db86504eb47cf5fb8b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "激增24倍！韩国学生AI伪造假条，教育部加强管控",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MTHAyR2Zwb0VPTkl0UlNPYkVYM0JnbnMyTE1KdDJtQWJCNUkzNTh2SzFYeFpjNkc2MEVBRkhDdlk5U2J4YkJlbW45NnBiTlBxdGpUTUZYUUJjYTQ0aC1na3I5WjhHOE1RSnpldl9UcmIwSWs",
+   "id": "de612654a214d6042bf7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "破局“最难市场”：中国车企在欧洲开启高端化长跑",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KaTR3aDVpWV9rTlJhOURkemVHVjZCMFRLdG13ZDg2ZndJMTBFU212djkxeE1NQXhfZVNMSDVrdFExbnhEcWE1VHlldXEyNXBkVVpGb1pCNmh1RHBkMFlPVVNn",
+   "id": "1746ffd616e14e2299e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "郑钦文投资具身智能",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jNk9YSDdhQXdIblRzYVdYTFVwekczdHFuNUNfRXg1UmpQQVVONTA3ZE9VSU0xSExZaHdobHlUNlNxM0FJM3lMclFqeHVweVk0VGdhR2M3UGxraXk0b0UzX3pYYWk",
+   "id": "440eb303ec20b7104046",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sixth man jailed over UK's Pelicot-type rape case",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWDlyZURndG50MF9OVXdjaFJLMFB5NTVyOV90TTdVUUo5MnQwVWpvbXNVUW8zeWZaY2IzTnBDSXgtT1lTVEpSeDF4bXQxdGZnUTROT0J5eEk0dUtlNklpWGJkZUwtcWdpUDYwYm9YaU00WUdDSVpCak1jSXRXODI3dzJLVEI2ZEZ0cjdPR0g5TlE3bTZX",
+   "id": "c66f68221d2b9c34cf4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "第三届中巴羽毛球友谊赛在巴西里约举行",
+   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855441.html",
+   "id": "8c09e4c404c50c89c433",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "内塔尼亚胡称离任前曾下令打伊朗",
+   "url": "https://www.news.cn/world/20261222/b6c1154dec524ab3a7a4cb638c431cfb/c.html",
+   "id": "1ff600e0f4ab8b77843a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国男篮归化球员李凯尔发声：我的归化公开、合法，经过严格审批",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VU2pCMzZvZVZVUkpSNlRfdTJhelJydmF2NlFlQlFHd2gySW1xV2RRMEp0OHN5U1RCeWJUcUMyd0E0RVlNbU5wMVl6RkNXc0x2QndFZjNucFBJY3pxNEJicQ",
+   "id": "b7f6a23db21d6006021e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Egypt's poverty rate rises to 36.6% in first full survey results since 2020",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTW1URHdGNUtJN2djSmhEZEJfOHVabjVFUVNZQXBMRnM1cENQRk1tTHYzUDRTVVk5Q0xLZ2dsdGZpOUpiSDhYQ2czSGUyYUZZTGQxdWVMSGlSSzZ4ZmRGbGsweWs4TG1Zbjk2cXY1TjlTVG5lMGltVTF0eW9zemhud2JiWFJSYVpYS05nQ2VoMDIxN3VxV19Sa2tkN0tSTWZnNF9JWnBxY1Vsa2s1Q1pxcDNJajFKdw",
+   "id": "ae8928ae8031d193e863",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "超3700吨弹药及军备运抵以色列，包括“海鹰”直升机",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bmF5STZPLWd4TUtueVRJampGTktQU2NoQmRpQzB1WWV0SWlEWVhrbU84aUhfbktKYkZmV1hONDc2Ynp2d2lZVnhLNllocDBHT0l6aTlXNjZydlVEbF9IWVV4b3VKeVpOMHUtSTBEbW0wRm8",
+   "id": "9678eead659e4dff6b24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

@@ -1,0 +1,79 @@
+{
+ "batch": "e02f1f8a10a0e41ad401",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "What Trump Should Do With His Final Two Years in Office",
+   "url": "https://www.cfr.org/articles/what-trump-should-do-with-his-final-two-years-in-office",
+   "id": "60e87c64b77f2451fab0",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "What the Next Congress Can Do About Trump’s Tariffs",
+   "url": "https://www.cfr.org/articles/what-the-next-congress-can-do-about-trumps-tariffs",
+   "id": "b51e5e21a3813a37bb89",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Ten Most Significant World Events in 2026",
+   "url": "https://www.cfr.org/articles/ten-most-significant-world-events-in-2026",
+   "id": "5598fb482a21fa0a3db4",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Ten Anniversaries to Note in 2027",
+   "url": "https://www.cfr.org/articles/ten-anniversaries-to-note-in-2027",
+   "id": "59c06e9f631a35803f2b",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How I Got My Career in Foreign Policy: Elliot Ackerman",
+   "url": "https://www.cfr.org/articles/how-i-got-my-career-in-foreign-policy-elliot-ackerman",
+   "id": "23bf3305b8878e4bb2ad",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Factory setting: How the EU can make its India deal work",
+   "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/",
+   "id": "48ce564cbc2593ed8081",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

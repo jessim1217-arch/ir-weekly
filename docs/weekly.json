@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-23T07:57+08:00",
+ "generatedBeijing": "2026-12-23T17:00+08:00",
  "start": "2026-12-17",
  "end": "2026-12-23",
  "firstIndexed": {
@@ -22,14 +22,14 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-23 04:13",
- "thinkCheck": "2026-12-22",
+ "newsCheck": "2026-12-23 16:20",
+ "thinkCheck": "2026-12-23",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 284,
- "missingTitlesAll": 284,
+ "pendingTitles": 498,
+ "missingTitlesAll": 498,
  "missingAcademicAnalysisAll": 45,
  "topics": {
   "cn": [],

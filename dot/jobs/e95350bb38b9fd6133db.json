@@ -1,0 +1,319 @@
+{
+ "batch": "e95350bb38b9fd6133db",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本反核团体抗议新版“安保三文件” 要求政府立即撤回",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753407.shtml",
+   "id": "ebf7fbc760bb404b6460",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普与以色列新总理首次会晤：谈伊朗、加沙，还收到特殊礼物",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753385.shtml",
+   "id": "460ef2fd6491ac7f31c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊拉克总理就境内袭击事件会见美临时代办",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753324.shtml",
+   "id": "f11bc1fd9c7c04e5547b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "久疾遇良方：柬埔寨患者的中医新体验",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753297.shtml",
+   "id": "b72b636f0680754daf66",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普会见以色列新总理艾森科特",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753296.shtml",
+   "id": "ade74bdbcc87ae7e3512",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国知名演员、导演克林特·伊斯特伍德去世 终年96岁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml",
+   "id": "f38aeb037a7e4e668b18",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本防卫预算将连续第15年创新高",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753288.shtml",
+   "id": "3084a67ff5ec592b1dcc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“日本应立即停止威胁地区和平稳定的行动”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753284.shtml",
+   "id": "04bbb2bfc0c8b37c1237",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马斯克再赞中国：“我对中国怀有极大的敬意”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753275.shtml",
+   "id": "9a14b0710bb3b645d5e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“坚持开放合作，通过对话协商增进共识”——访意大利金砖国家研究会主席维托·彼得罗切利",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753269.shtml",
+   "id": "4d98c66ef3b6976e1071",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "通讯丨在筑港一线共成长——中企助力坦桑尼亚培育本土技术人才",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753273.shtml",
+   "id": "51c4ae13abee41e0732b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "朝鲜：日本通过修改安保战略再暴露侵略意图，严重挑衅地区和平稳定",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753285.shtml",
+   "id": "5459675f5396d81c8421",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "朝鲜外务省：日本再次暴露危险侵略意图",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753268.shtml",
+   "id": "4352244688e81b1b85cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本东京一列车突发脱轨事故 已致4人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753272.shtml",
+   "id": "a1075422f1d67393a9bd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“守望—2026”中老缅泰联合打击湄公河流域违法犯罪活动演练在中国景哈举行",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856456.html",
+   "id": "c9b8c87fac1e373e9362",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "吉林日记·第四天：来自严寒的馈赠",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856307.html",
+   "id": "f8010a407c7c0a4bb264",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "调查显示在比中资企业经营状况持续改善",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856294.html",
+   "id": "e800f1792728e7bb9c04",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "首届“以中文，述埃及”埃及大学生汉语导游大赛决赛举行",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856289.html",
+   "id": "86dcff32a2effe2d618c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际视点：“日本应立即停止威胁地区和平稳定的行动”",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856040.html",
+   "id": "130326c48e4906e2f6e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国海军“吉祥方舟”号医院船访问肯尼亚",
+   "url": "http://world.people.com.cn/n1/2026/1223/c1002-40856412.html",
+   "id": "85967b91d34291c693a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "莫斯科：流光溢彩迎新年",
+   "url": "http://world.people.com.cn/n1/2026/1223/c1002-40856411.html",
+   "id": "1b3aa1cf8a5207f7f74e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国坚持为外企营造良好环境",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856424.html",
+   "id": "df681b91abcb4d1122c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际机构缘何看好中国经济？",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856401.html",
+   "id": "d16679009a5d18a87493",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "大使随笔：携手推进中埃命运共同体建设",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856044.html",
+   "id": "d8d08165b808226e0a77",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

@@ -1,0 +1,31 @@
+{
+ "batch": "c9ed3c144ab82006905b",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Staying on track: How the EU can make the Lobito Corridor outlast Angola’s succession",
+   "url": "https://ecfr.eu/article/staying-on-track-how-the-eu-can-make-the-lobito-corridor-outlast-angolas-succession/",
+   "id": "c7eafdb13f188e64f80c",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "Systems over strongmen: Why Europe must fill Libya’s diplomatic vacuum",
+   "url": "https://ecfr.eu/article/systems-over-strongmen-why-europe-must-fill-libyas-diplomatic-vacuum/",
+   "id": "e6178e94e9e19ff1cab6",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

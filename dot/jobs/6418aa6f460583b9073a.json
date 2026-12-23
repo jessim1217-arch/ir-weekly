@@ -1,0 +1,319 @@
+{
+ "batch": "6418aa6f460583b9073a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普发罕见长文：打伊朗是一次“完美攻击”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753250.shtml",
+   "id": "a25709c571b39dfeeae0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753236.shtml",
+   "id": "38b44ee7204961153fab",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马斯克发文祝贺美“星舰”首次在同一任务中实现助推器及飞船回收",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753234.shtml",
+   "id": "75380ac5979b2d2a5dde",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "厄尔尼诺现象预计于明年1月达到峰值",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753232.shtml",
+   "id": "360882fbe80ed97f98cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴西年末狂欢将至 多举措严防猴痘疫情",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753222.shtml",
+   "id": "79083936303b093957bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国12月消费者信心指数环比降至92.2",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753223.shtml",
+   "id": "b1b6e396c440ab5df980",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "普京：今年欧亚经济联盟成员国间贸易总额将突破千亿美元",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753221.shtml",
+   "id": "06c9e8a7cbb6726eb72b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "俄方：希望新年后举行新一轮俄美乌三方会谈",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856244.html",
+   "id": "ff00cfb971d003ea134f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "秘鲁南部泥石流冲击公路已致23人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856242.html",
+   "id": "ea30ca1cfa34f8dd9194",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "库什纳：俄欧达成新安全框架后美才考虑对乌安全保障",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856241.html",
+   "id": "bb51fb02074aa7334b12",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "伊拉克总理就境内袭击事件会见美临时代办",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856240.html",
+   "id": "5e0e761d2ce4d8d853d0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美“星舰”首次在同一次任务中实现两级完整回收",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856239.html",
+   "id": "0d0915e6a76780c5fd74",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗称地区国家为其打击美军基地提供帮助",
+   "url": "https://www.news.cn/world/20261223/99cee6954a1843368957f80726a1c642/c.html",
+   "id": "5f72114c74667bb7d113",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "朝鲜外务省：日本再次暴露危险侵略意图",
+   "url": "https://www.news.cn/world/20261223/5df131b1ed75463e85e20889b1605837/c.html",
+   "id": "5bf2ce57d746f172e16d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "普京：欧亚经济联盟一体化合作持续稳步发展",
+   "url": "https://www.news.cn/world/20261223/33dfa5e250fe4663b2f503e28c01ffd2/c.html",
+   "id": "25420dcbfba6f1709e03",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普：没有立即针对伊朗采取新军事行动的计划",
+   "url": "https://www.news.cn/world/20261223/b6301146006d428d94a77f2b255388e9/c.html",
+   "id": "f1ab2d1407db48ad8dfe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "泽连斯基称与特朗普通话讨论乌俄换俘等事宜",
+   "url": "https://www.news.cn/world/20261223/c57e28c35b56421aad99d118d553a783/c.html",
+   "id": "24a20847ebfcae60f1e3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄方：希望新年后举行新一轮俄美乌三方会谈",
+   "url": "https://www.news.cn/world/20261223/e36afe65eab9481582bd5ab1234a6bd6/c.html",
+   "id": "5b5907168fd422e07248",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普会见以色列新总理艾森科特",
+   "url": "https://www.news.cn/world/20261223/4b89aa6467fc48ddbbee518f0d5ebe8d/c.html",
+   "id": "1732dd028fecade2a989",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美“星舰”首次在同一次任务中实现两级完整回收",
+   "url": "https://www.news.cn/world/20261223/3bce0804d6aa465dbe7f5eda9695cfff/c.html",
+   "id": "57474fca8fd7aba6a6fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "巴西就1964年军政府时期迫害9名中国公民正式道歉",
+   "url": "https://www.news.cn/world/20261223/30d16f15cd2e4ab696a37a25176f23c7/c.html",
+   "id": "bedc9369a6371ede5238",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄外交部：日本援乌举措阻碍俄日关系正常化",
+   "url": "https://www.news.cn/world/20261223/883a3d9fae724ac7ab0d3714d1a6c787/c.html",
+   "id": "8d68468dbd7157b5dc93",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "玻利维亚拉巴斯省洪灾致6人死亡、35名矿工被困",
+   "url": "https://www.news.cn/world/20261223/e8611506e07644d69855b5afdde087be/c.html",
+   "id": "f1e4172a7bb047a04670",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "泽连斯基：已与特朗普通话 讨论俄乌停火",
+   "url": "https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml",
+   "id": "0901c95c9d21df99ec75",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}

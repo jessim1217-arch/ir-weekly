@@ -1,0 +1,319 @@
+{
+ "batch": "d8b275623b1a795fa67e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "马斯克再赞中国：“我对中国怀有极大的敬意”",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856438.html",
+   "id": "df6e9336e43137e58ca7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“坚持开放合作，通过对话协商增进共识”",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856041.html",
+   "id": "def2f2dda9a05b0c2b78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“愤怒之秋”考验欧洲国家治理",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856038.html",
+   "id": "34172a9c6812e57f88a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "俄外交部：日本援乌举措阻碍俄日关系正常化",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856231.html",
+   "id": "df42aef96bb16a704b6e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "塞尔维亚前总理武切维奇将被羁押30天",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856236.html",
+   "id": "f29469bdc505a8002ed0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴西就1964军政府时期迫害9名中国公民正式道歉",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856095.html",
+   "id": "6f70371f13af2ad84a22",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日媒：东京一列车发生脱轨事故 据称多人受伤",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856599.html",
+   "id": "e5ae277c5674bd5633d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外",
+   "url": "https://www.news.cn/world/20261223/0621aa5bac8e43128f7b7e22223695b6/c.html",
+   "id": "6627f40a2fc28d688d86",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "英国：巨石阵迎冬至",
+   "url": "https://www.news.cn/world/20261223/249062997a9f4c27a9e254c2d4f46d78/c.html",
+   "id": "303c1f5c0bee5d2a8268",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "莫斯科：流光溢彩迎新年",
+   "url": "https://www.news.cn/world/20261223/be7c53ea6d244ec99fd63f238935875b/c.html",
+   "id": "9d1a178efaf7974cb7bd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "也门胡塞武装：沙特空袭致18死",
+   "url": "https://www.news.cn/world/20261223/6ff5b56b64404337b5eacae45045fc22/c.html",
+   "id": "6753d4909b05a61b2bd9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "南非姆普马兰加省：加油站后方的野生动物保护区",
+   "url": "https://www.news.cn/world/20261223/be4955b450454e89be599a6c6380b9a3/c.html",
+   "id": "357400b95b35a500b5fc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普会见以色列新总理 称目前无对伊朗军事计划",
+   "url": "https://www.news.cn/world/20261223/cf05a3fa8c6a4f5ab1dcccb247519036/c.html",
+   "id": "a2bd5f9e742df8103892",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火",
+   "url": "https://www.news.cn/world/20261223/6cdd9b70d3d5459eb85fc50cd08290f2/c.html",
+   "id": "326dc6825480bca965ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普任命新的白宫通讯主任",
+   "url": "https://www.news.cn/world/20261223/20c3b02c9045478f96dfc98afc1097fd/c.html",
+   "id": "ff5af47b83a42ae2cd6c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "韩国计划将央行等174家机构迁离首尔",
+   "url": "https://www.news.cn/world/20261223/7b183f18b57541b98872099463d21aba/c.html",
+   "id": "5c8a48173ca71b3de3b4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "id": "5ed1600974625e388200",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+   "id": "b53d68c96b88057ba0d6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
+   "id": "346b32323c78bb2f0cb9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
+   "id": "cd51b298d708bf897cbc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
+   "id": "5f76a6a134c2ca30074b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo",
+   "id": "a88ddf81741f15cea897",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+   "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko",
+   "id": "0464c60853d4b4e6409b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+   "id": "200c6d464a3af57472a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-23T17:00+08:00"
+}
