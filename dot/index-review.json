@@ -979,5 +979,100 @@
    ],
    "seen": "2026-12-22"
   }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "title": "- The International Institute for Strategic Studies",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9rMkx0REZQRnlIV0tUTmpVdmswaGJmTzNyNi1GS1UyWm1xb1l2MURXVzJMRExRWWNRXzM3ZkdJamg",
+   "source": "IISS",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "title": "- The International Institute for Strategic Studies",
+   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBuY3UxdG1HbHhoWHNFdTVzU01GOFI0YWVMTnkwbjB5eFpkOHNITzJKVGROb09rWGFnTXUybFE1ZHk",
+   "source": "IISS",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMDlBRGZiZHRTYzZxTUFHdVpWbXlJNTdmcG92by1Uc0x2NjBmbDMtTlo0NW45MnF2VU5uN1F3OElVTUFKOEdZVDVRZVVaQUlJcUxOWS10TkV6cElVOWZUYmswT0RvNzBvdWh6N01udVpqem1xenpYS0l6UnVSX18tNGhzcXA3WVFlWlNkNnJsclp1am8",
+  "row": {
+   "title": "America at 250: A Conversation with Ken Burns - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEZydVR1M2YxU24yZWU3WDFNUTFUU0xXZFU3VE41VUJ0Y1RINi0wdTQ5c1ZGOENEVlRYYmI2N3pTMDR4czRDcnQtYkNKZTd3V0dnckhldVdoQVVZelRkVEF6T1B0Rm0xMS1hMjNPeWVRTHlHc1U0YkV1dFBZVDBwZ1pTWG5vNkRYUndaejhoMFZPeXBpaFJXczB6ZnBXTy1NeVdF",
+   "source": "Carnegie",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3BiMkFiRTNuNExKVEt1VGxraWl0NGR1bzRXMlhNWV9LaVV2cVNvUTV5bFhsWVd3YUxqbXA4ekhhTGRnV0VXSXNrYUVSZnRSV2VTRHRTYXZJUndBRXFubjk0SWRXb3gzTVRzVXc1UEsyZ0J6b2pyZDIwSVV4T3NnUW1JbGZfeV8tTG0yLUgyN2prUUQzWHpOa3A1SEw",
+  "row": {
+   "title": "Turkey-Azerbaijan Rift Puts ‘Two States, One Nation’ Under Strain - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdk9FT2xzWUUydkVKLUtCNE5zV1RJVUo1MzdSZ1NwOUM4dXVEUHljSVJIMFVKTExhVmNyRkdtNHc2SFhXa3c2UlFlYUFHMjVSak1mSFNDWHFPc3pINEtISzBxalFqQnQxNDVXdFlFMENBeU5wN1JaOUJPMEhKNFZGdEY2azJlcjNfNGd6RzRBcW85c0ZvRHdrdkE0bGVVelBQUmZfeFV6bHFCXzB6U1pvOUFTRUVfQ1JCUU9kUVI1OXQ0SFotYms0",
+   "source": "RUSI",
+   "month": "2026-12",
+   "date": "2026-12-21",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBySHNJbFhjWFFpZ2pNanBtUXcyNl9ZMUpCcS00NHdwNXJ6ZDV2SHBZeEVPVk56clhyWlRhaWFyVGFmTGRMYmNoSE5uajZhbUJGejd1M0RUakphR21WYVo1M2VsRjI5MkM3c3lRUFZTSFRSc1k3elE",
+  "row": {
+   "title": "Charlie Reeve - The International Institute for Strategic Studies",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tVER6a25zeUd6VWxZUzM3c0g0bzREYzR0WFpVSkwySC1OMFQtSHJ4S3JTd0ktQm93UHRUanhUbHA0YlBsV3FyX1dTS3NWc0V3Z0NiVWZWbVg5Z0dmZ1hLSU12T1hhcEhZRW8yc1pB",
+   "source": "IISS",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-23"
+  }
  }
 ]
