@@ -1,0 +1,271 @@
+{
+  "batch": "74d354c12ea902ea8181",
+  "records": [
+    {
+      "id": "ba230a8d52889ef1ebe8",
+      "translation": "中国半导体行业组织呼吁采取反制措施，应对美国行动",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "76e8a3004cdd05fa9afe",
+      "translation": "利比亚的黎波里议会拒绝对立议会任命的军队领导人",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a349d0d9df41ce2f3504",
+      "translation": "欧盟委员会称，欧盟已准备就美国《MATCH法案》采取应对行动",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "387671a458070f31e7c8",
+      "translation": "中国外交部长敦促欧盟将中国视为伙伴而非对手",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "00878b885eb3ef7097c0",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "7f99e0fc17d3b88f9c2b",
+      "topics": [
+        "国际安全",
+        "经济安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9ac2cb173e734fb024aa",
+      "translation": "印度禁止外国人参加被认定有损“国家利益”的抗议活动",
+      "topics": [
+        "国际法",
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "666da0feb25d2de68bf4",
+      "translation": "关于中国新发现的神秘中东呼吸综合征病例，需要了解什么",
+      "topics": []
+    },
+    {
+      "id": "00532e82396adf8b57b0",
+      "translation": "一名亲以色列领导人称，艾森科特在使用武力问题上陷入两难，执政有赖于阿拉伯少数族裔支持",
+      "topics": [
+        "选举政治",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f31289b8122d8476b171",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "0cd21a08af2b84f6d369",
+      "translation": "数千人在巨石阵迎接日出，欢庆白昼开始变长",
+      "topics": []
+    },
+    {
+      "id": "e15af2e7dcdbd0091870",
+      "translation": "塞尔维亚拘留贝尔格莱德市长，因其涉嫌未申报全部资产",
+      "topics": []
+    },
+    {
+      "id": "50125bbf010ac59066d0",
+      "translation": "考古学家在亚里士多德曾教授亚历山大大帝的地点发现马赛克",
+      "topics": []
+    },
+    {
+      "id": "4307dd41cfbd550fe4ec",
+      "translation": "饺子与古老习俗：中国北方过冬至",
+      "topics": []
+    },
+    {
+      "id": "d7e4ef1b03e1a0bbbb49",
+      "topics": [
+        "冲突与和平",
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "2b346e3bc5ddbb20a101",
+      "translation": "Who is the former comedian nominated as vice president of the Philippines? 41 comments",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "7dbd60926fa875b63d8d",
+      "translation": "Bank of Korea clashes with Lee Jae-myung's government, weighing its first major strike in 76 years",
+      "topics": []
+    },
+    {
+      "id": "194b0c7328fbd3d93933",
+      "translation": "Ministry of Commerce: Beef imports from Argentina have reached 90% of the stipulated volume",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "96c919668551bec3467c",
+      "translation": "December LPR remains unchanged; Hong Kong Monetary Authority requires banks to conduct cybersecurity reviews | Yushan Finance Morning Brief",
+      "topics": [
+        "金融与投资",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "7c7317f1e4a1a4716680",
+      "translation": "Health Weekly | *ST Kangle's RMB 220 million in lifesaving funds has yet to arrive; labor analgesia fully included in medical insurance",
+      "topics": []
+    },
+    {
+      "id": "063793cc6ce13eda968d",
+      "translation": "From Petra to Beijing, Jordan is courting Chinese tourists",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "090a9f06c7da0407a461",
+      "translation": "Who is the former comedian nominated as vice president of the Philippines?",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "7a320cc163955ce1cc58",
+      "translation": "Huawei and Yazhou Bay National Laboratory release 'Fan | Future Agriculture Intelligent Hub'",
+      "topics": []
+    },
+    {
+      "id": "ef11dd136f91473b7097",
+      "translation": "Tiago Nogara: Why is Lula defending regional integration so fiercely in his clash with Milei?",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中美半导体政策争议",
+      "summary": "路透社报道，中国半导体行业组织呼吁针对美国有关行动采取反制措施。",
+      "topics": [
+        "经济安全",
+        "科技治理"
+      ],
+      "ids": [
+        "ba230a8d52889ef1ebe8"
+      ]
+    },
+    {
+      "name": "利比亚政治军事分歧",
+      "summary": "路透社报道，利比亚的黎波里议会拒绝承认对立议会作出的军队领导人任命。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "76e8a3004cdd05fa9afe"
+      ]
+    },
+    {
+      "name": "欧盟回应美国MATCH法案",
+      "summary": "欧盟委员会表示，欧盟已经准备就美国《MATCH法案》采取应对行动。",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ],
+      "ids": [
+        "a349d0d9df41ce2f3504"
+      ]
+    },
+    {
+      "name": "中欧关系表态",
+      "summary": "中国外交部长敦促欧盟将中国视为合作伙伴而非竞争对手，这是中方对中欧关系的公开表态。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "387671a458070f31e7c8"
+      ]
+    },
+    {
+      "name": "海湾地区安全局势升级",
+      "summary": "路透社报道海湾地区紧张局势进一步升级，海上运输安全受到影响。",
+      "topics": [
+        "国际安全",
+        "经济安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "7f99e0fc17d3b88f9c2b"
+      ]
+    },
+    {
+      "name": "印度限制外国人参与抗议",
+      "summary": "印度禁止外国人参加被认定有损国家利益的抗议活动，相关限制涉及境内外国人员。",
+      "topics": [
+        "国际法",
+        "移民与难民"
+      ],
+      "ids": [
+        "9ac2cb173e734fb024aa"
+      ]
+    },
+    {
+      "name": "菲律宾副总统提名",
+      "summary": "据观察者网报道，一名前喜剧演员获提名担任菲律宾副总统，引发有关其背景的关注。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "2b346e3bc5ddbb20a101",
+        "090a9f06c7da0407a461"
+      ]
+    },
+    {
+      "name": "中国自阿根廷进口牛肉",
+      "summary": "中国商务部称，从阿根廷进口的牛肉数量已达到规定数量的百分之九十。",
+      "topics": [
+        "国际贸易"
+      ],
+      "ids": [
+        "194b0c7328fbd3d93933"
+      ]
+    },
+    {
+      "name": "卢拉与米莱的区域一体化争议",
+      "summary": "观察者网刊文讨论巴西总统卢拉与阿根廷总统米莱的分歧，以及卢拉维护区域一体化的立场。",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ],
+      "ids": [
+        "ef11dd136f91473b7097"
+      ]
+    }
+  ]
+}
