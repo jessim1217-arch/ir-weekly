@@ -1,0 +1,263 @@
+{
+  "batch": "c22330da2776cf2e8004",
+  "records": [
+    {
+      "id": "aec48af4f68322168786",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "407d03454f87f8b8b3b1",
+      "translation": "特朗普首次会见艾森科特后称，“没有立即”对伊朗采取行动的计划",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "eae18e6561e8f00af10f",
+      "translation": "俄乌圣诞节休战能否促成更长期的停火？",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2bece7a8fbf8cf15b1f4",
+      "translation": "西班牙“El Gordo”彩票中奖者提前迎来圣诞节",
+      "topics": []
+    },
+    {
+      "id": "4768f1bfa1870e610433",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "12e756bcd8c0511d0afd",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "807d9b77eff856a77261",
+      "translation": "美国批准向沙特出售120亿美元弹道导弹预警系统：已知信息",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4233164bb8534a0f803b",
+      "translation": "瑞士边境城市暴发麻疹疫情，70多人被隔离",
+      "topics": []
+    },
+    {
+      "id": "592da0304d28825ae359",
+      "translation": "以色列方面的限制推高成本，联合国提高巴勒斯坦援助募款目标",
+      "topics": [
+        "发展与援助",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "da7f2d32f1531cafcd6b",
+      "translation": "民主党掌控参议院后，赫格塞思被传唤就伊朗战争作出说明",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "bd9bae4cb8b0f28defdb",
+      "translation": "特朗普任命能源领域官员贾罗德·阿根为白宫新任通讯主任",
+      "topics": []
+    },
+    {
+      "id": "0068e81beb1482f53815",
+      "translation": "Russia: Japan's active financial support for Ukraine is an openly unfriendly act",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "c6bea66c00110e87e53f",
+      "translation": "The global HBM market may face a new round of competitive reshuffling",
+      "topics": [
+        "经济安全",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "bfa79a7c8419165c5ed0",
+      "translation": "Maradona death case verdict: Six found guilty, with a maximum sentence of 10 years",
+      "topics": []
+    },
+    {
+      "id": "5e3ea342b06c7d4a2311",
+      "translation": "Chinese embassy issues consular advisory: “Carefully consider transiting through Saudi Arabia”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "bfd455510fe72bd15926",
+      "translation": "Trump: Israel will no longer need US aid in the future",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "80e8b0bb892068e35e65",
+      "translation": "Trump holds first face-to-face talks with Israel's new prime minister Eisenkot",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d32670cc5cef6e0dc6fd",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "7a4fc38d0a9df10c93b1",
+      "topics": [
+        "军事议题",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "0102e3c0364dc477912a",
+      "translation": "特朗普任命贾罗德·阿根为白宫通讯主任",
+      "topics": []
+    },
+    {
+      "id": "295b48cb5e5a4af88a42",
+      "translation": "俄罗斯袭击使乌克兰经济承压，国际货币基金组织批准向乌克兰提供16亿美元",
+      "topics": [
+        "金融与投资",
+        "发展与援助",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "42b8593e4cf1be14db79",
+      "translation": "贝鲁特爆炸案起诉书指控前总理迪亚卜及50多名官员涉嫌谋杀",
+      "topics": []
+    },
+    {
+      "id": "64d12f5782a10f5b5677",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fb5e4eb4819fa7fc8915",
+      "translation": "秘鲁南部最新山体滑坡造成至少23人死亡",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "俄乌局势与停火前景",
+      "summary": "多家媒体报道俄乌冲突仍在持续，德国之声讨论圣诞节休战能否促成更长期的停火。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "aec48af4f68322168786",
+        "eae18e6561e8f00af10f",
+        "4768f1bfa1870e610433",
+        "64d12f5782a10f5b5677"
+      ]
+    },
+    {
+      "name": "美以领导人会晤",
+      "summary": "特朗普同以色列新总理艾森科特举行首次面对面会谈，此后表示暂无立即对伊行动计划。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "407d03454f87f8b8b3b1",
+        "80e8b0bb892068e35e65"
+      ]
+    },
+    {
+      "name": "美国批准向沙特出售预警系统",
+      "summary": "据半岛电视台报道，美国批准向沙特出售价值一百二十亿美元的弹道导弹预警系统。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "807d9b77eff856a77261"
+      ]
+    },
+    {
+      "name": "联合国调整巴勒斯坦援助筹资",
+      "summary": "联合国提高巴勒斯坦人道援助募款目标，半岛电视台报道以色列有关限制推高了成本。",
+      "topics": [
+        "国际组织",
+        "发展与援助"
+      ],
+      "ids": [
+        "592da0304d28825ae359"
+      ]
+    },
+    {
+      "name": "俄罗斯批评日本援乌",
+      "summary": "俄罗斯方面批评日本积极向乌克兰提供资金支持，称此举是公开的不友好行为。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "0068e81beb1482f53815"
+      ]
+    },
+    {
+      "name": "中国驻外使馆发布领事提醒",
+      "summary": "中国驻外使馆发布领事提醒，建议有关旅行人员谨慎考虑经沙特阿拉伯转机。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "5e3ea342b06c7d4a2311"
+      ]
+    },
+    {
+      "name": "特朗普就援助以色列表态",
+      "summary": "特朗普表示，以色列未来将不再需要美国援助，涉及两国后续援助政策关系。",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ],
+      "ids": [
+        "bfd455510fe72bd15926"
+      ]
+    },
+    {
+      "name": "国际货币基金组织批准乌克兰融资",
+      "summary": "据路透社报道，在俄方袭击使乌克兰经济承受压力之际，国际货币基金组织批准向乌提供十六亿美元。",
+      "topics": [
+        "金融与投资",
+        "国际组织",
+        "发展与援助"
+      ],
+      "ids": [
+        "295b48cb5e5a4af88a42"
+      ]
+    }
+  ]
+}
