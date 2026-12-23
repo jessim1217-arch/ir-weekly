@@ -1,0 +1,293 @@
+{
+  "batch": "5cdc3051f898c21e438c",
+  "records": [
+    {
+      "id": "a7e8dcec29ee47d4e7da",
+      "translation": "Japanese citizens rally against government’s accelerating military expansion",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "6ec791df38dad0910807",
+      "translation": "Global Media Focus | Foreign media discuss China–Central Asia cooperation reaching a new level",
+      "topics": [
+        "外交政策",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "e250bf5ea6b099de58e0",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b64e37f2535ae9fad946",
+      "translation": "据报道被监禁的香港传媒大亨被送医，伯纳姆被敦促采取行动",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "409949e8da0e091d0ab4",
+      "translation": "美国在伊拉克发动袭击致三名伊朗人死亡后，德黑兰誓言进行“痛苦的报复”",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "70c8c4f0f8e8c3dfccdb",
+      "translation": "西方能否抵御朝鲜的加密货币黑客？",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "b2c126f4af84177a30a2",
+      "translation": "伊朗与美国的冲突：2027年紧张局势会再次升级吗？",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "2df6a6e770b4ccd915af",
+      "translation": "政治僵局下，加沙“和平委员会”的停火进程陷入停滞",
+      "topics": [
+        "冲突与和平",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "386b86dfd4f51a0f6868",
+      "translation": "印度煤矿灾难：家属因拖延问题与政府发生冲突",
+      "topics": []
+    },
+    {
+      "id": "8ce99358896f52d7ebf6",
+      "translation": "美国批准向沙特阿拉伯出售价值120亿美元的弹道预警系统",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fdc54712054fdc98c130",
+      "translation": "‘Mold runs rampant’: 5,000 US troops evacuated in an emergency",
+      "topics": []
+    },
+    {
+      "id": "fd94b8c95bc4bf4e2ea9",
+      "translation": "French company bets on space data centers, planning autonomous assembly using robots",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "6374c5f6be20e7b138d4",
+      "translation": "Million-yuan ‘cancer-fighting injection’ covered by medical insurance",
+      "topics": []
+    },
+    {
+      "id": "88b11ca501d07f9178af",
+      "translation": "OpenAI faces its first class-action lawsuit from the news industry, with claims of up to $150,000 per article",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "01f8cd5ae1160f67c907",
+      "translation": "Jensen Huang speaks out again: I let you down",
+      "topics": []
+    },
+    {
+      "id": "8486c07eb2bbecae3d66",
+      "translation": "Yuan Bingyan received 6.84 million yuan in acting fees but must pay 25.5 million yuan in compensation: how costly is replacing a disgraced lead in a film or TV series?",
+      "topics": []
+    },
+    {
+      "id": "5aa43826217831b4ea24",
+      "translation": "Foreign-funded major copper and gold mine attacked; Pakistan says India was directly involved and it has ‘conclusive evidence’",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "46a29ddafa44b13f83ca",
+      "translation": "Ministry of Commerce: If the US insists on its course, China will resolutely take countermeasures",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "63bf94c0ee8f63a5cb9f",
+      "translation": "China Semiconductor Industry Association urges the government to take necessary and forceful countermeasures",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "cd6fc2e8bff6b4cae344",
+      "translation": "EU foreign policy chief looks forward to visiting China for a new round of the high-level EU-China strategic dialogue",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "e4246fd5fd931966fd80",
+      "translation": "Catching an insider! Air India reports theft of aircraft materials as losses double",
+      "topics": []
+    },
+    {
+      "id": "3e5f8f6687ddbfd8ba4e",
+      "translation": "Report says current El Niño is the strongest on record and nearing its peak",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "b2f38e6f4a5497a9e52a",
+      "translation": "阿根廷法院在马拉多纳死亡案中判定其医疗团队成员犯有杀人罪",
+      "topics": []
+    },
+    {
+      "id": "eb6d48f26dd042d02b81",
+      "translation": "联合国陷入接班危机，前景不明",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "日本民众反对军事扩张",
+      "summary": "日本民众举行集会，反对政府加速推进军事扩张，表达对政府安全政策的批评。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "a7e8dcec29ee47d4e7da"
+      ]
+    },
+    {
+      "name": "俄乌冲突与圣诞停火",
+      "summary": "据报道，俄乌双方仍处于军事冲突状态，同时报道提到首次圣诞停火的安排。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "e250bf5ea6b099de58e0"
+      ]
+    },
+    {
+      "name": "伊朗就美国袭击发出报复警告",
+      "summary": "美国在伊拉克发动袭击造成伊朗人员死亡后，德黑兰表示将实施其所称的报复。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "409949e8da0e091d0ab4"
+      ]
+    },
+    {
+      "name": "加沙停火进程陷入僵局",
+      "summary": "据报道，加沙和平委员会的停火进程因政治僵局陷入停滞，和平进程尚未继续推进。",
+      "topics": [
+        "冲突与和平",
+        "全球治理"
+      ],
+      "ids": [
+        "2df6a6e770b4ccd915af"
+      ]
+    },
+    {
+      "name": "美国批准对沙特军售",
+      "summary": "美国批准向沙特阿拉伯出售价值一百二十亿美元的军事预警系统，涉及两国防务合作。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "8ce99358896f52d7ebf6"
+      ]
+    },
+    {
+      "name": "新闻业对OpenAI提起集体诉讼",
+      "summary": "OpenAI遭遇新闻业首次集体诉讼，报道所述索赔金额最高为每篇文章十五万美元。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "88b11ca501d07f9178af"
+      ]
+    },
+    {
+      "name": "巴基斯坦指责印度参与矿山遇袭",
+      "summary": "外资铜金矿遇袭后，巴基斯坦指责印度直接参与，并称掌握确凿证据，题名未提供独立核实。",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ],
+      "ids": [
+        "5aa43826217831b4ea24"
+      ]
+    },
+    {
+      "name": "中方警告可能对美采取反制措施",
+      "summary": "中国商务部表示，若美方坚持现有立场，中方将坚决采取措施进行反制。",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ],
+      "ids": [
+        "46a29ddafa44b13f83ca"
+      ]
+    },
+    {
+      "name": "中国半导体行业协会呼吁反制",
+      "summary": "中国半导体行业协会呼吁政府采取必要且有力的反制措施，表达行业政策诉求。",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ],
+      "ids": [
+        "63bf94c0ee8f63a5cb9f"
+      ]
+    },
+    {
+      "name": "欧盟期待启动新一轮对华战略对话",
+      "summary": "欧盟外交负责人表示期待赴华举行新一轮中欧高级别战略对话，涉及双方外交沟通。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "cd6fc2e8bff6b4cae344"
+      ]
+    },
+    {
+      "name": "联合国接班问题引发前景担忧",
+      "summary": "报道称联合国经历接班危机后面临不确定的未来，国际组织领导交接问题受到关注。",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ],
+      "ids": [
+        "eb6d48f26dd042d02b81"
+      ]
+    }
+  ]
+}
