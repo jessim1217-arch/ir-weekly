@@ -1,0 +1,98 @@
+{
+  "batch": "e02f1f8a10a0e41ad401",
+  "records": [
+    {
+      "id": "60e87c64b77f2451fab0",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "国际贸易"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 0,
+      "status": "read",
+      "summary": "美国外交关系委员会九位研究人员讨论特朗普剩余任期的政策方向。他们分别从对外关系、贸易、经济、公共卫生及科技安全提出建议，主张改善盟友关系与政策协调，加强关键产业支出监督，并重新厘清国会与行政部门在贸易政策上的权限。"
+    },
+    {
+      "id": "b51e5e21a3813a37bb89",
+      "topics": [
+        "国际贸易",
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "经济治国术"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "5598fb482a21fa0a3db4",
+      "topics": [
+        "国际秩序与战略",
+        "全球治理",
+        "大国关系"
+      ],
+      "concepts": [
+        "国际秩序"
+      ],
+      "methods": [],
+      "regions": [
+        "全球与跨区域"
+      ],
+      "countries": [],
+      "kind": 3,
+      "status": "read",
+      "summary": "作者从国际制度面临的压力、主要国家关系的变化、全球经济与人工智能等议题回顾2026年。文章同时讨论美国国内政治、跨大西洋关系及拉美政治的变化。这是一份个人选编的年度时事回顾，其排序反映作者判断，不代表统一的评估指标。"
+    },
+    {
+      "id": "59c06e9f631a35803f2b",
+      "topics": [
+        "历史与思想"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2,
+      "status": "read",
+      "summary": "作者选取2027年将迎来周年纪念的历史事件，解释欧元现金发行、美国重建时期政治妥协以及埃及与以色列开启外交接触等事件的历史背景。文章通过回望不同年代的制度和政治转折，呈现历史如何影响当代国际关系与公共生活。"
+    },
+    {
+      "id": "23bf3305b8878e4bb2ad",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "48ce564cbc2593ed8081",
+      "topics": [
+        "国际贸易",
+        "金融与投资",
+        "政治经济与产业"
+      ],
+      "concepts": [
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "南亚"
+      ],
+      "countries": [
+        "IN=India"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    }
+  ]
+}
