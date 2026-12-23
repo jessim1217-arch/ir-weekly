@@ -1,0 +1,99 @@
+{
+  "batch": "06f3994c049cd58d29a5",
+  "records": [
+    {
+      "id": "ef9049ab3723d32b88e5",
+      "topics": [
+        "科技治理",
+        "前沿科技治理",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=U.S."
+      ],
+      "kind": 0
+    },
+    {
+      "id": "f480443dd2dd33a24466",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "MY=Malaysia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "b8b7cc3315dc1744cef8",
+      "topics": [
+        "科技治理",
+        "政治经济与产业",
+        "全球治理"
+      ],
+      "concepts": [
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [
+        "北美",
+        "全球与跨区域"
+      ],
+      "countries": [
+        "US=America"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "fd562bc8e995c2fb23a0",
+      "topics": [
+        "科技治理",
+        "前沿科技治理",
+        "国际安全"
+      ],
+      "concepts": [
+        "风险与不确定性"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "24075bfd6e40405b419e",
+      "topics": [
+        "科技治理",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "0b3ca76a44b5d93882c9",
+      "topics": [
+        "科技治理",
+        "前沿科技治理",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
