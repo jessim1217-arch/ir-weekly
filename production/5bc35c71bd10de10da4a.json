@@ -1,0 +1,95 @@
+{
+  "batch": "5bc35c71bd10de10da4a",
+  "records": [
+    {
+      "id": "20146b865f13bda0bb7c",
+      "topics": [
+        "教育与文化",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "dc6d5bbba188484b8148",
+      "topics": [
+        "公共卫生",
+        "法律与司法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "343bbd671aac9f43e4a4",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [
+        "民族主义"
+      ],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索",
+        "中东"
+      ],
+      "countries": [
+        "TR=Turkey",
+        "AZ=Azerbaijan"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "ba094fbd239faa0742ab",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "GB=UK"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7d1d9cf7d09729fce227",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "39486189adb5641b22ac",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索",
+        "中东"
+      ],
+      "countries": [
+        "RU=Russia",
+        "IR=Iran"
+      ],
+      "kind": 0
+    }
+  ]
+}
