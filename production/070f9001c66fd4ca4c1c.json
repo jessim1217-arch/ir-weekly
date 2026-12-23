@@ -1,0 +1,68 @@
+{
+  "batch": "070f9001c66fd4ca4c1c",
+  "records": [
+    {
+      "id": "23ef22aa791c4b0bccc7",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/liberalism-and-liberation/DC2E5052D5FFD84EEC2E904FA6E9BD5F",
+      "date": "2026-10-26",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "自由主义与解放：世界基督教协进会与人权的全球政治",
+      "summary": "本书借助丰富的档案资料，考察世界基督教协进会在战后数十年如何从维护宗教自由转向追求社会正义，并将这一转变放在冷战、去殖民化及全球不平等的背景下理解。作者由此挑战将国际人权运动的兴起仅仅归因于世俗主义或自由主义的解释，揭示基督教组织在全球人权政治中的作用。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "8954628b39924506edcb",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63438",
+      "date": "2026-10-08",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "欧盟数据保护与国际组织：连接欧盟法与国际法",
+      "summary": "作者从欧盟法和国际法两种视角考察欧盟个人数据保护规则能否适用于国际组织，分析跨境数据流动监管与国际组织自主权、特权及豁免之间的法律冲突。全书讨论国际组织自身的数据保护责任，辨析两套法律规范能够共存及发生抵触的情形，并探寻协调相关制度的法律路径。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "155c6922f9717a43762c",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111519869/html",
+      "date": "2026-03-02",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "德古意特全球安全挑战手册",
+      "summary": "本书以战后国际秩序的变动为背景，汇集安全研究领域学者的研究，讨论大国竞争、区域冲突、环境与能源安全、公共卫生风险和新兴技术等议题。各章梳理相关研究目前能够解释的问题与仍存的知识缺口，探讨风险治理的公共政策选择，并提出有待进一步研究的议程。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "58d3278d6ce7ed8e9e0b",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691279855/political-philosophy",
+      "date": "2026-03-03",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "政治哲学：正当性与不正义并存之谜",
+      "summary": "本书追问政府实施实质上不正义的法律是否仍能具有道德正当性。作者比较程序主义、康德主义、工具主义及平等主义民主理论的解释，指出这些理论的局限，并从分配正义出发提出新论证：既然政治分歧难以消除，就需要把不正义立法所造成的负担纳入公正分配的考量。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "7dee24b5bd7b9934ed4a",
+      "status": "unavailable"
+    },
+    {
+      "id": "8a184d5a155655f658c0",
+      "status": "unavailable"
+    }
+  ]
+}
