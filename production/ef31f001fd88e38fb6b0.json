@@ -1,0 +1,252 @@
+{
+  "batch": "ef31f001fd88e38fb6b0",
+  "records": [
+    {
+      "id": "f1c6968640efc39d23fb",
+      "translation": "智利就环境破坏对英美资源集团高管提起刑事诉讼",
+      "topics": [
+        "气候与环境",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "f1e9219c13779619bf85",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "9ec71549071c7e48e830",
+      "translation": "美国中期选举敲响警钟后，数据中心行业试图争取心存疑虑的美国民众",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "e040a95be0aa2ed06328",
+      "translation": "联合国部队历经数十年后撤离，以色列占领的黎巴嫩南部局势紧张",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a0d49d74d7c6f78176dc",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e9fe91210c1093ef8e4e",
+      "translation": "冰岛警方射杀上岸的北极熊",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "7a8c2eb6e2985d35a978",
+      "translation": "关于以色列反政府抗议活动，你需要知道什么",
+      "topics": []
+    },
+    {
+      "id": "f321c5ed827c3ac62d1f",
+      "translation": "检方称一部吸血鬼小说引发谋杀案，并逮捕了作者",
+      "topics": []
+    },
+    {
+      "id": "2043fff02b02f31e9b77",
+      "translation": "剑桥大学要求校长在不当行为调查期间暂时离职",
+      "topics": []
+    },
+    {
+      "id": "98eb3adde47c8ee79b0e",
+      "translation": "小型太阳能遭遇重大障碍",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "df2943b8f9b365da8cb2",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "d8bf09893165e30cb3a2",
+      "translation": "迈克·沃尔茨准备在白宫讲台面对全球媒体，称Signal泄密事件是“小题大做”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "746f074cb113bcd37d54",
+      "translation": "被比作米莱的法国保守派市长搅动马克龙继任者之争",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "60663fefb107315b1ac7",
+      "translation": "厄尔尼诺带来暴雨，秘鲁山体滑坡造成至少23人死亡",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "36dec1a06313ac018fe9",
+      "translation": "泰国法院判处两名男子死刑，因其谋杀俄罗斯兄妹及三名泰国人",
+      "topics": []
+    },
+    {
+      "id": "4fb7f60387de1cb4507e",
+      "translation": "Anthropic最新开源补丁报告中有好消息也有坏消息",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "ce1297785265cfd94371",
+      "translation": "硅谷人脉最广的芯片企业CEO正在扩大自己的商业版图",
+      "topics": [
+        "前沿科技治理",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "d750d6bd12ca32014f32",
+      "translation": "Japanese media: Japan's defense budget for fiscal 2027 will hit a record high",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "71c99d5ad3521410949c",
+      "translation": "Kazakh media: Chinese tourist arrivals in Kazakhstan's capital rose 32% year on year in the first three quarters",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "05037674aafb733bbbc5",
+      "translation": "Nearly 4,000 unaccompanied underage irregular migrants stranded in Spain's enclave of Ceuta",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "32ed3cc6725a5e5c2ff1",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e25200f31a902a834637",
+      "translation": "Ju Chang Il recommended as chairman of the Standing Committee of North Korea's Supreme People's Assembly",
+      "topics": []
+    },
+    {
+      "id": "acd18f5197c2fdbc411f",
+      "translation": "Saudi Arabia opposes Sudan's 'parallel government' and calls for a permanent ceasefire",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a1429599caeb29b1a4ee",
+      "translation": "Iranian media release rare childhood photos of Mojtaba",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "智利起诉英美资源集团高管",
+      "summary": "智利就英美资源集团涉嫌造成环境破坏一事提出刑事申诉，案件涉及企业环境责任。",
+      "topics": [
+        "气候与环境",
+        "金融与投资"
+      ],
+      "ids": [
+        "f1c6968640efc39d23fb"
+      ]
+    },
+    {
+      "name": "也门冲突各方相互指责",
+      "summary": "路透社报道萨那发生袭击事件，胡塞武装和获沙特支持的也门政府相互指责。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "f1e9219c13779619bf85"
+      ]
+    },
+    {
+      "name": "联合国部队撤离黎巴嫩南部",
+      "summary": "路透社报道联合国部队结束数十年部署后撤离，以色列占领的黎巴嫩南部局势紧张。",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "e040a95be0aa2ed06328"
+      ]
+    },
+    {
+      "name": "塞尔维亚军工厂爆炸",
+      "summary": "塞尔维亚军工厂发生爆炸，媒体报道俄罗斯可能涉及此事，该说法尚未在题名中得到独立证实。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "a0d49d74d7c6f78176dc",
+        "32ed3cc6725a5e5c2ff1"
+      ]
+    },
+    {
+      "name": "法国总统继任竞争生变",
+      "summary": "福克斯新闻称法国一名保守派市长为马克龙继任者之争带来新的竞争局面。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "746f074cb113bcd37d54"
+      ]
+    },
+    {
+      "name": "日本防卫预算或创新高",
+      "summary": "据日本媒体报道，2027财年日本防卫预算将创历史新高，反映其防务支出继续增长。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "d750d6bd12ca32014f32"
+      ]
+    },
+    {
+      "name": "休达未成年移民滞留",
+      "summary": "媒体报道大量无人陪伴的未成年非法移民滞留西班牙休达，涉及跨境移民管理。",
+      "topics": [
+        "移民与难民"
+      ],
+      "ids": [
+        "05037674aafb733bbbc5"
+      ]
+    },
+    {
+      "name": "沙特呼吁苏丹永久停火",
+      "summary": "沙特表示反对苏丹建立平行政府，并呼吁当地冲突各方实现永久停火。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "acd18f5197c2fdbc411f"
+      ]
+    }
+  ]
+}
