@@ -1,0 +1,101 @@
+{
+  "batch": "d9912109c853711f4eb4",
+  "records": [
+    {
+      "id": "c9fb1aed11b7452f15fb",
+      "topics": [
+        "区域一体化",
+        "法律与司法",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "2d14530ecbbf6ee9d1b1",
+      "topics": [
+        "科技治理",
+        "前沿科技治理",
+        "国际安全"
+      ],
+      "concepts": [
+        "技术创新"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "f87c93a276fa3aeb4211",
+      "topics": [
+        "国际安全",
+        "大国关系",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东",
+        "北美"
+      ],
+      "countries": [
+        "IR=Iran",
+        "US=US"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "b7024977cb14358a9439",
+      "topics": [
+        "太空治理",
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [
+        "威慑理论"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "b37047b1d3780be44f6f",
+      "topics": [
+        "科技治理",
+        "政治经济与产业",
+        "企业经营与创新"
+      ],
+      "concepts": [
+        "法治与问责"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "a54d428e1dc14460a410",
+      "topics": [
+        "国内政治与公共政策",
+        "法律与司法",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "GB=UK"
+      ],
+      "kind": 0
+    }
+  ]
+}
