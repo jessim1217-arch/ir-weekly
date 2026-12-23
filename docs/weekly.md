@@ -5,8 +5,8 @@
 |---|---:|---:|
 | 中文期刊 | 7 | 0 |
 | 外文期刊 | 30 | 0 |
-| 智库 | 199 | 45 |
-| 新闻 | 1330 | 1300 |
+| 智库 | 219 | 61 |
+| 新闻 | 1494 | 1464 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -27,25 +27,25 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 9 条、外交政策 6 条、冲突与和平 5 条、军事议题 4 条、国际秩序与战略 4 条、区域一体化 3 条
+按发表日统计，议题可以重叠。国际安全 18 条、外交政策 11 条、冲突与和平 9 条、国内政治与公共政策 9 条、国际秩序与战略 6 条、军事议题 6 条
 
-- [土耳其在利比亚的超常影响力及其对美国政策的启示](https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E) · Carnegie · 2026-12-21
+- [防扩散新闻：2026年12月22日](https://news.google.com/rss/articles/CBMirAFBVV95cUxOcExIQmJiSHdQdGdIbEstTEV3ZFNsN1dNT0otczVXZ1hfb3ZPLXZIUWlCTFBjMHJrYkhscDFSZEtvWXRNRjh2b2pPdmFuVGtkamZ3ci1lUGhTQlo2TXFQaGNtZ2dBMUItYjhnd05ZcFZaWGNJOUNQQWxibk9HWXE4R2RtcnhEY1BGWHVVQXg4SHlCMXVrYUU3V1o0cXVpaWxJSzdDbzdsMEpFQmdQ) · Carnegie · 2026-12-23
+- [危局之中：如何让国家在网络围困下保持运转](https://news.google.com/rss/articles/CBMikgFBVV95cUxObUF1dTU5UkNLZmhOd0NzRjJ4Q2xqeEhtWTVScDZ4Ulp1eEVTeHFUUXN6RnhNR0Zhd2l5UG4teVctajFpZzhXV0ZsalpiUEc1NlVfWG5tdnZHbjVGaVI4M25rNlpFeVBLNFBYcTZMYjJsREVKa0pDYWd2UURPVk1VUVR5MFBjVlNlZjFEQWtnQkJLQQ) · CSIS · 2026-12-22
+- [金加·雷德洛夫斯卡回应欧盟应对外国信息操纵和干预的蓝图](https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0hVUFd4OHZBUFF4T0Y0ODI2OGtNc3BrTmdTbHBnU1JVM2dhaXkyUWh0VWZlZGE5TXlsMjZKZlNkcTBhTlpmRExBX1hvakYtNmJ1clRjWVltOU9BUTdtN2dUcTFPWlRQY1l3NmY0akRsOWtsdHZsUllGWW9Uc2tHWkln) · RUSI · 2026-12-22
+- [更严格的校园手机政策与学生获得更广泛的益处相关](https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0FNTjR1d2ZKc0J2LTZaa0hrcFRCUWU2V2JKYlphWDBBNENEb0xKUnhmUGtmVUFteTVWbUdiekw4WmhXNWlUdVNEYjliSDFMSTFlcV9CaHhZX1JZVVpKWVp1R0oyLTFzTGhGcmNncFkwd0lNWUNFdmJwbUROOGlWSHlTWldRRGJTeFNRczl1b19jZlFFWFJPMm5kT2FYekk) · RAND · 2026-12-21
 - [工厂布局：欧盟如何使其与印度的协议取得实效](https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/) · ECFR · 2026-12-21
-- [军事评估称英国预备役部队整体健康状况仍不佳](https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3BLNWJqN2R6cHh0cmdzdGl5LVJWeldfdnBJNVk4WnBoWUR4dnRYa2JuWEhVSnNGQW9KUllkQUxUblNOeDhDMFRvNDdJRTM1NzZsd3JyTE8yeVpudkhQcjdCc0lXOVl1eUN3OGRqOTdlVUxFLTNVNUtxNVNTbF9XX3V3d3NSLVZ2NnpDenJzcGhMeEpRMEtmclBkV0FnUlM0T1ZRakRHY0RGSEtRMWdWRmVzdVQ1RTA) · RUSI · 2026-12-21
 - [欧盟反欺诈架构的改革](https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFZXd3JnUlgtdjZPOTBJOGxDT3lTWjMwMUhwYVg1elNtSER1MUdRbG45UWlJRjZVeFJmb2ZfbkQyaS04MmVmUmZhS3o4T3RTQl8tLTJYR19NMGtMbDQybGJESXp5SFVEODNVY2s3cU0ta2xmQzJwc21Eb0dqcHhCNEZ1ZmJ1MFdSN1oxUDNtS18) · SWP · 2026-12-21
-- [2026年春季教师在数学和科学教学中使用生成式人工智能的情况](https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw) · RAND · 2026-12-19
-- [斯普特尼克-S：一个对核威慑战略具有影响的反太空系统](https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHdFZXl2QUQzSWR5Sm1BRkt1TmtlMEtuTlczaGJOTGptamFpRTJsWk9sZTFwaHV5bl9BMzRfQW9NOUZEbXQ1RGoyc2Iwc3l1QXFOVExaQWRlMFYzdVdYV0VYSlo3SzQ2N1duazhXWTRsZ1J6dGw4NFByT1h6UXlmSGZ6T0RuZV9vSnR2V2ZNNV9oOWhscHQ4eGh0Znp2RHUteUE) · CSIS · 2026-12-18
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 269 条、国际安全 221 条、冲突与和平 191 条、军事议题 150 条、选举政治 78 条、科技治理 73 条
+按发表日统计，议题可以重叠。外交政策 326 条、国际安全 256 条、冲突与和平 209 条、军事议题 163 条、选举政治 83 条、科技治理 80 条
 
-- [约翰内斯堡市长因账单未付而停止向尼日利亚外交使团提供服务](https://www.bbc.co.uk/news/articles/c6n88y4lkl92o) · BBC · 2026-12-23
-- [联合国称以色列尚未解除对加沙援助的封锁，第五名儿童因体温过低死亡](https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children) · The Guardian · 2026-12-23
-- [黎巴嫩和以色列推动解除武装，真主党的抗议活动扩大](https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834) · DW · 2026-12-23
-- [直播：以色列总理艾森科特将会晤特朗普，这是他就任以来首次出访](https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm) · Al Jazeera · 2026-12-23
-- [美“星舰”首次在同一次任务中实现两级完整回收](https://www.thepaper.cn/newsDetail_forward_34764933) · 澎湃新闻 · 2026-12-23
-- [消息人士称，国有支持企业态度犹疑，意大利争取欧盟支持的AI超级工厂项目面临风险](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c) · Reuters · 2026-12-23
+- [特朗普发罕见长文：打伊朗是一次“完美攻击”](https://www.chinanews.com.cn/gj/2026/12-23/10753250.shtml) · 中国新闻网 · 2026-12-23
+- [俄方：希望新年后举行新一轮俄美乌三方会谈](https://world.people.com.cn/n1/2026/1223/c1002-40856244.html) · 人民网 · 2026-12-23
+- [朝鲜外务省：日本再次暴露危险侵略意图](https://www.news.cn/world/20261223/5df131b1ed75463e85e20889b1605837/c.html) · 新华网 · 2026-12-23
+- [泽连斯基：已与特朗普通话 讨论俄乌停火](https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml) · 央视网 · 2026-12-23
+- [特朗普首次会见艾森科特后称，“没有立即”对伊朗采取行动的计划](https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago) · The Guardian · 2026-12-23
+- [俄乌圣诞节休战能否促成更长期的停火？](https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193) · DW · 2026-12-23
 
 ## 学术书籍
 
@@ -54,6 +54,6 @@
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-23，新闻采集时间 2026-12-24 00:18。
-全库待补译题名 429 条，待分类学术和智库记录 45 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 245 条，待分类学术和智库记录 20 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
 原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1923 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。

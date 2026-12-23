@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-24T04:07+08:00",
+ "generatedBeijing": "2026-12-24T05:35+08:00",
  "start": "2026-12-18",
  "end": "2026-12-24",
  "firstIndexed": {
   "cn": 7,
   "en": 30,
-  "think": 199,
-  "news": 1330
+  "think": 219,
+  "news": 1494
  },
  "published": {
   "cn": 0,
   "en": 0,
-  "think": 45,
-  "news": 1300
+  "think": 61,
+  "news": 1464
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -28,62 +28,62 @@
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 429,
- "missingTitlesAll": 429,
- "missingAcademicAnalysisAll": 45,
+ "pendingTitles": 245,
+ "missingTitlesAll": 245,
+ "missingAcademicAnalysisAll": 20,
  "topics": {
   "cn": [],
   "en": [],
   "think": [
    [
     "国际安全",
-    9
+    18
    ],
    [
     "外交政策",
-    6
+    11
    ],
    [
     "冲突与和平",
-    5
+    9
    ],
    [
-    "军事议题",
-    4
+    "国内政治与公共政策",
+    9
    ],
    [
     "国际秩序与战略",
-    4
+    6
    ],
    [
-    "区域一体化",
-    3
+    "军事议题",
+    6
    ]
   ],
   "news": [
    [
     "外交政策",
-    269
+    326
    ],
    [
     "国际安全",
-    221
+    256
    ],
    [
     "冲突与和平",
-    191
+    209
    ],
    [
     "军事议题",
-    150
+    163
    ],
    [
     "选举政治",
-    78
+    83
    ],
    [
     "科技治理",
-    73
+    80
    ]
   ]
  },
@@ -182,14 +182,52 @@
   {
    "group": "think",
    "source": "Carnegie",
-   "title": "Türkiye’s Outsized Role in Libya and Implications for U.S. Policy - Carnegie Endowment for International Peace",
-   "alternate": "土耳其在利比亚的超常影响力及其对美国政策的启示",
-   "published": "2026-12-21",
-   "indexed": "2026-12-22",
+   "title": "Proliferation News December 22, 2026 - Carnegie Endowment for International Peace",
+   "alternate": "防扩散新闻：2026年12月22日",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
    "topics": [
     "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmd5N29wQWNWSENUb3dyTkw2YjZpbzNXZ2tSWDEtNVpyMEtLcHdqTWxNX3JPb0syajBYd29fWWptLXY5enpmVm9qSDJNeTB6dk9RNDVKX2JrM3ZWbU50cE9oUmZOczg5dUhLeWhLSnQ0SWZfdS1fNFZ0aFBLdTJ3M1ZUNHd6U0Z4dFRpenVWaHl6Z3VtN0FZTzZVVXpkekxBd3FvXzRMMnlwUjAzV1E"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcExIQmJiSHdQdGdIbEstTEV3ZFNsN1dNT0otczVXZ1hfb3ZPLXZIUWlCTFBjMHJrYkhscDFSZEtvWXRNRjh2b2pPdmFuVGtkamZ3ci1lUGhTQlo2TXFQaGNtZ2dBMUItYjhnd05ZcFZaWGNJOUNQQWxibk9HWXE4R2RtcnhEY1BGWHVVQXg4SHlCMXVrYUU3V1o0cXVpaWxJSzdDbzdsMEpFQmdQ"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "On Desperate Ground: Keeping States Standing Under Cyber Siege - CSIS | Center for Strategic and International Studies",
+   "alternate": "危局之中：如何让国家在网络围困下保持运转",
+   "published": "2026-12-22",
+   "indexed": "2026-12-23",
+   "topics": [
+    "科技治理",
+    "前沿科技治理"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObUF1dTU5UkNLZmhOd0NzRjJ4Q2xqeEhtWTVScDZ4Ulp1eEVTeHFUUXN6RnhNR0Zhd2l5UG4teVctajFpZzhXV0ZsalpiUEc1NlVfWG5tdnZHbjVGaVI4M25rNlpFeVBLNFBYcTZMYjJsREVKa0pDYWd2UURPVk1VUVR5MFBjVlNlZjFEQWtnQkJLQQ"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Kinga Redlowska Responds to the EU's FIMI Blueprint - Royal United Services Institute (RUSI)",
+   "alternate": "金加·雷德洛夫斯卡回应欧盟应对外国信息操纵和干预的蓝图",
+   "published": "2026-12-22",
+   "indexed": "2026-12-23",
+   "topics": [
+    "区域一体化"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0hVUFd4OHZBUFF4T0Y0ODI2OGtNc3BrTmdTbHBnU1JVM2dhaXkyUWh0VWZlZGE5TXlsMjZKZlNkcTBhTlpmRExBX1hvakYtNmJ1clRjWVltOU9BUTdtN2dUcTFPWlRQY1l3NmY0akRsOWtsdHZsUllGWW9Uc2tHWkln"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Stricter School Cell Phone Policies Linked to Broader Student Benefits - RAND",
+   "alternate": "更严格的校园手机政策与学生获得更广泛的益处相关",
+   "published": "2026-12-21",
+   "indexed": "2026-12-22",
+   "topics": [
+    "教育与文化",
+    "国内政治与公共政策"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0FNTjR1d2ZKc0J2LTZaa0hrcFRCUWU2V2JKYlphWDBBNENEb0xKUnhmUGtmVUFteTVWbUdiekw4WmhXNWlUdVNEYjliSDFMSTFlcV9CaHhZX1JZVVpKWVp1R0oyLTFzTGhGcmNncFkwd0lNWUNFdmJwbUROOGlWSHlTWldRRGJTeFNRczl1b19jZlFFWFJPMm5kT2FYekk"
   },
   {
    "group": "think",
@@ -199,22 +237,11 @@
    "published": "2026-12-21",
    "indexed": "2026-12-22",
    "topics": [
-    "区域一体化"
+    "国际贸易",
+    "金融与投资",
+    "政治经济与产业"
    ],
    "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/"
-  },
-  {
-   "group": "think",
-   "source": "RUSI",
-   "title": "Overall health of UK reserve forces 'remains poor', military review says - Royal United Services Institute (RUSI)",
-   "alternate": "军事评估称英国预备役部队整体健康状况仍不佳",
-   "published": "2026-12-21",
-   "indexed": "2026-12-22",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQX3BLNWJqN2R6cHh0cmdzdGl5LVJWeldfdnBJNVk4WnBoWUR4dnRYa2JuWEhVSnNGQW9KUllkQUxUblNOeDhDMFRvNDdJRTM1NzZsd3JyTE8yeVpudkhQcjdCc0lXOVl1eUN3OGRqOTdlVUxFLTNVNUtxNVNTbF9XX3V3d3NSLVZ2NnpDenJzcGhMeEpRMEtmclBkV0FnUlM0T1ZRakRHY0RGSEtRMWdWRmVzdVQ1RTA"
   },
   {
    "group": "think",
@@ -224,111 +251,89 @@
    "published": "2026-12-21",
    "indexed": "2026-12-22",
    "topics": [
-    "区域一体化"
+    "区域一体化",
+    "法律与司法",
+    "国内政治与公共政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFZXd3JnUlgtdjZPOTBJOGxDT3lTWjMwMUhwYVg1elNtSER1MUdRbG45UWlJRjZVeFJmb2ZfbkQyaS04MmVmUmZhS3o4T3RTQl8tLTJYR19NMGtMbDQybGJESXp5SFVEODNVY2s3cU0ta2xmQzJwc21Eb0dqcHhCNEZ1ZmJ1MFdSN1oxUDNtS18"
   },
   {
-   "group": "think",
-   "source": "RAND",
-   "title": "Teachers' Use of Generative AI in Math and Science Instruction, Spring 2026 - RAND",
-   "alternate": "2026年春季教师在数学和科学教学中使用生成式人工智能的情况",
-   "published": "2026-12-19",
-   "indexed": "2026-12-20",
-   "topics": [
-    "教育与文化",
-    "前沿科技治理"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQYnpSTmxzSGpWby14dWZJckwxLWFNWnFHZWVJYjBtZ3ZxYlYyYVZFZXRTTWJrSlowRTR6SUZrMUlic043NVFVQkNfMGNlbVhBcU9rMHJNZy1wVUl3R2xTQU5Qd1VfeUJSUlpaaS1BbURHQUhYSDFZRGxraDRFRXIyQmFhQUNvODhWUGJ1QmxWQWtRRl9XemtSUDlQQkhGczVuRk5ZNXdLdHh2WXpXZVp0MVc5MWxtYnVzMG1sdUNNQkFaTDZUMnIxNExoN1NvaTdzbVR2MTZDdkRCRjdGRWhoVFpVMjBPcW9XUVJJTVVrMDJhMkRzUThfcmlmYw"
-  },
-  {
-   "group": "think",
-   "source": "CSIS",
-   "title": "Sputnik-S: A Counterspace System with Implications for Nuclear Deterrence Strategy - CSIS | Center for Strategic and International Studies",
-   "alternate": "斯普特尼克-S：一个对核威慑战略具有影响的反太空系统",
-   "published": "2026-12-18",
-   "indexed": "2026-12-22",
-   "topics": [
-    "国际安全"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcHdFZXl2QUQzSWR5Sm1BRkt1TmtlMEtuTlczaGJOTGptamFpRTJsWk9sZTFwaHV5bl9BMzRfQW9NOUZEbXQ1RGoyc2Iwc3l1QXFOVExaQWRlMFYzdVdYV0VYSlo3SzQ2N1duazhXWTRsZ1J6dGw4NFByT1h6UXlmSGZ6T0RuZV9vSnR2V2ZNNV9oOWhscHQ4eGh0Znp2RHUteUE"
-  },
-  {
    "group": "news",
-   "source": "BBC",
-   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-   "alternate": "约翰内斯堡市长因账单未付而停止向尼日利亚外交使团提供服务",
-   "published": "2026-12-23",
-   "indexed": "2026-12-23",
-   "topics": [
-    "外交政策"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o"
-  },
-  {
-   "group": "news",
-   "source": "The Guardian",
-   "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
-   "alternate": "联合国称以色列尚未解除对加沙援助的封锁，第五名儿童因体温过低死亡",
-   "published": "2026-12-23",
-   "indexed": "2026-12-23",
-   "topics": [
-    "国际组织",
-    "发展与援助",
-    "冲突与和平"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children"
-  },
-  {
-   "group": "news",
-   "source": "DW",
-   "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
-   "alternate": "黎巴嫩和以色列推动解除武装，真主党的抗议活动扩大",
+   "source": "中国新闻网",
+   "title": "特朗普发罕见长文：打伊朗是一次“完美攻击”",
+   "alternate": "Trump publishes rare lengthy post, calling the attack on Iran a “perfect strike”",
    "published": "2026-12-23",
    "indexed": "2026-12-23",
    "topics": [
     "国际安全",
     "冲突与和平"
    ],
-   "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753250.shtml"
   },
   {
    "group": "news",
-   "source": "Al Jazeera",
-   "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
-   "alternate": "直播：以色列总理艾森科特将会晤特朗普，这是他就任以来首次出访",
+   "source": "人民网",
+   "title": "俄方：希望新年后举行新一轮俄美乌三方会谈",
+   "alternate": "Russia hopes to hold a new round of Russia-US-Ukraine trilateral talks after the New Year",
    "published": "2026-12-23",
    "indexed": "2026-12-23",
    "topics": [
     "外交政策",
-    "大国关系"
+    "冲突与和平"
    ],
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm"
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856244.html"
   },
   {
    "group": "news",
-   "source": "澎湃新闻",
-   "title": "美“星舰”首次在同一次任务中实现两级完整回收",
-   "alternate": "US Starship achieves full recovery of both stages on same mission for first time",
+   "source": "新华网",
+   "title": "朝鲜外务省：日本再次暴露危险侵略意图",
+   "alternate": "North Korean Foreign Ministry: Japan has once again revealed dangerous aggressive intentions",
    "published": "2026-12-23",
    "indexed": "2026-12-23",
    "topics": [
-    "前沿科技治理"
+    "国际安全",
+    "外交政策"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34764933"
+   "url": "https://www.news.cn/world/20261223/5df131b1ed75463e85e20889b1605837/c.html"
   },
   {
    "group": "news",
-   "source": "Reuters",
-   "title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
-   "alternate": "消息人士称，国有支持企业态度犹疑，意大利争取欧盟支持的AI超级工厂项目面临风险",
+   "source": "央视网",
+   "title": "泽连斯基：已与特朗普通话 讨论俄乌停火",
+   "alternate": "Zelenskyy: I spoke with Trump to discuss a Russia-Ukraine ceasefire",
    "published": "2026-12-23",
    "indexed": "2026-12-23",
    "topics": [
-    "区域一体化",
-    "前沿科技治理"
+    "外交政策",
+    "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c"
+   "url": "https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+   "alternate": "特朗普首次会见艾森科特后称，“没有立即”对伊朗采取行动的计划",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
+   "topics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "alternate": "俄乌圣诞节休战能否促成更长期的停火？",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193"
   }
  ],
  "books": {
