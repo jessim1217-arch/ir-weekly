@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-24T05:35+08:00",
+ "generatedBeijing": "2026-12-24T07:52+08:00",
  "start": "2026-12-18",
  "end": "2026-12-24",
  "firstIndexed": {
@@ -22,14 +22,16 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-24 00:18",
+ "newsCheck": "2026-12-24 05:50",
  "thinkCheck": "2026-12-23",
  "zeroOrFailedJournals": [],
- "zeroOrFailedFeeds": [],
+ "zeroOrFailedFeeds": [
+  "Associated Press"
+ ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 245,
- "missingTitlesAll": 245,
+ "pendingTitles": 301,
+ "missingTitlesAll": 301,
  "missingAcademicAnalysisAll": 20,
  "topics": {
   "cn": [],
