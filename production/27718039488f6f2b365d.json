@@ -1,0 +1,292 @@
+{
+  "batch": "27718039488f6f2b365d",
+  "records": [
+    {
+      "id": "24d80439307f7299d340",
+      "translation": "Modi: India's economy maintains growth of nearly 8%",
+      "topics": [
+        "经济安全"
+      ]
+    },
+    {
+      "id": "1edaf33740b700f02040",
+      "translation": "Death toll from mudslides in Ecuador's Manabí province rises to 20",
+      "topics": []
+    },
+    {
+      "id": "ba941225dd1de0d72833",
+      "translation": "Indian bank hit by cyberattack involving more than 900 million rupees",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "88e8ff8917719e8ee24f",
+      "translation": "Trump jokes about replacing Secret Service vehicles with Uber; Uber CEO responds humorously",
+      "topics": []
+    },
+    {
+      "id": "02ae1729e83749811501",
+      "translation": "Cognition Studio | Japan's revised 'Three Security Documents': A dangerous strategic fantasy",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "0a35b547c111eb3040f0",
+      "translation": "Foreign Ministry: China is willing to continue providing assistance to Ecuador within its capacity according to the disaster situation",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "2d5b449f67a95a25f124",
+      "translation": "Foreign Ministry: China-Russia bilateral trade expected to reach another record high",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "ed62b76decc821954593",
+      "translation": "Hot Topics Q&A | Why does the United Nations need an acting secretary-general?",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "301769243f4eaed01eb3",
+      "translation": "US State Department approves nearly $13.5 billion in arms sales to Saudi Arabia, Canada and the UK",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f856f5b2291eed6a644c",
+      "translation": "Alarms sound in northern Israel near Lebanon border",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "baf55655f62ed9e756de",
+      "translation": "Foreign Ministry: China is willing to continue providing assistance to Ecuador within its capacity according to the disaster situation",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "acb4e6a76dc668863086",
+      "translation": "Foreign Ministry: China-Russia bilateral trade expected to reach another record high",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "bc24830d023aba44fa0a",
+      "translation": "Japanese media: Japan's defense budget to hit record high for the 15th consecutive year",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e5b50e3281bbd2884814",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "40a4529cfbcf182fbaec",
+      "translation": "“他们想让一代人受到创伤”：伊朗人讲述不断升级的酷刑和处决",
+      "topics": []
+    },
+    {
+      "id": "e073e9011d3a33a78000",
+      "translation": "以色列新任总理艾森科特将首次会晤特朗普，伊朗问题是重点议程",
+      "topics": [
+        "外交政策",
+        "大国关系",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fed2e4a9e02082184e18",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e228fb1967f928710a86",
+      "translation": "美国联邦贸易委员会就儿童安全方面的“空洞承诺”起诉Roblox及其CEO",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "e632b90998d6a7b6a328",
+      "translation": "Xbox大规模故障导致部分玩家无法登录和游戏",
+      "topics": []
+    },
+    {
+      "id": "51531c8df9264a64ff61",
+      "translation": "印度禁止外国人参加反政府抗议活动",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "1456a1eeb6e2e406f4c8",
+      "translation": "阿拉伯人被尼日尔驱逐后涌入尼日利亚，尼日利亚关闭边境口岸",
+      "topics": [
+        "移民与难民",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c638310105d817a42989",
+      "translation": "新加坡一男子因在航班上殴打向后调节座椅的乘客被判入狱",
+      "topics": []
+    },
+    {
+      "id": "c246416916c3a00e8f62",
+      "translation": "贝鲁特港口爆炸案法官对前高级官员签发新的逮捕令",
+      "topics": []
+    },
+    {
+      "id": "e85441f079ff860424c3",
+      "translation": "据报道美国红十字会总部拟出售给特朗普图书馆基金会，民主党人誓言阻止",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "日本安全政策与防卫预算引发关注",
+      "summary": "人民网刊文批评日本新版安全保障文件；据日本媒体报道，日本防卫预算或连续第十五年创新高。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "02ae1729e83749811501",
+        "bc24830d023aba44fa0a"
+      ]
+    },
+    {
+      "name": "中国愿继续向厄瓜多尔提供救灾援助",
+      "summary": "中国外交部表示愿视厄瓜多尔灾情继续提供力所能及的帮助，人民日报与新华社均有报道。",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ],
+      "ids": [
+        "0a35b547c111eb3040f0",
+        "baf55655f62ed9e756de"
+      ]
+    },
+    {
+      "name": "中俄双边贸易额预计再创新高",
+      "summary": "中国外交部表示，中俄双边贸易额有望再创历史新高，相关消息获多家媒体报道。",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ],
+      "ids": [
+        "2d5b449f67a95a25f124",
+        "acb4e6a76dc668863086"
+      ]
+    },
+    {
+      "name": "联合国代理秘书长安排引关注",
+      "summary": "人民网以问答方式报道联合国推出代理秘书长的原因，涉及国际组织领导层安排。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "ed62b76decc821954593"
+      ]
+    },
+    {
+      "name": "美国批准对三个国家军售",
+      "summary": "美国国务院批准向沙特阿拉伯、加拿大和英国出售武器，合计金额接近135亿美元。",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ],
+      "ids": [
+        "301769243f4eaed01eb3"
+      ]
+    },
+    {
+      "name": "以色列与黎巴嫩边境紧张",
+      "summary": "媒体报道以色列北部靠近黎巴嫩的边境地区出现警报，相关边境安全形势受到关注。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "f856f5b2291eed6a644c"
+      ]
+    },
+    {
+      "name": "塞尔维亚爆炸事件后俄罗斯否认介入",
+      "summary": "BBC报道塞尔维亚发生爆炸，俄罗斯方面否认与事件有关，相关说法仍需核实。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "e5b50e3281bbd2884814"
+      ]
+    },
+    {
+      "name": "以色列新任总理将会见特朗普",
+      "summary": "BBC报道以色列新任总理艾森科特将首次会晤特朗普，伊朗议题是会谈重点。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "e073e9011d3a33a78000"
+      ]
+    },
+    {
+      "name": "伊朗指责美国涉及伊拉克袭击",
+      "summary": "BBC报道伊朗方面指责美国涉及伊拉克发生的致命袭击，此为伊朗单方面指责。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "fed2e4a9e02082184e18"
+      ]
+    },
+    {
+      "name": "印度禁止外国人参加反政府抗议",
+      "summary": "BBC报道印度禁止外国人参加反政府抗议活动，涉及外国人在印度的参与资格。",
+      "topics": [
+        "移民与难民"
+      ],
+      "ids": [
+        "51531c8df9264a64ff61"
+      ]
+    },
+    {
+      "name": "尼日利亚关闭边境口岸",
+      "summary": "据BBC报道，在遭尼日尔驱逐的阿拉伯人涌入之后，尼日利亚关闭了边境口岸。",
+      "topics": [
+        "移民与难民",
+        "外交政策"
+      ],
+      "ids": [
+        "1456a1eeb6e2e406f4c8"
+      ]
+    }
+  ]
+}
