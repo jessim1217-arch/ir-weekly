@@ -1,0 +1,89 @@
+{
+  "batch": "4fd8d057798ad949f220",
+  "records": [
+    {
+      "id": "6bfc01562ab0f8e57ad8",
+      "topics": [
+        "国际安全",
+        "科技治理",
+        "军事议题"
+      ],
+      "concepts": [
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "5fe635e32ee37e1a8076",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=U.S."
+      ],
+      "kind": 0
+    },
+    {
+      "id": "55a89dadd859ae389ecc",
+      "topics": [
+        "国际安全",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "3c587a702e93748a0b69",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "2010c84e361192f11dd9",
+      "topics": [
+        "大国关系",
+        "外交政策",
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美",
+        "东亚"
+      ],
+      "countries": [
+        "US=U.S.",
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "15bd6c4a9d8cf6512db3",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
