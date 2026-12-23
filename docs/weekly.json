@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-23T17:00+08:00",
+ "generatedBeijing": "2026-12-23T19:50+08:00",
  "start": "2026-12-17",
  "end": "2026-12-23",
  "firstIndexed": {
   "cn": 7,
   "en": 30,
   "think": 319,
-  "news": 1570
+  "news": 1744
  },
  "published": {
   "cn": 0,
   "en": 10,
   "think": 107,
-  "news": 1484
+  "news": 1658
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -28,8 +28,8 @@
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 498,
- "missingTitlesAll": 498,
+ "pendingTitles": 324,
+ "missingTitlesAll": 324,
  "missingAcademicAnalysisAll": 45,
  "topics": {
   "cn": [],
@@ -88,27 +88,27 @@
   "news": [
    [
     "外交政策",
-    313
+    340
    ],
    [
     "国际安全",
-    239
+    264
    ],
    [
     "冲突与和平",
-    231
+    255
    ],
    [
     "军事议题",
-    161
+    176
    ],
    [
     "国际组织",
-    96
+    103
    ],
    [
     "选举政治",
-    93
+    103
    ]
   ]
  },
@@ -280,94 +280,94 @@
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
-   "alternate": "Deadlock over the next UN secretary-general: Security Council recommends an acting secretary-general",
-   "published": "2026-12-22",
-   "indexed": "2026-12-22",
-   "topics": [
-    "全球治理",
-    "国际组织"
-   ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml"
-  },
-  {
-   "group": "news",
-   "source": "人民网",
-   "title": "美“星舰”V3版新型助推器首次被发射塔捕获回收",
-   "alternate": "The United States' new Starship V3 booster is caught and recovered by the launch tower for the first time",
-   "published": "2026-12-22",
-   "indexed": "2026-12-22",
-   "topics": [
-    "前沿科技治理"
-   ],
-   "url": "https://world.people.com.cn/n1/2026/1222/c1002-40855324.html"
-  },
-  {
-   "group": "news",
    "source": "BBC",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "alternate": "英伟达丑闻后，美国国会通过人工智能芯片出口限制",
-   "published": "2026-12-22",
-   "indexed": "2026-12-22",
+   "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+   "alternate": "约翰内斯堡市长因账单未付而停止向尼日利亚外交使团提供服务",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
    "topics": [
-    "经济安全",
-    "国际贸易",
-    "科技治理"
+    "外交政策"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+   "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o"
   },
   {
    "group": "news",
    "source": "The Guardian",
-   "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-   "alternate": "以色列加强对一名部长的保护，该部长警告称出现“内塔尼亚胡的起义”",
-   "published": "2026-12-22",
-   "indexed": "2026-12-22",
+   "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "alternate": "联合国称以色列尚未解除对加沙援助的封锁，第五名儿童因体温过低死亡",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
    "topics": [
-    "国际安全"
+    "国际组织",
+    "发展与援助",
+    "冲突与和平"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+   "url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+   "alternate": "黎巴嫩和以色列推动解除武装，真主党的抗议活动扩大",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "alternate": "英伟达丑闻之际，美国众议院投票决定收紧对华人工智能芯片出口",
-   "published": "2026-12-22",
-   "indexed": "2026-12-22",
+   "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+   "alternate": "直播：以色列总理艾森科特将会晤特朗普，这是他就任以来首次出访",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
    "topics": [
-    "经济安全",
-    "国际贸易",
-    "科技治理"
+    "外交政策",
+    "大国关系"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal"
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm"
   },
   {
    "group": "news",
    "source": "澎湃新闻",
-   "title": "美“星舰”再次尝试发射塔捕获回收助推器和飞船",
-   "alternate": "US Starship again attempts launch-tower recovery of its booster and spacecraft",
-   "published": "2026-12-22",
-   "indexed": "2026-12-22",
+   "title": "美“星舰”首次在同一次任务中实现两级完整回收",
+   "alternate": "US Starship achieves full recovery of both stages on same mission for first time",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
    "topics": [
     "前沿科技治理"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34757288"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34764933"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
+   "alternate": "消息人士称，国有支持企业态度犹疑，意大利争取欧盟支持的AI超级工厂项目面临风险",
+   "published": "2026-12-23",
+   "indexed": "2026-12-23",
+   "topics": [
+    "区域一体化",
+    "前沿科技治理"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 127,
-  "firstIndexed": 69,
+  "total": 136,
+  "firstIndexed": 78,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1804
+  "pending": 1793
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 2684,
-  "translated": 1900,
-  "updated": "2026-12-22T12:07:13Z"
+  "translated": 1923,
+  "updated": "2026-12-23T11:50:47Z"
  },
  "originalAbstracts": {
   "cn": 958,

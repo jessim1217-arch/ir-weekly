@@ -6,7 +6,7 @@
 | 中文期刊 | 7 | 0 |
 | 外文期刊 | 30 | 10 |
 | 智库 | 319 | 107 |
-| 新闻 | 1570 | 1484 |
+| 新闻 | 1744 | 1658 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -40,22 +40,22 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 313 条、国际安全 239 条、冲突与和平 231 条、军事议题 161 条、国际组织 96 条、选举政治 93 条
+按发表日统计，议题可以重叠。外交政策 340 条、国际安全 264 条、冲突与和平 255 条、军事议题 176 条、国际组织 103 条、选举政治 103 条
 
-- [下任联合国秘书长“难产” 安理会推荐代理联合国秘书长](https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml) · 中国新闻网 · 2026-12-22
-- [美“星舰”V3版新型助推器首次被发射塔捕获回收](https://world.people.com.cn/n1/2026/1222/c1002-40855324.html) · 人民网 · 2026-12-22
-- [英伟达丑闻后，美国国会通过人工智能芯片出口限制](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o) · BBC · 2026-12-22
-- [以色列加强对一名部长的保护，该部长警告称出现“内塔尼亚胡的起义”](https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests) · The Guardian · 2026-12-22
-- [英伟达丑闻之际，美国众议院投票决定收紧对华人工智能芯片出口](https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal) · Al Jazeera · 2026-12-22
-- [美“星舰”再次尝试发射塔捕获回收助推器和飞船](https://www.thepaper.cn/newsDetail_forward_34757288) · 澎湃新闻 · 2026-12-22
+- [约翰内斯堡市长因账单未付而停止向尼日利亚外交使团提供服务](https://www.bbc.co.uk/news/articles/c6n88y4lkl92o) · BBC · 2026-12-23
+- [联合国称以色列尚未解除对加沙援助的封锁，第五名儿童因体温过低死亡](https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children) · The Guardian · 2026-12-23
+- [黎巴嫩和以色列推动解除武装，真主党的抗议活动扩大](https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834) · DW · 2026-12-23
+- [直播：以色列总理艾森科特将会晤特朗普，这是他就任以来首次出访](https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm) · Al Jazeera · 2026-12-23
+- [美“星舰”首次在同一次任务中实现两级完整回收](https://www.thepaper.cn/newsDetail_forward_34764933) · 澎湃新闻 · 2026-12-23
+- [消息人士称，国有支持企业态度犹疑，意大利争取欧盟支持的AI超级工厂项目面临风险](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVpLUkJRVS0xS2MyVm0tcU1pR2N2NUx4TTNfek1WZkRHZ0R2emVIbUdta2tJcHBkR1NTVDRTYjd6NmIxSl8xMmVicTZSTE51U0dvNENRWEdYZzVmM3J1YVdGWmhESld4U1FjOVV4d1NyTzRhRmpvTkpZSWI0eVhsU2hIekh4Z090TEJJNnhfTjgwcjRwSXozUnRiOFFlOWR5X3kzSlc5MXR3cThpeEw4V1U1N2ZjbDB0YmtjQkZIT1YtV2c) · Reuters · 2026-12-23
 
 ## 学术书籍
 
-已核实 127 本，本周入库 69 本，按出版日计算本周出版 0 本。另有 1804 条候选书目待核。
+已核实 136 本，本周入库 78 本，按出版日计算本周出版 0 本。另有 1793 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-18，智库核对日 2026-12-23，新闻采集时间 2026-12-23 16:20。
-全库待补译题名 498 条，待分类学术和智库记录 45 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 324 条，待分类学术和智库记录 45 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1900 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1923 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
