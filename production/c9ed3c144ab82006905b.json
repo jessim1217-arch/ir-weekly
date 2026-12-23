@@ -1,0 +1,48 @@
+{
+  "batch": "c9ed3c144ab82006905b",
+  "records": [
+    {
+      "id": "c7eafdb13f188e64f80c",
+      "topics": [
+        "发展与援助",
+        "金融与投资",
+        "选举政治"
+      ],
+      "concepts": [
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "非洲"
+      ],
+      "countries": [
+        "AO=Angola"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "e6178e94e9e19ff1cab6",
+      "topics": [
+        "外交政策",
+        "冲突与和平",
+        "国际安全"
+      ],
+      "concepts": [
+        "国家能力",
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "非洲"
+      ],
+      "countries": [
+        "LY=Libya"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    }
+  ]
+}
