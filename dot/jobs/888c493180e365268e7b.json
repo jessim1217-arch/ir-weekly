@@ -1,0 +1,91 @@
+{
+ "batch": "888c493180e365268e7b",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Contemporary Security Policy",
+   "title": "Unpacking the precarity-resilience nexus: The case of Georgia",
+   "url": "https://doi.org/10.1080/13523260.2026.2731437",
+   "original": "This article asks how resilience operates as a governing rationality in competitive authoritarian regimes. Linking resilience to precarity, the unequal distribution of insecurity, we distinguish state resilience, the capacity of ruling elites to absorb shocks, contain contestation, and consolidate power, from transformative resilience, bottom-up practices through which societal actors reclaim agency under adversity. We develop our argument through the case of Georgia. The ruling party Georgian Dream (GD), which inherited and reproduced conditions of precarity, has coded resilience as sovereignty, stability, and the state’s ability to withstand domestic and external pressure. Since Russia’s full-scale invasion of Ukraine and Georgia's 2024 parliamentary elections, GD has combined coalition management, discursive threat framing, multivector foreign policy and legal-institutional tightening to entrench state resilience. At the same time, mass protest and grassroots struggles reveal fragmented but persistent forms of transformative resilience, emerging between an increasingly coercive state and a discredited opposition-civic field.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Veronika Pfeilschifter, Bidzina Lebanidze",
+   "id": "b43a03621d06b2cca277",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-20"
+  },
+  {
+   "group": "en",
+   "source": "Contemporary Security Policy",
+   "title": "The politics of precarization in times of war and crisis: From paralysis to transformative resilience",
+   "url": "https://doi.org/10.1080/13523260.2026.2726503",
+   "original": "The Special Forum addresses the politics of increasing precarization of society, on the one hand, and on the other, the precarization of politics itself with the growth of autocratic rule. Our focus is on the way this affects democracy’s prospects, especially in extreme circumstances of war and crisis. We introduce the concept of “transformative resilience” as a potential antidote to precarity. Going beyond an entity’s capacity to absorb shocks (“restorative resilience”) and maintain continuity (“adaptive resilience”), “transformative resilience” denotes an entity’s capability to acquire political agency and deploy it creatively in imagining and enacting alternative futures. Exploring the dynamics of transformative resilience, especially in the context of acute crises, allows us to discern new pathways for reducing precarity in a way that does not replace it with oppressive stability, but instead enables us to creatively engage our agency in navigating the complex uncertainties of modern life.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Albena Azmanova, Elena Korosteleva",
+   "id": "67824832f00c7fe81664",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-03"
+  },
+  {
+   "group": "en",
+   "source": "Bulletin of the Atomic Scientists",
+   "title": "Who stands behind the words?",
+   "url": "https://doi.org/10.1080/00963402.2026.2718008",
+   "original": "The internet severed speech from the relationships that made it trustworthy; AI severs it from the speaker. Fluent, personalized, institutionally usable speech can now be produced at mass scale with no chain of responsibility anchored in a person who answers for it, hollowing out the assumption that underwrites public trust: that behind every word that counts stands a person or institution that can be held to it. This essay names what is being lost as “standing”—the right to have one’s words count in a consequential process, underwritten by the capacity to answer for them—and argues that neither more capable models nor better alignment can restore it. The workable path is architectural, leading to a set of guiding design principles for institutions that run on words that people must stand behind: attributable authorship; decomposed, inspectable process; provenance as infrastructure; and the widening of standing rather than the concentrating of it. There is one rule: autonomy is permitted; unaccountability is not. The repair is not better machines alone but institutions that anchor every word in an accountable human being.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Deb Roy",
+   "id": "89bd829a831e8c621911",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-08"
+  },
+  {
+   "group": "en",
+   "source": "Bulletin of the Atomic Scientists",
+   "title": "Quantum won’t protect critical telecom networks from massive attacks. Good old maintenance might",
+   "url": "https://doi.org/10.1080/00963402.2026.2718010",
+   "original": "Since at least 2021, the Chinese state-sponsored campaign known as Salt Typhoon lived inside American and allied telecommunications networks, reading call records and tracking the movements of millions of people. In the aftermath, vendors, expert witnesses, and industry analysts have promoted quantum security as a new remedy, and two executive orders signed in June 2026 have given the technology fresh political momentum. An audit tested the potential impact of quantum security against the documented evidence. Of the 42 attack techniques recorded in an advisory co-signed by 23 intelligence agencies from 13 countries, quantum protections could have prevented or detected nine under the most generous reading and three under a strict one. At least 33 required administrative control of network devices, which no encryption standard, quantum or otherwise, can revoke. The attackers never broke encryption but held valid administrator credentials for long periods of time and entered through vulnerabilities that went unpatched for many years, revealing deeper structural failings. Cybersecurity budgets and attention follow novelty, while patch management and credential hygiene, whose measure of success is that nothing happens, often go unrewarded. Quantum modernization should be the graduation prize for operational discipline, never a substitute for it.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Juljan Krause",
+   "id": "41660a9c351bd432a6c6",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-08"
+  },
+  {
+   "group": "en",
+   "source": "Bulletin of the Atomic Scientists",
+   "title": "Paradise lost? The framing of nuclear risk and its impact upon the Tao community of Lanyu Island, Taiwan",
+   "url": "https://doi.org/10.1080/00963402.2026.2718011",
+   "original": "In 1978, Taiwanese authorities began constructing a nuclear waste storage facility on the outlying island of Lanyu. The local community, the Tao people, was left unaware of the purpose of the site initially, believing it to be a food canning plant. Selected for its perceived isolation and ability to facilitate maritime dumping, state entities sought to downplay the risk of the site, restricting access to the local people and shrouding the site in obscurity. The entities relied upon the community’s illiteracy to maintain this shroud. Following the outlawing of marine dumping, storage barrels on the site were found to have undergone severe corrosion, leading to radiation leaks. These leaks in turn led to conflicting safety claims between the state and independent researchers. In response, the Tao mobilized their own resistance, integrating the nuclear threat into their own traditional cultural framework by equating the risk of the facility with the malevolent spirit “Anito.” This case study illustrates how political bodies may manipulate risk framing in order to facilitate the placement of nuclear hazards near minority populations, highlighting the need for research that exposes such projects, ensuring accountability and thereby environmental justice.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Louie Palmer",
+   "id": "455615e5022e3b0d0cf8",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-08"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "A success story of hybrid institutional balancing in the Indo-Pacific: a history lesson of the Quad, 2018–2024",
+   "url": "https://doi.org/10.1080/10357718.2026.2721508",
+   "original": "The Quadrilateral Security Dialogue’s institutional strategies between 2018 and 2024 compelled Beijing to alter its approach to assert regional hegemony that relied on the leveraging of economic interdependencies and low-level warfare supported by its military power. In response to Beijing’s strategy, the Quad produced a counterapproach that relied on inclusive and exclusive agreements comprising neoliberal and neorealist mechanisms to uphold the liberal rules-based order and preserve the territorial status quo in the Indo-Pacific. The Quad agreements laid an inclusive path for mitigating the pressures produced by their economic interdependence on China and the perception of defence asymmetries to produce a counter to the revisionist threat in the region. These Quad strategies signalled the partners’ collective capacity to exclude China from their future growth while also defending its members’ territorial interests, with implications for Beijing’s future growth amid economic stagnation. This research augments Kai He’s explanatory framework for integrated institutional balancing in the context of US–China rivalry, focusing on the implications of economic interdependence and power distribution on balancing decisions.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Anshu N. Chatterjee",
+   "id": "f9a74f279350266e05a2",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-04"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

@@ -1,0 +1,124 @@
+{
+ "batch": "a4814c914a9a29e9f339",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "South Korean students protest ruling party push to oust Supreme Court chief justice",
+   "url": "https://abcnews.com/International/wireStory/thousands-south-korean-students-protest-ruling-party-push-139143442",
+   "id": "bd6903ea824eaecdb423",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
+   "url": "https://abcnews.com/International/wireStory/south-african-police-9-suspected-illegal-miners-shot-139144601",
+   "id": "56330c28df22ee424975",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A Beirut Christmas tree was torched as Hezbollah supporters block roads",
+   "url": "https://abcnews.com/International/wireStory/beirut-christmas-tree-torched-hezbollah-supporters-block-roads-139142802",
+   "id": "da5ea67c3766cae1e786",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+   "url": "https://abcnews.com/International/wireStory/thailand-seeks-russias-tracing-39-thais-reportedly-lured-139144759",
+   "id": "bcb6d328a20443318675",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Greek court orders prime minister's former aide detained in latest twist of spyware scandal",
+   "url": "https://abcnews.com/International/wireStory/greek-court-orders-prime-ministers-former-aide-detained-139146844",
+   "id": "899d3b05f32cecee6111",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+   "url": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+   "id": "3380c383479fe367ae6f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "id": "95df5f73b9cd723d454d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+   "url": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+   "id": "44783d6894e37160e169",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "This astrophysicist’s techniques could reveal the very first stars",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnJsdXJiYmVWMUpXQ2tROFlGX1BBY2hrX19KdWNhUGdKdmtYcjRRVTlUQTB2QjJQNzFWNGRrQThVWmI4ajNBTmdzVERfOHY3VzQ4Q2lDZTU2eVVqN3owajhHWC1CVzc0dGg2ZHpfa0FCYW1kOW5DRUxDLWFlcDZwM2hzckdVOHFZQVRJdkRQeVJTRFdHMk9fT2pUNXNyR0QxRnlELWxuVkpyd9IBrwFBVV95cUxPaEZ4WEhtY3VJcVRITGQwWk9Ya2ZTNjc3UEc2dVBsMjMwaEhqbTIwZjlqa2Y3WHczWTVDUFctMHJ2Ym9yTndEVzBfR00xVjhtX2ZXc3p5UmF2NnpOXzRVT0RraWZ3b0l1MnZxb05wWlZURW1IZV94TVUxYnZmMkxibUdRYzFjZHFVakxKWm56T1VCWXNUM2dPc0ZiZmtXTk1nSjBXNURvUWRsSEhLWTln",
+   "id": "16a13e75d83241ef905a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

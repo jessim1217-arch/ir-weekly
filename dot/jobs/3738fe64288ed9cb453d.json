@@ -1,0 +1,205 @@
+{
+ "batch": "3738fe64288ed9cb453d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+   "id": "61b6e21b9b362b0d5ad8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+   "id": "7054e448bda895413d7e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+   "url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+   "id": "27753cd6f392c0de1e03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt",
+   "id": "b71d630137275a38b521",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "id": "3054738ccf0ddd9ad01a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
+   "id": "a788ad0b96e85d652888",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+   "id": "97ca835e649396b36742",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753048.shtml",
+   "id": "2412db50a94dc03062c5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
+   "id": "4958b61e3240be1ed4c4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Iran blames US for deadly drone strike in Iraq",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
+   "id": "8af80171b7cbf2a0e5fd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+   "url": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+   "id": "f959181f843b5082316b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Death toll in Serbia blasts rises to 20 as Russia denies involvement",
+   "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement",
+   "id": "3e670a2e6dfbe740135e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids",
+   "id": "73cfc2d075802e360a80",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+   "id": "21cd66a310fdaa3eb713",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+   "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine",
+   "id": "0bbe7ed0b13b230a08de",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+   "id": "7a481168547e1f2a8f94",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "澳大利亚网红自曝登上英国航母藏追踪器，英国海军紧急调查",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34759896",
+   "id": "13287a826ec9b4d6e98b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two Latvians held over suspected arson plot against engineering firm in Germany",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbktOcEpoYmF0TG5rbFhzTkM0RVRfWFpRLUdGQ3NGOG0tbk4xeHh4eHI1UXNlbVNmVDZHNHRMUnhlNGh3RHNTb3FwVEdpNjI1TlRkeERoODhZNWJNZXdfUXVIQWw2LXZKOW1jT01IUEcxZVF4TXdiTEoyTEliUzZkWVNEWm01Y0dTX2tXRFYtNHRXYVN5ZHBYNzFxU3RhNElFQTktVEFUUnk2Q0RxeXZR",
+   "id": "4495ac7ccfd724e0bf4b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

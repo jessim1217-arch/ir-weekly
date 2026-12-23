@@ -1,0 +1,108 @@
+{
+ "batch": "a2212c0a1da062b61dbc",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781042021635",
+   "source": "Routledge",
+   "title": "Education in War and Peace: Critical Essays Exploring Challenges to Education Today",
+   "author": "Yoram Harpaz",
+   "isbn": [
+    "9781042021635"
+   ],
+   "registered": "2026-12-02",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781042021635",
+   "tasks": [
+    "book"
+   ],
+   "id": "5ba8efdc16fe8ae11513"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781108914567",
+   "source": "Cambridge University Press",
+   "title": "Human Salvage: Soldiers, Civilians, and Psychiatry in the Second World War",
+   "author": "Elizabeth Roberts-Pedersen",
+   "isbn": [
+    "9781108914567",
+    "9781108830935",
+    "9781108823753"
+   ],
+   "registered": "2026-10-20",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781108914567/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "2df64cefa411ec20859c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197817025.001.0001",
+   "source": "Oxford University Press",
+   "title": "Hindus, Muslims, and Group Identities: Insights for Global Peacebuilding",
+   "author": "Neil Krishan Aggarwal",
+   "isbn": [
+    "9780197816998",
+    "9780197817025"
+   ],
+   "registered": "2026-10-06",
+   "publisherPage": "https://academic.oup.com/book/63468",
+   "tasks": [
+    "book"
+   ],
+   "id": "24fdbb736be074c22a33"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112245262",
+   "source": "De Gruyter",
+   "title": "The Báthory Moment: Statecraft, Religion, Society, and Culture in Central Europe",
+   "author": "Julia Derzsi, Henning P. Jürgens, Maciej Ptaszyński, Ulrich A. Wien",
+   "isbn": [
+    "9783112245255",
+    "9783112245262",
+    "9783112245279"
+   ],
+   "registered": "2026-09-11",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112245262/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "3982a73d6b95b9175be2"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691268446",
+   "source": "Princeton University Press",
+   "title": "Computing in the Age of Decolonization: India’s Lost Technological Revolution",
+   "author": "Dwaipayan Banerjee",
+   "isbn": [
+    "9780691268446"
+   ],
+   "registered": "2026-02-24",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "f77dab4e92ddf251fc24"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501784828",
+   "source": "Cornell University Press",
+   "title": "Caribbean Blood Pacts: Guatemala and the Cold War Struggle for Freedom",
+   "author": "Aaron Coy Moulton",
+   "isbn": [
+    "9781501784828"
+   ],
+   "registered": "2026-01-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "a280005a6671221a2d83"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

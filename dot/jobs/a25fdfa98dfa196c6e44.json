@@ -1,0 +1,91 @@
+{
+ "batch": "a25fdfa98dfa196c6e44",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "Who speaks for feminist foreign policy in wartime? Policy entrepreneurship in France and Germany after Russia’s invasion of Ukraine",
+   "url": "https://doi.org/10.1080/09662839.2026.2724913",
+   "original": "Feminist foreign policy (FFP) faces increasing pressure amid rising anti-gender mobilisation, raising questions about its relevance in times of geopolitical conflict. Yet, despite structural similarities and shared commitments to FFP, France and Germany diverged markedly in articulating feminist policy issues following Russia’s full-scale invasion of Ukraine. This article examines this variation through the lens of discursive policy entrepreneurship. It examines whether and how French and German foreign ministers acted as policy entrepreneurs in promoting a crisis-specific FFP. Drawing on a two-step discourse analysis of speeches from the war’s first year, the study first assesses the use of discursive entrepreneurial strategies and then groups recurring themes within the identified feminist problem framing. The findings show that the discursive visibility of FFP in wartime does not follow automatically from formal state adoption but varies with political leaders’ ability to connect gendered interpretations of insecurity to FFP. While former German foreign minister Baerbock engaged in such entrepreneurship, her French counterparts did so only selectively. The article contributes to debates in European security by demonstrating that FFP remains present in wartime discourse. More broadly, it shows that crises may provide opportunities for the strategic mobilisation of feminist norms, contingent on whether leaders seize them.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Anna-Magdalena Glockzin, Giselle Bosse",
+   "id": "a2c5b9eaae698b8bd00e",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-01"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "Advisors or advocates? The European defence industry as a political actor in EU policymaking",
+   "url": "https://doi.org/10.1080/09662839.2026.2734743",
+   "original": "The rapid expansion of European Union (EU) defence policy has made defence industry actors increasingly important in EU policymaking. However, we still know little about the conditions shaping their access to EU-level decision-makers and their ability to shape policies. This paper argues that the defence industry plays a crucial role in EU policymaking by providing expertise and information to the Commission while also seeking to influence policies. This creates a dual role as both advisors and advocates, an aspect which is still largely under-explored in current scholarship on EU defence governance. This paper addresses this research gap by comparing two recent defence initiatives: the European Defence Industry Programme (EDIP) and the White Paper on Defence – Readiness 2030. Relying on elite interviews with defence industry representatives, EU and member state officials, as well as public statements, the analysis demonstrates how the Commission structures defence industry consultations depending on policy type, which shapes the defence industry’s access and influence. Overall, this paper shows that access does not automatically lead to influence. Instead, defence industry influence is dependent on how the Commission chooses to use defence industry input, which in turn is determined by its expertise and institutional position.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Cornelia Čekal",
+   "id": "36e93e64142248e36070",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-29"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "Arming Europe – reconceptualising European defence production",
+   "url": "https://doi.org/10.1080/09662839.2026.2700175",
+   "original": "Europe is rearming. A process that has laid dormant for the better part of three decades – within export oriented national policy and market-regulating European Union (EU) agency – has been jump started by Russia’s invasion of Ukraine. The significance of Europe’s departure from its primary peace project identity is hard to gauge based on rapid decisions and a flurry of initiatives. Instead, our central question asks how Europe is reconceptualising its defence production at a fundamental level – changing the definition of the role, purpose, agency, and remit of defence production. We attack this question through interrogating shifts in the conceptualisations of production itself, but also of involved actors, institutions, and the balance of this evolving “coordinated sovereignty”. Through this introduction to the special issue, we identify the key drivers of this reconceptualisation, demarcate the main processes, and structure their impact on Europe’s future re-armament.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Martin Chovančík, Nicholas Marsh, Renaud Bellais",
+   "id": "4cd39f7f983b574d9615",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-09"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "The European Union and defence industrial cooperation: from market rules to capacity-building through offsets?",
+   "url": "https://doi.org/10.1080/09662839.2026.2700176",
+   "original": "Since the mid-2010s, and especially following Russia’s invasion of Ukraine in 2022, the EU has adopted a markedly more interventionist posture across a range of economic and industrial sectors. International political economists have called it the “geo-dirigiste” turn of the EU industrial policy. In parallel, security studies scholars have begun charting an EU shift from market liberalisation to industrial policy in the defence sector. This article argues that existing accounts underestimate the extent of this transformation. The central change is not simply a move from liberalisation to industrial policy, but a shift from an efficiency-oriented model of defence integration towards one prioritising scalability and redundancy. This shift has facilitated the reconceptualisation of defence offsets – from market-distorting practices to instruments of military capacity-building. Practices once criticised for fragmenting the European defence market are increasingly valued because they contribute to surge capacity and wartime preparedness. Drawing on process tracing, elite interviews, and a systematic examination of procurement strategies, EU initiatives, and offset agreements between 2022 and 2026, the article traces the changing status of offsets within European defence policy. In doing so, it contributes to debates on the EU’s defence-industrial turn, the evolving role of offsets, and agency in European defence policy.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Jonata Anicetti, Mónica Herrera Caicedo",
+   "id": "64c491ccb18e0e9c497d",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-09"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "From national arsenals to European defence: changes in media framings of European defence industries, 2004–2024",
+   "url": "https://doi.org/10.1080/09662839.2026.2700184",
+   "original": "This article presents the first pan-European longitudinal analysis of how news media frames the role of defence industries as a reflection of the (re)conceptualisation of their role in European rearmament. We built a corpus of 15,194 press articles from 15 European states covering 2004 to 2024. Prevailing framings and temporal changes were analysed through human interpretation and Natural Language Processing using large-language-model embeddings, unsupervised clustering and classification, which provides a transferable framework for analysing large corpora. Contrary to expectations drawn from existing scholarship that security and state power would predominate, we find that economic framings are the most prevalent, with defence industries presented as providers of jobs, technology and export revenue. Security framings are secondary and are more internationalised than national, and their lack of prominence is in contrast to the security language used since 2022 by some European leaders. Critical framings are marginal and largely confined to arms exports. Rather than being securitized as instruments of state power, or contested as ethically problematic, European defence industries are predominantly framed as routine technocratic and commercial actors. The article suggests a reconsideration of the empirical basis of research on defence industries and cautions against being over reliant on elite discourse.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Nicholas Marsh, Adriana Ilavská, Martin Chovančík",
+   "id": "15807958b162a0d1be46",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-09"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "Disruptive technology and the high-risk/high-gain logic: societal impacts of European rearmament",
+   "url": "https://doi.org/10.1080/09662839.2026.2700193",
+   "original": "This article investigates how Europe’s post-2022 rearmament is reshaping the role of emerging and disruptive technologies through a high-risk/high-gain logic that increasingly blurs civilian–military boundaries, in effect reconceptualising how Europe approaches defence innovation. European policymakers, industry actors and research institutions are responding to today’s evolving security challenges by intensifying efforts to expand dual-use innovation and military research and development (R&D). Yet, this strategic turn has outpaced a critical examination of its wider societal implications. Building on academic debates on the dual-use dilemma, military isomorphism, liminality and disruption, this article maps the rapid emergence of a European defence-tech ecosystem comprising startups, research consortia and research hubs. These developments are taking place in a liminal phase marked by uncertainty and ambiguity, where Europe finds itself away from a recent state of peace and security, but is unsure of what comes next. This article highlights significant risks, including the militarisation of basic research, democratic accountability gaps and the expanding influence of private tech actors on security governance. This article argues that Europe’s pursuit of high-reward technological disruption must be balanced with robust democratic oversight to prevent that rearmament efforts destabilise European societies.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Bruno Oliveira Martins, Raluca Csernatoni",
+   "id": "2575d8e4666de821fb72",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-09"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

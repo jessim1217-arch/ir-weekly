@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-23T23:12+08:00",
- "start": "2026-12-17",
- "end": "2026-12-23",
+ "generatedBeijing": "2026-12-24T04:07+08:00",
+ "start": "2026-12-18",
+ "end": "2026-12-24",
  "firstIndexed": {
   "cn": 7,
   "en": 30,
-  "think": 319,
-  "news": 1744
+  "think": 199,
+  "news": 1330
  },
  "published": {
   "cn": 0,
-  "en": 10,
-  "think": 107,
-  "news": 1658
+  "en": 0,
+  "think": 45,
+  "news": 1300
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,93 +22,68 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-23 16:20",
+ "newsCheck": "2026-12-24 00:18",
  "thinkCheck": "2026-12-23",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 324,
- "missingTitlesAll": 324,
+ "pendingTitles": 429,
+ "missingTitlesAll": 429,
  "missingAcademicAnalysisAll": 45,
  "topics": {
   "cn": [],
-  "en": [
-   [
-    "全球治理",
-    3
-   ],
-   [
-    "气候与环境",
-    3
-   ],
-   [
-    "移民与难民",
-    2
-   ],
-   [
-    "社会与不平等",
-    2
-   ],
-   [
-    "冲突与和平",
-    2
-   ],
-   [
-    "传播与舆论",
-    2
-   ]
-  ],
+  "en": [],
   "think": [
    [
     "国际安全",
-    27
+    9
    ],
    [
     "外交政策",
-    14
-   ],
-   [
-    "国内政治与公共政策",
-    12
-   ],
-   [
-    "军事议题",
-    11
+    6
    ],
    [
     "冲突与和平",
-    8
+    5
    ],
    [
-    "科技治理",
-    8
+    "军事议题",
+    4
+   ],
+   [
+    "国际秩序与战略",
+    4
+   ],
+   [
+    "区域一体化",
+    3
    ]
   ],
   "news": [
    [
     "外交政策",
-    340
+    269
    ],
    [
     "国际安全",
-    264
+    221
    ],
    [
     "冲突与和平",
-    255
+    191
    ],
    [
     "军事议题",
-    176
-   ],
-   [
-    "国际组织",
-    103
+    150
    ],
    [
     "选举政治",
-    103
+    78
+   ],
+   [
+    "科技治理",
+    73
    ]
   ]
  },
@@ -193,16 +168,16 @@
   },
   {
    "group": "en",
-   "source": "Review of International Organizations",
-   "title": "Global governance unbound? Measuring the scope of IO activities",
-   "alternate": "全球治理无边界？衡量国际组织的活动范围",
-   "published": "2026-12-17",
+   "source": "Cooperation and Conflict",
+   "title": "At peace? An exploration of the reasoning behind the construals of peaceful relations",
+   "alternate": "处于和平之中？探究人们如何推断何为和平关系",
+   "published": "2026-12-16",
    "indexed": "2026-12-18",
    "topics": [
-    "全球治理",
-    "国际组织"
+    "冲突与和平",
+    "民族与宗教"
    ],
-   "url": "https://doi.org/10.1007/s11558-026-09661-3"
+   "url": "https://doi.org/10.1177/00108367261515023"
   },
   {
    "group": "think",
@@ -359,7 +334,7 @@
  "books": {
   "checked": "2026-12-16",
   "total": 136,
-  "firstIndexed": 78,
+  "firstIndexed": 68,
   "published": 0,
   "failedPrefixes": [],
   "pending": 1793

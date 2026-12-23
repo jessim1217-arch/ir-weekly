@@ -1,0 +1,319 @@
+{
+ "batch": "9f8638d819f6391853c2",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以总理：美若停止对以军援会有“严重问题”",
+   "url": "https://www.news.cn/world/20261223/9dd8a01f88d843b3a55fa820ab60fa01/c.html",
+   "id": "fdb34d4b1751a6d36fb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：美国正加紧对古巴施压 但暂不会重演突袭抓捕",
+   "url": "https://www.news.cn/world/20261223/cc04d22ddc4b4339945a86533705c8d6/c.html",
+   "id": "749cd06eaf9d5500b0b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "限期两月离境 美国拟驱逐无绿卡索马里难民",
+   "url": "https://www.news.cn/world/20261223/ddce693d9ce4421f8058bdb31883319e/c.html",
+   "id": "3571f7b8a878a8046f88",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "塞尔维亚前央行行长被推举为总理候选人",
+   "url": "https://www.news.cn/world/20261223/98ee558812d940bb851abc41883ddaf0/c.html",
+   "id": "8aa92436145d02c072bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+   "id": "d9aa16500ba4b945456d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+   "id": "c2f67ff2a15eb441e327",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o",
+   "id": "55db11da2b8b783e4b0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo",
+   "id": "6f69f7ca3d322e856899",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+   "id": "04f03b46a873c2926eb7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
+   "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+   "id": "759a1502f9711ef1d858",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "id": "f56011d2410d5d1caeeb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "New Zealand mayor vows to stop drinking at events after threatening journalist",
+   "url": "https://www.theguardian.com/world/2026/dec/23/new-zealand-mayor-auckland-wayne-brown-stop-drinking-threatening-journalist",
+   "id": "8bc0f7cccd5c593a009a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Professor accused of ‘Nobel-style’ medal hoax to stand trial in France",
+   "url": "https://www.theguardian.com/world/2026/dec/23/florent-montaclair-professor-accused-nobel-style-medal-hoax-trial-france",
+   "id": "674cb695ef6fa7dcc860",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "AfD ‘appoints convicted criminal as head of office’ in Saxony-Anhalt",
+   "url": "https://www.theguardian.com/world/2026/dec/23/afd-saxony-anhalt-germany-bennet-bramer-felix-cassel-far-right",
+   "id": "0364a00f4af27c3211af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+   "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic",
+   "id": "ed3f60f25969b94cb97c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Rude awakening: Austrian man fined €150 for loud alarm clock",
+   "url": "https://www.theguardian.com/world/2026/dec/23/austria-man-fined-waking-neighbours-loud-alarm-clock",
+   "id": "bbc1516e8fb9fa687775",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+   "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
+   "id": "76a1748a6ec3e29648ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Pakistan's mineral ambitions hampered by division, violence",
+   "url": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877",
+   "id": "ab5430cfc02b7a232fe1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "DR Congo: Fighting threatens efforts to contain Ebola",
+   "url": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510",
+   "id": "c1c7d64929be1bff6a8b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Can the US and China preserve their brittle truce in 2027?",
+   "url": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283",
+   "id": "55f3549ca6c2380118e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+   "url": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173",
+   "id": "159e284f91a712a451f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
+   "url": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas",
+   "id": "031292e3389fdc695ed4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
+   "url": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases",
+   "id": "b1036e6ec8e17f6b94a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria",
+   "id": "eeb74a34fe55c07e57a5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

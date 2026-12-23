@@ -1,0 +1,319 @@
+{
+ "batch": "b9e48854df3dfa04524d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+   "id": "118f5e897d039ac69088",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+   "id": "0ee561a890fd5c26c89a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "记者世界·2026丨危险的油门",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753825.shtml",
+   "id": "ee64142e60b26669a621",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "吉尔吉斯斯坦总统选举竞选活动启动 扎帕罗夫等9人参选",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753813.shtml",
+   "id": "74d1c09e0e7d53f54efd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "肉类加工能力不足 哈萨克斯坦赛加羚羊猎捕量仅达计划三成",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753805.shtml",
+   "id": "ba4e5dec930365009bcb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚国防部长宣布将辞职",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753790.shtml",
+   "id": "d09d0c6507344e99cffb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴基斯坦空袭阿富汗境内“恐怖分子” 阿方称有平民伤亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753635.shtml",
+   "id": "d05523541c5d88e50041",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753628.shtml",
+   "id": "eb70482484347ebfb68c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本新“安保三文件”，为扩军备战猛踩油门",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753599.shtml",
+   "id": "1c5ec9dc32f6443146e2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马拉多纳死亡案宣判：6名医护人员获刑 最高被判10年",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753607.shtml",
+   "id": "ed6a5e1c980a430eaacf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "维森特·索托出任菲律宾副总统",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753558.shtml",
+   "id": "c83197c2c8191c19ff60",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国计划将央行等174家机构迁离首都",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753554.shtml",
+   "id": "eded9e2211e029cf559d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "走进美洲首家鲁班工坊 尼加拉瓜的年轻人在这里学什么？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753579.shtml",
+   "id": "5be2baf3c5ff1b3786d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国公布公共机构迁移计划：174家机构将迁离首尔",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753584.shtml",
+   "id": "c0c7aac8ecdabb06c481",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印度煤矿爆炸事故搜救因井下积水受阻",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753577.shtml",
+   "id": "e314d0355b48de351a73",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦丨欧媒总编：中欧合作远胜保护主义",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753550.shtml",
+   "id": "37bab924ae0330e0809e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“粤过山海 越见未来”广东文旅推介活动在河内举行",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856705.html",
+   "id": "56fe42c935078a21bf57",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "全韩中国学人学者迎新年文艺联欢会在韩国举行",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856669.html",
+   "id": "71f19c94b0fe4f731751",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | 筑墙设垒阻挡不了中国创新的脚步",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856629.html",
+   "id": "13dcf8583f24ca53fc36",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "当美国友人遇上长春“雪饼猴”，携手为大冬会送祝福",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856626.html",
+   "id": "f27d0b2c31da953bcd75",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "外交部：欢迎更多外资企业融入中国创新链、产业链",
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856774.html",
+   "id": "c00d8df814cd9b96ef28",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+   "url": "https://www.news.cn/world/20261223/7b9c6bca1fb54d3dab703c21b4d9dcb7/c.html",
+   "id": "74e7c11107c248362af3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "热点问答丨海湾地区袭船事件增多 将带来哪些影响",
+   "url": "https://www.news.cn/world/20261223/8e4c35ead4224531ad51efcdc9f00407/c.html",
+   "id": "e10b17d4882134bbadf3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗称将对美在伊拉克袭击伊朗公民行为作出回应",
+   "url": "https://www.news.cn/world/20261223/678bdf41e8b44591a4abfaf0810eb3a7/c.html",
+   "id": "0e062f4c1beae6edc51a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

@@ -1,0 +1,91 @@
+{
+ "batch": "b7355b7470a930a2b171",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Why household electrification in Rwanda outpaced Papua New Guinea (2000–2025): statecraft, derisking and dependency in the pursuit of universal energy access",
+   "url": "https://doi.org/10.1080/13563467.2026.2727441",
+   "original": "At the turn of the twenty-first century, Rwanda and Papua New Guinea (PNG) ranked among the world’s least electrified countries. Reflective of a broader trend across the Global South, both countries initiated electricity sector privatisation and set ambitious targets to increase household access. Over the next 25 years, PNG made limited progress while Rwanda underwent one of the fastest electrification programmes in history. Why, from similar starting points and facing comparable challenges, did the two countries experience such sharply divergent outcomes? Combining insights from the secondary and grey literatures with documentary research and stakeholder interviews, two factors are highlighted as decisive. First, related in part to each country’s distinct history of state formation, contrasting levels of statecraft and ideational commitment were oriented towards expanding energy access. Second, Rwanda’s comprehensive deployment of derisking measures – aligned with the Wall Street Consensus – mobilised investment, while a lower level of risk mitigation deterred investment in PNG. Striking a more cautionary note, Rwandan electrification has occurred alongside declining energy sovereignty, rising foreign debt and shrinking policy space. Without alternatives to the prevailing development-as-derisking paradigm, efforts to expand energy access in the world’s least electrified countries will likely produce similarly new forms of heightened dependency.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Ben Radley",
+   "id": "3827712e1ea1e119e707",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-04"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Circumscribed disruption: FinTech narratives in central banking",
+   "url": "https://doi.org/10.1080/13563467.2026.2737145",
+   "original": "The proliferation of financial technologies has sparked debate about their capacity to disrupt the political, regulatory, and monetary status quo. In policy discourse, FinTech is often framed as a balance between supporting innovation and safeguarding financial stability. This article examines how central bankers and monetary authority officials construct this balance in public speeches. Using 789 FinTech-related speeches from the Bank for International Settlements archive, I qualitatively identify recurring thematic frames and classify sentences across the corpus using zero-shot classification with a DeBERTa-based model. The analysis finds convergence around a shared policy narrative of circumscribed disruption. FinTech is welcomed as a source of innovation, inclusion, competition, and growth, provided its effects remain compatible with existing frameworks of financial stability and regulatory oversight. Within this shared narrative, however, there is bounded divergence around politically exposed frames. Descriptive country-level models show that lower-income contexts more strongly emphasise inclusion and growth, while higher-income contexts emphasise innovation. The article contributes to central bank communication research by showing how monetary authorities narrate a complex, partly politicised issue in ways consistent with an epistemic community lens. Methodologically, it combines qualitative frame construction, zero-shot classification, and manual validation to study narrative variation at scale.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Alfredo Hernández Sánchez",
+   "id": "ccdf3cc4cb42a2a8b5c8",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-23"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Steel deals: subsidies, neo-corporatism, and industrial decarbonisation in the Netherlands",
+   "url": "https://doi.org/10.1080/13563467.2026.2729493",
+   "original": "How do high-income political economies, shaped by decades of neoliberal convictions, address the complex issue of industrial decarbonisation? What factors determine their choice of specific instruments to carry out this process and the ambition of their decarbonisation commitments? This paper addresses both questions through a process-tracing case study of Dutch steel decarbonisation. Despite a deep-rooted scepticism towards state intervention in the economy, the Netherlands adopted a strategy involving a large, targeted subsidy combined with ambitious decarbonisation conditionalities sanctioned in a firm-level agreement with Tata Steel Netherlands (TSN). Drawing on primary documents and elite interviews, we argue that the choice for firm-level subsidisation reflects structural constraints characteristic of high-income states that have relinquished, or are unwilling to reactivate, instruments of direct economic intervention abandoned during the neoliberal era. The green ambition of the agreement with TSN – which imposes a shift towards electrified steel production – stems, in turn, from the combined influence of neo-corporatist policymaking institutions and trade union pressure. The paper contributes to the political economy of decarbonisation by showing how legacy constraints and domestic neo-corporatist structures jointly shape decarbonisation pathways.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Jasper P. Simons, Fabio Bulfone",
+   "id": "66919d664aa3b83f86e6",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-08"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Deflected disruption: payments and the taming of Chinese fintech",
+   "url": "https://doi.org/10.1080/13563467.2026.2737131",
+   "original": "Why and how do state authorities seek to deflect and harness technological disruption? Under what conditions do they shift between welcoming disruptive innovation as a driver of economic modernisation and seeing it as a threat to political and financial stability? We examine these questions in the context of how authorities handled the emergence of payments systems attached to digital platform companies within mainland China, where Ant Group and Tencent are used by over 1 billion people, and their international expansion to Southeast Asia. We argue that intermediation and the informational power derived from it are central to the political economy of Fintech disruption. Authorities and banking incumbents were accommodating of disruption to the extent it aligned with goals of increasing economic modernisation and efficiency. However, they were less tolerant of Fintech disruption that compromised their intermediary positions and informational power, and acted more strongly to deflect or block it. Similarly, Chinese fintechs in Southeast Asia have been limited by intense competition in target markets, as states in the region manage potential disruption of their international monetary orders. States are able to deflect the trajectory of Fintech disruption towards their own objectives, even if they cannot entirely stop or determine it.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Colin Chia, Jingding Wang",
+   "id": "d5e5f02ecc83a67e0511",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-26"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "From Pontes to Appia, but not to an Agorá: strategic hedging and infrastructural geoeconomics in the ECB's wCBDC initiative",
+   "url": "https://doi.org/10.1080/13563467.2026.2737133",
+   "original": "The promotion of US dollar-denominated stablecoins under the Trump administration, together with the intensification of financial sanctions, has heightened the strategic dependencies embedded in existing wholesale financial infrastructures. Against this backdrop, the European Central Bank (ECB) has launched a dual-track wholesale central bank digital currency (wCBDC) initiative: Pontes, a near-term bridge between existing Eurosystem infrastructure and distributed ledger technology (DLT), and Appia, a longer-term, fully DLT-native architecture. Existing CBDC research has largely treated wCBDC design as a technical modernisation or focused on retail CBDCs and alternatives developed by rival powers. It has not yet explained why an advanced economy deeply embedded in the liberal financial order would develop two parallel infrastructures simultaneously. This article addresses that gap by bringing together infrastructural geoeconomics and strategic hedging theory. It develops a framework based on three observable mechanisms – risk recognition, functional redundancy, and international cooperation – and applies it to Pontes and Appia through qualitative analysis of ECB documents, technical reports, and eight semi-structured elite interviews conducted in 2025. The article argues that the ECB’s dual-track initiative is a form of strategic hedging: it builds redundancy to reduce European exposure to US-centric settlement infrastructure and dollar-denominated stablecoins while preserving the transatlantic relationship.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Nicola Bilotta",
+   "id": "3fedcd286c978348d5b7",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-29"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "Peacemongering in Violent Conflicts: Making Peace to Make War",
+   "url": "https://doi.org/10.1080/17502977.2026.2697527",
+   "original": "Peace processes increasingly appear to be instrumentalized to serve interveners’ geopolitical agendas, underscoring the need to reassess peace practices in an era of heightened global coopetition. This article introduces peacemongering – the use of peacemaking and peacebuilding as tools of hybrid and grey-zone warfare to control (post-)conflict orders and gain strategic advantage over rivals. Drawing on four years of multilingual content analysis, it employs inductive process-tracing of Russia’s intervention in Syria. The case reveals how coercive mediation, manipulation of multilateral mechanisms, and economic capture were used to advance Moscow’s global ambitions, weaponize peace, and challenge norms of conditional sovereignty and multilateralism.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Kasia Houghton",
+   "id": "a796ff9159fc12e9c92e",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-02"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "09b732fdb6bb57db61ba",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6",
+   "id": "2c81fdd691f95e571849",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc",
+   "id": "d4a08f23c91caa4573d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ugandan ruling party leadership endorses Museveni's son to succeed him",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUZVSnVFcGhUYm92aThxbGVrV0RvNGxWeFVLeWhzbUpKQ3gtZVhZcWlzUkdYT3NtZUptdWdGdDJoU2lZZjBqbjlPRTNMNF9FWVNGdUZEYUNXRi11WlFzcnJGLXhsdkRCQ2JkaldoSm9jbmhpVGIxdEVmbFFOeDlROTNMV3JRajB1N21ZaVMtX0hxRFhmalp3VFBweWV1cm56RGtXV3ppYnpLOUlja2EyZzhyckh6QQ",
+   "id": "f81e37836800e8032119",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Serbia students pick ex-central bank chief Soskic for PM in wake of deadly munitions blast",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXBrcDJBSzhMd1pxSnd2RXItbTlERWNHcWVNTlltc0Z1SU92QllkbGJwTGpta3BOTnoxWmcxNWw2SUVRRnZ4SzFJcVl0d1Z1NGxuc1pWUTQyYm9Nc014Ui1DNTRyS181VWtvWE54RmpNMVNpU0p5S1g1NWV0aDBVSEJsQ2NhaEZZUWRhaUpjODVjbHJIaTR1dEZlRDRSY2hhYnNfakxxQk5ZTlpoOXBHS1FraDJFczA",
+   "id": "c9756f0558419bf1466a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Hezbollah steps up anti-government protests in Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I",
+   "id": "d30c0e5b6e30e3f7a1b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "German minister urges TikTok to enter European ownership talks",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDRESDd5eUV0R2doUlJ1Wm15aHRFSUtyanFJNzJhWG1wLXNBSXc5a0o0b2JpOHlVOTZVbURIbVlTdm12bldXdWdqckFZNVM1TmhfV09YcFNDYlhhM0pIOEZrdXNEQlkyY0l6RHFtdmlQcmp3OHppWm8zRDBwOGMtU3E2X01rQy15WkdCN1dPXy0wNmV4NUhjMmVxck1YQmpDY2wzUS1VRGdGZw",
+   "id": "d235c7219b26c995dc53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Explainer: Why are South Korean university students protesting a chief justice's impeachment?",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZDU5bjhlWHNmaHQ4OUR1X2hDNWNBZkpUNENfLXJLZEZFVk5kM1VySkNjallWbXhHQ2RVd2w4am9tMXg5N1VMMi1Sd29XbVpCSVhJd1l0VUxHN1BOYjFEeW9PS3hLYVM2aEl1YzZJNjVidFZyRVNnRGtsRTlsWUw0UFdLRnpsV2VFZ0hldlI1c3BBakZXU3lPWFZLT0dtdndfSVhjdkd2U2p4VUNDSXJUSVVDS3J6VmcxNFJIZ0hfMGJaTTVzcnBOS0Q5bmZpZw",
+   "id": "d1f6897d36993b22119c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Entity backed by UAE's Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY2d3Z0hZZ3pYaE1mRGh2b3lXeE5VdjcyZmJLUGNIcUh5MjFZbUtIak04SGtteEZNT29hN3BKQ2lpMU81b0NTMTRLVjBBcnB4UmJram1sbl9wR1dBeXdfZmNneXYzUzlsTnlHckFuTTd2eVdCUjF3YjNCWGJkVGNWVTlBenpJX0pEMUxOREFQRWdROGdwWHUxOE43VmtpaU5KQWJaOVhHNUVOTGlnb3FhblBwQlFsMUxMQnlkM09xUmY1Q2VERmVEOVVPSVFtdw",
+   "id": "cde2bdad43064c4ee3c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "South Korean students march on parliament for democracy over judge impeachment",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk",
+   "id": "6cdc974b77040d9dd608",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Afrobeats and parties: Lagos revels in 'Detty December' before Nigeria election",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdjlyUkp5dUVDS3lXMnlrdEdfYXRzZDFXYlNwdkdNZDI5akRHRzRqUWxodlliTzdXWndEbnFqdzNQX0hFc2VPQWQzUEQwUElGb1lMMHhDWUFKYVNrSTJGMENJbWV0VXRyMmlodm9jRVc1WWdTUmplTzFvT2JOVW9LcVE0NkZwWFpvY3k4aTJDay03c0xES2RlRUxJNWtUTUVIQTBDTFVScGE5VUVrYXF5c1oteUNCWlM5N3c",
+   "id": "3e21c64a8224974d8dc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nepal receives bodies of four peacekeepers killed in Israeli strike",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlJTeHpldjVTcWh4SVlzS00xT3NzZTB5SjkyQzYyTndiRjdVaFFEY2s1RTdfQXhTZkhQeERXRW1ZUmZMcDBiRzVYRUs5RlVzS0FfSktxaEc5NGpjOVpMdF90d3N2RXN2eVEyb1ZTeGk1SkhRTm1obVcwbDJuTE83UTN2WWlfMHBZcThrUjU5eW5jQnAzc1BZR2ZGOHRVcjc1aEZWaHQtQThjNXBUYlVFX0JuQTZXcUk",
+   "id": "bac81c512dc32e2fafd0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU",
+   "id": "35a629a5fd22822dc2a7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China pledges greater security ties with Belarus",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSDYtc0FNTVEzdHAtUl9aeV9ZZmRmbFdYTEd3UTlZc3BibzN5Y0g2SHQ0d1poUlBQWk02OHRHcjRNYUNNRUtuWVFCSFlDRXA2T0F0YlhEZEJYSUdvdHRtYk9FaFZrdzFzWEtWM1pTMFFmdHg4NnhSRFF5d2U3ZFFCOEVOdVBLQW40ZFRyZXF4b1o5eGpKTjBhQjBYREQ",
+   "id": "94d88e47e75b951d00bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US military says it struck vessel in Caribbean, killing two",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ",
+   "id": "534cea207fcae2a3e0e3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "id": "6d5e06b99ead4ba02373",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+   "id": "01a956d156d49f009657",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+   "id": "59b6b322910959b2b633",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "id": "8180bb44eee82db5ad13",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+   "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+   "id": "5245ea81cb9a21af5b6d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+   "id": "28c81e1facba45f809ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+   "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+   "id": "e5b6f1a634b050cf0225",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+   "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+   "id": "883686e7f78c6153e6c6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
+   "url": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
+   "id": "4c232a0a871c3de59971",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+   "url": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
+   "id": "040fbd0aaa04b687fda3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

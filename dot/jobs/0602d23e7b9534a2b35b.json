@@ -1,0 +1,107 @@
+{
+ "batch": "0602d23e7b9534a2b35b",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009115209",
+   "source": "Cambridge University Press",
+   "title": "Global Politics in the 21st Century: War in Peacetime",
+   "author": "Robert J. Jackson",
+   "isbn": [
+    "9781009115209",
+    "9781009100366",
+    "9781009114882"
+   ],
+   "registered": "2026-10-14",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "5fe039684ecb504a1eec"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197911570.001.0001",
+   "source": "Oxford University Press",
+   "title": "Inclusive Governance and Marginalized Communities in South Asia: The Case of Bangladesh",
+   "author": "Pranab Kumar Panday, A H M Kamrul Ahsan",
+   "isbn": [
+    "9780197911570",
+    "9780197911549"
+   ],
+   "registered": "2026-09-30",
+   "publisherPage": "https://academic.oup.com/book/63453",
+   "tasks": [
+    "book"
+   ],
+   "id": "c29b3898f62774a23429"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783689243180",
+   "source": "De Gruyter",
+   "title": "Fragmented Modernity: Art and the Politics of Form in Interwar France",
+   "author": "Chara Kolokytha",
+   "isbn": [
+    "9783689243173",
+    "9783689243180"
+   ],
+   "registered": "2026-09-01",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783689243180/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "83c5f8e2a706d523a4f8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691264448",
+   "source": "Princeton University Press",
+   "title": "Uncivil Democracy: How Access to Justice Shapes Political Power",
+   "author": "Jamila Michener, Mallory E. SoRelle",
+   "isbn": [
+    "9780691264448"
+   ],
+   "registered": "2026-01-27",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "fda3f943132d4a1818f8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501784798",
+   "source": "Cornell University Press",
+   "title": "Urbanism as Warfare: Planning, Insecurity, and the Remaking of Downtown Bogotá",
+   "author": "Federico Pérez Fernández",
+   "isbn": [
+    "9781501784798"
+   ],
+   "registered": "2025-11-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "76ce26595a00d669fccd"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/roeb20438",
+   "source": "Columbia University Press",
+   "title": "Japan Reborn: Race and Eugenics from Empire to Cold War",
+   "author": "Kristin Roebuck",
+   "isbn": [
+    "9780231555517"
+   ],
+   "registered": "2025-11-11",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "5364a475cff29322a005"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}

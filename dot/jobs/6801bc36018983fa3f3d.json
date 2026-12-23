@@ -1,0 +1,319 @@
+{
+ "batch": "6801bc36018983fa3f3d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+   "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table",
+   "id": "7808f42c20ce9c077c02",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens",
+   "id": "8ba6425576bede516f3f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why sale of US Red Cross building to Trump foundation prompted backlash",
+   "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash",
+   "id": "4dd237d1e056d7423264",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks kill at least five people in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
+   "id": "fe19ed3965d691a599a5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "First commercial flight departs from Rene Mouawad airport in Lebanon",
+   "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon",
+   "id": "3fae2979572fe01c06f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Are the US and Israel shifting strategy in the war on Iran?",
+   "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
+   "id": "bc52bddca2884253c716",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting",
+   "id": "547aa45b2db24acbb6f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩国央行罕见正面交锋李在明政府，工会酝酿76年来首次总罢工",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82eGJIRTRpR0N4TkhPNkZvaWhUMGtYQ1pxLVo4VWIzRTVlMG1uM0UxTjJCYjVPN2VzdUNnRDA4MmNTVHM3TmpIdjNidHlDNkZpYjliNzdwNXJhWU03cjQ4ZElVbnRQS1loT0E",
+   "id": "cd986bb17ef9240408ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“打擦边球、刷存在感，‘媚日卖台’注定失败”",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIUHJWUDZZd3hWN1RKNGJtSWsyaXJVa3FpeTF0bnhTNWVudkpPQ0ptbzRTVVdNZXRHMnVqZ3pDNUVnX25Qd2g5ZXFqYi1XYlBmUEY0R1hzRmNoYzBKbkdSblN1OGJKQQ",
+   "id": "1b77735c59f32342b0c6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "首位外籍航天员返回地球后第一次公开亮相，现背了一句中国古训",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeHBBN1lpQng4eXRFOUpWQXBGU1p6WEMyNzA4alhKbVJtdGJFYTU5Y2NqdndCOWVKWmFKNGNuOG9ZaXp1U0Z2a05hTG5Kd1NPYVFQNG9oSmhTTXVXRzFoZWd4SG9iUXlyNEV0S1ROR0RRSnc2cHE3V2w1QzZmVFBsVEFZUQ",
+   "id": "c1a37c937b16509918e5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "明洞中文多了，上海韩语也多了：中韩航线增速何以全球领跑？",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YQ0YzTTA3eTI3WVpRMC1CZmw5S1A3NXRtaXdrMzF0c1Fib0tHTmtJeWJRaWt4eUt1cWJMRFBiS2hoU1JZb19hNDhTa2pEam0yOS1YLS1oZEpEaDVYZ0lZbVNR",
+   "id": "1f347794c76487922f4a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "七成GDP靠旅游，塞舌尔为何押宝中国市场？",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oLURicE9HMXJUejBoTkYyZEV5aV9qN3ViNnhEV2NGNTdFaUp5ZGMwNnVMNjk1NEQ2X2xJVEItM2FIT1ZKVlMzM2Z5TktJbi14RW9PeFFiZjNJZ1RKSGpocjZ3",
+   "id": "8dace8837555be7cca85",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "首次拿下这项大奖，香港做对了什么？",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xcnV5Ny16Z3VmSFdyN2NJOHNGc1UyUlhvOFlCc3FyWVg2dFliSGFiUExmZUtrb25WUHlpNlduaU9PbnVMTXhCTlBjOTlvM2Y5b21FVHZLbXFaUmNHYlV6WnFB",
+   "id": "70be08f06f9eb97de480",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“刚果（金）再禁钴出口，背后有美国的‘井中投毒’”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnXzNjUnpjalZRUmpfR29OdUpKcWNUY0NuVG9ZSXR4dXFDdUYwT0JNZ1pockRKOHpvNk1sMGpFZXU5OGY2NHdZeUlOT2dxbXVQekpzeEJ2X19QYm1mZkt1QThNZEdCOGd1WVhzVkdQVHBHU1E",
+   "id": "7b2cfdbdb811e038878f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "金灿荣：街头火光冲天！这个国家正进行清算前的最后一搏",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wOTZYWGZGTVA3UWxmVGxMb1BTQ19VbHl2cnRQbXB2Vk9CdWJZOXAzdVR0U0tCU3Znd2RtdnRtcDhadVRMcDlkWVBjZkRDUDBKLXgxdTlkVUppek92THhkbW1YejFsb0NxZjZyWmRSX2NCdDA",
+   "id": "a46b2a9f137f4e58df67",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本名古屋发生街头抢劫，1.2亿日元现金被抢",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34771899",
+   "id": "06bf427eaa90575fb7c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普政府拟将美国红十字会大楼卖给特朗普基金会，被指腐败交易",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34770754",
+   "id": "bea40d4c4bb820dab469",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "第十三届安德烈∙斯捷宁国际新闻摄影大赛作品征集活动在莫斯科启动",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34769355",
+   "id": "41de9717dd2e73e14f02",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVloYW9Pa2pxSU9ReDNfTTNvUHpJbUtxVFFJWE0tcWJhRlhmZmtZR2I5ZDkxUFJSbjZqUS1WNkRCMDlBU2JnOXFhRVBZeDFSbnBNaDdQYVhaSzhMQkZCV2dmT05kY2tRc3l2by1CSW41ZERienFLSGhrUU80eW44SmZtWXZKSTZhRzh6eEhrMGtmY01FYU5lOXBUdGJQTlNWbXBORFp5bHFLR1huM25vYlY1a1Q",
+   "id": "6c902bc1939fac013c83",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Kremlin says Russia will stick to holiday ceasefire if Kyiv does too",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ",
+   "id": "b6872a90fccd09874829",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk",
+   "id": "c401bdf8442a5c8875be",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US confirms death of missing Afghan-born American by DNA testing, family says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN",
+   "id": "e8dcff2ad47451a1eee7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli strikes kill five people in Gaza, health ministry says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR",
+   "id": "cde3a44bf4d737550533",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "South African police say nine bodies found in suspected mass shooting",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbndzU2ZpVGo3cVNuWUtxNmRsV3ctWEFiVVp0S3JyeEI4Z2JVTkQ3Q192clhvLXBYbjI1NHpwMGdhbFotUE1maExHVXhyandNcjZIWXRqcEJvbEFneHctQkwyVG9tdXRnc0c0ejBpUXQtVWVfMkpGWldqN2NNUDJxWkpOaFBWYW1EeURtZXhRc2RWZkJlU2NCYWpLUjd6NF9GS2dMLWlZSk9RbjkxVTB0ZTJzS01RZw",
+   "id": "8cd8d8903e30848242cd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-24T04:07+08:00"
+}
