@@ -1,0 +1,294 @@
+{
+  "batch": "6418aa6f460583b9073a",
+  "records": [
+    {
+      "id": "a25709c571b39dfeeae0",
+      "translation": "Trump publishes rare lengthy post, calling the attack on Iran a “perfect strike”",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "38b44ee7204961153fab",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "75380ac5979b2d2a5dde",
+      "translation": "Musk congratulates US Starship on recovering both booster and spacecraft for the first time in the same mission",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "360882fbe80ed97f98cf",
+      "translation": "El Niño is expected to peak next January",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "79083936303b093957bc",
+      "translation": "As Brazil's year-end celebrations approach, multiple measures are taken to prevent a monkeypox outbreak",
+      "topics": []
+    },
+    {
+      "id": "b1b6e396c440ab5df980",
+      "translation": "US consumer confidence index falls to 92.2 in December from the previous month",
+      "topics": []
+    },
+    {
+      "id": "06c9e8a7cbb6726eb72b",
+      "translation": "Putin: Trade among Eurasian Economic Union member countries will exceed $100 billion this year",
+      "topics": [
+        "区域一体化",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "ff00cfb971d003ea134f",
+      "translation": "Russia hopes to hold a new round of Russia-US-Ukraine trilateral talks after the New Year",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ea30ca1cfa34f8dd9194",
+      "translation": "Landslide hits highway in southern Peru, killing 23",
+      "topics": []
+    },
+    {
+      "id": "bb51fb02074aa7334b12",
+      "translation": "Kushner: US will consider security guarantees for Ukraine only after Russia and Europe reach a new security framework",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "5e0e761d2ce4d8d853d0",
+      "translation": "Iraqi prime minister meets US chargé d'affaires over attacks inside Iraq",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0d0915e6a76780c5fd74",
+      "translation": "US Starship achieves full recovery of both stages for the first time in a single mission",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "5f72114c74667bb7d113",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "5bf2ce57d746f172e16d",
+      "translation": "North Korean Foreign Ministry: Japan has once again revealed dangerous aggressive intentions",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "25420dcbfba6f1709e03",
+      "translation": "Putin: Eurasian Economic Union integration and cooperation continue to develop steadily",
+      "topics": [
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "f1ab2d1407db48ad8dfe",
+      "translation": "Trump: No immediate plans for new military action against Iran",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "24a20847ebfcae60f1e3",
+      "translation": "Zelenskyy says he spoke to Trump about Russia-Ukraine prisoner exchanges and other issues",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5b5907168fd422e07248",
+      "translation": "Russia hopes to hold a new round of Russia-US-Ukraine trilateral talks after the New Year",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1732dd028fecade2a989",
+      "translation": "Trump meets Israel's new prime minister Eisenkot",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "57474fca8fd7aba6a6fe",
+      "translation": "US Starship achieves full recovery of both stages for the first time in a single mission",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "bedc9369a6371ede5238",
+      "translation": "Brazil formally apologizes for persecution of nine Chinese nationals during the 1964 military regime",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ]
+    },
+    {
+      "id": "8d68468dbd7157b5dc93",
+      "translation": "Russian Foreign Ministry: Japan's aid to Ukraine obstructs normalization of Russia-Japan relations",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "f1e4172a7bb047a04670",
+      "translation": "Floods in Bolivia's La Paz department kill six and trap 35 miners",
+      "topics": []
+    },
+    {
+      "id": "0901c95c9d21df99ec75",
+      "translation": "Zelenskyy: I spoke with Trump to discuss a Russia-Ukraine ceasefire",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "特朗普就对伊政策表态",
+      "summary": "特朗普发表长文评价针对伊朗的军事行动，并表示没有立即对伊朗采取新军事行动的计划。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "a25709c571b39dfeeae0",
+        "f1ab2d1407db48ad8dfe"
+      ]
+    },
+    {
+      "name": "欧亚经济联盟贸易与合作",
+      "summary": "俄罗斯总统普京预计今年欧亚经济联盟成员间贸易超过千亿美元，并称联盟一体化合作继续发展。",
+      "topics": [
+        "区域一体化",
+        "国际贸易"
+      ],
+      "ids": [
+        "06c9e8a7cbb6726eb72b",
+        "25420dcbfba6f1709e03"
+      ]
+    },
+    {
+      "name": "俄美乌三方会谈",
+      "summary": "俄方表示希望在新年后举行新一轮俄罗斯、美国和乌克兰三方会谈，继续开展相关外交沟通。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "ff00cfb971d003ea134f",
+        "5b5907168fd422e07248"
+      ]
+    },
+    {
+      "name": "乌克兰安全保障立场",
+      "summary": "库什纳表示，美国将待俄罗斯与欧洲达成新的安全框架之后，再考虑为乌克兰提供安全保障。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "bb51fb02074aa7334b12"
+      ]
+    },
+    {
+      "name": "伊拉克与美国外交沟通",
+      "summary": "伊拉克总理就该国境内发生的袭击事件会见美国临时代办，双方开展有关外交沟通。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "5e0e761d2ce4d8d853d0"
+      ]
+    },
+    {
+      "name": "朝鲜批评日本外交安全立场",
+      "summary": "朝鲜外务省发表声明，指责日本再次表现出危险的侵略意图，这一说法来自朝方。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "5bf2ce57d746f172e16d"
+      ]
+    },
+    {
+      "name": "泽连斯基与特朗普通话",
+      "summary": "乌克兰总统泽连斯基称已与美国总统特朗普通话，讨论乌俄交换战俘及停火等相关事项。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "24a20847ebfcae60f1e3",
+        "0901c95c9d21df99ec75"
+      ]
+    },
+    {
+      "name": "特朗普会晤以色列新总理",
+      "summary": "美国总统特朗普与以色列新任总理艾森科特举行会见，开展两国领导人之间的外交沟通。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "1732dd028fecade2a989"
+      ]
+    },
+    {
+      "name": "巴西向中国公民道歉",
+      "summary": "巴西就1964年军政府时期对九名中国公民的迫害正式道歉，涉及两国历史关系。",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ],
+      "ids": [
+        "bedc9369a6371ede5238"
+      ]
+    },
+    {
+      "name": "俄罗斯回应日本援乌举措",
+      "summary": "俄罗斯外交部表示日本向乌克兰提供援助的举措阻碍俄日关系正常化，表达俄方立场。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "8d68468dbd7157b5dc93"
+      ]
+    }
+  ]
+}
