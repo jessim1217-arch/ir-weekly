@@ -1,0 +1,250 @@
+{
+  "batch": "546f723938ac37fd0f24",
+  "records": [
+    {
+      "id": "4784d37d8e4da668485b",
+      "translation": "格鲁吉亚禁止代孕，夫妇们争分夺秒设法保住胚胎",
+      "topics": []
+    },
+    {
+      "id": "8d8f158581002ab2d77b",
+      "translation": "朝鲜指责日本以“鲁莽”的军事扩张加剧紧张局势",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fe992404a75f9d12bfda",
+      "translation": "好莱坞传奇人物克林特·伊斯特伍德去世",
+      "topics": []
+    },
+    {
+      "id": "f60957d0fb744629e2df",
+      "translation": "奥斯卡获奖导演兼演员克林特·伊斯特伍德去世，享年96岁",
+      "topics": []
+    },
+    {
+      "id": "14f4242f608c9581f98d",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "2404852b55bc818ae177",
+      "topics": [
+        "国际安全",
+        "国际法"
+      ]
+    },
+    {
+      "id": "f5703ae9acb6e997d125",
+      "translation": "叙利亚希望阿萨德政权受到司法追责，但有关人员不太可能从俄罗斯返回",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "150a0fc92c673559c61b",
+      "translation": "真主党支持者封堵黎巴嫩贝鲁特多条道路",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e435ad7979540b0f0212",
+      "translation": "奥斯卡获奖好莱坞导演克林特·伊斯特伍德去世，享年96岁",
+      "topics": []
+    },
+    {
+      "id": "941e14bbb0cb6e0726ac",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1cd529f6944a3f1eab7a",
+      "translation": "美国称所有索马里难民必须在2月15日前离境，否则将面临驱逐",
+      "topics": [
+        "移民与难民",
+        "国际法"
+      ]
+    },
+    {
+      "id": "079fef273f237473dc2e",
+      "translation": "联合国称“异常强烈”的厄尔尼诺将在1月达到峰值，此后仍将保持较强强度",
+      "topics": [
+        "气候与环境",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "e969381fb1459e487fda",
+      "translation": "特朗普会见以色列总理艾森科特，称对伊朗“没有近期计划”",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "5fe701b56c3aa9c8209e",
+      "translation": "黎巴嫩前总理等50余人因贝鲁特爆炸案被控谋杀",
+      "topics": []
+    },
+    {
+      "id": "aa8c708f8799c3608aa3",
+      "translation": "Justice delayed for over 60 years: Why did Brazil deliver a written apology to China?",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3ed5d4ce1dd401e9e894",
+      "translation": "The Ryukyu issue concerns 1.8 million people: the Pentagon dares not acknowledge the debt, and Tokyo will not press the claim",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "aa91a32dc6bf581da01e",
+      "translation": "In less than six months, Wang Hong wins another international award",
+      "topics": []
+    },
+    {
+      "id": "18db6cc5c72ae837111c",
+      "translation": "Xi’an police: Three people punished for fabricating rumors about CICC, one placed in administrative detention",
+      "topics": []
+    },
+    {
+      "id": "b4158f39f399cb938ae7",
+      "translation": "Trump says chips are made in China; Taiwan's DPP authorities call it an “erroneous remark”; the Taiwan Affairs Office responds",
+      "topics": [
+        "科技治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "b2732b855c53bb4c985a",
+      "translation": "Vučić: I'm the next one to be arrested, so what?",
+      "topics": []
+    },
+    {
+      "id": "efc355331840c9eb7ae1",
+      "translation": "Seres applies for AITO E-series trademark, possibly corresponding to its first sedan models",
+      "topics": []
+    },
+    {
+      "id": "9951f9d89747cc7e949a",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "03884f55b704cfbbb1f7",
+      "translation": "Shokz, the leading sports headphone brand with annual revenue of 7 billion yuan, reportedly laying off staff",
+      "topics": []
+    },
+    {
+      "id": "089406edb1b2a3436f86",
+      "translation": "Droughts, torrential rain, typhoons and floods: the intensity of this El Niño will approach its peak in January 2027",
+      "topics": [
+        "气候与环境"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "朝鲜批评日本军事扩张",
+      "summary": "朝鲜指责日本扩大军事力量的政策加剧地区紧张，显示两国围绕安全政策的分歧。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "8d8f158581002ab2d77b"
+      ]
+    },
+    {
+      "name": "巴基斯坦与阿富汗紧张局势",
+      "summary": "媒体报道巴基斯坦与阿富汗之间发生军事冲突，双边安全局势面临进一步压力。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "14f4242f608c9581f98d"
+      ]
+    },
+    {
+      "name": "叙利亚寻求阿萨德政权司法追责",
+      "summary": "叙利亚希望阿萨德政权受到司法追责，但报道称相关人员从俄罗斯返回叙利亚的可能性不大。",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ],
+      "ids": [
+        "f5703ae9acb6e997d125"
+      ]
+    },
+    {
+      "name": "美国要求索马里难民离境",
+      "summary": "美国称索马里难民必须在二月十五日前离境，否则将面临驱逐，涉及移民政策和难民处境。",
+      "topics": [
+        "移民与难民",
+        "国际法"
+      ],
+      "ids": [
+        "1cd529f6944a3f1eab7a"
+      ]
+    },
+    {
+      "name": "厄尔尼诺强度预计于一月接近峰值",
+      "summary": "联合国表示厄尔尼诺现象将在一月达到峰值，并预计此后仍将维持较强的强度。",
+      "topics": [
+        "气候与环境",
+        "国际组织"
+      ],
+      "ids": [
+        "079fef273f237473dc2e",
+        "089406edb1b2a3436f86"
+      ]
+    },
+    {
+      "name": "美以领导人会晤",
+      "summary": "特朗普会见以色列总理艾森科特，并就伊朗问题表示目前没有近期采取行动的计划。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "e969381fb1459e487fda"
+      ]
+    },
+    {
+      "name": "巴西向中国递交道歉文书",
+      "summary": "据中文媒体报道，巴西向中国递交正式道歉文书，报道将其称为迟到逾六十年的正义。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "aa8c708f8799c3608aa3"
+      ]
+    },
+    {
+      "name": "国台办回应芯片制造争议",
+      "summary": "特朗普关于中国制造芯片的言论遭台湾民进党当局批评，国台办随后作出回应。",
+      "topics": [
+        "科技治理",
+        "大国关系"
+      ],
+      "ids": [
+        "b4158f39f399cb938ae7"
+      ]
+    }
+  ]
+}
