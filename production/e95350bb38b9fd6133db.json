@@ -1,0 +1,282 @@
+{
+  "batch": "e95350bb38b9fd6133db",
+  "records": [
+    {
+      "id": "ebf7fbc760bb404b6460",
+      "translation": "Japanese anti-nuclear groups protest revised Three Security Documents and demand their immediate withdrawal",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "460ef2fd6491ac7f31c9",
+      "translation": "Trump holds first meeting with Israel's new prime minister: Iran and Gaza discussed, and a special gift received",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f11bc1fd9c7c04e5547b",
+      "translation": "Iraqi prime minister meets acting US chargé d'affaires over attacks inside Iraq",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b72b636f0680754daf66",
+      "translation": "New remedies for longstanding ailments: Cambodian patients' new experiences with traditional Chinese medicine",
+      "topics": []
+    },
+    {
+      "id": "ade74bdbcc87ae7e3512",
+      "translation": "Trump meets Israel's new prime minister Eisenkot",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f38aeb037a7e4e668b18",
+      "translation": "Renowned American actor and director Clint Eastwood dies at 96",
+      "topics": []
+    },
+    {
+      "id": "3084a67ff5ec592b1dcc",
+      "translation": "Japan's defense budget set to reach a record high for the 15th consecutive year",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "04bbb2bfc0c8b37c1237",
+      "translation": "'Japan should immediately stop actions that threaten regional peace and stability'",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9a14b0710bb3b645d5e1",
+      "translation": "Musk praises China again: 'I have enormous respect for China'",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "4d98c66ef3b6976e1071",
+      "translation": "'Uphold openness and cooperation and build consensus through dialogue and consultation': Interview with Vito Petrocelli, president of the Italian BRICS Research Association",
+      "topics": [
+        "全球治理",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "51c4ae13abee41e0732b",
+      "translation": "Dispatch | Growing together on the front lines of port construction: Chinese enterprises help Tanzania train local technical talent",
+      "topics": [
+        "发展与援助",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "5459675f5396d81c8421",
+      "translation": "North Korea: Japan's revision of its security strategy again reveals aggressive intentions and seriously challenges regional peace and stability",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4352244688e81b1b85cf",
+      "translation": "North Korean foreign ministry: Japan once again reveals dangerous aggressive intentions",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a1075422f1d67393a9bd",
+      "translation": "Train suddenly derails in Tokyo, Japan, injuring four people",
+      "topics": []
+    },
+    {
+      "id": "c9b8c87fac1e373e9362",
+      "translation": "'Watch 2026': China, Laos, Myanmar and Thailand hold a joint exercise in Jingha, China, to combat illegal and criminal activities in the Mekong River basin",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f8010a407c7c0a4bb264",
+      "translation": "Jilin Diary, Day Four: Gifts from the bitter cold",
+      "topics": []
+    },
+    {
+      "id": "e800f1792728e7bb9c04",
+      "translation": "Survey shows business conditions continue to improve for Chinese enterprises in Belgium",
+      "topics": [
+        "金融与投资",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "86dcff32a2effe2d618c",
+      "translation": "Final of the first 'Tell Egypt's Story in Chinese' Chinese-language tour guide competition for Egyptian university students held",
+      "topics": []
+    },
+    {
+      "id": "130326c48e4906e2f6e8",
+      "translation": "International perspectives: 'Japan should immediately stop actions that threaten regional peace and stability'",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "85967b91d34291c693a2",
+      "translation": "Chinese navy hospital ship Jixiang Fangzhou visits Kenya",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "1b3aa1cf8a5207f7f74e",
+      "translation": "Moscow: Dazzling lights usher in the New Year",
+      "topics": []
+    },
+    {
+      "id": "df681b91abcb4d1122c5",
+      "translation": "China continues to create a favorable environment for foreign enterprises",
+      "topics": [
+        "金融与投资",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "d16679009a5d18a87493",
+      "translation": "Why are international institutions optimistic about China's economy?",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "d8d08165b808226e0a77",
+      "translation": "Ambassador's notes: Working together to build a China-Egypt community with a shared future",
+      "topics": [
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "日本安保战略调整引发争议",
+      "summary": "日本反核团体要求政府撤回修订后的安保文件，朝鲜方面也对日本安保战略调整表示反对。",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ],
+      "ids": [
+        "ebf7fbc760bb404b6460",
+        "04bbb2bfc0c8b37c1237",
+        "5459675f5396d81c8421",
+        "4352244688e81b1b85cf",
+        "130326c48e4906e2f6e8"
+      ]
+    },
+    {
+      "name": "美以领导人首次会谈",
+      "summary": "特朗普与以色列新总理艾森科特举行首次会谈，讨论伊朗与加沙等有关议题。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "460ef2fd6491ac7f31c9",
+        "ade74bdbcc87ae7e3512"
+      ]
+    },
+    {
+      "name": "伊拉克就袭击事件开展外交接触",
+      "summary": "伊拉克总理与美国临时代办会面，商讨发生在伊拉克境内的袭击事件。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "f11bc1fd9c7c04e5547b"
+      ]
+    },
+    {
+      "name": "日本防卫预算增长",
+      "summary": "据报道，日本防卫预算将连续第十五年创下新高，涉及该国防务政策调整。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "3084a67ff5ec592b1dcc"
+      ]
+    },
+    {
+      "name": "中企参与坦桑尼亚港口建设与人才培养",
+      "summary": "据报道，中国企业在坦桑尼亚港口建设过程中协助培养本地技术人才。",
+      "topics": [
+        "发展与援助",
+        "金融与投资"
+      ],
+      "ids": [
+        "51c4ae13abee41e0732b"
+      ]
+    },
+    {
+      "name": "湄公河流域跨国执法合作",
+      "summary": "中国、老挝、缅甸、泰国举行联合演练，推动湄公河流域打击违法犯罪的合作。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "c9b8c87fac1e373e9362"
+      ]
+    },
+    {
+      "name": "在比中资企业经营调查",
+      "summary": "一项调查显示，在比利时经营的中国投资企业经营状况正在持续改善。",
+      "topics": [
+        "金融与投资",
+        "国际贸易"
+      ],
+      "ids": [
+        "e800f1792728e7bb9c04"
+      ]
+    },
+    {
+      "name": "中国医院船访问肯尼亚",
+      "summary": "据报道，中国海军医院船访问肯尼亚，属于两国交流与相关合作活动。",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ],
+      "ids": [
+        "85967b91d34291c693a2"
+      ]
+    },
+    {
+      "name": "中埃关系建设",
+      "summary": "中国驻外大使发表随笔，提出携手推进中国与埃及命运共同体建设。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "d8d08165b808226e0a77"
+      ]
+    }
+  ]
+}
