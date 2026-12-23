@@ -1,0 +1,22 @@
+{
+  "batch": "76c82818fa0290c19593",
+  "records": [
+    {
+      "id": "dc7594de2a3502c0a743",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美",
+        "中东"
+      ],
+      "countries": [
+        "US=American"
+      ],
+      "kind": 0
+    }
+  ]
+}
