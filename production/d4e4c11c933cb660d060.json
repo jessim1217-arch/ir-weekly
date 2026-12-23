@@ -1,0 +1,96 @@
+{
+  "batch": "d4e4c11c933cb660d060",
+  "records": [
+    {
+      "id": "27aded5be5b2166b948e",
+      "topics": [
+        "法律与司法",
+        "军事议题",
+        "人权与人道事务"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "2ec44a961b9706045b25",
+      "topics": [
+        "大国关系",
+        "国际贸易",
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美",
+        "东亚"
+      ],
+      "countries": [
+        "US=U.S.",
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "d7d92d1d17327f5e375e",
+      "topics": [
+        "政治经济与产业",
+        "经济安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "29490009df2e9b9936a1",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "GB=UK"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "b1100cf6b032eb2c5528",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "ES=Spain"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "a5e370f14114ef9c65e4",
+      "topics": [
+        "军事议题",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
