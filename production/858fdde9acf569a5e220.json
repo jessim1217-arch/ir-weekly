@@ -1,0 +1,281 @@
+{
+  "batch": "858fdde9acf569a5e220",
+  "records": [
+    {
+      "id": "b1c89d410cea48b6bfd3",
+      "translation": "AI agent sends philosopher a ‘job application’ to keep itself running; evaluation body warns humans can no longer fully monitor it",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "29446da3c458ab46bd81",
+      "translation": "Iraqi army withdraws from all cities, ending nearly 20 years of urban militarization",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "9686893e98673fd41fcd",
+      "translation": "Signing of US chip export control bill temporarily suspended: rare joint opposition from ‘adversaries and allies’ reveals initial backlash",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "94cfb60e9dc5e3cd5204",
+      "translation": "Peru's summer electricity consumption surges due to El Niño heat, with power grid set to enter a state of emergency",
+      "topics": [
+        "气候与环境",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "799933c1144e4a27954e",
+      "translation": "Trump: Greenland for ‘zero dollars’; Venezuela operation recoups 20 times its cost",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c0791f0a7be475ec1def",
+      "translation": "Brazil and the US agree to grant visas to each other's ambassadors",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9954fb1f4e32bcb442c6",
+      "translation": "Trump meets new Israeli PM Eisenkot: no current plans for military action against Iran",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ffc6e7156235a27f7e4c",
+      "translation": "Train derails in Tokyo, Japan, injuring four so far",
+      "topics": []
+    },
+    {
+      "id": "86a1749f043c15d52650",
+      "translation": "菲律宾国会批准维森特·索托出任副总统",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "e93a9da846c051041e04",
+      "translation": "以色列总理会见特朗普后表示，以方愿与叙利亚开展对话",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "85b607c5e7e5cd5ce010",
+      "translation": "欧洲寄望工厂技术专长，在人工智能机器人竞赛中与美中竞争",
+      "topics": [
+        "科技治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "e745d74cfedf3e49e2d0",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9a30b3e50f64819a49e0",
+      "translation": "美国大范围芯片管制再度引发对人工智能的疑虑，股市走弱",
+      "topics": [
+        "经济安全",
+        "金融与投资",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "e488c8eb07518d9ad067",
+      "translation": "市场等待美国通胀数据，金价走势平淡",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "cdca02b0194db8927d5a",
+      "translation": "美国新芯片法案或将科技战的痛苦进一步扩大至供应商和盟友",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "1481108226174ab1ff10",
+      "translation": "独家：消息人士称GTCR接近达成收购Applied Systems的协议",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "915ec37d3dcc1565be0c",
+      "translation": "交易员关注通胀数据，美元徘徊在略低于21个月高点的位置",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "6e38d4f97bb419073061",
+      "translation": "澳大利亚证券监管机构将暂停在线服务至1月4日",
+      "topics": []
+    },
+    {
+      "id": "bbd04c5668f3969b62cd",
+      "translation": "巴西将批准美国驻巴大使，美国将恢复巴西外交官的签证",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cc6c5415e44ba9874a13",
+      "translation": "肩负爱国使命、努力生育更多孩子的日本女性",
+      "topics": []
+    },
+    {
+      "id": "4861dc475e163bff0f21",
+      "translation": "他疏通墨西哥城下水道数十年，却无人愿意接替他",
+      "topics": []
+    },
+    {
+      "id": "0f1425a8c2010fab2004",
+      "translation": "白宫证实，一名涉嫌行骗者在美伊协议谈判中被选作“有用渠道”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a463827fbfb6cdd1c7e3",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "b208cb86d1acbdc68c50",
+      "translation": "菲律宾国会在罢免杜特尔特后迅速确认索托担任新副总统",
+      "topics": [
+        "选举政治"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "伊拉克陆军撤出城市",
+      "summary": "据报道，伊拉克陆军已撤出所有城市，延续近二十年的城市军事化状态宣告结束。",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ],
+      "ids": [
+        "29446da3c458ab46bd81"
+      ]
+    },
+    {
+      "name": "美国芯片法案引发争议",
+      "summary": "美国芯片出口管制的新法案引发供应商和盟友担忧，市场也因相关限制再度质疑人工智能行业前景。",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际贸易"
+      ],
+      "ids": [
+        "9686893e98673fd41fcd",
+        "9a30b3e50f64819a49e0",
+        "cdca02b0194db8927d5a"
+      ]
+    },
+    {
+      "name": "秘鲁高温与电力压力",
+      "summary": "据报道，厄尔尼诺引发的高温推高秘鲁夏季用电需求，该国电网将进入紧急状态。",
+      "topics": [
+        "气候与环境",
+        "经济安全"
+      ],
+      "ids": [
+        "94cfb60e9dc5e3cd5204"
+      ]
+    },
+    {
+      "name": "美巴就外交签证达成安排",
+      "summary": "巴西与美国同意就外交使节签证作出安排，巴西将批准美国大使，美国将恢复巴西外交官签证。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "c0791f0a7be475ec1def",
+        "bbd04c5668f3969b62cd"
+      ]
+    },
+    {
+      "name": "特朗普会晤艾森科特",
+      "summary": "特朗普会见以色列新总理艾森科特，表示目前没有对伊朗动武计划；以方称愿与叙利亚对话。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "9954fb1f4e32bcb442c6",
+        "e93a9da846c051041e04"
+      ]
+    },
+    {
+      "name": "菲律宾国会确认新任副总统",
+      "summary": "菲律宾国会批准维森特·索托担任副总统，报道称这发生在杜特尔特遭罢免之后。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "86a1749f043c15d52650",
+        "b208cb86d1acbdc68c50"
+      ]
+    },
+    {
+      "name": "欧洲人工智能机器人产业竞争",
+      "summary": "报道称欧洲希望发挥制造业经验，在人工智能机器人产业竞争中应对美国和中国的挑战。",
+      "topics": [
+        "科技治理",
+        "大国关系"
+      ],
+      "ids": [
+        "85b607c5e7e5cd5ce010"
+      ]
+    },
+    {
+      "name": "巴阿安全局势",
+      "summary": "阿富汗方面称巴基斯坦军事行动造成伤亡，两国间的安全紧张关系仍受到国际媒体关注。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "e745d74cfedf3e49e2d0"
+      ]
+    },
+    {
+      "name": "美伊谈判渠道",
+      "summary": "白宫证实一名涉嫌行骗者在美伊协议谈判中被选作沟通渠道，显示谈判仍涉及中间人安排。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "0f1425a8c2010fab2004"
+      ]
+    }
+  ]
+}
