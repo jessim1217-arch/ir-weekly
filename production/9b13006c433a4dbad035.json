@@ -1,0 +1,277 @@
+{
+  "batch": "9b13006c433a4dbad035",
+  "records": [
+    {
+      "id": "cf24ccb7152d5ec0617b",
+      "translation": "关于美国红十字会华盛顿总部大楼的五个事实",
+      "topics": []
+    },
+    {
+      "id": "710b853ed1d2a70c720b",
+      "translation": "法院限制得克萨斯州针对泰诺被指存在自闭症风险的诉讼",
+      "topics": []
+    },
+    {
+      "id": "ef1e4f5b18022c9e9226",
+      "translation": "被问及是否签署人工智能芯片出口管制法案时，特朗普称“我们拭目以待”",
+      "topics": [
+        "科技治理",
+        "经济安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "36959e07819f9d0226d3",
+      "translation": "内塔尼亚胡在以色列街头及美国媒体上推动推翻新政府",
+      "topics": [
+        "选举政治",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "74b952dd93fb93166e0a",
+      "topics": [
+        "科技治理",
+        "国际安全",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "f3670cc605c190db9cfa",
+      "translation": "人工智能对抗一种致命疾病",
+      "topics": []
+    },
+    {
+      "id": "5231286e72d1f585df55",
+      "topics": [
+        "科技治理",
+        "国际安全",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "7088272f5c55edbb1028",
+      "translation": "与艾森科特会谈后，特朗普称目前没有针对伊朗的立即计划，两国领导人谈及以色列动荡局势",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3eccb812c01feabb6bc1",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e23230f3c483960a4974",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9e04f00992dc279d05e4",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "63b79a3e660f5a70c807",
+      "translation": "厄瓜多尔军方在加拉帕戈斯群岛附近查获一艘载有近两吨可卡因的渔船",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f9417704f9eef33068c8",
+      "translation": "Foreign media: Vicente Sotto becomes vice president of the Philippines",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "258e01f146cdd2b33da0",
+      "translation": "Births in South Korea increased by 13.9% year-on-year in the first ten months of 2026",
+      "topics": []
+    },
+    {
+      "id": "49133635f4b38e86dfc9",
+      "translation": "2027 New Year gala for Chinese students and scholars in South Korea held in Seoul",
+      "topics": []
+    },
+    {
+      "id": "4f7a633d7a42471d4443",
+      "translation": "Working together to build Brazilian studies with Chinese characteristics: China Brazil Studies Network launched in Beijing",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f582f2b153a4484efab0",
+      "translation": "Risk of eruption of Kanlaon Volcano in the Philippines rises as alert level is raised to 3",
+      "topics": []
+    },
+    {
+      "id": "20624d68a4ead85d9f0d",
+      "translation": "World Meteorological Organization: El Niño expected to peak next January",
+      "topics": [
+        "气候与环境",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "8ee4f85657ee7595e153",
+      "translation": "Zelensky announces proposed candidates for Ukraine's ambassadors to the US, UK and France",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "647d0c0c83742a72b1f9",
+      "translation": "El Niño expected to shrink Peru's fishing industry by 40.5%, the largest decline in 54 years",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "cac6ecf2837aa2c101e7",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "6009159cd82aa3fbbc33",
+      "translation": "After call with Trump, Zelensky expects Ukraine to receive a new batch of air defence ammunition",
+      "topics": [
+        "外交政策",
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b4cff4b168fd4c398af5",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4e46f92d751e41c27836",
+      "translation": "Brazil formally apologizes for persecution of nine Chinese citizens under the military government in 1964",
+      "topics": [
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美国AI芯片出口管制法案",
+      "summary": "特朗普被问及是否会签署人工智能芯片出口管制法案时，仅表示还需观察。",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ],
+      "ids": [
+        "ef1e4f5b18022c9e9226"
+      ]
+    },
+    {
+      "name": "内塔尼亚胡反对以色列新政府",
+      "summary": "据媒体报道，内塔尼亚胡通过以色列国内活动和美国媒体表达反对新政府的立场。",
+      "topics": [
+        "选举政治",
+        "外交政策"
+      ],
+      "ids": [
+        "36959e07819f9d0226d3"
+      ]
+    },
+    {
+      "name": "特朗普与艾森科特会谈",
+      "summary": "特朗普在与以色列领导人艾森科特会谈后表示，目前没有对伊朗采取行动的立即计划。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "7088272f5c55edbb1028"
+      ]
+    },
+    {
+      "name": "菲律宾副总统人选",
+      "summary": "据外媒报道，维森特·索托已成为菲律宾副总统，菲律宾政治领导层发生变化。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "f9417704f9eef33068c8"
+      ]
+    },
+    {
+      "name": "中巴研究交流",
+      "summary": "中国巴西研究网络在北京启动，相关活动提出共同建设具有中国特色的巴西研究。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "4f7a633d7a42471d4443"
+      ]
+    },
+    {
+      "name": "世气组织发布厄尔尼诺预期",
+      "summary": "世界气象组织预计厄尔尼诺现象将在明年一月达到峰值，涉及全球气候变化预期。",
+      "topics": [
+        "气候与环境",
+        "国际组织"
+      ],
+      "ids": [
+        "20624d68a4ead85d9f0d"
+      ]
+    },
+    {
+      "name": "乌克兰驻外使节拟任人选",
+      "summary": "泽连斯基公布了乌克兰驻美国、英国和法国三国大使的拟任人选。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "8ee4f85657ee7595e153"
+      ]
+    },
+    {
+      "name": "厄尔尼诺影响秘鲁渔业",
+      "summary": "受厄尔尼诺影响，秘鲁渔业预计萎缩百分之四十点五，或创五十四年来最大跌幅。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "647d0c0c83742a72b1f9"
+      ]
+    },
+    {
+      "name": "乌克兰对美国援助的预期",
+      "summary": "泽连斯基与特朗普通话后，表示预计乌克兰将获得新一批美国防务援助。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "6009159cd82aa3fbbc33"
+      ]
+    },
+    {
+      "name": "巴西就历史迫害事件向中国公民道歉",
+      "summary": "巴西正式就一九六四年军政府时期九名中国公民遭受迫害一事作出道歉。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "4e46f92d751e41c27836"
+      ]
+    }
+  ]
+}
