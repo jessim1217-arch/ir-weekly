@@ -1,0 +1,294 @@
+{
+  "batch": "07cce0dcd0201213571c",
+  "records": [
+    {
+      "id": "504e2ed850a92cce76de",
+      "translation": "联邦监控视频或能揭示边境死亡事件的真相，但地方调查人员看不到这些视频。",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "cc16b6776479f6289e6f",
+      "translation": "Japanese scholar: The government's remilitarization is spreading across multiple spheres",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d77a5ca6971f52289891",
+      "translation": "Tighter US chip export controls do more harm than good",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "14c46c7ec93ffd25c424",
+      "translation": "Japanese anti-nuclear groups demand the government immediately withdraw the revised three security documents",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "6293c4eab6ee304edd9e",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "5c5a0ff4e10eb29e51d4",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e059f9380e7739a36360",
+      "translation": "Iran's supreme leader commemorates Khamenei on Iranian Father's Day",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1bd820448259b1284573",
+      "translation": "UN General Assembly appoints Catherine Pollard as acting secretary-general, making her the first woman to lead the United Nations",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "bc0ad28d940a50f5bc21",
+      "translation": "Russian Defense Ministry announces temporary ceasefire from the 24th to the 26th across the special military operation front",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "eb8bbf92ca13d85322a4",
+      "translation": "120 million yen stolen in broad daylight! Japan hit by a series of major street robberies",
+      "topics": []
+    },
+    {
+      "id": "4629debeaebad00b4c7c",
+      "translation": "UN General Assembly formally appoints UN Under-Secretary-General Pollard as acting secretary-general",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "f6188d3cdddad02bd5b9",
+      "translation": "French authorities move voting dates for the 2027 presidential election forward by one week",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "3a5b3adf52e9de9acfb4",
+      "translation": "Leading Greater BRICS Cooperation Toward a Better Future",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "c65add0bcb7656523f91",
+      "translation": "From Rice Fields to Streetlights: China–Indonesia Local Cooperation Illuminates Rural Bali",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "efded7927c0fc115a757",
+      "translation": "Kenya declares the end of the current Ebola outbreak",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "ea09d8eb60569c0cfa85",
+      "translation": "This year, how the world came to understand Chinese modernization",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "2c91d1365a24cd0fa8ab",
+      "translation": "Global food systems urgently need greater resilience to risks",
+      "topics": [
+        "全球治理",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "54197e82ced7690a0da3",
+      "translation": "Wanghai Tower: Looking Ahead to China's BRICS Year from Three Perspectives",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "8e992efa0dadaa72f9a3",
+      "translation": "World Meteorological Organization: Current El Niño Intensity Approaches Its Peak",
+      "topics": [
+        "全球治理",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "73d3ab6f64065f969ff2",
+      "translation": "How elections in several European countries are affecting the EU landscape",
+      "topics": [
+        "选举政治",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "65508fc56a25cfaab999",
+      "translation": "Japanese ruling bloc's push for legislation to cut parliamentary seats raises concerns",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "1b2369aed22e8b05a9c4",
+      "translation": "Eizenkot's first visit to the United States: How will US–Israel relations adjust?",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "1d1f6a720afccfebcaac",
+      "translation": "A change of government leaves Israel's Arabs facing new difficulties",
+      "topics": []
+    },
+    {
+      "id": "887b92c85a51b6f76fb0",
+      "translation": "Malaysian Defense Minister Khaled announces he will resign",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "联合国任命代理秘书长",
+      "summary": "联合国大会正式任命联合国副秘书长凯瑟琳·波拉德为代理秘书长，报道指出她是首位领导联合国的女性。",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ],
+      "ids": [
+        "1bd820448259b1284573",
+        "4629debeaebad00b4c7c"
+      ]
+    },
+    {
+      "name": "俄方宣布节日期间暂时停火",
+      "summary": "俄罗斯国防部宣布将于二十四日至二十六日实施临时停火，实际执行情况尚待观察。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "bc0ad28d940a50f5bc21"
+      ]
+    },
+    {
+      "name": "法国调整总统选举日期",
+      "summary": "法国官方决定将二〇二七年总统选举投票日期提前一周，调整涉及下一届总统选举的安排。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "f6188d3cdddad02bd5b9"
+      ]
+    },
+    {
+      "name": "日本反核团体要求撤回新版安保文件",
+      "summary": "日本反核团体要求政府立即撤回新版三份安保文件，表明国内存在针对相关安全政策的反对意见。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "14c46c7ec93ffd25c424"
+      ]
+    },
+    {
+      "name": "中国驻日本使馆遇袭案宣判",
+      "summary": "据报道，中国驻日本使馆遇袭案被告被判处十八个月监禁，此案涉及外交机构安全。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "6293c4eab6ee304edd9e",
+        "5c5a0ff4e10eb29e51d4"
+      ]
+    },
+    {
+      "name": "中印尼地方合作",
+      "summary": "中印尼地方合作项目涉及巴厘乡村的农业及路灯建设，报道关注其对当地乡村发展的作用。",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ],
+      "ids": [
+        "c65add0bcb7656523f91"
+      ]
+    },
+    {
+      "name": "肯尼亚宣布结束本轮埃博拉疫情",
+      "summary": "肯尼亚宣布本轮埃博拉疫情结束，报道未提供更多疫情数据和后续防控安排。",
+      "topics": [
+        "全球治理"
+      ],
+      "ids": [
+        "efded7927c0fc115a757"
+      ]
+    },
+    {
+      "name": "世界气象组织通报厄尔尼诺强度",
+      "summary": "世界气象组织表示本轮厄尔尼诺强度接近峰值，报道未提供未来强度变化的具体预测。",
+      "topics": [
+        "气候与环境",
+        "全球治理"
+      ],
+      "ids": [
+        "8e992efa0dadaa72f9a3"
+      ]
+    },
+    {
+      "name": "马来西亚防长宣布辞职",
+      "summary": "马来西亚国防部长哈立德宣布将辞去职务，报道暂未说明辞职后的人事安排。",
+      "topics": [
+        "军事议题"
+      ],
+      "ids": [
+        "887b92c85a51b6f76fb0"
+      ]
+    },
+    {
+      "name": "日本执政阵营推动席位削减立法",
+      "summary": "日本执政阵营强力推动涉及削减议席的相关法案，报道指出此举已经引发担忧。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "65508fc56a25cfaab999"
+      ]
+    }
+  ]
+}
