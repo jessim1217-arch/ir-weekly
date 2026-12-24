@@ -1,0 +1,69 @@
+{
+  "batch": "a2212c0a1da062b61dbc",
+  "records": [
+    {
+      "id": "5ba8efdc16fe8ae11513",
+      "status": "unavailable"
+    },
+    {
+      "id": "2df64cefa411ec20859c",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/human-salvage/BBBCA56F5061E0064435BE42D3777377",
+      "date": "2026-10-20",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "人的救治：第二次世界大战中的军人、平民与精神医学",
+      "summary": "本书以第二次世界大战中的精神医学为研究对象，将军人和平民的心理困境纳入同一历史视野。作者指出，战争中的医疗体制重视如何在群体层面应对精神创伤，揭示了个体痛苦与制度需求的紧张关系，并讨论战争经验对战后精神医学的长期影响。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "24fdbb736be074c22a33",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63468",
+      "date": "2026-10-06",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系"
+      ],
+      "translation": "印度教徒、穆斯林与群体认同：对全球和平建设的启示",
+      "summary": "作者通过南亚穆斯林作家对罗摩的叙事，研究宗教少数群体如何表达包容性的社会认同。在文化精神医学与社会心理学的基础上，本书提出分析少数群体文本的方法，比较不同群体对于共同身份的理解，为缓解多数与少数群体冲突提供启示。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "3982a73d6b95b9175be2",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112245262/html",
+      "date": "2026-10-05",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "巴托里时刻：中欧的治国方略、宗教、社会与文化",
+      "summary": "本书通过跨国与跨学科研究重新考察斯特凡·巴托里在特兰西瓦尼亚和波兰立陶宛联邦的统治。各章涉及行政、司法、财政、宗教政治和外交，讨论多元社会中君权如何形成，以及宗教多样性、政治文化与中欧地区联系如何塑造早期现代国家治理。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "f77dab4e92ddf251fc24",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691268446/computing-in-the-age-of-decolonization-pdf",
+      "date": "2026-02-24",
+      "edition": "正式出版",
+      "subjects": [
+        "国际政治经济学",
+        "国际关系史"
+      ],
+      "translation": "去殖民化时代的计算技术：印度失落的技术革命",
+      "summary": "本书追溯印度独立后至二十世纪八十年代建立自主计算产业的尝试，考察科研机构及政策选择如何受到冷战格局、国际贸易结构和跨国资本影响。作者将印度计算机产业的发展道路置于殖民遗产之中，说明技术主权还取决于经济与社会制度的变革。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a280005a6671221a2d83",
+      "status": "unavailable"
+    }
+  ]
+}
