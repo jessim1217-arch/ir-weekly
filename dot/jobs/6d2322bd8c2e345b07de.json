@@ -1,0 +1,319 @@
+{
+ "batch": "6d2322bd8c2e345b07de",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM",
+   "id": "59a878ee2e60564946c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nigerian appeals court upholds annulment of Atiku's presidential nomination",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEExd2NueUdhTzNjMnNVdkJKOGF0UUNPTmc1blZDVkdSTDV2RTlJQ1cyVFlEOGoyMDFaLVVnbEFGb2ZmUXh5eFNTN0JsOGg4X3NGZk1DQkdFUzVOalJnNjN5c2JpeG80QXQyRGdDR0hHd0xfV2o2cFVtb3FWQnZlM1ZHREFSSDQ4d19ObkJxU1RXMkF3VUo0ZkNmUnc1OWNXVEFiSndMdXBrWlpOX19hOXNZUjZmUEs5YkNrSw",
+   "id": "f10ae02eb2c2d99a9aa8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3k3ampaRmFQX1gxN1N2M0Q2cjNNRldGNVpFaXlpTDUtQVNfWFZLQ1NoY1NqbFZ6WlJpQkJWQUZ2NU9nVjAxbjhjSU1HNVJBVmRidUVPTmlUbklJQjhnVmNHUXJMeDRnY1I0ejczYVJad0owU255V1k2eGZHR2lxbF9lZnVrNnhwWG1EbjZFbFd6T2JoLS04N2Y2R25wbVN1RExqQmJiSHBsT3FvdTZuekVaeXpISWRMOXlnVlJMU1dWdw",
+   "id": "c905a01b59bc631f53b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnRvZ0g5TUt1bHpPUFRsLW5uMEFWby1nV2liZ1FPOGhSN2JZdVVTeW4tR3I5ZEpReC1QUUR3QTY3SU9nWHJ5dlFVcTVERDNLWElYalc1YmRBTU12QUVfRXIzVFJYR19uMmhHblFjcHZ4Q01PMklBREtjMjI2NnhsMGpCYkc5Q2V0V3FyX1A3YWdSd1JNb0RCMGh4OEdTeWtmMks0eWxONVFmUE51bkkwNTVEaVU5eGxqaVNGbWl3",
+   "id": "e500631d13dc5529bb09",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw",
+   "id": "a69594a6cd290f1e5cd7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US excludes Canadian military from two exercises, general tells CBC News",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdjhxTW9WSE5VY0hCMnY0Z09LcTVwSjdWdVE2WXJyTjNoWE5MRXhUSk1JdHBHb1ktUTM5MXZtTFNpc3c1Y0Z1enpiWmdyTVc3bFJNdnVSTkRjMHhldVplbi1hTXJjWDd0MnpkZER3bXdZMGdJN3NmMjRfN0c3NzJfV0RZQV9vT0p1b3AtVk9kemg0S3lHNWtQeGdUZENKbkEtX2h6RXEydGVucHBlX2l5NDlGRmJ0TXhj",
+   "id": "02b3a88d214b81fb4ca2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "France advances 2027 presidential election by a week",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE",
+   "id": "5f9448064dba50fb7c43",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump lauds Clint Eastwood's conservative politics after actor's death",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaTBpWWQ3X01OQ2FqRE40V1ZBT2U2bTIzU19QS1dZMk1mVzYyRENscnFoRWVnaHp3cXRLX3hUNVhGd05TNWNjNHBadzUycExxMXplbHBRVXMyRGt6QjMwZmM0VVI4cldrclQyTzdrSjNEQTE2aE9xd05hdW9uWlB1cnkyazFCU0NXWVVqU1NISW1GZVpQUkRHQkN2blhOS005YW1VeHpVazZjYi14M0IxNk1DVQ",
+   "id": "db8f0b9ff6b99cc714c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmpkNmVHUDV1Q0hwZVFaTGRBNXNsU3pFdXItWnNabld4a213UGhoN2twZGhtZEdGeFhieFJPVVpnd1p6ZzRJSVNUXzlSQ1h0SG42cWt5T3hDY2N0TFVjMHpGVmNmQkFDU2lER3VRRU1sOXcwd2JweFpLNzJQNGNHdzlOUkNVUks5QjB1WFM1WnhkWmREWmRiSk1wN2xYZmUzbVdUeG9sTHZEQjVvNDI2WXRtZHlYVmlWOGUwbnVmSQ",
+   "id": "ea7a07ba7912441a8e4d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US rare earth miners rally after Reuters report on China export curbs",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS21PdS0zUDRIelFtYjdkTHN3eWhfT09qVTc5SmJiNzNRS2tYbjI4cnpZUUg3NWpNVXcxb1JrQW1tN1hEdFA2dDZfUlFpMDdYOTZVUmt3TkJMbzV6VzVFd2dPZGN6MGpncGpwc3BtWFZRTkZjWDdKYUNOUTFMNWR1VlBwN0NFYjdEbnFXRm5yWE1tQmZhRlVBaTN2anpPVGJuNElBVlQzTkNfem9EVER3STdBeDc",
+   "id": "58e4f73d22acb74e945e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Afghanistan says it carried out airstrikes in northern Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw",
+   "id": "17306b325e7fc9f88005",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+   "id": "f0591ce67a7a597bde97",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+   "id": "b87827e0486540d07e7b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
+   "id": "0c63ce6a3ae8683d944e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "10 Historic Days",
+   "url": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
+   "id": "2d92664652f576dd18b4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
+   "url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
+   "id": "c9eb3e967801de75c726",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
+   "url": "https://www.foxnews.com/world/mysterious-killing-iranian-scientist-puts-tehrans-suspected-chemical-weapons-program-spotlight",
+   "id": "6b47a9634ae7fdfb535b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+   "url": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
+   "id": "832e64f2163a50190fbe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+   "url": "https://www.foxnews.com/world/taliban-provides-proof-american-death-years-denying-knowledge-fate",
+   "id": "1a0af53a85282abb5c97",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Mexico says it took back a tourist town from a cartel. Its residents tell a different story",
+   "url": "https://abcnews.com/International/wireStory/mexico-back-tourist-town-cartel-residents-story-139153704",
+   "id": "ca985c364c2186f6b774",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "French government moves presidential election up 1 week after candidates complain",
+   "url": "https://abcnews.com/International/wireStory/french-government-moves-presidential-election-1-week-after-139150820",
+   "id": "228724a009a4c2df2636",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+   "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
+   "id": "525b4319b63833ae19fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "See the data behind our investigation of deaths at the border",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEJwV1J6M2d0WG1kN2RQVXl2UDhvQkFXSEIyRzFYTjgyZkQ3TVJQRXBMTV95NDdaY2VHd3ZrUHkxMDhVWE5fbHAtMGRCU09LQ1hFdG40cTE0WjU0NXZNODhkenBHWW5tVVZKZDR2eXZRNDRJSE9KaVNBOFg5MHZBUTVFbEZ6WDVMRFZ1MGRRWmVFaTFEWlRNS1o3ZkJDY0Rpc2VkazhSVEpNMzExaHAyNHo5b18",
+   "id": "3a7f7765cb206991704d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "The problem with crop-based jet fuel",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ0pxY3ZrS2M0UHdWX0pSWmQweVc2OFI5NG5TSk15Qi1acF9qcm94YlJ2RXdyQXA3SmFLblhvcmNNWkVEd0U4dUpaVFpoMWlBOXlwc0pUOHZqc3JPQ014eVh4ZDlRQ1A3bDdZTTVXc3dPdUNYRXhBMGlnR1Vab29ndHlB0gGHAUFVX3lxTE1mOUtSMm9UdzdJb2o5Yl82aUt4eElBWXFqWXgyM3BaYkdsVjZsMkppaHk4aWE1NWNlaDZaY3VJV25aWE9BUDlFazVUdHpycXk4Z21USm0yd1ZYUkpKMW5uT0J2aFMxUmlpazNxaE4zalE1bmR6eFlQZHdTZGlZVkV4QUliUXVUMA",
+   "id": "d915f9a97f5b19b3b084",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-24T17:13+08:00"
+}

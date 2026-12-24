@@ -1,0 +1,85 @@
+{
+ "batch": "7073cc49df3ff324ad11",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄方：若乌方违反节日停火，俄将作“大规模回应”",
+   "url": "https://www.news.cn/world/20261223/818f3a9712b9481e8a8fa95bba65dfc7/c.html",
+   "id": "f957812f7cd11a5877a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "国际观察丨艾森科特首访美国，美以关系如何调整",
+   "url": "https://www.news.cn/world/20261223/5514ec49ec3a470b9b036d3107d158a9/c.html",
+   "id": "53077828beeb9cc2dee2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中东战地手记丨政府更迭，以色列阿拉伯人陷入新困境",
+   "url": "https://www.news.cn/world/20261223/13f1c531a28d4db096a38a6688228ac9/c.html",
+   "id": "b60dba257d2bc9df8db8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧盟向匈牙利拨付约100亿欧元解冻资金",
+   "url": "https://www.news.cn/world/20261223/badd6d3f8ff548918f91c2331f61c1e2/c.html",
+   "id": "9015b11ed29c99e1c745",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "印度：正式将主席国席位移交中国",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsbGZPS3dfMDMzNVdiWDNvQWdWdVNZbHVDOVI4YWlJUXdsb1RaYlBnbnVXemxQYXR4TzdaQk1MdkhNbVVCWklQNndETTBybEwwekFYNGNha21MTTNIaHpYN0h1Y0ZWU2duYnBpYzdFbzV6Wmc",
+   "id": "c7e8223f1391e20bc685",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aZjdCMDBWa3BiSVFjb2hYczZISk5vY2lwejl6WVhVY09XcWpyRG84Rmo1elNUSDBqbnEzc0FiT2V2RUlIc2wzQkpTdlA3eGdzdjN3RUIyUFVJVFFSdlIyaUc3UndRZlFLeU5RMGVDcFFqaEE",
+   "id": "5acb6677479599208d44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-24T17:13+08:00"
+}

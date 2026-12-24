@@ -1,0 +1,319 @@
+{
+ "batch": "71645d2681f788345159",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "联大任命联合国副秘书长波拉德为代理秘书长",
+   "url": "https://www.news.cn/world/20261224/d5658de6f8eb4057b12a90d79b59e5c1/c.html",
+   "id": "45f5f4d7d3ce0ea8c62d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国11月个人消费支出价格指数涨幅维持在高位",
+   "url": "https://www.news.cn/world/20261224/84ad3ef9ef964c3aa72f31f178916bf5/c.html",
+   "id": "9aba53df4414e9d85238",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "肯尼亚宣布本轮埃博拉疫情结束",
+   "url": "https://www.news.cn/world/20261224/048a8d2d8a424ec4b06da2f9a9452b5b/c.html",
+   "id": "2f2a8ed778672ed44353",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "刚果（金）总统赞赏中方为金沙萨环线公路项目所作努力",
+   "url": "https://www.news.cn/world/20261224/2f2cc3705f25404190d4d0272639c114/c.html",
+   "id": "a07183472a439196aa53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄罗斯宣布24日至26日特别军事行动全线临时停火",
+   "url": "https://www.news.cn/world/20261224/c218e6140a934d2ba1b5c4f939fb1fac/c.html",
+   "id": "cedc3a9d6d0c9a75f9f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷爆炸",
+   "url": "https://www.news.cn/world/20261224/f1ba707a8f4e46ae953182f524a5ae61/c.html",
+   "id": "245ae563e18dd9caaa99",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "阿富汗称对巴基斯坦实施报复性空袭 摧毁目标内约有60人",
+   "url": "https://www.news.cn/world/20261224/caa415c398ee4fd78f1a0281ca093719/c.html",
+   "id": "0974fc2e2a6d6b662998",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "乌拉圭将于2027年1月1日起对中国公民免签",
+   "url": "https://www.news.cn/world/20261224/fb286180ecf540b790e809cf2609303e/c.html",
+   "id": "61d2c2a8d9e6298ab4b5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本执政阵营强推削减议席相关法案引担忧",
+   "url": "https://www.news.cn/world/20261224/a26a9ff0eb7744b8b69ae552cb36caeb/c.html",
+   "id": "8192fbd01b1dd9c15c09",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "芬兰称在东部边境领空击落一个不明飞行物",
+   "url": "https://www.news.cn/world/20261224/863f5872af714c7e934ed6e2096d8a07/c.html",
+   "id": "e6c5b7efaf0f1026cc4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "秘鲁泥石流冲击公路死亡人数升至54人",
+   "url": "https://www.news.cn/world/20261224/5f6430a9833e49109b80050214637172/c.html",
+   "id": "74adea7bec6a1661cee5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "泽连斯基：俄军对乌克兰发动大规模袭击",
+   "url": "https://news.cctv.com/2026/12/24/ARTI5avqnZhZhiBNruhGOx8g261224.shtml",
+   "id": "1493181b924da134831b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US and China agree to extend trade truce by six months",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+   "id": "0544536dd5ac507dc795",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+   "id": "194fe952790bc413c6f0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+   "id": "1b40e0cdbebb937bc51e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o",
+   "id": "88ef3a32ff344a8f2348",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+   "id": "cfdcc518d5ee09b09f3e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+   "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
+   "id": "00d9e6fc42cfb0cce4ba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "The doctor taking on India's healthcare giants to save children",
+   "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo",
+   "id": "b4c0e20954c3d9e6780e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+   "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees",
+   "id": "763b6ceb7e06472b50a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead",
+   "id": "591cd4ea37ab1ceef884",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+   "id": "5e401ad0e0868c0f1e3c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
+   "id": "3f0be0a062c9a3d526d5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+   "id": "05878a65e291bd012936",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-24T17:13+08:00"
+}

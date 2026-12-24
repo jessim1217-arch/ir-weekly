@@ -1,0 +1,319 @@
+{
+ "batch": "6176477566712e5b3c3c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "戴丽婷",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xZDMzVGlCOXNvMEVtSWJhdUprbmpVRV9aRHhIS1gtM1ZxUkZzbFFoaFl5TGN4TFFrWE00eFZ4UVhKSmRtbG5jVEpWdFJuNVg2",
+   "id": "0675f9d01aef0c4e2377",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "持刀侵闯中国驻日使馆凶犯被判刑18个月，缓刑四年",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oQ1dON2RJRy1MelV1VlhmU2tVSDFITVpNaWg3dENVRHlJME1rWDRQNmxSTXFwNlBteUNuamFoQ0lUb1VFTW42X2FBWUJxaHpKdEZQZEQ3RW5KSzJhWi1kT0VTeXdCcEVyR1JPREVFZEJrM1E",
+   "id": "ef191fc561b9b06f3e26",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "网传iCAR车身撞击后被撕裂，奇瑞：图片不实，或为AI造假",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ud1ZhejZOUmFEQTNuQ2RsODV6Z29OU1ljV0VrcTNpUjZvWUtrajJybjVCWlpMNTlYUzRYNEtQcHc5eVJDMW9MNWU0WGlKLU9XVnpNb0FyMG9kRVBodW9SeHlR",
+   "id": "e0f3d87b7752fb6f2b9b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "邢善萍已任北京市政协党组书记，曾是山东最年轻省委常委",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlcXNkRUhwMHBuUGtTN1pqTmx0Rnh2czkxbUxPNnByX2dlQk1GaGhkYWlUM0lxNzZKY3pFMks5SS1zR2E1ajlFdWFxNjF4V1c1OHR1LVNmT09Ha2NxSUVNY3B6TzQ3UXE5UHZsZTVkUjdiM1JSYlE",
+   "id": "188a639772951c5c8d50",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本前自卫官被判18个月监禁，自称受“神明”指引持刀闯中国使馆",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34774596",
+   "id": "eb3380f4171982751c51",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗最高领袖在伊朗“父亲节”缅怀哈梅内伊",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34774590",
+   "id": "d1d37a86de393b847159",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁，缓刑4年",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34774448",
+   "id": "44a618a4fce0fac8c4f0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US, China to extend trade truce for six months despite chip tensions",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw",
+   "id": "2370bb8544eb3a339abf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UN appoints senior insider as caretaker chief after deadlock",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDZNN3B1a29yY01BLTcyZXJFa2NRaDgtSnc4ZUJDX3g0dF9YOWNsd3VBb0doQ29HamNmbExnZXJjR05hSzF6aC05dTl6Wl9tNUU4X0FmeUdmTkpJN2tIYzBkNE94bjdzeUtkRnJDTF9kQm4zRUowU0VjV0JSV0lWakRsTnlSTDRoVF96NHFHNkg2aWlKdDRjSG1ybzhLLVc3Y3BjNDRB",
+   "id": "140ee3c8b7ca89f61d0d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnl2YkR5M0JHVzZZLUl5VjZPb1FPR3BnODJoREI4LXlyMmFpa2VTYnBSblNZZUVDUkhqUDljSkVkWnFJdzZybHc4ZTg0bTFFRUhGNmhTb0NBa09MX1RqR2hxNHBoZG9TelVmUWIyOGNnZ2psbUxUdkFtUTdNSTBVS2ctTzFKdnVGdVh1N0UyMDk2dHpUSFBVMEpFRGwtd2ZITFpLU2ZnN3dDVUYxT1BUazRqZEN2cjFwTFFPUm1wUUN3MlNR",
+   "id": "4f916cc2f6d051c2f452",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "UN approves caretaker secretary-general after failing to pick a leader for the first time since 1961",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTdOT2pwWG5tYTI3Z0VMZ1U1LWR6NTd5OVdkWVBqaXVqdzBPVkxKSUNXZ3dWQ1k2bkdabHozMkJtZWVoTG1mbzRBblFfeGRIZmNCVWJZMG5RMm9oZEs2SDZtZVVrci0zaTdSdDU0MVA4TVJEemFlOXFPNk8wdDUxQ3J0TkY4aWlYR1lXTWJsTXZNaWdUNXZUNzFTQzJhZExwbWxnUmZFWXZ4NTg",
+   "id": "2eca8b5078e649d72ffa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+   "id": "08de37add74aba364486",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+   "url": "https://www.foxnews.com/world/trump-says-russia-ukraine-christmas-ceasefire-in-effect-now-calls-step-forward-toward-peace",
+   "id": "fad1e77d728fe17c1367",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
+   "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+   "id": "3baa694802b492720656",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Guinea-Bissau's transitional president pardons officers convicted of 2022 coup attempt",
+   "url": "https://abcnews.com/International/wireStory/guinea-bissaus-transitional-president-pardons-officers-convicted-2022-139156177",
+   "id": "cf01c1879e325e558df1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "What to know about the key Brazilian ministers shaping Lula’s next cabinet",
+   "url": "https://abcnews.com/International/wireStory/key-brazilian-ministers-shaping-lulas-cabinet-139156175",
+   "id": "bc48c4a9417d7987ec62",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Chemical plant explosion rips through northern China, leaving 5 missing",
+   "url": "https://abcnews.com/International/wireStory/chemical-plant-explosion-rips-northern-china-leaving-5-139157746",
+   "id": "0ff443a4dd4cb42840dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "重庆市原市长胡衡华被“双开”：私自阅看有严重政治问题的书籍",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqanJ0OFltWThLcGpodFVoVkFhUW9sNm9NVDNvc21XQ1drU2JMTUhVWmRwaDFITE4yc3ZKdFZXaURqb3pfRmRnZ3BuN2J0QThwSGNxc3UteFIybUZYY2dBdms0Wm45Zw",
+   "id": "bc63474821b9f8a874c2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "央行警示：别让征信报告替代风控判断",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EZVcwUnZwZERFa050M0NoUWNrcmY1T24zNmlPemZNZ3lGcEJCaUFuMmZ5aWthREtDVzd0RlIyaHFGMDV6MHZicldrTW1nODZOYmozaklzaGJFajFqQ3FkSWhqVHQ1M0ozT3c",
+   "id": "de0a7f360bfe77b0130d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "2027: The year of unfinished wars?",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0",
+   "id": "5d16b4f5d392411c0e0d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Spain's right takes charge of both houses of new parliament",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUs2eXlrSFFRcXk4Y2JoNU1ReHo2TTJfdE9UQXA5LWp4V2N0QzctekRycEN5S0pELWI1SmtzaHdJYkVrX3dVZmI3VEhHS0ptRjBaSTBZQ2RGaUxSNUZFZGJrZUZZNTlEVmV1djl0dGNmbzFXWHRfaE92eXQ2cmVSMEhQbjNIbWI4czF5X1NCckZSUnhkTTA2MGJn",
+   "id": "419a1d6d205cc0385119",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US third-quarter GDP growth unrevised at 4.3%",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB",
+   "id": "0822e61bced0d31eb6e0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Kuwait arrests two suspects over Islamic State, al Qaeda plots",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMkZneF9KaWFIeTB4ZGZSTFM3bVZfSU00b1NHWFVaTjIzY2lmdHY3bXcya1lWd281dEJneVdHdzR5UXI5R0ItUHJsRkpCaS1JTllGcm1zT0lkencxODdqeFRtSm1WSWFGYjVyWFItb0VNcGJCTGI4UjdFNE9jazJtc2JhZnVnZmdqLV9ILXhTYjNJQm5qVDEtbVR5QktacF9VRjZjemhHck9GQi0zdDVEeUoxaUFmZw",
+   "id": "9ed0617823ff63ceb3c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "列国鉴丨年终观察：欧洲多国选举如何影响欧盟棋盘",
+   "url": "https://www.news.cn/world/20261223/0cc6b79d3d124ea088c755c6fcf4c485/c.html",
+   "id": "10128165d9b81db2419d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-24T17:13+08:00"
+}

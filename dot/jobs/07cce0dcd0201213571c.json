@@ -1,0 +1,319 @@
+{
+ "batch": "07cce0dcd0201213571c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRFBYclRtYldmMWVUME9lQ3UyUzdJYzFMR3JUd2dfbnFLY21ObGhtalBzRGRPRDhqdXRqQWZoTjJOOUhXT3BZb05CMmpPQVRGVDM4ZUhTOFM4RXVqM2FybWRZTUN2Mkp4TTFLSDdSMTh0eGZVNVd3a2NGalZfNlcyckVXSUFIaGpKcGRDdnRSSVlud2dwa1NWSlhVUHllMzB1ZDROTGozYUFhTExLXzlIclpRbnhDRU8yTFdFR1dhQVhLMnd4VjdCWXJGMEVnSXpsckx3NWIxaUpib2x1cWtRejRDZDBfaHdwYzNnMVJqV3RoUHp3b1UwUU1oRnloajNYODd3YUtSbTdNRnlUT3BtRGZQazlRd9IBmwJBVV95cUxQck9NQUFYXy1Fb1VBbDk2TzltSWlHVjI0OV96UTRDZVY3VXFDMUw5V2JpZEVoS1BlejBKSTBuZm5SU2hkWnloU1E3ZTZmQ3VQc3cwblRLTEd5Vkx1V01SWXBqRi1XOU9MV1ppT0Y2MEd2dGstZDJvSFFFRjZMNm1IeGxOTXFoNTlyR2ZUY0dKeWlPakVRVjZVRTBZOFJMbUxCYk9GQ1FFQWVqMUg2NEs0YTRmUy1rdFZfb0pzYWhZY2paekdTOW9RN2NpYXhSa1NUenNhSmNOWFdIU0ZkaGlNd3Z1eDI3U2hlc3VQalgxamwzZ3YteE1zLVZHMnBHTnp6MHltbmlLX25KemNZd0Z3QXhSQjIyUmgyUVk4",
+   "id": "504e2ed850a92cce76de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753911.shtml",
+   "id": "cc16b6776479f6289e6f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美收紧芯片出口管制得不偿失",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
+   "id": "d77a5ca6971f52289891",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本反核团体要求政府立即撤回新版“安保三文件”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753902.shtml",
+   "id": "14c46c7ec93ffd25c424",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日媒：持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753908.shtml",
+   "id": "6293c4eab6ee304edd9e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "持刀侵闯中国驻日使馆凶犯被判18个月监禁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753899.shtml",
+   "id": "5c5a0ff4e10eb29e51d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗最高领袖在伊朗“父亲节”缅怀哈梅内伊",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753895.shtml",
+   "id": "e059f9380e7739a36360",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "联合国大会任命凯瑟琳·波拉德为代理秘书长，波拉德成为“首位领导联合国的女性”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753894.shtml",
+   "id": "1bd820448259b1284573",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄罗斯国防部宣布：24日至26日在特别军事行动全线临时停火",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753893.shtml",
+   "id": "bc0ad28d940a50f5bc21",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "1.2亿日元当街被抢走！日本连发街头“大劫案”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753885.shtml",
+   "id": "eb8bbf92ca13d85322a4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "联大正式任命联合国副秘书长波拉德为代理秘书长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753851.shtml",
+   "id": "4629debeaebad00b4c7c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国官方将2027年总统选举投票日期提前一周",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753850.shtml",
+   "id": "f6188d3cdddad02bd5b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "引领“大金砖合作” 迈向更美好未来",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40856829.html",
+   "id": "3a5b3adf52e9de9acfb4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "从稻田到路灯 中印尼地方合作点亮巴厘乡村",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857111.html",
+   "id": "c65add0bcb7656523f91",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "肯尼亚宣布本轮埃博拉疫情结束",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857115.html",
+   "id": "efded7927c0fc115a757",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "这一年，世界这样读懂中国式现代化",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40856828.html",
+   "id": "ea09d8eb60569c0cfa85",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "全球粮食体系应对风险能力亟待提高",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40856866.html",
+   "id": "2c91d1365a24cd0fa8ab",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "望海楼:从三重坐标，瞩望金砖“中国年”",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857202.html",
+   "id": "54197e82ced7690a0da3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "世界气象组织：本轮厄尔尼诺强度接近峰值",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40856868.html",
+   "id": "8e992efa0dadaa72f9a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "欧洲多国选举如何影响欧盟棋盘",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857091.html",
+   "id": "73d3ab6f64065f969ff2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本执政阵营强推削减议席相关法案引担忧",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857070.html",
+   "id": "65508fc56a25cfaab999",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "艾森科特首访美国，美以关系如何调整",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857103.html",
+   "id": "1b2369aed22e8b05a9c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "政府更迭，以色列阿拉伯人陷入新困境",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857118.html",
+   "id": "1d1f6a720afccfebcaac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "马来西亚国防部长哈立德宣布将辞职",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857125.html",
+   "id": "887b92c85a51b6f76fb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-24T17:13+08:00"
+}

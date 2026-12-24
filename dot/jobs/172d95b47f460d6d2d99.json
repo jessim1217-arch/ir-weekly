@@ -1,0 +1,95 @@
+{
+ "batch": "172d95b47f460d6d2d99",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+   "id": "e465720a3a635e120621",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+   "id": "385eb49f5509c6c950a1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
+   "url": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+   "id": "79c82df27dfc0b9cd17d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE",
+   "id": "fd9b6c8e0903233abf4b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drone Strike in Iraq Kills Several Iranians",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "id": "a1b23efc1e56e588b6ef",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+   "url": "https://www.foxnews.com/world/iran-claims-missile-drone-barrage-targeting-us-air-base-patriot-defenses-kuwait",
+   "id": "856029e1bc6ba9bbd57c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "遭内塔尼亚胡点名抨击 以新任安全部长成刺杀目标",
+   "url": "https://www.news.cn/world/20261221/5fa1633a7de846f7af53032c65a2d4f7/c.html",
+   "id": "9ce8ac7afa4881cbd571",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "超3700吨弹药及军备运抵以色列，包括“海鹰”直升机",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bmF5STZPLWd4TUtueVRJampGTktQU2NoQmRpQzB1WWV0SWlEWVhrbU84aUhfbktKYkZmV1hONDc2Ynp2d2lZVnhLNllocDBHT0l6aTlXNjZydlVEbF9IWVV4b3VKeVpOMHUtSTBEbW0wRm8",
+   "id": "09e0f4f7e2f8922f2154",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-24T17:13+08:00"
+}

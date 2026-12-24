@@ -1,0 +1,205 @@
+{
+ "batch": "390ef98ba8ff5ad981eb",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753236.shtml",
+   "id": "201e9fb15625c1f775fb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗称地区国家为其打击美军基地提供帮助",
+   "url": "https://www.news.cn/world/20261223/99cee6954a1843368957f80726a1c642/c.html",
+   "id": "2250a417a29b36005dce",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "id": "1210a8a1d5dc3509466d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+   "id": "b41a4cbff23764d9b49e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+   "id": "e67194d6d4beff15d393",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
+   "url": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
+   "id": "2b2ad7c1e2d09a2c396e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
+   "url": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
+   "id": "a9a780278ce668c6b181",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ",
+   "id": "94e3e4f80c21c7f62b2a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "id": "3759998bcff7eca744e6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+   "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+   "id": "27d3543c7718fcbb1466",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
+   "url": "https://www.foxnews.com/world/iran-vows-painful-revenge-iraq-tehran-assassinations-targeting-irgc",
+   "id": "a2faf3afa01d320470dc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+   "url": "https://www.foxnews.com/world/deadly-blast-serbian-explosives-factory-raises-fears-russian-sabotage",
+   "id": "2c8eaf344ec898a8946a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+   "url": "https://www.foxnews.com/world/ukraine-unleashes-homegrown-atacms-rival-first-100-percent-effective-strike-russia-troops",
+   "id": "67aba49dc1d4cf5c0e6c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军宣布：打死一名哈马斯军事指挥人员",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753462.shtml",
+   "id": "42f6a24e7507b788b383",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军称在加勒比海打击“贩毒船” 已致2人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753419.shtml",
+   "id": "36973caa0bee9d8b1268",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "也门胡塞武装：沙特空袭致18死",
+   "url": "https://www.news.cn/world/20261223/6ff5b56b64404337b5eacae45045fc22/c.html",
+   "id": "48c3335be3a0dd3f0aa6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗称三艘油轮在霍尔木兹海峡触雷起火",
+   "url": "https://www.news.cn/world/20261223/6cdd9b70d3d5459eb85fc50cd08290f2/c.html",
+   "id": "0eb62ae1aa70690d4722",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+   "id": "4491bb7c93735d9d1028",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-24T17:13+08:00"
+}
