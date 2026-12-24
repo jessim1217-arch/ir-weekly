@@ -1,0 +1,275 @@
+{
+  "batch": "5d936c8f60484c5808c9",
+  "records": [
+    {
+      "id": "7de5e259990b35de741c",
+      "translation": "Latest survey shows Cambodia's total population is about 17.8 million",
+      "topics": []
+    },
+    {
+      "id": "3d7edc11e8abd2000ddb",
+      "translation": "Uruguay to grant visa-free entry to Chinese citizens starting January 1, 2027",
+      "topics": [
+        "外交政策",
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "85da4520d59b8b95ddce",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "81e48b500c3d22955450",
+      "translation": "巴拿马两名美国女性死亡案中六人被捕",
+      "topics": []
+    },
+    {
+      "id": "df7883bb606cddb55792",
+      "translation": "希腊法院下令拘留总理前助手，涉窃听丑闻",
+      "topics": []
+    },
+    {
+      "id": "862add620b12582bbb22",
+      "translation": "美国富有活动人士的律师请求爱尔兰法院判定对其都柏林住所的搜查非法",
+      "topics": [
+        "国际法"
+      ]
+    },
+    {
+      "id": "56d511da8023aa4d1b3f",
+      "translation": "世界中央厨房厨师何塞·安德烈斯敦促以色列放宽加沙进口限制",
+      "topics": [
+        "发展与援助",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9aa0055162c1ca9d8eb8",
+      "translation": "阿联酋高级官员出售特朗普家族旗下世界自由金融49%的股权",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "48bb45c22c87dd5a31c7",
+      "translation": "和平委员会官员：国际部队将最迟于2月部署至加沙",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "616713001a7e66cd54d9",
+      "translation": "借钱吃饭：也门家庭如何靠赊账维持生计",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "98d3bb935b4fe2f150cc",
+      "translation": "贝鲁特港口爆炸：遇难者家属是否更接近获得公正？",
+      "topics": []
+    },
+    {
+      "id": "59278a7151f4c25b1c81",
+      "translation": "特朗普是否计划入侵古巴？我们目前知道什么",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "600aad279d470e2539bc",
+      "translation": "创纪录的厄尔尼诺现象在假期前引发南美洲致命洪灾",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "91a959553a3567ca1e07",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8d1a8da251b1a51edcaa",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2201be3f1bbc6a7c2b0e",
+      "translation": "美国证实失踪四年多的马哈茂德·哈比比已死亡",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "92581681466345ebaa3d",
+      "translation": "问答：古巴驻华盛顿最高外交官谈美国的威胁",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ccad1d67bebbe97814f4",
+      "translation": "全球首富埃隆·马斯克2026年财富增加2030亿美元",
+      "topics": []
+    },
+    {
+      "id": "4d6838da265d0b6f4243",
+      "translation": "英美资源集团高管是否隐瞒了智利河流有毒物质泄漏的原因？",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "410832e168627a11cfc0",
+      "translation": "Russian Defense Ministry announces a temporary ceasefire across the entire special military operation front from December 24 to 26",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "5d46fa84251d95b813ac",
+      "translation": "Former Serbian central bank governor Šoškić nominated as candidate for prime minister",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "3176bdd370f0f518c060",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "8d13b6d25e4f159d2b18",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "a15f0c7caae52edf3802",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "乌拉圭将对中国公民免签",
+      "summary": "乌拉圭将从2027年1月1日起对中国公民实行免签政策，涉及两国人员往来的签证安排。",
+      "topics": [
+        "外交政策",
+        "移民与难民"
+      ],
+      "ids": [
+        "3d7edc11e8abd2000ddb"
+      ]
+    },
+    {
+      "name": "芬兰通报边境安全事件",
+      "summary": "芬兰通报涉及边境安全的事件，引发对芬兰与俄罗斯边境安全局势的关注。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "85da4520d59b8b95ddce",
+        "a15f0c7caae52edf3802"
+      ]
+    },
+    {
+      "name": "世界中央厨房呼吁放宽加沙进口限制",
+      "summary": "世界中央厨房代表何塞·安德烈斯敦促以色列放宽对加沙的进口限制，关注当地人道主义物资供应。",
+      "topics": [
+        "发展与援助",
+        "冲突与和平"
+      ],
+      "ids": [
+        "56d511da8023aa4d1b3f"
+      ]
+    },
+    {
+      "name": "和平委员会官员谈加沙国际部队安排",
+      "summary": "和平委员会官员称，加沙国际部队预计将最迟于2月部署，此为该官员提出的安排。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "48bb45c22c87dd5a31c7"
+      ]
+    },
+    {
+      "name": "美古关系紧张",
+      "summary": "媒体关注美国对古巴施加威胁及可能的军事行动，古巴驻华盛顿高级外交官就相关威胁作出讨论。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "59278a7151f4c25b1c81",
+        "92581681466345ebaa3d"
+      ]
+    },
+    {
+      "name": "南美洲遭遇洪灾",
+      "summary": "媒体报道创纪录的厄尔尼诺现象在节日前引发南美洲洪灾，并造成严重人员伤亡。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "600aad279d470e2539bc"
+      ]
+    },
+    {
+      "name": "俄方宣布临时停火",
+      "summary": "俄罗斯国防部宣布临时停火安排，媒体同时报道乌克兰首都发生冲突相关事件。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "91a959553a3567ca1e07",
+        "410832e168627a11cfc0"
+      ]
+    },
+    {
+      "name": "伊拉克暂停石油出口",
+      "summary": "媒体报道伊拉克发生涉及石油运输的安全事件，伊拉克随后暂停石油出口。",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "8d1a8da251b1a51edcaa"
+      ]
+    },
+    {
+      "name": "美国确认哈比比死亡",
+      "summary": "美国证实失踪四年多的马哈茂德·哈比比已死亡，相关消息涉及失踪人员的命运。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "2201be3f1bbc6a7c2b0e"
+      ]
+    },
+    {
+      "name": "塞尔维亚总理候选人获提名",
+      "summary": "塞尔维亚中央银行前行长绍什基奇被提名为总理候选人，涉及该国政府领导人安排。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "5d46fa84251d95b813ac"
+      ]
+    }
+  ]
+}
