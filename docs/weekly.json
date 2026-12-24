@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-25T04:11+08:00",
+ "generatedBeijing": "2026-12-25T05:33+08:00",
  "start": "2026-12-19",
  "end": "2026-12-25",
  "firstIndexed": {
   "cn": 0,
   "en": 0,
-  "think": 135,
-  "news": 1278
+  "think": 153,
+  "news": 1392
  },
  "published": {
   "cn": 0,
   "en": 0,
-  "think": 38,
-  "news": 1224
+  "think": 48,
+  "news": 1338
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -28,62 +28,62 @@
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 481,
- "missingTitlesAll": 481,
- "missingAcademicAnalysisAll": 20,
+ "pendingTitles": 349,
+ "missingTitlesAll": 349,
+ "missingAcademicAnalysisAll": 18,
  "topics": {
   "cn": [],
   "en": [],
   "think": [
    [
     "国际安全",
-    11
-   ],
-   [
-    "冲突与和平",
-    8
+    15
    ],
    [
     "外交政策",
-    8
+    12
    ],
    [
     "国内政治与公共政策",
-    6
+    9
+   ],
+   [
+    "冲突与和平",
+    4
    ],
    [
     "科技治理",
-    3
+    4
    ],
    [
-    "前沿科技治理",
-    3
+    "国际秩序与战略",
+    4
    ]
   ],
   "news": [
    [
     "外交政策",
-    279
+    298
    ],
    [
     "国际安全",
-    206
+    227
    ],
    [
     "冲突与和平",
-    178
+    194
    ],
    [
     "军事议题",
-    135
-   ],
-   [
-    "科技治理",
-    74
+    144
    ],
    [
     "选举政治",
-    70
+    84
+   ],
+   [
+    "科技治理",
+    77
    ]
   ]
  },
@@ -91,39 +91,52 @@
   {
    "group": "think",
    "source": "Carnegie",
-   "title": "Proliferation News December 22, 2026 - Carnegie Endowment for International Peace",
-   "alternate": "防扩散新闻：2026年12月22日",
+   "title": "Moldova’s European Future Begins at Home - Carnegie Endowment for International Peace",
+   "alternate": "摩尔多瓦的欧洲未来始于国内",
    "published": "2026-12-23",
-   "indexed": "2026-12-23",
+   "indexed": "2026-12-24",
    "topics": [
     "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcExIQmJiSHdQdGdIbEstTEV3ZFNsN1dNT0otczVXZ1hfb3ZPLXZIUWlCTFBjMHJrYkhscDFSZEtvWXRNRjh2b2pPdmFuVGtkamZ3ci1lUGhTQlo2TXFQaGNtZ2dBMUItYjhnd05ZcFZaWGNJOUNQQWxibk9HWXE4R2RtcnhEY1BGWHVVQXg4SHlCMXVrYUU3V1o0cXVpaWxJSzdDbzdsMEpFQmdQ"
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXllN3ByeUlQdHBwRk5CU0RvQ05hRHB4ekpDODB0QzAxdVc5Tlp1dnhTMURuekFlbFVCZHItLXgyOVNxLWtia3V6eUR0WVQzWVY4RzBuamRDc2FCbHJmcW15SldvenpFZXk2SDNxSzJYYVZvTXFtV3JyUDNMUUQyLXZQZG1KSXVrT2YxUFhxZ0c1dmhqaE5N"
+  },
+  {
+   "group": "think",
+   "source": "Chatham House",
+   "title": "How Nigeria’s 2027 elections can be a springboard for rebuilding voters’ trust in democratic governance - Chatham House",
+   "alternate": "尼日利亚2027年选举如何成为重建选民对民主治理信任的跳板？",
+   "published": "2026-12-23",
+   "indexed": "2026-12-24",
+   "topics": [
+    "选举政治"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTZmUS1MUlhNTzlVOFBIbXdmUVFQVFhnTnlLT2Z4S0RKM1JRMjl0OVJPZWk2cU8xS1hBX2tUTjZPYWtyRTItNlYyb1BLRy1sRFFwa1h0ZTBmdG9FXzFUTmpGT3daQ0ZxUjRiMzRHVktXelZiMUhicDQtZUVjamJ2LVN3MjZCS1E3TGFaWmZzWC04cENMbWdYbWlhOXdwRVJvR2tDUUhDd2VBZkYyb3g4em1hZWFhZ0g2aUE"
   },
   {
    "group": "think",
    "source": "CSIS",
-   "title": "On Desperate Ground: Keeping States Standing Under Cyber Siege - CSIS | Center for Strategic and International Studies",
-   "alternate": "危局之中：如何让国家在网络围困下保持运转",
+   "title": "After the Prva Iskra Explosion, the West Should Confront Russia - CSIS | Center for Strategic and International Studies",
+   "alternate": "普尔瓦·伊斯克拉爆炸事件后，西方应直面俄罗斯",
    "published": "2026-12-22",
    "indexed": "2026-12-23",
    "topics": [
-    "科技治理",
-    "前沿科技治理"
+    "国际安全",
+    "外交政策"
    ],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObUF1dTU5UkNLZmhOd0NzRjJ4Q2xqeEhtWTVScDZ4Ulp1eEVTeHFUUXN6RnhNR0Zhd2l5UG4teVctajFpZzhXV0ZsalpiUEc1NlVfWG5tdnZHbjVGaVI4M25rNlpFeVBLNFBYcTZMYjJsREVKa0pDYWd2UURPVk1VUVR5MFBjVlNlZjFEQWtnQkJLQQ"
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXdhUnZOQ1ROWTdMdFVHVUZ6VWc0anJoU3dkWXNGVjU4WHJ6bXVadFFvUkl6cWRuaWVfQ0wwRXBwOTJHc2NuazkxTmMwR3dSY3d1NzJ4czlJTmU2WWZMb2R0dzYybzZOS0c3eWU3ay1WaVNIR3NoQnFONFUzUjg5eTNXVzJHOTZJY2RiQg"
   },
   {
    "group": "think",
    "source": "RUSI",
-   "title": "Kinga Redlowska Responds to the EU's FIMI Blueprint - Royal United Services Institute (RUSI)",
-   "alternate": "金加·雷德洛夫斯卡回应欧盟应对外国信息操纵和干预的蓝图",
+   "title": "Can Mauritania Stay Neutral? - Royal United Services Institute (RUSI)",
+   "alternate": "毛里塔尼亚能否保持中立？",
    "published": "2026-12-22",
    "indexed": "2026-12-23",
    "topics": [
-    "区域一体化"
+    "外交政策",
+    "国际秩序与战略"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY0hVUFd4OHZBUFF4T0Y0ODI2OGtNc3BrTmdTbHBnU1JVM2dhaXkyUWh0VWZlZGE5TXlsMjZKZlNkcTBhTlpmRExBX1hvakYtNmJ1clRjWVltOU9BUTdtN2dUcTFPWlRQY1l3NmY0akRsOWtsdHZsUllGWW9Uc2tHWkln"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ydl91cWNiNFBrbEozS3dTLTZZMURxcERDZjc3a3VjVlk2Zm0weHdLVEloYXpoc1phYXpiS3hvUTA0RzFZWEJhTk9Yc2lCXzM0d0VmZ2VFeGhDVW50LUdXQ3ktVFBLVEdTVm52UEJn"
   },
   {
    "group": "think",
@@ -153,94 +166,79 @@
    "url": "https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/"
   },
   {
-   "group": "think",
-   "source": "SWP",
-   "title": "The Reform of the EU’s Anti-Fraud Architecture - Stiftung Wissenschaft und Politik (SWP)",
-   "alternate": "欧盟反欺诈架构的改革",
-   "published": "2026-12-21",
-   "indexed": "2026-12-22",
-   "topics": [
-    "区域一体化",
-    "法律与司法",
-    "国内政治与公共政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFZXd3JnUlgtdjZPOTBJOGxDT3lTWjMwMUhwYVg1elNtSER1MUdRbG45UWlJRjZVeFJmb2ZfbkQyaS04MmVmUmZhS3o4T3RTQl8tLTJYR19NMGtMbDQybGJESXp5SFVEODNVY2s3cU0ta2xmQzJwc21Eb0dqcHhCNEZ1ZmJ1MFdSN1oxUDNtS18"
-  },
-  {
    "group": "news",
-   "source": "The New York Times",
-   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
-   "alternate": "艾森科特以新的措辞试图重塑以色列与美国的关系",
+   "source": "人民网",
+   "title": "乌拉圭将于2027年1月1日起对中国公民免签",
+   "alternate": "Uruguay to grant visa-free entry to Chinese citizens starting January 1, 2027",
    "published": "2026-12-24",
    "indexed": "2026-12-24",
    "topics": [
     "外交政策",
-    "大国关系"
+    "移民与难民"
    ],
-   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40856816.html"
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "吉尔吉斯斯坦总统选举竞选活动启动 扎帕罗夫等9人参选",
-   "alternate": "Kyrgyzstan launches presidential election campaign; Japarov and eight others are running",
-   "published": "2026-12-23",
+   "source": "The Guardian",
+   "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+   "alternate": "美国富有活动人士的律师请求爱尔兰法院判定对其都柏林住所的搜查非法",
+   "published": "2026-12-24",
    "indexed": "2026-12-24",
    "topics": [
-    "选举政治"
+    "国际法"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753813.shtml"
+   "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition"
   },
   {
    "group": "news",
-   "source": "人民网",
-   "title": "认知工作室 | 筑墙设垒阻挡不了中国创新的脚步",
-   "alternate": "Cognition Studio | Building walls and barriers cannot stop China's progress in innovation",
-   "published": "2026-12-23",
-   "indexed": "2026-12-24",
-   "topics": [
-    "经济安全",
-    "科技治理"
-   ],
-   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856629.html"
-  },
-  {
-   "group": "news",
-   "source": "新华网",
-   "title": "李强将出席澜沧江－湄公河合作第五次领导人会议",
-   "alternate": "Li Qiang to attend the fifth Lancang-Mekong Cooperation Leaders' Meeting",
-   "published": "2026-12-23",
-   "indexed": "2026-12-24",
-   "topics": [
-    "外交政策",
-    "区域一体化"
-   ],
-   "url": "https://www.news.cn/world/20261223/7b9c6bca1fb54d3dab703c21b4d9dcb7/c.html"
-  },
-  {
-   "group": "news",
-   "source": "BBC",
-   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-   "alternate": "真主党支持者干扰贝鲁特机场通行，抗议活动加剧",
-   "published": "2026-12-23",
+   "source": "Al Jazeera",
+   "title": "International force to deploy to Gaza by February: Board of Peace official",
+   "alternate": "和平委员会官员：国际部队将最迟于2月部署至加沙",
+   "published": "2026-12-24",
    "indexed": "2026-12-24",
    "topics": [
     "国际安全",
     "冲突与和平"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+   "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
   },
   {
    "group": "news",
-   "source": "The Guardian",
-   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-   "alternate": "厄尔尼诺现象造成影响：洪水困住玻利维亚矿工，巴拉圭宣布进入灾难状态",
-   "published": "2026-12-23",
+   "source": "澎湃新闻",
+   "title": "俄国防部宣布24日至26日特别军事行动全线临时停火",
+   "alternate": "Russian Defense Ministry announces a temporary ceasefire across the entire special military operation front from December 24 to 26",
+   "published": "2026-12-24",
    "indexed": "2026-12-24",
    "topics": [
-    "气候与环境"
+    "冲突与和平"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34773346"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+   "alternate": "美国法官暂时叫停特朗普驱逐索马里难民的行动",
+   "published": "2026-12-24",
+   "indexed": "2026-12-24",
+   "topics": [
+    "移民与难民"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+   "alternate": "特朗普施压古巴更换领导人，卡斯特罗家族一名继承人走到前台",
+   "published": "2026-12-24",
+   "indexed": "2026-12-24",
+   "topics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html"
   }
  ],
  "books": {
