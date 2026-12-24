@@ -1,0 +1,234 @@
+{
+  "batch": "6801bc36018983fa3f3d",
+  "records": [
+    {
+      "id": "7808f42c20ce9c077c02",
+      "translation": "与艾森科特会谈后，特朗普提出以色列从叙利亚撤军的议题",
+      "topics": [
+        "外交政策",
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8ba6425576bede516f3f",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "4dd237d1e056d7423264",
+      "translation": "为何将美国红十字会大楼出售给特朗普基金会引发强烈反对",
+      "topics": []
+    },
+    {
+      "id": "fe19ed3965d691a599a5",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3fae2979572fe01c06f2",
+      "translation": "黎巴嫩雷内·穆阿瓦德机场迎来首架商业航班起飞",
+      "topics": []
+    },
+    {
+      "id": "bc52bddca2884253c716",
+      "translation": "美国和以色列是否正在调整对伊朗战争的战略？",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "547aa45b2db24acbb6f2",
+      "translation": "美国在哈马斯问题上支持以色列：特朗普与艾森科特会谈要点",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "cd986bb17ef9240408ce",
+      "translation": "South Korea’s central bank in rare direct confrontation with Lee Jae-myung’s government as union prepares first general strike in 76 years",
+      "topics": []
+    },
+    {
+      "id": "1b77735c59f32342b0c6",
+      "translation": "“Playing on the edge of the rules and seeking attention: fawning over Japan and selling out Taiwan are doomed to fail”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c1a37c937b16509918e5",
+      "translation": "First foreign astronaut makes first public appearance after returning to Earth, reciting a Chinese maxim on the spot",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "1f347794c76487922f4a",
+      "translation": "More Chinese in Myeongdong, more Korean in Shanghai: why are China–South Korea air routes leading global growth?",
+      "topics": []
+    },
+    {
+      "id": "8dace8837555be7cca85",
+      "translation": "With tourism accounting for 70% of GDP, why is Seychelles betting on the Chinese market?",
+      "topics": []
+    },
+    {
+      "id": "70be08f06f9eb97de480",
+      "translation": "Winning this award for the first time: what did Hong Kong do right?",
+      "topics": []
+    },
+    {
+      "id": "7b2cfdbdb811e038878f",
+      "translation": "“DR Congo bans cobalt exports again, with US ‘poisoning of the well’ behind it”",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "a46b2a9f137f4e58df67",
+      "translation": "Jin Canrong: flames rise in the streets! This country is making its final push before the reckoning",
+      "topics": []
+    },
+    {
+      "id": "06bf427eaa90575fb7c4",
+      "translation": "Street robbery in Nagoya, Japan: 120 million yen in cash stolen",
+      "topics": []
+    },
+    {
+      "id": "bea40d4c4bb820dab469",
+      "translation": "Trump administration plans to sell US Red Cross building to Trump foundation, accused of corrupt dealing",
+      "topics": []
+    },
+    {
+      "id": "41de9717dd2e73e14f02",
+      "translation": "Call for entries for the 13th Andrei Stenin International Press Photo Contest launches in Moscow",
+      "topics": []
+    },
+    {
+      "id": "6c902bc1939fac013c83",
+      "translation": "西班牙因以色列参赛而抵制2027年欧洲歌唱大赛",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b6872a90fccd09874829",
+      "translation": "克里姆林宫称，若基辅遵守节日停火，俄罗斯也将遵守",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c401bdf8442a5c8875be",
+      "translation": "隐私争议引发反对，Meta智能眼镜或在荷兰遭禁",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "e8dcff2ad47451a1eee7",
+      "translation": "家属称美国通过DNA检测确认失踪的阿富汗裔美国人已死亡",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cde3a44bf4d737550533",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8cd8d8903e30848242cd",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "特朗普与艾森科特会谈",
+      "summary": "半岛电视台报道，特朗普在会谈后提出以色列从叙利亚撤军的问题，并在哈马斯问题上支持以色列。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "7808f42c20ce9c077c02",
+        "547aa45b2db24acbb6f2"
+      ]
+    },
+    {
+      "name": "加沙局势",
+      "summary": "半岛电视台和路透社报道加沙遭袭并出现人员伤亡，路透社援引当地卫生部门消息。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "fe19ed3965d691a599a5",
+        "cde3a44bf4d737550533"
+      ]
+    },
+    {
+      "name": "刚果（金）钴出口政策",
+      "summary": "观察者网报道刚果（金）再度禁止钴出口，文章将此事与美国行为相联系，这一归因尚待核实。",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "7b2cfdbdb811e038878f"
+      ]
+    },
+    {
+      "name": "西班牙抵制欧洲歌唱大赛",
+      "summary": "路透社报道，西班牙决定抵制2027年欧洲歌唱大赛，原因是以色列将参加比赛。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "6c902bc1939fac013c83"
+      ]
+    },
+    {
+      "name": "俄乌节日停火表态",
+      "summary": "据路透社报道，克里姆林宫表示，如果乌克兰方面遵守节日停火，俄方也将遵守。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "b6872a90fccd09874829"
+      ]
+    },
+    {
+      "name": "荷兰智能眼镜隐私争议",
+      "summary": "据路透社报道，Meta智能眼镜引发隐私方面的反对意见，在荷兰可能面临禁令。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "c401bdf8442a5c8875be"
+      ]
+    },
+    {
+      "name": "失踪美国人身份确认",
+      "summary": "路透社援引家属消息称，美国通过DNA检测确认一名失踪的阿富汗裔美国人已死亡。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "e8dcff2ad47451a1eee7"
+      ]
+    }
+  ]
+}
