@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-24T17:13+08:00",
+ "generatedBeijing": "2026-12-24T19:57+08:00",
  "start": "2026-12-18",
  "end": "2026-12-24",
  "firstIndexed": {
   "cn": 7,
   "en": 30,
   "think": 219,
-  "news": 1494
+  "news": 1591
  },
  "published": {
   "cn": 0,
   "en": 0,
   "think": 61,
-  "news": 1464
+  "news": 1561
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-24 10:14",
+ "newsCheck": "2026-12-24 17:50",
  "thinkCheck": "2026-12-24",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
@@ -63,27 +63,27 @@
   "news": [
    [
     "外交政策",
-    326
+    344
    ],
    [
     "国际安全",
-    256
+    272
    ],
    [
     "冲突与和平",
-    209
+    223
    ],
    [
     "军事议题",
-    163
+    169
    ],
    [
     "选举政治",
-    83
+    90
    ],
    [
     "科技治理",
-    80
+    88
    ]
   ]
  },
@@ -259,95 +259,93 @@
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "特朗普发罕见长文：打伊朗是一次“完美攻击”",
-   "alternate": "Trump publishes rare lengthy post, calling the attack on Iran a “perfect strike”",
-   "published": "2026-12-23",
-   "indexed": "2026-12-23",
+   "source": "The New York Times",
+   "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+   "alternate": "艾森科特以新的措辞试图重塑以色列与美国的关系",
+   "published": "2026-12-24",
+   "indexed": "2026-12-24",
    "topics": [
-    "国际安全",
-    "冲突与和平"
+    "外交政策",
+    "大国关系"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753250.shtml"
+   "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "吉尔吉斯斯坦总统选举竞选活动启动 扎帕罗夫等9人参选",
+   "alternate": "Kyrgyzstan launches presidential election campaign; Japarov and eight others are running",
+   "published": "2026-12-23",
+   "indexed": "2026-12-24",
+   "topics": [
+    "选举政治"
+   ],
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753813.shtml"
   },
   {
    "group": "news",
    "source": "人民网",
-   "title": "俄方：希望新年后举行新一轮俄美乌三方会谈",
-   "alternate": "Russia hopes to hold a new round of Russia-US-Ukraine trilateral talks after the New Year",
+   "title": "认知工作室 | 筑墙设垒阻挡不了中国创新的脚步",
+   "alternate": "Cognition Studio | Building walls and barriers cannot stop China's progress in innovation",
    "published": "2026-12-23",
-   "indexed": "2026-12-23",
+   "indexed": "2026-12-24",
    "topics": [
-    "外交政策",
-    "冲突与和平"
+    "经济安全",
+    "科技治理"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856244.html"
+   "url": "https://world.people.com.cn/n1/2026/1223/c1002-40856629.html"
   },
   {
    "group": "news",
    "source": "新华网",
-   "title": "朝鲜外务省：日本再次暴露危险侵略意图",
-   "alternate": "North Korean Foreign Ministry: Japan has once again revealed dangerous aggressive intentions",
+   "title": "李强将出席澜沧江－湄公河合作第五次领导人会议",
+   "alternate": "Li Qiang to attend the fifth Lancang-Mekong Cooperation Leaders' Meeting",
    "published": "2026-12-23",
-   "indexed": "2026-12-23",
+   "indexed": "2026-12-24",
    "topics": [
-    "国际安全",
-    "外交政策"
+    "外交政策",
+    "区域一体化"
    ],
-   "url": "https://www.news.cn/world/20261223/5df131b1ed75463e85e20889b1605837/c.html"
+   "url": "https://www.news.cn/world/20261223/7b9c6bca1fb54d3dab703c21b4d9dcb7/c.html"
   },
   {
    "group": "news",
-   "source": "央视网",
-   "title": "泽连斯基：已与特朗普通话 讨论俄乌停火",
-   "alternate": "Zelenskyy: I spoke with Trump to discuss a Russia-Ukraine ceasefire",
+   "source": "BBC",
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "alternate": "真主党支持者干扰贝鲁特机场通行，抗议活动加剧",
    "published": "2026-12-23",
-   "indexed": "2026-12-23",
+   "indexed": "2026-12-24",
    "topics": [
-    "外交政策",
+    "国际安全",
     "冲突与和平"
    ],
-   "url": "https://news.cctv.com/2026/12/23/ARTIAPfz4RQ75QSG6yRO7pR9261223.shtml"
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
   },
   {
    "group": "news",
    "source": "The Guardian",
-   "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-   "alternate": "特朗普首次会见艾森科特后称，“没有立即”对伊朗采取行动的计划",
+   "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+   "alternate": "厄尔尼诺现象造成影响：洪水困住玻利维亚矿工，巴拉圭宣布进入灾难状态",
    "published": "2026-12-23",
-   "indexed": "2026-12-23",
+   "indexed": "2026-12-24",
    "topics": [
-    "国际安全",
-    "外交政策"
+    "气候与环境"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
-  },
-  {
-   "group": "news",
-   "source": "DW",
-   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-   "alternate": "俄乌圣诞节休战能否促成更长期的停火？",
-   "published": "2026-12-23",
-   "indexed": "2026-12-23",
-   "topics": [
-    "国际安全",
-    "冲突与和平"
-   ],
-   "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193"
+   "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 136,
-  "firstIndexed": 68,
+  "total": 145,
+  "firstIndexed": 77,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1793
+  "pending": 1783
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 2684,
-  "translated": 1923,
-  "updated": "2026-12-23T11:50:47Z"
+  "translated": 1946,
+  "updated": "2026-12-24T11:57:31Z"
  },
  "originalAbstracts": {
   "cn": 958,
