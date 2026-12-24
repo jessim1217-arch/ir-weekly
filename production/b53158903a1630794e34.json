@@ -1,0 +1,97 @@
+{
+  "batch": "b53158903a1630794e34",
+  "records": [
+    {
+      "id": "5ab5eac98abfde526ecc",
+      "topics": [
+        "政治经济与产业",
+        "历史与思想"
+      ],
+      "concepts": [
+        "发展模式"
+      ],
+      "methods": [],
+      "regions": [
+        "南亚"
+      ],
+      "countries": [
+        "IN=India"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "aa874604e7b13c084e03",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "concepts": [
+        "韧性"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "中东"
+      ],
+      "countries": [
+        "LB=Lebanon"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "f6cff425b9080ad1be30",
+      "topics": [
+        "能源与资源",
+        "海洋治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "d2e8f13f007bfa98b8c2",
+      "topics": [
+        "外交政策",
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "非洲"
+      ],
+      "countries": [
+        "MR=Mauritania"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "d32b64ebb46fa2375c18",
+      "topics": [
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "83b030f939225c27c02f",
+      "topics": [
+        "传播与舆论",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 1
+    }
+  ]
+}
