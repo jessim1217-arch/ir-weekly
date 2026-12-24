@@ -1,0 +1,49 @@
+{
+  "batch": "853ae5c51ebf7694d4a9",
+  "records": [
+    {
+      "id": "82ccf959efacd1694e08",
+      "status": "unavailable"
+    },
+    {
+      "id": "4ad67f2e963145b82a05",
+      "status": "unavailable"
+    },
+    {
+      "id": "8645b6d2bf891777bdeb",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300283044/first-among-equals/",
+      "date": "2025-08-26",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "平等者中的首位：多极世界中的美国外交政策",
+      "summary": "作者回顾冷战结束以来美国外交战略的取向，分析国际力量分布变化对美国全球角色提出的挑战。本书主张依据更为审慎的现实主义原则重估美国利益范围，鼓励伙伴国家增强自主能力，并从多极化背景出发讨论美国外交政策调整的可能方向。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "04356505f6f55679f2f1",
+      "status": "unavailable"
+    },
+    {
+      "id": "5becd18a1b9fa2c07951",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262552349/the-world-according-to-military-targeting/",
+      "date": "2025-05-27",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "军事目标化视角下的世界",
+      "summary": "本书从批判理论与战争史出发，考察军事思维如何影响政治和安全观念。作者关注军事目标化背后的知识生产及其历史演变，分析对社会政治生活的影响，并反思以军事优势理解国际秩序可能造成的局限，为研究战争与政治的关系提供一种批判性视角。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "e07dbb8c0270e4822725",
+      "status": "unavailable"
+    }
+  ]
+}
