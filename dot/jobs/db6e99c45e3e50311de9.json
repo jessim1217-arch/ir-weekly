@@ -1,0 +1,108 @@
+{
+ "batch": "db6e99c45e3e50311de9",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009837460",
+   "source": "Cambridge University Press",
+   "title": "We Have the Rights: Protest and Democracy in Three African Cities",
+   "author": "Marcus Walton",
+   "isbn": [
+    "9781009837460",
+    "9781009837453",
+    "9781009837484"
+   ],
+   "registered": "2026-10-01",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009837460/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "572fae3706f492e385ca"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197913291.001.0001",
+   "source": "Oxford University Press",
+   "title": "The Legacy of the Attic Orators in Early Hellenistic Athens: Rhetoric, Democracy, and the Politics of Memory",
+   "author": "Antonio Iacoviello",
+   "isbn": [
+    "9780197913291",
+    "9780197913260"
+   ],
+   "registered": "2026-09-25",
+   "publisherPage": "https://academic.oup.com/book/63414",
+   "tasks": [
+    "book"
+   ],
+   "id": "3c2c0215f9f52bed4334"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111380889",
+   "source": "De Gruyter",
+   "title": "Operativer Luftkrieg: Luftwaffe Doctrine, Bomber Deployment and Combined Arms Operations during World War II",
+   "author": "Milena A. Jakšić",
+   "isbn": [
+    "9783111380506",
+    "9783111380889",
+    "9783111381145"
+   ],
+   "registered": "2026-07-20",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111380889/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "9d8e21396f4300ecc3e8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691274096",
+   "source": "Princeton University Press",
+   "title": "Love, War, and Diplomacy: The Discovery of the Amarna Letters and the Bronze Age World They Revealed",
+   "author": "Eric H. Cline",
+   "isbn": [
+    "9780691274096"
+   ],
+   "registered": "2025-11-11",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "44b23d1e316cfa90914e"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501784200",
+   "source": "Cornell University Press",
+   "title": "When Rebels Win: Ideology, Statebuilding, and Power After Civil Wars",
+   "author": "Kai M. Thaler",
+   "isbn": [
+    "9781501784200"
+   ],
+   "registered": "2025-11-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "0b8a4abb4effceb74627"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643826",
+   "source": "Stanford University Press",
+   "title": "American Conquest: The Northwest Indian War and the Making of US Foreign Policy",
+   "author": "Andrew A. Szarejko",
+   "isbn": [
+    "9781503643826"
+   ],
+   "registered": "2025-11-05",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "10f697387101537b2ce3"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

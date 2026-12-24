@@ -1,0 +1,108 @@
+{
+ "batch": "44c9873a4f27e8f0ffee",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003609094",
+   "source": "Routledge",
+   "title": "International Law and the Armed Conflict in the Democratic Republic of the Congo",
+   "author": "Marko Svicevic, Martha M. Bradley",
+   "isbn": [
+    "9781003609094"
+   ],
+   "registered": "2026-12-01",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003609094",
+   "tasks": [
+    "book"
+   ],
+   "id": "bb99cb086d8339c39f15"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009887687",
+   "source": "Cambridge University Press",
+   "title": "The Rise and Fall of Tunisian Democracy: Populism, Polarization, and the Perils of Power-Sharing",
+   "author": "Sharan Grewal",
+   "isbn": [
+    "9781009887687",
+    "9781009887656",
+    "9781009887649"
+   ],
+   "registered": "2026-10-07",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009887687/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "7e533e22dad3d2b59c1b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197910429.001.0001",
+   "source": "Oxford University Press",
+   "title": "Global Governance of Time and Gender: The Biopolitics of Quantifying Care and Household Labor",
+   "author": "Friederike Beier",
+   "isbn": [
+    "9780197910412",
+    "9780197910429"
+   ],
+   "registered": "2026-09-28",
+   "publisherPage": "https://academic.oup.com/book/63424",
+   "tasks": [
+    "book"
+   ],
+   "id": "dbacc1a1faab9305a317"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111613031",
+   "source": "De Gruyter",
+   "title": "De Gruyter Handbook of Cyber Conflict and Warfare",
+   "author": "Nicholas Michael Sambaluk",
+   "isbn": [
+    "9783111612577",
+    "9783111613031",
+    "9783111613826"
+   ],
+   "registered": "2026-09-01",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111613031/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "69d5f6bc385ef26ac53a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691272535",
+   "source": "Princeton University Press",
+   "title": "Democracy’s Foot Soldiers: World War I and the Politics of Empire in the Greater Caribbean",
+   "author": "Reena N. Goldthree",
+   "isbn": [
+    "9780691272535"
+   ],
+   "registered": "2025-11-18",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "5c3efedde97c47bd8506"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501784699",
+   "source": "Cornell University Press",
+   "title": "Norms in International Relations: The Struggle Against Apartheid",
+   "author": "Audie Klotz",
+   "isbn": [
+    "9781501784699"
+   ],
+   "registered": "2025-11-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "3947e5a4f8f84dc0c9a7"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

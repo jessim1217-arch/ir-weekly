@@ -1,0 +1,319 @@
+{
+ "batch": "073c30c26f4b2d9ca1b3",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
+   "id": "1c5a690812cb76a48277",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract",
+   "id": "c5af51f73e32cf43f1ed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations",
+   "id": "d3138348068e4db13eaa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+   "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know",
+   "id": "a08223d16a6cdb430915",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How advertising and commerce shaped Christmas traditions",
+   "url": "https://www.aljazeera.com/news/2026/12/24/how-advertising-and-commerce-shaped-christmas-traditions",
+   "id": "606b9a1f3c82ad691708",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Turkiye begins transfer of Russian S-400 missile systems",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+   "id": "0cdc8f895ee1221491b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli strike kills two in Gaza as children’s hospital generator fails",
+   "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+   "id": "85ed081a08f113ed11ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold",
+   "id": "0e5574251752d0e11538",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Holiday travellers face delays as storms sweep across US",
+   "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us",
+   "id": "2afda09884eddd8f9753",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "人寿财险开封中支编造涉农险资料被罚50万",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92M2s2SzBVQ3Rlbkp0MTV6QktZTnE2NmpJRlpJc0ZfM0xGSFlMcFU4aTdENjFlQTFscWdRTWY1RnhFcjhfelRmSllhWEtEbWswWHppZy03X0JaV1o2akJOTm1UaERjOVpGQ1E",
+   "id": "f564f9764a795d0b1e7f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "纽约地铁上，三个女孩围殴三孩母亲：担心自己成为下一个梁杰财",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkUGVYR3ZkTVZDYlIyTkVYVkQtaVlDanFDTXV4S0hDU0dhMndGdFd4WjBvTGRRVGRqdzAxUVE2UTRJYUJSeGJ1ZFdCcm9GQ0ZDcVF4cXJlTGNpSVk2UlJpOWNEUFc4NGJGbDJ4c2RFd1hIUWc",
+   "id": "ddb29cc526d81278b98d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "从技术狂欢到全民焦虑，2026年AI经历了什么？",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RWFlFX2FXb2V2TlZZclJfYVE3ZmQ4YWp2NEltMG1VXzU4Vi1oWENoRmFHT01TTlJoRW14b0xVUlFwMHdQTXhlXy1DLVNjek56LVFRd2I4VTdPZ3lfZU8yMEJZOW5yRzdUNEJtSFl5OEhaZw",
+   "id": "4ac94422fa460a054449",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "俄宣布无限期禁止15名日本人和1名英国人入境",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34780722",
+   "id": "5919e8aac0312e8a14e2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "叙利亚首都一出租车发生爆炸2人死亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34780464",
+   "id": "cc2226bfef75034cac8a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cuba on edge as rumors of potential US military action rattle island",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr",
+   "id": "254be84363a1015a3441",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw",
+   "id": "1bedd40e6dcda75ea47d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA",
+   "id": "c789db62aa8cbe168b10",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Wall Street rises on trade optimism, megacap gains ahead of Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw",
+   "id": "f125d9fb46519c89bdb9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQck1CbVl2SVoydjVPc09WeGVUd080ZmVxUkJtT2F1b216R3QyczRCT1RobWotNFN4RFlGdVVzTTBaQV8tLURJbW82R2pia1BkcTNDcmZDY01QMGpNZjQyOHI0YzI5dE5RckRiTnZKZm9oandCYkJabFNaS3l3dGlIeHYxVWJieU1MN0lWeWxteHItTjQ1U0xHQ1dISmpRVHBMWVdVaTh3RXU4U1oxRTlJOGx6d0VDRWNV",
+   "id": "1756282517dc2dc869c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk",
+   "id": "487196aa1cf1bad5300a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China calls for stronger military ties as Saudi defence minister visits Beijing",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWZMcnNEUVpscmllX0x6Vno5aXpaVm53U3prRVNCMmxSSnk5TU5zblo3Ui14NzM1Z2d6dnZBYmY1ZjFXdldRUjV0QUVnVzBSM01GY09TVGVrSFJOVXZvSmJRTHA5eVpLT2V4X1poSlV1MWpSZnZnenRiQURfeVNHeHhWWFJKaC1JS00zNll5RUs2UVM2b3pKcjlQM1A1YjJ2MjZsd2g2R3VXRk91VTVqRTZVT2Q4UW9ZUXdtbQ",
+   "id": "8837cde6aeb93d38fb5a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr",
+   "id": "4a33b03496efcaafb6c3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw",
+   "id": "48378d6ca5cd8df35999",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Clint Eastwood remembered in California home town as capable, unpretentious mayor",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmswMmZGOU9NZXFSaEtvazk3cHYtNG1wTERUVTR4eTNRZ1cyR0FTQmhqRS1QRE1FSVFXVEcxcWN4OHVFQkZkWllDY0ZxNjlnQVgyM1UzdVZxQkdHanpRdDYtRWdVaEJ6NmpWa2lPLTBuNFpHQjQ3NmhidWJhSXVZQ1BCeGlZbWxXWHBLeGc4NzRLWFB3WldPemVCdmwxd1dzeGxMXzNBSEJhQXJXQndoVjJuTjliMUEwUDBF",
+   "id": "d664b61a8a6b0a569916",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

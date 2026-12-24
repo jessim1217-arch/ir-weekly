@@ -50,6 +50,41 @@
    "deadline": "2026-12-25T02:30+08:00"
   },
   {
+   "batch": "9edf2066d2e4ad9f6ebd",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/9edf2066d2e4ad9f6ebd.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "5041e7ec4c8416becb94",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/5041e7ec4c8416becb94.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "60985946658f26d40bf1",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/60985946658f26d40bf1.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "468c15c2e9ef20beafb3",
+   "category": "news",
+   "count": 11,
+   "file": "dot/jobs/468c15c2e9ef20beafb3.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "453e482c9b0081e6e321",
+   "category": "report",
+   "count": 8,
+   "file": "dot/jobs/453e482c9b0081e6e321.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
    "batch": "a62825192bf87b86c0f4",
    "category": "academic",
    "count": 6,
@@ -125,9 +160,121 @@
    "count": 1,
    "file": "dot/jobs/0b3178e732acad6bce78.json",
    "deadline": "2026-12-25T02:30+08:00"
+  },
+  {
+   "batch": "d08134211cbe72053c8e",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/d08134211cbe72053c8e.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "c2cda84c253bd26d2258",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/c2cda84c253bd26d2258.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "f6c142ad420e6dedbe53",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/f6c142ad420e6dedbe53.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "1b577b4f0f5f00053604",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/1b577b4f0f5f00053604.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "dcc9122929a8ef52d73a",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/dcc9122929a8ef52d73a.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "1390bd5790fcaeb124cf",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/1390bd5790fcaeb124cf.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "2ed600962a85e9ae161f",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/2ed600962a85e9ae161f.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "6feacfcb6b70833ae410",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/6feacfcb6b70833ae410.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "6f766ce96c2112971cd9",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/6f766ce96c2112971cd9.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "073c30c26f4b2d9ca1b3",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/073c30c26f4b2d9ca1b3.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "8eea36b56159342807f0",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/8eea36b56159342807f0.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "aa3d4756fb5af4faadad",
+   "category": "news",
+   "count": 8,
+   "file": "dot/jobs/aa3d4756fb5af4faadad.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "4b15d85f1c3e91c4904d",
+   "category": "report",
+   "count": 1,
+   "file": "dot/jobs/4b15d85f1c3e91c4904d.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "44c9873a4f27e8f0ffee",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/44c9873a4f27e8f0ffee.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "9e4bd401d5d3c0510984",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/9e4bd401d5d3c0510984.json",
+   "deadline": "2026-12-25T14:30+08:00"
+  },
+  {
+   "batch": "db6e99c45e3e50311de9",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/db6e99c45e3e50311de9.json",
+   "deadline": "2026-12-25T14:30+08:00"
   }
  ],
- "generated": "2026-12-24T17:13+08:00",
+ "generated": "2026-12-25T04:11+08:00",
  "lastReview": {
   "time": "2026-12-24T19:57+08:00",
   "accepted": {
@@ -148,7 +295,7 @@
   }
  },
  "abstractBacklog": {
-  "waitingForSlot": 206,
+  "waitingForSlot": 183,
   "archiveOnly": 531
  }
 }

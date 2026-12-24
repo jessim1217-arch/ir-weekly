@@ -1,0 +1,319 @@
+{
+ "batch": "1390bd5790fcaeb124cf",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2026年，世界都在流行什么词？全球年度字词盘点来了",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753977.shtml",
+   "id": "237bb46582692dbfaee3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "海外博主看中国 | 中国——让我看见人类的更多可能",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753957.shtml",
+   "id": "51c5dbe0783f867f3da1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753940.shtml",
+   "id": "5734e5f94523db351777",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“学滑雪，到长春”：希腊姑娘点赞长春莲花山雪场",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857390.html",
+   "id": "7f030c3d3c0ca3597caf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "酷玩推荐官：打卡大葱糖葫芦！邂逅长春早市烟火气",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857385.html",
+   "id": "cebd1da22a60cee72668",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "吉林雾凇，松花江畔的冬日盛景",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857381.html",
+   "id": "7cb4c54139e3e73f407f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "吉林日记·第五天：在吉林，重新爱上冬天",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857330.html",
+   "id": "91d2c40127830742491a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际观察：构筑“硅幕”就是自绝于创新的空气",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857329.html",
+   "id": "8098908506ccee90d152",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“石间万象——大足石刻与守护人摄影艺术展”在曼谷开幕",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857260.html",
+   "id": "c88d855e2b212302fb48",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国驻伊斯坦布尔总领事馆举办中国共产党二十届五中全会专题宣讲会",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857218.html",
+   "id": "93fb2e889ce684977b21",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "第十二届剑桥徐志摩诗歌艺术节在英国剑桥举行",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857197.html",
+   "id": "e7548a789b096232f8c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "Follow Xi·邻距离｜深耕中阿热土 收获共赢未来",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857195.html",
+   "id": "8a70214740937cc007e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“中国味道”活动在巴基斯坦举行",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857172.html",
+   "id": "2480294ac685c3d67f56",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际观察：澜湄向“智”而行的广西实践",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857149.html",
+   "id": "3827510291a439c86c56",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际观察 | 不做“清谈馆”，争做“推…",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857145.html",
+   "id": "ffb9eef5b57d20e026f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议",
+   "url": "https://www.news.cn/world/20261224/da70de69e377413eaae868e2cb857446/c.html",
+   "id": "8c61db0d4327e2b36e1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：欢迎南非重返G20合作并继续发挥建设性作用",
+   "url": "https://www.news.cn/world/20261224/65292222dd41410190c4fbea72953dc6/c.html",
+   "id": "07ca39cb0baaaca142b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go",
+   "id": "c5dbd89074d1c0fccea3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+   "id": "11b9343c43e22f5ec213",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Peru landslide death toll jumps as rescue efforts continue",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+   "id": "302c604eb5d78c177885",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+   "id": "085709604ffc1357fa42",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+   "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+   "id": "d6a8b360904779764d28",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+   "id": "c085c5e4c081999ce6e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+   "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+   "id": "f30a44917145b85dafe7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

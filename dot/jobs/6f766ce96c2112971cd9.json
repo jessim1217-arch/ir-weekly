@@ -1,0 +1,319 @@
+{
+ "batch": "6f766ce96c2112971cd9",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "哈萨克斯坦今年拦截逾1.18亿通诈骗电话 强化金融机构赔偿责任",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754402.shtml",
+   "id": "fb936f61cb2994e61441",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴西就1964年军政府时期迫害9名中国公民正式道歉",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754362.shtml",
+   "id": "e1e736c80027d7b0ac76",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗称已摧毁、缴获美军4艘无人艇 击落60架MQ-9型“死神”无人机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754355.shtml",
+   "id": "14b1bf4c2c9bfd6880bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "西方为何屡屡抹黑西藏？卢森堡藏学家一文拆穿背后动机与套路｜真相",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754349.shtml",
+   "id": "a24ccccd8113112c9a03",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754352.shtml",
+   "id": "aa5ba931d21b3558345f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "智利国际关系学者：应警惕日本加速军事化",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754350.shtml",
+   "id": "9c6357d4aac25fc42df0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本政治资金丑闻发酵，高市被曝违规收3000万日元献金，网民斥“钻法律空子”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754287.shtml",
+   "id": "1e91333da23d8e6651a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
+   "id": "902cf770cdf20b9fd328",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：中国将同地区国家共同发展，携手迈向现代化",
+   "url": "https://www.news.cn/world/20261224/c1bdace9eb6145a7b281cb091d34161e/c.html",
+   "id": "2a30c57b62bcf16e21c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：对日本自卫队官员持刀侵闯中国使馆案判决强烈不满",
+   "url": "https://www.news.cn/world/20261224/642ccc7d6b96455bb74a82d81f665e5c/c.html",
+   "id": "4bd65d909d57454c15b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "高端访谈丨希望伊中关系不断发展——访伊朗议长卡利巴夫",
+   "url": "https://www.news.cn/world/20261224/1080809bcad4431b9d78ad1c9503f118/c.html",
+   "id": "96064e4065622d532f1f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "为回应欧盟制裁 俄罗斯禁止146名欧盟机构代表入境",
+   "url": "https://news.cctv.com/2026/12/24/ARTIOeP7GvZeZgDe3QbotCQG261224.shtml",
+   "id": "6e6bd4f395bfaeed8580",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+   "id": "dcbbc6c36150557e5d17",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+   "id": "ff6b5856e55dbb5ac110",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Australian mainland set for first white Christmas in 20 years",
+   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+   "id": "03bd05c2f0663a2b98a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+   "id": "8a5e033a87f313557a08",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+   "id": "3bf4b1f7aac291a682dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+   "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+   "id": "bde59b6d098fe6b0bca2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+   "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+   "id": "3439d08f3186211a6997",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+   "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+   "id": "bd156f546497dfafdbca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "If the Commonwealth must change to survive, what could it become?",
+   "url": "https://www.theguardian.com/world/2026/dec/24/if-the-commonwealth-must-change-to-survive-what-could-it-become",
+   "id": "9175f9d6bb3313bc1936",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "India and Pakistan close 2026 with old rows, new accusations",
+   "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177",
+   "id": "93c93078b79c68ec4615",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+   "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315",
+   "id": "fc7b2bffe2a069c5ddf8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+   "id": "2ba4a149e0f0addb8e0d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

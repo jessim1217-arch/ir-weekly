@@ -1,0 +1,319 @@
+{
+ "batch": "dcc9122929a8ef52d73a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+   "id": "5307b8c01511fe13de5d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast",
+   "id": "c17f3e096b2b37e2f179",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "比利时议员批评美方“敲诈勒索”，美大使放狠话：你们在玩火，别考验我和特朗普",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754218.shtml",
+   "id": "fb123f1af8a266eb1407",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "维森特·索托宣誓就任菲律宾第16任副总统",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754176.shtml",
+   "id": "385c9357c8d10fb79fd3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754137.shtml",
+   "id": "f688a1e9817be5a5d2c6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
+   "id": "542423475086ea786916",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "绍什基奇被提名为塞尔维亚总理候选人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754082.shtml",
+   "id": "748f442d9291b2ee2a1e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "尹锡悦涉嫌违法接受民调服务案终审被判无罪",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754076.shtml",
+   "id": "57ac5c9fb58a7f090ad0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "西藏偏远又封闭？巴基斯坦记者：假消息！｜新闻会客厅",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754047.shtml",
+   "id": "d6fc3e842ebf76580b7a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "也门政府军与胡塞武装在塔伊兹省持续激战",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754039.shtml",
+   "id": "3380d6d66e2e5fd91de1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "最新调查显示：超七成韩国赴华游客对中国旅游表示满意",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754058.shtml",
+   "id": "bb21c918013fd0dfc15c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：俄乌圣诞停火已生效 期待双方全面履行承诺",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml",
+   "id": "6887484d42561d2a2038",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "朝鲜发布备忘录 揭批日本加速转向战争国家罪行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754044.shtml",
+   "id": "2ae4ee3e4e51c2cfc1c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日媒：美军驻留经费日方负担全貌曝光 总额约1.66万亿日元",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754043.shtml",
+   "id": "fd4331ba5029aa7bac7c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴西外交部谴责美国威胁对古巴动武言论",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754015.shtml",
+   "id": "bfe5eb1254e7828190e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "阿富汗称对巴基斯坦发动报复性空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754014.shtml",
+   "id": "f32f8dd1c683bb692233",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "朝鲜发布备忘录揭露日本新军国主义危险意图",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754034.shtml",
+   "id": "a7eb616ae6d10f7a97bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "筑墙设卡，暴露霸权焦虑 | 新漫评",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754025.shtml",
+   "id": "daec3e977af95b2704b5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "墨西哥恰帕斯州发生客车坠沟事故致十余人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753943.shtml",
+   "id": "418254b137ff20d65619",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "墨西哥作家因“读者杀人”遭逮捕引发众怒 检方撤销指控",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753914.shtml",
+   "id": "57a199aeb621442940cd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "新加坡警方开枪击毙危险驾驶巴士司机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753901.shtml",
+   "id": "ecf93938033eed7de2a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国2027年举债规模预计将达3400亿欧元",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753898.shtml",
+   "id": "59da7e4477971c4e600b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "波兰采购价值约20亿美元火控雷达",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753897.shtml",
+   "id": "80c4e12b0c433dfae16b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾中部朗布隆省近一个月逾250只海龟死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753886.shtml",
+   "id": "0d471e8d8069e94503f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

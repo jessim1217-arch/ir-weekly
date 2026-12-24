@@ -1,0 +1,319 @@
+{
+ "batch": "8eea36b56159342807f0",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTFJqcERuQkZQNy1XcDAzZ0ZhbzBRcjlYbEp0c05fZmQ5YUo5enB4ZFRvTUh0X2FON1IxU1FndF9qcV9YNjNsbmRkQ0lFVFBQMjdfY25iSkVHT1o0aHlPQVRxbzVrSnJzQzVtcklKamJGelRRQ003N0ZOZm80S2VldWVLSV9HaUpvUUJHQXQ0aktDSnJCQU83aTFvcFlSRXNBdXJvNVktaDN2TGFWc1VvOTZzTQ",
+   "id": "c425d1e83f61cdc210dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+   "url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+   "id": "5f3673896dc9c1f95d70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "id": "53e299afb5cca7a3f16c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+   "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+   "id": "41c54c9bd31cdffc3d7c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+   "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+   "id": "d53c1383d50f0c1b8e12",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+   "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+   "id": "9eb0a4f836b3920c9f29",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+   "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+   "id": "e15af3441f5f40c274ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+   "url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+   "id": "11c08e6ae65d58eee401",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
+   "url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
+   "id": "3f83168ab54f5ebe07a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
+   "url": "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
+   "id": "a58789fd1e6a57814f52",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
+   "url": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
+   "id": "1a41704a862c0b960d26",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Bangladesh's ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+   "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482",
+   "id": "9183b903325ea30fa75a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Thousands gather for Christmas in Bethlehem with cautious hope",
+   "url": "https://abcnews.com/International/wireStory/thousands-gather-christmas-bethlehem-cautious-hope-139163997",
+   "id": "121e4b38d77a2a1705d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A lightning strike kills 6 and injures 11 at a soccer tournament in South Africa",
+   "url": "https://abcnews.com/International/wireStory/lightning-strike-kills-6-injures-11-soccer-tournament-139168133",
+   "id": "358e4f37c737c65bca5a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Serbia's new leaders face the challenge of resolving Kosovo dispute",
+   "url": "https://abcnews.com/International/wireStory/serbias-new-leaders-face-challenge-resolving-kosovo-dispute-139164233",
+   "id": "103b315ae9d55df70242",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+   "url": "https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747",
+   "id": "de316b03c07d572da096",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+   "id": "78a6c7513ed43accfb10",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "A Mysterious Radio Burst From Deep Space Traveled 11 Billion Years to Reach Earth",
+   "url": "https://www.wired.com/story/a-mysterious-radio-burst-from-deep-space-traveled-11-billion-years-to-reach-earth/",
+   "id": "4c1362b85dbaa8da908d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1RCZTlZU1RQS0UzUU9PZXJ3MFU2WEl1dm93TzRyRjBMT19TYVZOODNJaV94UlFNM1RuY21NN3ExRTBRcVJTOTN4NW1xRXhXTnB0UFRLV3AxS0J2RVlJcXVKUzBUY2tfNExlOHBYVWctMk5wTnU2Z1QtSFV1Y1ktdXNzYWVTcExlcE8tMzRaY2FRaWZwaHJNaU8yY9IBoAFBVV95cUxQYjhxWUY5XzNxWjgwOHo2bWZRaG0zZjF0QlRuc0I5SFEzTWNwU3BtVkJYVm9sem81QkpzU2x3a2xmRlJtWTg3dUFrenVmY2FlQy14RjMyRW9JY0VkTDV6eWFhTlpRR3I1UTh3QWJsOHd1eDBFVzNfY1pOUXUxR2ZKUFgzQUxrZUFwOXlHUHp5RGVJaTlEcTI1MWtLMXg4Qmlp",
+   "id": "5b77061a8ae61fc09a84",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Speaker Details: EmTech AI 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHBzdHVVeThoRGFCWFJkRGdjeXZEN0k5NDRBbXVWaFNmZk1ramtVRFFTVEg3OUxzUS02SHFjaFlNbHVtRDl2c2I3TllIWkxqNkhlQXFyc1ctNTd0YkVCdEQ2ZUNqVGJnS0JhSXlNTmVhZmRuUk0wRzVzTU93RE9mOFdWZW1qdw",
+   "id": "103aca2d380ba86f5013",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "与那霸惠子",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CeC1zUnJjenZxWm12NUd6RXBZN1BtMWw3bnNzQUowR0Y4SU1XajJZZDV1aDZZZnM4Mnc1X3A5U2ZhcE9iMWMxUjdlOFc1MkNaQTVWaA",
+   "id": "33dc0c24c8f47d38a586",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "上海通报：车辆应答率超97%，平均接驾时长延至15分钟，特惠单降六成",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kbDAyQkxMRG9BNjBodVdzRG0xNWxpYm9tamNPcVZ1cFFxQml1VWREYUViVGlsOUZ2TzUxTkk4djVldVVuZEpQVFNoYlZISUZKRGxlQlJZWWdBVW9yN1pCY0EwZU9Zdw",
+   "id": "866164c1c2623c7e594f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "老人多了，孩子多了，年轻人也来了：一艘邮轮照见消费新趋势",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5wLWlFQzFzSXdrRVBiVzZOUV9qTGxhX1V3TW83VEYxOGVnazE5aTJTU0tTcnRNeUwzR1A3LWRIdkRDRlhXcVNpSi1zblRMcmttQnZiWHJMMmxzVEFCNVdjeDhn",
+   "id": "baaf7db50d5845054182",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "在华25年的美国人看中美AI之争：决定胜负的不是模型，而是社会吸收冲击的力量",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIZkFyVmZJRi1sc090UWJ3UFA2SHNDUkZIWmZPeWc4RzJmREZWYVlVclRfUmMxajFjVHE0c3phVVJJMDlxYl9EZ2k1a2xQVHZIUHp6OWJjRXBPTHBBei1CLWJ4NGpGVVlzaktGY210MjY",
+   "id": "36d72f8bfd0e74d928dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

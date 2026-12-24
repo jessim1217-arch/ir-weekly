@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-24T23:06+08:00",
- "start": "2026-12-18",
- "end": "2026-12-24",
+ "generatedBeijing": "2026-12-25T04:11+08:00",
+ "start": "2026-12-19",
+ "end": "2026-12-25",
  "firstIndexed": {
-  "cn": 7,
-  "en": 30,
-  "think": 219,
-  "news": 1591
+  "cn": 0,
+  "en": 0,
+  "think": 135,
+  "news": 1278
  },
  "published": {
   "cn": 0,
   "en": 0,
-  "think": 61,
-  "news": 1561
+  "think": 38,
+  "news": 1224
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,14 +22,14 @@
   "news": 160
  },
  "journalCheck": "2026-12-18",
- "newsCheck": "2026-12-24 17:50",
+ "newsCheck": "2026-12-25 01:00",
  "thinkCheck": "2026-12-24",
  "zeroOrFailedJournals": [],
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 402,
- "missingTitlesAll": 402,
+ "pendingTitles": 481,
+ "missingTitlesAll": 481,
  "missingAcademicAnalysisAll": 20,
  "topics": {
   "cn": [],
@@ -37,148 +37,57 @@
   "think": [
    [
     "国际安全",
-    18
-   ],
-   [
-    "外交政策",
     11
    ],
    [
     "冲突与和平",
-    9
+    8
+   ],
+   [
+    "外交政策",
+    8
    ],
    [
     "国内政治与公共政策",
-    9
-   ],
-   [
-    "国际秩序与战略",
     6
    ],
    [
-    "军事议题",
-    6
+    "科技治理",
+    3
+   ],
+   [
+    "前沿科技治理",
+    3
    ]
   ],
   "news": [
    [
     "外交政策",
-    344
+    279
    ],
    [
     "国际安全",
-    272
+    206
    ],
    [
     "冲突与和平",
-    223
+    178
    ],
    [
     "军事议题",
-    169
-   ],
-   [
-    "选举政治",
-    90
+    135
    ],
    [
     "科技治理",
-    88
+    74
+   ],
+   [
+    "选举政治",
+    70
    ]
   ]
  },
  "reading": [
-  {
-   "group": "cn",
-   "source": "东北亚论坛",
-   "title": "破解亚洲安全困境的中国方案：探索区域安全新模式",
-   "alternate": "China’s Approach to Resolving Asia’s Security Dilemma: Exploring a New Model of Regional Security",
-   "published": "",
-   "indexed": "2026-12-18",
-   "topics": [
-    "国际安全",
-    "国际秩序与战略"
-   ],
-   "url": "https://dbyl.cbpt.cnki.net/portal/journal/portal/client/paper/b263dbfbff008e87f86f9c7d88e0739e"
-  },
-  {
-   "group": "en",
-   "source": "JCMS-Journal of Common Market Studies",
-   "title": "The State and Its People: Assessing Individual Freedoms and Collective Responsibilities in EU Emigration Countries",
-   "alternate": "国家与人民：评估欧盟人口迁出国的个人自由与集体责任",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "移民与难民",
-    "社会与不平等"
-   ],
-   "url": "https://doi.org/10.1111/jcms.70206"
-  },
-  {
-   "group": "en",
-   "source": "Security Studies",
-   "title": "Climate Crisis and the Justice of Wars",
-   "alternate": "气候危机与战争的正义性",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "气候与环境",
-    "冲突与和平"
-   ],
-   "url": "https://doi.org/10.1080/09636412.2026.2706020"
-  },
-  {
-   "group": "en",
-   "source": "Australian Journal of International Affairs",
-   "title": "After US media funding cuts: what is the role for Australia in supporting news ecosystems in the Pacific?",
-   "alternate": "美国削减媒体资助后，澳大利亚能为太平洋地区的新闻生态提供哪些支持？",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "传播与舆论",
-    "发展与援助"
-   ],
-   "url": "https://doi.org/10.1080/10357718.2026.2780195"
-  },
-  {
-   "group": "en",
-   "source": "Review of International Studies",
-   "title": "District 9 and the politics of migration: From Agamben to Arendt",
-   "alternate": "《第九区》与移民政治：从阿甘本到阿伦特",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "移民与难民",
-    "社会与不平等"
-   ],
-   "url": "https://doi.org/10.1017/s0260210526102563"
-  },
-  {
-   "group": "en",
-   "source": "Global Policy",
-   "title": "Global Environmental Crises Threaten Human Well‐Being and Prosperity: Deprioritizing the Environment Isn't ‘Pragmatic’ or ‘Realistic’",
-   "alternate": "全球环境危机威胁人类福祉与繁荣：降低环境议题的优先级既不“务实”也不“现实”",
-   "published": "2026-12-17",
-   "indexed": "2026-12-18",
-   "topics": [
-    "气候与环境",
-    "全球治理"
-   ],
-   "url": "https://doi.org/10.1111/1758-5899.70264"
-  },
-  {
-   "group": "en",
-   "source": "Cooperation and Conflict",
-   "title": "At peace? An exploration of the reasoning behind the construals of peaceful relations",
-   "alternate": "处于和平之中？探究人们如何推断何为和平关系",
-   "published": "2026-12-16",
-   "indexed": "2026-12-18",
-   "topics": [
-    "冲突与和平",
-    "民族与宗教"
-   ],
-   "url": "https://doi.org/10.1177/00108367261515023"
-  },
   {
    "group": "think",
    "source": "Carnegie",
@@ -337,7 +246,7 @@
  "books": {
   "checked": "2026-12-16",
   "total": 145,
-  "firstIndexed": 77,
+  "firstIndexed": 68,
   "published": 0,
   "failedPrefixes": [],
   "pending": 1783

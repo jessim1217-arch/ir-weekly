@@ -1,0 +1,91 @@
+{
+ "batch": "d08134211cbe72053c8e",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Sharpening the grey zone: a case study analysis of the illegal, coercive, aggressive and deceptive (ICAD) framework",
+   "url": "https://doi.org/10.1080/10357718.2026.2730954",
+   "original": "The grey zone has been at the centre of lively debates since the concept was formalised more than a decade ago. An abundant literature has emerged over that period that has considerably improved our understanding of the “space between war and peace”. Yet, grey zone operations have continued to be, in many ways, frustratingly difficult to capture fully and even more difficult to efficiently respond to. This article examines the recent proposal to overlay the grey zone with the ‘Illegal, Coercive, Aggressive and Deceptive’ (ICAD) framework. It argues that ICAD can fruitfully contribute to a disambiguation of the grey zone, by linking grey zone operations to known sets of behaviours and actions. In doing so, ICAD also facilitates the formulation of potentially more efficient responses, as it allows a more fine-grained identification of the challenges posed by specific grey zone operations and the mobilisation of relevant countervailing approaches.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Yves-Heng Lim, Roger Huang, Dalbir Ahlawat, Adam Lockyer, Courtney Fung",
+   "id": "9b0ee509310907b9945e",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-09-16"
+  },
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "Beyond the Anglosphere: Siege, Neo-Nazi Accelerationism, and the Transnationalization of Hate",
+   "url": "https://doi.org/10.1080/09546553.2026.2701853",
+   "original": "This article examines the global spread of neo-Nazism, focusing on the adaptation of “Siege culture” and neo-Nazi accelerationism. It explores how James Mason’s Siege and the Atomwaffen Division influence neo-Nazi groups worldwide, shaping digital ecosystems on Telegram and social media. The study analyses content promoting neo-Nazi accelerationist propaganda, identifying key narratives, symbols, and behaviors. Based on a dataset of 80 groups, this article explores the impact of Siege and neo-Nazi accelerationism on “non-Aryan” groups in Asia, Latin America, and Muslim-majority countries. By doing so, this research highlights the evolving nature of neo-Nazism in the digital age and its potential to inspire violence globally.",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Ariel Koch",
+   "id": "7dbbf314f94a239f2dc7",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-17"
+  },
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "Masculinity Under Pressure: Economic Crisis, Nationalism, and Far-Right Support Among Former Golden Dawn Voters",
+   "url": "https://doi.org/10.1080/09546553.2026.2702618",
+   "original": "This study draws on semi-structured interviews with 32 former male Golden Dawn voters to examine how economic crisis, nationalist grievance, and masculine identity shaped support for the party in Greece. The findings show that participants rarely described their support in purely economic terms. Economic hardship was tied to feelings of loss, while nationalism gave these experiences a political meaning through ideas of sovereignty and decline. Across the interviews, masculinity shaped how these pressures were understood, especially in relation to status. Golden Dawn’s rhetoric brought these elements together by presenting strength as a sign of personal and national recovery. The article argues that support for Golden Dawn among these former voters is understood through the interaction of economic grievance, nationalism, and gendered self-understanding.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Georgios Samaras",
+   "id": "26e8715f61a74d446ffa",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-03"
+  },
+  {
+   "group": "en",
+   "source": "Terrorism and Political Violence",
+   "title": "No Future, Only Violence. Unpacking the Propaganda of No Lives Matter and 764",
+   "url": "https://doi.org/10.1080/09546553.2026.2713218",
+   "original": "Networks such as No Lives Matter (NLM) and 764 represent an emerging form of digitally mediated violent extremism shaped by nihilistic, accelerationist, and post-ideological logics. Rather than advancing coherent political objectives, their propaganda frames violence as an end in itself, rendering it meaningful, justified, and necessary through identity construction, emotional conditioning, and layered incitement strategies. This study examines how NLM- and 764-linked propaganda materials construct pathways to violence through a qualitative thematic analysis of five core documents. Using a six-dimensional analytical framework—dominant message, incitement technique, enemy construction, nature of threat, coded language, and emotional manipulation—the analysis captures how ideological messaging, operational guidance, and performative violence are integrated within a single communicative system. The findings show that violence is consistently framed as a response to existential crisis and as a means of identity formation, embedded within mythic, apocalyptic, and ritualized narratives. Indirect and identity-based incitement predominates, while explicit operational guidance also plays a role. Enemy construction expands from specific out-groups to humanity itself, enabling both targeted and indiscriminate violence. Coded language and emotional manipulation further dehumanize victims and normalize cruelty. Overall, the study suggests that NLM- and 764-linked propaganda operates as an integrated system that renders violence actionable without centralized organization or explicit coordination, offering insights relevant to research, threat assessment, and prevention.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Alec Magnus Stålberg Dortkardesler, Lisa Kaati",
+   "id": "01379a4f68483fe23374",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-28"
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Public goods and the evaluation of complex outcomes in space economy",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101762",
+   "original": "This paper proposes a fusion of two economic paradigms, the economic goods framework and the Total Economic Value (TEV), to structure the evaluation of complex space programs. It illustrates the dynamic relationship between different types of economic goods, including the institutional integration of manufactured private goods into public goods. Drawing on methodologies from environmental economics, particularly categories such as option and existence values, the approach addresses less obvious outcomes of space activities that nonetheless significantly shape public perceptions and judgments of program effectiveness. Current institutional developments in space activities demonstrate the relevance of economic goods and value epistemology as a framework for understanding and designing space policy.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Dmitry Payson",
+   "id": "6053f387dbeafa85a595",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Satellite megaconstellations and collective casualty risks",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101749",
+   "original": "Multiple megaconstellations of satellites are under construction and many more are being developed. As a result, the frequency of atmospheric reentries from satellite disposal at their end of life is rising. Even if individual satellites have a low casualty risk due to reentry debris, the resulting collective casualty risk could be large. We model the reentry of eleven well-funded megaconstellations, finding that the collective risk of on-ground casualties could exceed 40% if at least one lethal debris piece from each satellite survives reentry. While some constellation operators are attempting to reduce or eliminate casualty risks by designing their satellites to burn up entirely, there is considerable uncertainty in the degree to which total ablation can be achieved. Moreover, mishaps during reentry could lead to higher debris survival than expected. An example of such debris has already been found on the ground from satellites that were expected to burn up entirely. Many satellites may be launched before a problem is identified and prioritized.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Ewan Wright, Aaron Boley, Michael Byers",
+   "id": "213525c275f2b2bb0582",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}

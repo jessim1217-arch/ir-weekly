@@ -1,0 +1,91 @@
+{
+ "batch": "f6c142ad420e6dedbe53",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "When authoritarian capitalism fails at development: what Hungary’s accumulative state and the exhaustion of Orbánism teach us",
+   "url": "https://doi.org/10.1080/13563467.2026.2716685",
+   "original": "Why do some authoritarian capitalist regimes fail at development despite wielding robust state power? Existing explanations rooted in liberal institutionalism reduce this failure to rent-seeking, while developmental authoritarianism expects that centralised power enables long-horizon transformation. This article draws on the concept of the accumulative state to offer a new interpretation of why authoritarian capitalism fails to promote development. The accumulative state is a distinct state formation that actively builds institutions and intervenes coherently in markets, yet subordinates state capacity to the short-term interests of the coalition that sustains it, thereby failing at structural upgrading. The framework identifies three mechanisms through which the accumulative state reproduces dependency: economic disintegration, social disintegration, and vulnerability to external shocks. Drawing on the rise and fall of Orbánism in Hungary as a paradigmatic case, the article traces how this configuration deepened economic dualism, redistributed income upward while repressing labour, and left the regime fatally exposed when, after 2020, compounding external shocks severed its lifelines. The analysis offers broader lessons for development studies and comparative political economy about the limits of authoritarian capitalism.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Gábor Scheiring",
+   "id": "21c8ec899b69b22e0a49",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-18"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Epistemic politics of research funding: a social network analysis of knowledge production",
+   "url": "https://doi.org/10.1080/13563467.2026.2722376",
+   "original": "Unequal power dynamics in knowledge production and dissemination are central to decolonisation debates, shaping whose knowledge is recognised, funded, and circulated. Knowledge produced in the Global North is often treated as universally applicable, while knowledge from the Global South remains marginalised through publication practices, citation patterns, and funding structures. To consider how this dynamic is reflected in grant-funded collaborative research, we analyse ESRC data from 2015-19. To examine relationships between Global North and Global South institutions we employ social network analysis informed by Bourdieu’s (1988) concept of academic capital, Alavi’s (1973) critique of postcolonial elite capture, and Alatas’ (1974) captive mind thesis. We show that ESRC funding networks reproduce colonial geographies of knowledge production by privileging Northern institutions and a small group of Southern partners. They also reveal patterns of extraction, whereby Northern institutions concentrate prestige and influence, while Southern actors facilitate access but exercise limited autonomy over knowledge production.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Ariane Agunsoye, Bruce Cronin, Juvaria Jafri",
+   "id": "65b0ce1707defce1a4e5",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-28"
+  },
+  {
+   "group": "en",
+   "source": "Millennium-Journal of International Studies",
+   "title": "After International Relations and the Making of Post-IR",
+   "url": "https://doi.org/10.1177/03058298261476279",
+   "original": "Whether as students, scholars, teachers, practitioners, or hobbyists, we who read International Relations (IR) literature have chosen to be part of the discipline in one way or another. We exist in relation to 'a range of analytical categories, processes, and hierarchies', 1 which can yield fruitful discussion, generate new political possibilities, or contribute to harm. We may find ourselves in the centre of debates, at the periphery of what is considered 'proper IR', or in the background assessing where we fit in and what our contribution might be. This range of relationships to the discipline, of course, is hierarchically differentiated. Access to professional legitimacy -and targeting by disciplinary functions -are economically, geographically, and racially conditioned.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Taylor K. Borowetz, Elsa Bengtsson Meuller",
+   "id": "df0d488b2d0ec3696510",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-31"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "Governing at Arm’s Length: The Security Assistance Provider’s Dilemma",
+   "url": "https://doi.org/10.1080/17502977.2026.2696662",
+   "original": "Under what circumstances does security assistance (SA) produce effective outcomes? This article develops a typological theory of SA effectiveness, adapting the Competence–Control (CC) framework to military assistance. It argues that SA outcomes depend on whether providers prioritise recipient competence or control, and whether the strategic environment supports either. This yields three ideal-type outcomes: cooptation, orchestration, and breakdown. First, the article reviews scholarship on SA. Second, it adapts CC theory to SA. Third, it assesses the plausibility of the mechanisms through three illustrative cases, offering a structured basis for evaluating SA as indirect governance.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Jean-Marie Reure",
+   "id": "aaf26135fc507cce106e",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-04"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "Rethinking (Re)Integration: The Return of Syrian Women to Northeast Syria",
+   "url": "https://doi.org/10.1080/17502977.2026.2689285",
+   "original": "This article examines the (re)integration of Syrian women previously detained in Al-Hol camp into small towns in Northeast Syria. It interrogates the feasibility of (re)integration in a context of continuing political violence and widespread material insecurity, questioning the extent to which (re)integration is a conceptually relevant tool to address the challenges women with perceived IS affiliations face as they seek to move forwards with their lives. It argues that existing reintegration work in Deir Ezzor, driven by a framework of countering violent extremism, masks the complex realities of both those who have left detention, and long-term residents in communities.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Caitlin Procter, Jelnar Ahmad, Sinéad Barry, Abdullah Ibrahim",
+   "id": "06c11b3d68cd6a43125f",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-04"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "The Fragmentation of Gender Orders in Contemporary Wars",
+   "url": "https://doi.org/10.1080/17502977.2026.2647586",
+   "original": "This article makes the argument that the character of gender order shapes and is shaped by war and that different types of contemporary warfare construct different patterns of gender order. It contends that the conjunction of different types of war, especially `new wars', in the contemporary period has led to a fragmentation of gender orders. It develops this argument through four dimensions of war – narratives, roles, harms, and political economy – and applies the framework to the war in Ukraine for illustration. It concludes that the UN Security Council's Women, Peace and Security (WPS) agenda fails to take fragmentation into account.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Mary Kaldor, Christine Chinkin",
+   "id": "a5d092b491ed57a593d8",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-08-04"
+  }
+ ],
+ "created": "2026-12-25T04:11+08:00"
+}
