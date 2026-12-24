@@ -1,0 +1,20 @@
+{
+  "batch": "0b3178e732acad6bce78",
+  "records": [
+    {
+      "id": "243826d9baa44009b4c8",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ],
+      "concepts": [
+        "国际制度"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2,
+      "status": "hasAbstract"
+    }
+  ]
+}
