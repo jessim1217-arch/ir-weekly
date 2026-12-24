@@ -1,0 +1,94 @@
+{
+  "batch": "ac2ba29b6984fc3ed734",
+  "records": [
+    {
+      "id": "feda1aa187242c5b2086",
+      "topics": [
+        "政治经济与产业"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "410feeb7e110541f82e6",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "89c63b6be374e12a333a",
+      "topics": [
+        "国内政治与公共政策",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "MD=Moldova"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "2614b549bd5e38239f28",
+      "topics": [
+        "海洋治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "全球与跨区域"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "a295911248ea9d1b90b7",
+      "topics": [
+        "经济安全",
+        "金融与投资"
+      ],
+      "concepts": [
+        "经济治国术"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "俄罗斯与高加索",
+        "中亚"
+      ],
+      "countries": [
+        "RU=Russia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "2ae7f5a57018a77dc186",
+      "topics": [
+        "政治经济与产业",
+        "劳工与就业",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=America"
+      ],
+      "kind": 0
+    }
+  ]
+}
