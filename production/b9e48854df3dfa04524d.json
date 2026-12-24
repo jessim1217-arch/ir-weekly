@@ -1,0 +1,274 @@
+{
+  "batch": "b9e48854df3dfa04524d",
+  "records": [
+    {
+      "id": "118f5e897d039ac69088",
+      "translation": "96岁去世后，好莱坞缅怀“非凡的”克林特·伊斯特伍德",
+      "topics": []
+    },
+    {
+      "id": "0ee561a890fd5c26c89a",
+      "translation": "艾森科特以新的措辞试图重塑以色列与美国的关系",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "ee64142e60b26669a621",
+      "translation": "Reporters’ World · 2026 | A Dangerous Accelerator",
+      "topics": []
+    },
+    {
+      "id": "74d1c09e0e7d53f54efd",
+      "translation": "Kyrgyzstan launches presidential election campaign; Japarov and eight others are running",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "ba4e5dec930365009bcb",
+      "translation": "Insufficient meat processing capacity leaves Kazakhstan's saiga antelope hunting at just 30 percent of its target",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "d09d0c6507344e99cffb",
+      "translation": "Malaysia's defense minister announces resignation plans",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "d05523541c5d88e50041",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "eb70482484347ebfb68c",
+      "translation": "Zelenskyy: Russian forces launch a large-scale attack on Ukraine",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1c5ec9dc32f6443146e2",
+      "translation": "Japan's new three security documents step hard on the accelerator for military expansion and war preparations",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "ed6a5e1c980a430eaacf",
+      "translation": "Verdict in Maradona death case: Six medical workers sentenced to prison, with the longest term ten years",
+      "topics": []
+    },
+    {
+      "id": "c83197c2c8191c19ff60",
+      "translation": "Vicente Sotto takes office as vice president of the Philippines",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "eded9e2211e029cf559d",
+      "translation": "South Korea plans to relocate 174 institutions, including the central bank, out of the capital",
+      "topics": []
+    },
+    {
+      "id": "5be2baf3c5ff1b3786d3",
+      "translation": "Inside the first Luban Workshop in the Americas: What are young Nicaraguans learning here?",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "c0c7aac8ecdabb06c481",
+      "translation": "South Korea announces public institution relocation plan: 174 institutions will move out of Seoul",
+      "topics": []
+    },
+    {
+      "id": "e314d0355b48de351a73",
+      "translation": "Flooding underground hampers search and rescue efforts after a coal mine explosion in India",
+      "topics": []
+    },
+    {
+      "id": "37bab924ae0330e0809e",
+      "translation": "Global Media Focus | European media editor-in-chief: China-EU cooperation is far better than protectionism",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "56fe42c935078a21bf57",
+      "translation": "Guangdong tourism and culture promotion event ‘Across Mountains and Seas from Guangdong, toward the Future in Vietnam’ held in Hanoi",
+      "topics": []
+    },
+    {
+      "id": "71f19c94b0fe4f731751",
+      "translation": "Chinese students and scholars in South Korea hold New Year cultural gala",
+      "topics": []
+    },
+    {
+      "id": "13dcf8583f24ca53fc36",
+      "translation": "Cognition Studio | Building walls and barriers cannot stop China's progress in innovation",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "f27d0b2c31da953bcd75",
+      "translation": "American friends meet Changchun's ‘Snow Cake Monkey’ and join together to send wishes for the World University Games",
+      "topics": []
+    },
+    {
+      "id": "c00d8df814cd9b96ef28",
+      "translation": "Foreign Ministry: China welcomes more foreign companies to integrate into its innovation and industrial chains",
+      "topics": [
+        "金融与投资",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "74e7c11107c248362af3",
+      "translation": "Li Qiang to attend the fifth Lancang-Mekong Cooperation Leaders' Meeting",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e10b17d4882134bbadf3",
+      "translation": "Topical Q&A | What impact will the increase in attacks on vessels in the Gulf region have?",
+      "topics": [
+        "国际安全",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "0e062f4c1beae6edc51a",
+      "translation": "Iran says it will respond to U.S. attacks on Iranian citizens in Iraq",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "以色列对美关系表态",
+      "summary": "报道称，以色列政治人物艾森科特采用新的表述方式，希望重塑以色列与美国的关系。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "0ee561a890fd5c26c89a"
+      ]
+    },
+    {
+      "name": "吉尔吉斯斯坦总统选举",
+      "summary": "吉尔吉斯斯坦总统选举竞选活动已经启动，包括扎帕罗夫在内共有九名候选人参选。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "74d1c09e0e7d53f54efd"
+      ]
+    },
+    {
+      "name": "巴基斯坦与阿富汗紧张局势",
+      "summary": "据新闻标题，巴基斯坦与阿富汗出现新的安全紧张局势，阿方表示平民受到影响。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "d05523541c5d88e50041"
+      ]
+    },
+    {
+      "name": "俄乌冲突进展",
+      "summary": "乌克兰总统泽连斯基表示，俄罗斯军队对乌克兰发动了大规模袭击。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "eb70482484347ebfb68c"
+      ]
+    },
+    {
+      "name": "日本安全政策文件",
+      "summary": "报道关注日本新版三份安全政策文件，评论认为相关政策将推动日本军事扩张。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "1c5ec9dc32f6443146e2"
+      ]
+    },
+    {
+      "name": "菲律宾副总统就职",
+      "summary": "据报道，维森特·索托已经出任菲律宾副总统，菲律宾政府领导层出现新的变化。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "c83197c2c8191c19ff60"
+      ]
+    },
+    {
+      "name": "中国欢迎外企融入产业链",
+      "summary": "中国外交部表示，欢迎更多外国企业融入中国创新链与产业链，表达对外资参与的欢迎态度。",
+      "topics": [
+        "金融与投资",
+        "国际贸易"
+      ],
+      "ids": [
+        "c00d8df814cd9b96ef28"
+      ]
+    },
+    {
+      "name": "澜沧江—湄公河合作会议",
+      "summary": "中国国务院总理李强将出席澜沧江—湄公河合作第五次领导人会议。",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ],
+      "ids": [
+        "74e7c11107c248362af3"
+      ]
+    },
+    {
+      "name": "海湾地区海上安全",
+      "summary": "新闻报道关注海湾地区袭船事件增多的现象，并讨论相关发展可能造成的影响。",
+      "topics": [
+        "国际安全",
+        "经济安全"
+      ],
+      "ids": [
+        "e10b17d4882134bbadf3"
+      ]
+    },
+    {
+      "name": "伊朗就伊拉克事件表态",
+      "summary": "伊朗方面称，将针对其所指美国在伊拉克袭击伊朗公民一事采取回应措施。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "0e062f4c1beae6edc51a"
+      ]
+    }
+  ]
+}
