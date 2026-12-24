@@ -1074,5 +1074,66 @@
    ],
    "seen": "2026-12-23"
   }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "title": "- Center for a New American Security | CNAS",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYWVKXzFvbjFWODVLN2dvdWZGamJHSTluaVIxd1VBM3g0TEd6WS1jeENoVVg5eWNfV1FTY3ZnZXkxNk9Dc191WURrSmVQeXg2cGNUN2dhdUNNNnpMelFLY2tKbm5vN0RxaFVOSEIxcjdrTVRXUTRqLUVzUC1Vcjhfd056U2xqZVlDeDBjYWJDOUctTExGZ2k5RWMtemJPZlI2bTdVdVlVOHhjS1E",
+   "source": "CNAS",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-24"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ydl91cWNiNFBrbEozS3dTLTZZMURxcERDZjc3a3VjVlk2Zm0weHdLVEloYXpoc1phYXpiS3hvUTA0RzFZWEJhTk9Yc2lCXzM0d0VmZ2VFeGhDVW50LUdXQ3ktVFBLVEdTVm52UEJn",
+  "row": {
+   "title": "Can Mauritania Stay Neutral? - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcFZOUUZlODVEQkQwaW5ZZUpjVU02M1hlcWhFWWl6akhxV1VRNmphT0tCdUxRQ3MxdVZ6dll0YXQ3U3hTc3FrdVlvRjJlUk1MMVY1M1Y4emp3UEZNZjhPWlRnUVpib2N4dm9weDJPTUR3bVRGSjFVYlVrdy1Fb250NVE2SlFKcnFneUExXzZhcVJjLUwzcHkzNA",
+   "source": "RUSI",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-24"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWeDRIdm9oQkxXb1Rnckhva01tOWZDVXBJbGo4NE5fUU84Z3NCeG5peWd3emk4c3BkMUFuejE2WENMZkk0UWpHT3pxUzlqTk1Pc0F5WGxMeFBsM0FxX1dvYjMxOWlUNkRo",
+  "row": {
+   "title": "Mapping the terrain of AI in research - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LUEEtVGhzT18tREFEalVrYWRvMm94OFhTekt5YmR5YlZkWFNGSm9RWkdzMGVYMXJTRXJfRnhiSF9PZUZuOUJuWEMtWklOOWxPa2JPcWRGcWlwU25jaVlqbDJDOGFrX0xC",
+   "source": "RAND",
+   "month": "2026-12",
+   "date": "2026-12-17",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-24"
+  }
  }
 ]
