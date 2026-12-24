@@ -1,0 +1,96 @@
+{
+  "batch": "7073cc49df3ff324ad11",
+  "records": [
+    {
+      "id": "f957812f7cd11a5877a6",
+      "translation": "Russia: If Ukraine violates the holiday ceasefire, Russia will mount a large-scale response",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "53077828beeb9cc2dee2",
+      "translation": "International Watch | Eizenkot's First US Visit: How Will US–Israel Relations Adjust?",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "b60dba257d2bc9df8db8",
+      "translation": "Middle East Battlefield Notes | Change of Government Leaves Israel's Arabs Facing New Difficulties",
+      "topics": []
+    },
+    {
+      "id": "9015b11ed29c99e1c745",
+      "translation": "EU pays Hungary about 10 billion euros in unfrozen funds",
+      "topics": [
+        "区域一体化",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "c7e8223f1391e20bc685",
+      "translation": "India: Presidency officially handed over to China",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5acb6677479599208d44",
+      "translation": "Kim Jong Un: North Korea enters combat readiness to respond to latest threats",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "俄罗斯称将回应乌方违反停火行为",
+      "summary": "俄方警告，若乌方违反节日期间的停火安排，俄罗斯将作出大规模回应。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "f957812f7cd11a5877a6"
+      ]
+    },
+    {
+      "name": "欧盟向匈牙利支付解冻资金",
+      "summary": "欧盟向匈牙利拨付约一百亿欧元解冻资金，报道涉及欧盟内部资金分配。",
+      "topics": [
+        "区域一体化",
+        "金融与投资"
+      ],
+      "ids": [
+        "9015b11ed29c99e1c745"
+      ]
+    },
+    {
+      "name": "印度宣布正式移交主席国席位",
+      "summary": "印度方面表示已正式将主席国席位移交给中国，报道标题未说明具体组织名称。",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ],
+      "ids": [
+        "c7e8223f1391e20bc685"
+      ]
+    },
+    {
+      "name": "朝鲜表态应对安全威胁",
+      "summary": "金正恩表示朝鲜进入应对最新威胁的战备态势，报道未说明更多具体措施。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "5acb6677479599208d44"
+      ]
+    }
+  ]
+}
