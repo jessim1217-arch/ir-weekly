@@ -1,0 +1,68 @@
+{
+  "batch": "0602d23e7b9534a2b35b",
+  "records": [
+    {
+      "id": "5fe039684ecb504a1eec",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/highereducation/books/global-politics-in-the-21st-century/FD8E498F75ED55997879C9F2949FB0E2",
+      "date": "2026-10-14",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "21世纪的全球政治：和平时期的战争",
+      "summary": "本书是全面修订的第二版国际关系教材，将理论框架与重要历史事件结合，考察领导力、安全、全球环境风险与国际政治的联系。新版纳入俄乌战争和中东局势等背景材料，通过案例讨论引导学生将理论用于理解现实政治问题。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "c29b3898f62774a23429",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63453",
+      "date": "2026-09-30",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "南亚的包容性治理与边缘化群体：以孟加拉国为例",
+      "summary": "作者研究地方政府的包容政策为何未能赋予边缘化群体实质性影响力。通过孟加拉国拉杰沙希地区的问卷、访谈及社区讨论，并与其他南亚国家比较，揭示精英控制和行政障碍如何使参与流于形式，主张从制度文化与权力分配着手改善治理。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "83c5f8e2a706d523a4f8",
+      "status": "excluded"
+    },
+    {
+      "id": "fda3f943132d4a1818f8",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691264448/uncivil-democracy-pdf",
+      "date": "2026-01-27",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "不文明的民主：司法可及性如何塑造政治权力",
+      "summary": "本书从弱势群体处理美国民事纠纷的经历出发，利用定性材料、历史资料和调查数据讨论法律制度如何损害其政治信任与公民地位。作者以住房和驱逐纠纷为例，认为社区集体组织可以弥补法律援助的不足，并使公众有能力改变产生这些问题的制度。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "76ce26595a00d669fccd",
+      "status": "unavailable"
+    },
+    {
+      "id": "5364a475cff29322a005",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/japan-reborn/9780231204392/",
+      "date": "2025-11-11",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "日本重生：从帝国到冷战的种族与优生学",
+      "summary": "本书追踪日本从帝国扩张到战后美日同盟形成期间的种族观念变化，分析跨族裔家庭、婚育政策和公共舆论。作者将帝国时期与占领时期作比较，探讨战败如何改变对混合血统的态度，以及国民身份与跨国关系如何在这一过程中重新界定。",
+      "basis": "出版社书介"
+    }
+  ]
+}
