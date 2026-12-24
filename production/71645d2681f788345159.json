@@ -1,0 +1,281 @@
+{
+  "batch": "71645d2681f788345159",
+  "records": [
+    {
+      "id": "45f5f4d7d3ce0ea8c62d",
+      "translation": "UN General Assembly appoints UN Under-Secretary-General Pollard as acting secretary-general",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "9aba53df4414e9d85238",
+      "translation": "US personal consumption expenditures price index inflation remained elevated in November",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "2f2a8ed778672ed44353",
+      "translation": "Kenya declares the end of the current Ebola outbreak",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "a07183472a439196aa53",
+      "translation": "DR Congo president commends China's efforts on the Kinshasa ring road project",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cedc3a9d6d0c9a75f9f1",
+      "translation": "Russia announces temporary ceasefire from the 24th to the 26th across the special military operation front",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "245ae563e18dd9caaa99",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0974fc2e2a6d6b662998",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "61d2c2a8d9e6298ab4b5",
+      "translation": "Uruguay to offer visa-free entry to Chinese citizens starting January 1, 2027",
+      "topics": [
+        "外交政策",
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "8192fbd01b1dd9c15c09",
+      "translation": "Japanese ruling bloc's push for legislation to reduce parliamentary seats raises concerns",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "e6c5b7efaf0f1026cc4e",
+      "translation": "Finland says it shot down an unidentified flying object in airspace along its eastern border",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "74adea7bec6a1661cee5",
+      "translation": "Death toll from mudslide hitting a road in Peru rises to 54",
+      "topics": []
+    },
+    {
+      "id": "1493181b924da134831b",
+      "translation": "Zelenskyy: Russia has launched large-scale attacks on Ukraine",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0544536dd5ac507dc795",
+      "translation": "美国与中国同意将贸易休战延长六个月",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "194fe952790bc413c6f0",
+      "topics": [
+        "科技治理",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "1b40e0cdbebb937bc51e",
+      "translation": "美国在圣诞节前最繁忙的出行日遭遇恶劣天气",
+      "topics": []
+    },
+    {
+      "id": "88ef3a32ff344a8f2348",
+      "translation": "“大型小便池”：悉尼地方政府受够了背包客喧闹的圣诞海滩派对",
+      "topics": []
+    },
+    {
+      "id": "cfdcc518d5ee09b09f3e",
+      "translation": "谢赫·哈西娜誓言回国为何使孟加拉国陷入分裂",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "00d9e6fc42cfb0cce4ba",
+      "translation": "炸鸡、草莓蛋糕和约会：日式圣诞节",
+      "topics": []
+    },
+    {
+      "id": "b4c0e20954c3d9e6780e",
+      "translation": "挑战印度医疗巨头以拯救儿童的医生",
+      "topics": []
+    },
+    {
+      "id": "763b6ceb7e06472b50a2",
+      "translation": "美国法官叫停特朗普政府驱逐索马里难民的计划",
+      "topics": [
+        "移民与难民",
+        "国际法"
+      ]
+    },
+    {
+      "id": "591cd4ea37ab1ceef884",
+      "translation": "马来西亚安瓦尔挺过国民阵线退出，但严峻考验尚在前方",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "5e401ad0e0868c0f1e3c",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3f0be0a062c9a3d526d5",
+      "translation": "缅甸将在圣诞节期间暂停攻势，空袭仍在持续",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "05878a65e291bd012936",
+      "translation": "联合国领导层遴选陷入僵局之际，凯瑟琳·波拉德宣誓就任临时秘书长",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "波拉德担任联合国代理秘书长",
+      "summary": "凯瑟琳·波拉德获联合国大会任命并宣誓就任代理秘书长，此前联合国领导层遴选陷入僵局。",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ],
+      "ids": [
+        "45f5f4d7d3ce0ea8c62d",
+        "05878a65e291bd012936"
+      ]
+    },
+    {
+      "name": "肯尼亚宣布结束本轮埃博拉疫情",
+      "summary": "肯尼亚宣布本轮埃博拉疫情结束，报道未提供更多疫情数据和后续防控安排。",
+      "topics": [
+        "全球治理"
+      ],
+      "ids": [
+        "2f2a8ed778672ed44353"
+      ]
+    },
+    {
+      "name": "刚果（金）总统肯定中方公路项目努力",
+      "summary": "刚果（金）总统赞赏中方为金沙萨环线公路项目所作的努力，报道聚焦双边基础设施合作。",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ],
+      "ids": [
+        "a07183472a439196aa53"
+      ]
+    },
+    {
+      "name": "俄罗斯宣布临时停火",
+      "summary": "俄罗斯宣布将于二十四日至二十六日实施临时停火，报道未确认停火的实际执行情况。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "cedc3a9d6d0c9a75f9f1"
+      ]
+    },
+    {
+      "name": "伊朗革命卫队称油轮发生爆炸",
+      "summary": "伊朗革命卫队称霍尔木兹海峡发生涉及两艘油轮的爆炸事件，相关说法尚待独立核实。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "245ae563e18dd9caaa99"
+      ]
+    },
+    {
+      "name": "阿富汗称对巴基斯坦实施报复行动",
+      "summary": "阿富汗方面声称对巴基斯坦实施报复性军事行动，具体情况尚未得到独立核实。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "0974fc2e2a6d6b662998"
+      ]
+    },
+    {
+      "name": "乌拉圭将对中国公民免签",
+      "summary": "乌拉圭将于二〇二七年一月一日起对中国公民实施免签政策，便利双边人员往来。",
+      "topics": [
+        "外交政策",
+        "移民与难民"
+      ],
+      "ids": [
+        "61d2c2a8d9e6298ab4b5"
+      ]
+    },
+    {
+      "name": "美中延长贸易休战",
+      "summary": "美国与中国同意将贸易休战延长六个月，报道未说明延长期间的具体贸易政策安排。",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ],
+      "ids": [
+        "0544536dd5ac507dc795"
+      ]
+    },
+    {
+      "name": "美国法官叫停驱逐索马里难民计划",
+      "summary": "美国一名法官叫停特朗普政府拟驱逐索马里难民的计划，相关安排受到司法程序约束。",
+      "topics": [
+        "移民与难民",
+        "国际法"
+      ],
+      "ids": [
+        "763b6ceb7e06472b50a2"
+      ]
+    },
+    {
+      "name": "缅甸宣布将在圣诞节暂停攻势",
+      "summary": "报道指出缅甸将在圣诞节期间暂停攻势，同时冲突仍在持续，停火实际情况有待观察。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "3f0be0a062c9a3d526d5"
+      ]
+    }
+  ]
+}
