@@ -1,0 +1,275 @@
+{
+  "batch": "6176477566712e5b3c3c",
+  "records": [
+    {
+      "id": "0675f9d01aef0c4e2377",
+      "topics": []
+    },
+    {
+      "id": "ef191fc561b9b06f3e26",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e0f3d87b7752fb6f2b9b",
+      "translation": "Online claims show an iCAR body torn apart after impact; Chery says images are false and may be AI-generated",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "188a639772951c5c8d50",
+      "translation": "Xing Shanping appointed Party secretary of the Beijing CPPCC, having previously been Shandong's youngest provincial standing committee member",
+      "topics": []
+    },
+    {
+      "id": "eb3380f4171982751c51",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "d1d37a86de393b847159",
+      "translation": "Iran's supreme leader commemorates Khamenei on Iranian Father's Day",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "44a618a4fce0fac8c4f0",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "2370bb8544eb3a339abf",
+      "translation": "尽管芯片问题存在紧张关系，美中仍将延长贸易休战六个月",
+      "topics": [
+        "国际贸易",
+        "大国关系",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "140ee3c8b7ca89f61d0d",
+      "translation": "联合国在僵局后任命资深内部人士为代理秘书长",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "4f916cc2f6d051c2f452",
+      "translation": "审议记录显示，加拿大央行已就通过提高利率降低通胀风险达成明确共识",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "2eca8b5078e649d72ffa",
+      "translation": "联合国批准代理秘书长任命，此前出现自1961年以来首次未能选出领导人的情况",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "08de37add74aba364486",
+      "translation": "特朗普政府吊销数名危地马拉政界人士的签证",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fad1e77d728fe17c1367",
+      "translation": "特朗普称俄乌圣诞停火“现在生效”，称其是“迈向和平的一步”",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3baa694802b492720656",
+      "translation": "在数月僵局使常任领导人选悬而未决后，联合国任命首位女性领导该全球组织",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "cf01c1879e325e558df1",
+      "translation": "几内亚比绍过渡总统赦免因2022年未遂政变被定罪的军官",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "bc48c4a9417d7987ec62",
+      "translation": "关于塑造卢拉下一届内阁的巴西关键部长，你需要了解什么",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "0ff443a4dd4cb42840dc",
+      "translation": "中国北方一座化工厂发生爆炸，5人失踪",
+      "topics": []
+    },
+    {
+      "id": "bc63474821b9f8a874c2",
+      "translation": "Former Chongqing mayor Hu Henghua expelled from Party and public office: Privately read books with serious political problems",
+      "topics": []
+    },
+    {
+      "id": "de0a7f360bfe77b0130d",
+      "translation": "Central bank warns: Do not let credit reports replace risk-control judgment",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "5d16b4f5d392411c0e0d",
+      "translation": "2027年：未竟战争之年？",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "419a1d6d205cc0385119",
+      "translation": "西班牙右翼掌控新议会两院",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "0822e61bced0d31eb6e0",
+      "translation": "美国第三季度GDP增长率维持4.3%不变",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "9ed0617823ff63ceb3c5",
+      "translation": "科威特逮捕两名涉嫌“伊斯兰国”和基地组织策划活动的嫌疑人",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "10128165d9b81db2419d",
+      "translation": "Country Profile | Year-end Review: How Elections in Several European Countries Affect the EU Landscape",
+      "topics": [
+        "选举政治",
+        "区域一体化"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中国驻日本使馆遇袭案宣判",
+      "summary": "报道显示日本前自卫官因中国驻日本使馆遇袭一案获判十八个月监禁，缓刑四年。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "ef191fc561b9b06f3e26",
+        "eb3380f4171982751c51",
+        "44a618a4fce0fac8c4f0"
+      ]
+    },
+    {
+      "name": "美中延长贸易休战",
+      "summary": "报道显示，尽管双方在芯片问题上存在紧张关系，美国与中国仍将延长贸易休战六个月。",
+      "topics": [
+        "国际贸易",
+        "大国关系",
+        "经济安全"
+      ],
+      "ids": [
+        "2370bb8544eb3a339abf"
+      ]
+    },
+    {
+      "name": "联合国任命代理秘书长",
+      "summary": "联合国在常任领导人选长期悬而未决后任命代理秘书长，报道指出这是首位女性领导人。",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ],
+      "ids": [
+        "140ee3c8b7ca89f61d0d",
+        "2eca8b5078e649d72ffa",
+        "3baa694802b492720656"
+      ]
+    },
+    {
+      "name": "加拿大央行称就加息达成共识",
+      "summary": "加拿大央行审议记录显示，决策者就通过加息降低通胀风险达成明确共识。",
+      "topics": [
+        "金融与投资"
+      ],
+      "ids": [
+        "4f916cc2f6d051c2f452"
+      ]
+    },
+    {
+      "name": "美国撤销数名危地马拉政界人士签证",
+      "summary": "特朗普政府撤销数名危地马拉政界人士签证，报道未披露相关政策安排的更多细节。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "08de37add74aba364486"
+      ]
+    },
+    {
+      "name": "特朗普称俄乌节日期间停火已生效",
+      "summary": "特朗普声称俄乌圣诞停火已经生效，并将其称为迈向和平的一步，落实情况尚待核实。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "fad1e77d728fe17c1367"
+      ]
+    },
+    {
+      "name": "几内亚比绍过渡总统赦免军官",
+      "summary": "几内亚比绍过渡总统赦免此前因二〇二二年未遂政变被定罪的军官。报道未说明其他司法安排。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "cf01c1879e325e558df1"
+      ]
+    },
+    {
+      "name": "西班牙右翼掌控新议会两院",
+      "summary": "西班牙右翼取得新议会两院控制权，报道未提供新议会的具体席位分布。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "419a1d6d205cc0385119"
+      ]
+    },
+    {
+      "name": "科威特逮捕两名涉恐嫌疑人",
+      "summary": "科威特逮捕两名涉嫌参与极端组织策划活动的嫌疑人，相关指控仍待核实。",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ],
+      "ids": [
+        "9ed0617823ff63ceb3c5"
+      ]
+    }
+  ]
+}
