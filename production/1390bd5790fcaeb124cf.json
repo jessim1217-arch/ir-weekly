@@ -1,0 +1,218 @@
+{
+  "batch": "1390bd5790fcaeb124cf",
+  "records": [
+    {
+      "id": "237bb46582692dbfaee3",
+      "translation": "What Words Were Trending Around the World in 2026? A Global Roundup of Words of the Year",
+      "topics": []
+    },
+    {
+      "id": "51c5dbe0783f867f3da1",
+      "translation": "Foreign Vloggers Explore China | China Shows Me More Possibilities for Humanity",
+      "topics": []
+    },
+    {
+      "id": "5734e5f94523db351777",
+      "translation": "Reporter’s Notebook | From Rice Paddies to Streetlights: China-Indonesia Local Cooperation Lights Up Rural Bali",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "7f030c3d3c0ca3597caf",
+      "translation": "‘Learn to Ski in Changchun’: Greek Woman Praises Changchun’s Lianhuashan Ski Resort",
+      "topics": []
+    },
+    {
+      "id": "cebd1da22a60cee72668",
+      "translation": "Fun Travel Recommendations: Try Scallion Tanghulu and Experience the Bustle of Changchun’s Morning Market",
+      "topics": []
+    },
+    {
+      "id": "7cb4c54139e3e73f407f",
+      "translation": "Jilin’s Rime Ice: A Winter Spectacle Along the Songhua River",
+      "topics": []
+    },
+    {
+      "id": "91d2c40127830742491a",
+      "translation": "Jilin Diary, Day Five: Falling in Love with Winter Again in Jilin",
+      "topics": []
+    },
+    {
+      "id": "8098908506ccee90d152",
+      "translation": "International Commentary: Building a ‘Silicon Curtain’ Means Cutting Oneself Off from the Air of Innovation",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "c88d855e2b212302fb48",
+      "translation": "‘Myriad Forms in Stone: Dazu Rock Carvings and Their Guardians Photography Exhibition’ Opens in Bangkok",
+      "topics": []
+    },
+    {
+      "id": "93fb2e889ce684977b21",
+      "translation": "Chinese Consulate General in Istanbul Holds Special Briefing on the Fifth Plenary Session of the 20th CPC Central Committee",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e7548a789b096232f8c1",
+      "translation": "12th Cambridge Xu Zhimo Poetry and Art Festival Held in Cambridge, UK",
+      "topics": []
+    },
+    {
+      "id": "8a70214740937cc007e9",
+      "translation": "Follow Xi: Up Close with Neighbors | Deepening China-Arab Cooperation for a Mutually Beneficial Future",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "2480294ac685c3d67f56",
+      "translation": "‘Taste of China’ Event Held in Pakistan",
+      "topics": []
+    },
+    {
+      "id": "3827510291a439c86c56",
+      "translation": "International Commentary: Guangxi’s Practice of Advancing Lancang-Mekong Cooperation through Smart Technology",
+      "topics": [
+        "科技治理",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "ffb9eef5b57d20e026f6",
+      "translation": "International Commentary | Not a ‘Talk Shop’ but a ‘Bulldozer’: Opening a New Golden Decade of Lancang-Mekong Cooperation through Practical Cooperation",
+      "topics": [
+        "区域一体化",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "8c61db0d4327e2b36e1d",
+      "translation": "Chinese Embassy in Japan: Strong Protest Lodged with Japan over Verdict in the Kota Murata Case",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "07ca39cb0baaaca142b3",
+      "translation": "Foreign Ministry: China Welcomes South Africa’s Return to G20 Cooperation and Its Continued Constructive Role",
+      "topics": [
+        "全球治理",
+        "国际组织",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c5dbd89074d1c0fccea3",
+      "translation": "乌克兰与俄罗斯两天的圣诞停火在猛烈轰炸后生效",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "11b9343c43e22f5ec213",
+      "translation": "韩国“世纪离婚案”落幕，法院确认7亿美元财产和解协议",
+      "topics": []
+    },
+    {
+      "id": "302c604eb5d78c177885",
+      "translation": "秘鲁山体滑坡死亡人数上升，救援工作继续",
+      "topics": []
+    },
+    {
+      "id": "085709604ffc1357fa42",
+      "topics": []
+    },
+    {
+      "id": "d6a8b360904779764d28",
+      "topics": []
+    },
+    {
+      "id": "c085c5e4c081999ce6e4",
+      "translation": "泽连斯基呼吁乌克兰与俄罗斯实施为期两周的圣诞停火",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f30a44917145b85dafe7",
+      "translation": "丹麦部长称该国“激进”的绿色目标没有拖累经济",
+      "topics": [
+        "气候与环境"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中印尼地方发展合作",
+      "summary": "报道聚焦中国与印度尼西亚的地方合作，涉及巴厘岛乡村从农业到路灯等发展实践。",
+      "topics": [
+        "发展与援助"
+      ],
+      "ids": [
+        "5734e5f94523db351777"
+      ]
+    },
+    {
+      "name": "澜湄合作发展讨论",
+      "summary": "人民网报道广西推动澜湄智慧合作实践，并评论澜湄各国应通过务实合作开启新的十年。",
+      "topics": [
+        "区域一体化",
+        "发展与援助"
+      ],
+      "ids": [
+        "3827510291a439c86c56",
+        "ffb9eef5b57d20e026f6"
+      ]
+    },
+    {
+      "name": "中方就日本司法判决提出抗议",
+      "summary": "中国驻日本使馆表示，已就村田晃大案件的判决结果向日方提出强烈抗议。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "8c61db0d4327e2b36e1d"
+      ]
+    },
+    {
+      "name": "中国欢迎南非重返二十国集团合作",
+      "summary": "中国外交部表示欢迎南非重返二十国集团的合作，并期待该国继续发挥建设性作用。",
+      "topics": [
+        "全球治理",
+        "国际组织",
+        "外交政策"
+      ],
+      "ids": [
+        "07ca39cb0baaaca142b3"
+      ]
+    },
+    {
+      "name": "俄乌圣诞停火",
+      "summary": "俄乌两天圣诞停火据报道已经生效，泽连斯基则呼吁实施更长的两周圣诞停火。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "c5dbd89074d1c0fccea3",
+        "c085c5e4c081999ce6e4"
+      ]
+    },
+    {
+      "name": "丹麦绿色转型政策",
+      "summary": "丹麦部长表示该国积极的绿色发展目标没有阻碍经济，回应气候政策与经济发展的关系。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "f30a44917145b85dafe7"
+      ]
+    }
+  ]
+}
