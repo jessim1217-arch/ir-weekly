@@ -1,0 +1,67 @@
+{
+  "batch": "db6e99c45e3e50311de9",
+  "records": [
+    {
+      "id": "572fae3706f492e385ca",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/we-have-the-rights/1334D5D1D328AF1445A64030FD3B569A",
+      "date": "2026-10-01",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "我们拥有权利：三个非洲城市的抗议与民主",
+      "summary": "作者对开罗、拉各斯和约翰内斯堡数十年的城市抗议开展比较研究，讨论民主制度如何影响居民争取住房、能源等基本公共服务的结果。研究指出，民主化未必改变居民原有的抗议形式，却可以拓宽制度沟通渠道，改善社区诉求的处理结果。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "3c2c0215f9f52bed4334",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63414",
+      "date": "2026-09-25",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "阿提卡演说家在希腊化早期雅典的遗产：修辞、民主与记忆政治",
+      "summary": "本书通过手稿文献、演说文本、市民纪念设施和公共荣誉决议，探讨希腊化早期雅典如何保存和重塑民主政治认同。作者把演说集的编纂与公民纪念活动联系起来，指出马其顿影响之下的雅典借助文本传播与集体记忆维系政治文化，并据此重新审视这一时期的民主历史。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "9d8e21396f4300ecc3e8",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111380889/html",
+      "date": "2026-07-20",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "战役层面的空战：第二次世界大战期间德国空军的军事学说、轰炸机部署与联合作战",
+      "summary": "本书从军事思想史与组织史角度考察一战后德国空军的形成及其在二战中的历史表现。作者将德国的军事传统、组织条件和战略局限纳入同一解释框架，通过历史案例重新审视军种之间的制度关系，并讨论战争中的组织协调与长期战略可持续性之间的矛盾。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "44b23d1e316cfa90914e",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691274096/love-war-and-diplomacy",
+      "date": "2025-11-11",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "爱情、战争与外交：阿马尔纳书信的发现及其揭示的青铜时代世界",
+      "summary": "作者将阿马尔纳泥板书信的发现、收藏与学术释读过程同青铜时代近东的外交历史结合起来。通过公元前十四世纪埃及及其周边政权的往来文书，本书呈现王室联姻、外交谈判、礼物交换及等级关系，揭示古代国际政治运行的复杂面貌，并反思近代考古与收藏史。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "0b8a4abb4effceb74627",
+      "status": "unavailable"
+    },
+    {
+      "id": "10f697387101537b2ce3",
+      "status": "unavailable"
+    }
+  ]
+}
