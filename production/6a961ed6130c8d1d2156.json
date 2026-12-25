@@ -1,0 +1,95 @@
+{
+  "batch": "6a961ed6130c8d1d2156",
+  "records": [
+    {
+      "id": "622085fc7c8712de6d4e",
+      "topics": [
+        "区域一体化",
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "区域主义"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "MD=Moldova"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7aa062e9a0d7baced754",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "f5bc17d23ce0bdc4451a",
+      "topics": [
+        "气候与环境",
+        "全球治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东",
+        "非洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "ae2fc6a0491949428707",
+      "topics": [
+        "科技治理",
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "风险与不确定性"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "d6fb7789d1b6565c287c",
+      "topics": [
+        "选举政治",
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "政体与民主化",
+        "信任与信誉"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "NG=Nigeria"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "e6d293ccbcc31f187ffd",
+      "topics": [
+        "国际安全",
+        "传播与舆论"
+      ],
+      "concepts": [
+        "威胁认知"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "RU=Russian",
+        "GB=UK"
+      ],
+      "kind": 0
+    }
+  ]
+}
