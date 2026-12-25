@@ -1,0 +1,196 @@
+{
+  "batch": "5c969666d7a5410c54f4",
+  "records": [
+    {
+      "id": "1e02b3593bd9caa73752",
+      "translation": "Oil prices will be cut tonight!",
+      "topics": []
+    },
+    {
+      "id": "7abd450b91b7fc6cb504",
+      "topics": []
+    },
+    {
+      "id": "c3ffb214a3e9e7f428fb",
+      "translation": "Russia and Ukraine conduct a new round of exchanges of bodies in Belarus",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ffc2560cef4a4db947d0",
+      "topics": []
+    },
+    {
+      "id": "af4bd74a96cef669e4f8",
+      "translation": "The United States cannot stop China's technological progress",
+      "topics": [
+        "科技治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "377fee0a572e6b2c34e8",
+      "translation": "True friends remain close despite vast distances: Looking back on the 2026 China-Africa Year of People-to-People Exchanges",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f454cd72c8ecc877cf1d",
+      "translation": "Country Insights | Year-end review: The backlash of ‘Donroeism’ meets resistance in Latin America",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "2d803d77e5923fe58816",
+      "translation": "Country Insights | Year-end review: As war drags on, the Middle East seeks greater strategic autonomy",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1ccfa3c557ce1044fce6",
+      "translation": "Georgian prime minister: China is a trustworthy partner",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ffa324501aa24f19d075",
+      "translation": "Russia expands its entry ban list in response to the EU",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f2ae11d49c6cc445a5aa",
+      "translation": "Ukraine proposes an ‘uninterrupted’ holiday ceasefire; Russia says it has not discussed the arrangement",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3edd5c935725935f6391",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "c7811c049cd51d4d1349",
+      "translation": "On the scene | Lenient ruling by Japanese court draws widespread criticism",
+      "topics": []
+    },
+    {
+      "id": "2cdec26536e7509eac51",
+      "translation": "US media: CIA director and secretary of housing clash fiercely at Mar-a-Lago",
+      "topics": []
+    },
+    {
+      "id": "fc15d14c12c06d60626b",
+      "translation": "31-year-old woman taken by people hired by her father to an addiction treatment institution: China has entered the digital age, but some people still live in the past",
+      "topics": []
+    },
+    {
+      "id": "2bd06eb70756e839e2a7",
+      "translation": "As large models approach 10 trillion parameters, can China's ‘extremely strained’ domestic computing capacity cope?",
+      "topics": [
+        "前沿科技治理",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "0120d7d7f4d50c1cf774",
+      "translation": "Vietnam deploys AI ‘policewoman’ robot developed by a local team",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "ab5b764147cae56518ad",
+      "translation": "Louis Vuitton's China sales may plunge 23%; parent company comprehensively reviews its China business strategy",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "98ed1de7c5f573bbf439",
+      "translation": "Struggling to keep up: Cybersecurity firms worldwide are swamped with orders",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "c50a1ab8f737fd01f436",
+      "translation": "What if Nvidia's CEO position becomes vacant again? Jensen Huang's latest response",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "俄乌在白俄罗斯开展新一轮遗体交换",
+      "summary": "俄罗斯与乌克兰在白俄罗斯开展新一轮遗体交换，这一消息涉及俄乌冲突中的人道事务安排。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "c3ffb214a3e9e7f428fb"
+      ]
+    },
+    {
+      "name": "格鲁吉亚总理肯定对华伙伴关系",
+      "summary": "格鲁吉亚总理表示中国是值得信赖的伙伴，对与中国的伙伴关系作出积极评价。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "1ccfa3c557ce1044fce6"
+      ]
+    },
+    {
+      "name": "俄罗斯回应欧盟扩大入境禁令名单",
+      "summary": "俄罗斯扩大禁止入境人员名单，称此举是对欧盟的回应，涉及双方外交关系。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "ffa324501aa24f19d075"
+      ]
+    },
+    {
+      "name": "乌克兰提出不间断节日停火",
+      "summary": "乌克兰提出实施不间断的节日期间停火安排；俄方表示尚未讨论该安排，未见双方达成一致。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "f2ae11d49c6cc445a5aa"
+      ]
+    },
+    {
+      "name": "巴基斯坦总理下令调查袭击事件",
+      "summary": "巴基斯坦总理下令对一起袭击事件展开调查，相关责任和事件背景尚待进一步核实。",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ],
+      "ids": [
+        "3edd5c935725935f6391"
+      ]
+    },
+    {
+      "name": "越南启用本土团队研发的人工智能机器人",
+      "summary": "越南启用一款由本土团队研发的人工智能警务机器人，报道涉及人工智能技术在公共管理中的应用。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "0120d7d7f4d50c1cf774"
+      ]
+    }
+  ]
+}
