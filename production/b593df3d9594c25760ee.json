@@ -1,0 +1,86 @@
+{
+  "batch": "b593df3d9594c25760ee",
+  "records": [
+    {
+      "id": "316fb72e4317614831c0",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "GB=Britain"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "00f056c4d31aa8d6a4d0",
+      "topics": [
+        "教育与文化"
+      ],
+      "concepts": [],
+      "methods": [
+        "问卷调查=Survey Results"
+      ],
+      "regions": [],
+      "countries": [
+        "US=American"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "d53d8985d4ee7fd02a9c",
+      "topics": [
+        "国内政治与公共政策",
+        "金融与投资"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "4856eb808e4292514a8b",
+      "topics": [
+        "国内政治与公共政策",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "a7879c77c86cc08ad32a",
+      "topics": [
+        "教育与文化",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "US=American"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "24f4aa1ce7b0616c3171",
+      "topics": [
+        "海洋治理",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    }
+  ]
+}
