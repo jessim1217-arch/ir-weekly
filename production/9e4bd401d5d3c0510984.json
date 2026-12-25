@@ -1,0 +1,50 @@
+{
+  "batch": "9e4bd401d5d3c0510984",
+  "records": [
+    {
+      "id": "35ce3001b78bf393a946",
+      "status": "unavailable"
+    },
+    {
+      "id": "c49a4d99f6ee4973d25a",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/inside-salafi-jihadist-governance/9780231562942/",
+      "date": "2025-09-23",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "萨拉菲圣战主义治理研究：伊斯兰主义叛乱统治的策略与特征",
+      "summary": "作者比较伊拉克、叙利亚和也门的非国家武装统治案例，考察意识形态与实际治理之间的关系。研究关注平民生活、社会政治变化以及不同统治形式之间的异同，追问这些案例能否归纳为单一模式，并为叛乱治理和地区安全研究提供比较视角。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "06dacf934aefa6d5f76e",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300263213/patriots-before-revolution/",
+      "date": "2025-06-25",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "革命之前的爱国者：1714—1763年英属大西洋地区政党政治的兴起",
+      "summary": "本书追溯美国革命前爱国者运动在英国政治中的起源。作者考察帝国内部改革理念如何经由出版物与社会政治活动跨越大西洋传播，说明十八世纪英国与北美殖民地的政治联系，以及帝国改革、税收和公民自由争议怎样为后来革命时期的政治分化奠定基础。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "961f3c6d28ee85fc2f96",
+      "status": "unavailable"
+    },
+    {
+      "id": "a9be161e688cfdb7dd0f",
+      "status": "unavailable"
+    },
+    {
+      "id": "b2186920f51aff4d3564",
+      "status": "unavailable"
+    }
+  ]
+}
