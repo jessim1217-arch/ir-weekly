@@ -1,0 +1,248 @@
+{
+  "batch": "6f766ce96c2112971cd9",
+  "records": [
+    {
+      "id": "fb936f61cb2994e61441",
+      "translation": "Kazakhstan has blocked more than 118 million scam calls this year, strengthening financial institutions’ compensation liability",
+      "topics": []
+    },
+    {
+      "id": "e1e736c80027d7b0ac76",
+      "translation": "Brazil formally apologizes for the persecution of nine Chinese citizens under the military government in 1964",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "14b1bf4c2c9bfd6880bc",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "a24ccccd8113112c9a03",
+      "translation": "Why does the West repeatedly smear Tibet? A Luxembourg Tibetologist exposes the motives and tactics behind it | The Truth",
+      "topics": []
+    },
+    {
+      "id": "aa5ba931d21b3558345f",
+      "translation": "North Korea releases memorandum exposing Japan’s alleged crimes in accelerating its transformation into a war-making state",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9c6357d4aac25fc42df0",
+      "translation": "Chilean international relations scholar: Japan’s accelerating militarization warrants vigilance",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "1e91333da23d8e6651a3",
+      "translation": "Japan’s political funding scandal grows: Takaichi reportedly received 30 million yen in improper donations, prompting online criticism of legal loopholes",
+      "topics": []
+    },
+    {
+      "id": "902cf770cdf20b9fd328",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "2a30c57b62bcf16e21c1",
+      "translation": "Foreign Ministry: China will pursue common development and modernization alongside regional countries",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "4bd65d909d57454c15b1",
+      "translation": "Foreign Ministry: China strongly dissatisfied with verdict in case of Japanese Self-Defense Forces officer’s knife-wielding intrusion into the Chinese embassy",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "96064e4065622d532f1f",
+      "translation": "High-level interview | Hopes for continued development of Iran-China relations — interview with Iranian parliament speaker Ghalibaf",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6e6bd4f395bfaeed8580",
+      "translation": "In response to EU sanctions, Russia bars 146 representatives of EU institutions from entering the country",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "dcbbc6c36150557e5d17",
+      "translation": "乌克兰和欧洲盟友呼吁将48小时停火延长至明年1月",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ff6b5856e55dbb5ac110",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "03bd05c2f0663a2b98a9",
+      "translation": "澳大利亚大陆将迎来20年来首个白色圣诞节",
+      "topics": []
+    },
+    {
+      "id": "8a5e033a87f313557a08",
+      "translation": "美国国家航空航天局在节日前夕发布“圣诞树”星团图像",
+      "topics": []
+    },
+    {
+      "id": "3bf4b1f7aac291a682dc",
+      "translation": "津巴布韦知名反制裁活动人士在南非遭枪击身亡",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "bde59b6d098fe6b0bca2",
+      "translation": "因厄尔尼诺洪水被困的26名玻利维亚矿工在地下被困两天后获救",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "3439d08f3186211a6997",
+      "translation": "泽连斯基称俄罗斯违反圣诞节停火协议，但大部分地区保持“平静”——事件回顾",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "bd156f546497dfafdbca",
+      "translation": "旅鼠不会跳崖，但有毒空气是否正在迫使它们离开积雪之下？",
+      "topics": []
+    },
+    {
+      "id": "9175f9d6bb3313bc1936",
+      "translation": "如果英联邦必须通过变革才能存续，它可能变成什么样？",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "93c93078b79c68ec4615",
+      "translation": "印度和巴基斯坦在旧争端与新指责中结束2026年",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fc7b2bffe2a069c5ddf8",
+      "translation": "为何日本LGBTQ+活动人士将阻力视为进步",
+      "topics": []
+    },
+    {
+      "id": "2ba4a149e0f0addb8e0d",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "巴西就军政府时期迫害中国公民正式道歉",
+      "summary": "巴西政府就一九六四年军政府时期迫害九名中国公民的历史事件正式道歉。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "e1e736c80027d7b0ac76"
+      ]
+    },
+    {
+      "name": "朝鲜发布涉日本军事政策备忘录",
+      "summary": "朝鲜发布备忘录，指责日本正在加快转向战争国家；这一表述为朝鲜方面的立场。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "aa5ba931d21b3558345f"
+      ]
+    },
+    {
+      "name": "中方回应驻日使馆侵闯案件判决",
+      "summary": "中国外交部表示对日本自卫队官员侵闯中国驻日使馆一案的判决强烈不满。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "4bd65d909d57454c15b1"
+      ]
+    },
+    {
+      "name": "俄方回应欧盟制裁采取入境限制措施",
+      "summary": "俄罗斯宣布禁止一百四十六名欧盟机构代表入境，作为对欧盟制裁的回应。",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ],
+      "ids": [
+        "6e6bd4f395bfaeed8580"
+      ]
+    },
+    {
+      "name": "乌克兰和欧洲盟友呼吁延长停火",
+      "summary": "乌克兰和欧洲盟友呼吁将现有四十八小时停火延长至一月，以维持停火安排。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "dcbbc6c36150557e5d17"
+      ]
+    },
+    {
+      "name": "泽连斯基指责俄方违反停火",
+      "summary": "乌克兰总统泽连斯基称俄罗斯违反圣诞停火，但表示大部分地区仍保持平静。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "3439d08f3186211a6997"
+      ]
+    },
+    {
+      "name": "中方表态促进地区共同发展",
+      "summary": "中国外交部表示将与地区国家共同促进发展，并携手推进现代化进程。",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ],
+      "ids": [
+        "2a30c57b62bcf16e21c1"
+      ]
+    },
+    {
+      "name": "伊朗议长表达发展伊中关系意愿",
+      "summary": "伊朗议长卡利巴夫在接受采访时表达希望伊朗与中国的双边关系不断发展的意愿。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "96064e4065622d532f1f"
+      ]
+    }
+  ]
+}
