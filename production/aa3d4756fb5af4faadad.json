@@ -1,0 +1,89 @@
+{
+  "batch": "aa3d4756fb5af4faadad",
+  "records": [
+    {
+      "id": "703b5c3af9b00024e67f",
+      "translation": "NIO and CATL deepen strategic cooperation across the board on large cylindrical batteries",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "c617d3124f8caf35faaa",
+      "translation": "Consumer Daily | Oat milk giant plans to sell Greater China operations; Moncler responds to failed product quality spot check",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "e02e178cea5e08470606",
+      "translation": "A $200 million case is only the tip of the iceberg: U.S. thieves are targeting chips using diverse methods, including AI",
+      "topics": [
+        "经济安全",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "3795c6886b6ebb0fdbbc",
+      "translation": "Lin Qingxuan, the first Chinese domestic essence oil stock, falls 50% less than a year after listing and faces a lawsuit from a German giant",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "1ea83acc8be73aa07016",
+      "translation": "Jin Canrong: Russia has offered us a 'strategic express ticket,' but it feels somewhat hot to hold",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5ac66fd1622b034e00ca",
+      "translation": "After years of courting Trump, Japan's and South Korea’s diplomatic investments have almost gone to waste",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "a11508f17ef2df6e194f",
+      "translation": "Lithography giant: New U.S. bill will accelerate Chinese development of alternative solutions",
+      "topics": [
+        "经济安全",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "186f6f8a35b6c9a9c01b",
+      "translation": "Ukraine’s underground telecom fraud industry: AI technology, protection by senior officials, and claims of $1.7 million swindled through one operation",
+      "topics": [
+        "经济安全",
+        "科技治理"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "蔚来与宁德时代深化电池合作",
+      "summary": "蔚来与宁德时代将全面深化战略合作，合作范围涉及大圆柱电池相关技术与产业。",
+      "topics": [
+        "前沿科技治理"
+      ],
+      "ids": [
+        "703b5c3af9b00024e67f"
+      ]
+    },
+    {
+      "name": "光刻机企业评论美国新法案影响",
+      "summary": "一家光刻机企业认为，美国新法案可能推动中国进一步加快替代技术方案的研发。",
+      "topics": [
+        "经济安全",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "a11508f17ef2df6e194f"
+      ]
+    }
+  ]
+}
