@@ -1,0 +1,319 @@
+{
+ "batch": "2de2249ecc98dfaf03e2",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+   "url": "https://news.cctv.com/2026/12/25/ARTI5DvkhIj9zJkDvXyWxZtE261225.shtml",
+   "id": "50443c2ce4d6bbfafb9e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Can Libya overcome its divisions and build a unified army?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army",
+   "id": "2f1f00ee65ea9ba16c00",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+   "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure",
+   "id": "72a5eab42831f4f99993",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation",
+   "id": "51eb4892bab2be31c995",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "id": "fcc6fbac40fc6eb5468c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+   "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations",
+   "id": "341512e41204a30d4341",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "是否对古巴采取军事行动？特朗普：将在几周内决定",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGek13UkpPUC1wQ2VtUXlQYWF6anpRUUhHOTBXY1RXNzVuTUpKd0Itb2tXWGVnZ2FoTFlTeFE2MjcteHY5YjFndnhSbXFNRThlV2RyLXlIQWl2ZmNISDh3dDhIWkdkalVVaDJ0dTNOc21KRzg",
+   "id": "2a96982b161d600618eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄罗斯宣布对日反制：无限期禁止16人入境",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRlM4TWtFc2xNQUljbk5JZkt5eWhfRzhnVUFObmlZaXRqeTdXeHdQd2V5UEZMejRXZHNiM1d1Wm5SU3RjOUJTejJVVGFrb2t3X1R4SlFLUnBHRXdKX3NUWjFKQVl2SmJQNllHbVdqNTJUOFFPZ09obDh5MlktNjRYdzVpOA",
+   "id": "0b7e642de610d121db14",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "刚果（金）首都洪灾致115人死亡，官员：主因是墙体坍塌等",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OQnQ0a0lwTXVpck1XTHRCNnBJcjMxaUlZZTRmZWtWY2pXRVFTNzdaeXB4SU92YmV4bXpaczh0aEVmY3JoeU5aeTRqaGU2OTBWVG03dHhTYzRVT0lwVElkM1YxSFlIYnlCdl9jdXFnSlo5bHc",
+   "id": "20ec07acda37afc17970",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "村支书被举报婚内出轨生子，当地通报：已免职，终止人大代表资格",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tMVZsUWlLUjRSZ2ZHWFFJSEMwOW9NeGlRbFZfQ2FRMUZYMUZ2Q3hQaHlRclN6WVBWd3dWcFFiS2lEOW1zVmtFblpObVJNYTVzZEpRcWc0LWdfN1ZwU1U3TVl1ckUydw",
+   "id": "9a9b6f77cf2813b607d9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中日欧一致反对下，特朗普将签署芯片出口管制法案",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkUWh6TUY3aFNla3ZNY3REVFVMeEw1QUZ3bzdFbllvRW8zbFhXeFZjZ25FWjFVZ04yaUpna0NycUNkYjlpOHdSRkQyN2Y3THViZURjREJmMDR4dTNmZEthbU1IOUtoaGlsR005T1lSVC1FWFRJdy1SNFlWakJXWU0",
+   "id": "d3fc3b8f39bf5396c8d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“进入领空就派战斗机迎接”，北美防空司令部启动圣诞老人追踪器",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiaTZGUHFKWVFROFJnb3pqazZnUzBWZUxwMk1uMlBHU1NjNTZjSFRzX2dSNVl1NVg2WG8wM2ZLRldKd2hHYXdaOVloMjRWTDU1ZW1obHhXWFl6U25HUVZGY1ozN3FxX0NqelR4UWJfX2RrMS02UlRUMEtoTWptYms",
+   "id": "a70f0fc1f976847c58db",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美大使为日本扩军背书，日本网友急了：捞钱上瘾了？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91aGJSOHZfbHRabFZtckQwZG96Sk1IY2xKbGUyY0RzRWpKcW5BNldjRXhuSzZlUVgzeW5RYXhyaURzajRmY19zdERwQnZqd2hBLWFKRHNsVHN1SDYyeEdPYnJnYjk4aFc0V2ZKTWR5VHVRdlk",
+   "id": "a8463225f0519668f55f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "逸语道破｜两家日企被罚超5亿元！中国这次出手，向日本传递了什么信号？",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0RWQ1MWU4WnNGNFI4cXBXc3h5NHFUamNMZ0JoZk1QQ3JxUENvdWYxRlBFbnJETFNYRFMxNmUxemtkdGZ2UDZSUVFRMG1GaXZldkt0ZmpDMl9sUFJndDZzSFZpUQ",
+   "id": "4a850072820647785f1e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "秘鲁泥石流冲击公路已致61人遇难，另有60人失踪",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34782570",
+   "id": "e9a219857cb3058a5603",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY",
+   "id": "710ee325e20e0a1cf15b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state'",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn",
+   "id": "433a5463b38d2963c1ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE",
+   "id": "e107223d2ca6977d842e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdS1xZm43bE5VMHpsRzRkSmFvc21faHBOdjFCdDJPUzFUUXlwY2RsTU5Va0hWcm4wTE1lY3Vqck9xMXFZUmlRZGw4d2RYZlFkeEtpWUN2TnAxNTNmT1U0bm0yNGRVeDdGY01WNDkwMlpVOW5pX3VRLWl5XzBNd1lIbFN5d3RpazU1aFBlYV9kc201UVp3VVA0WENSUDlrN3d3cWpuRFlTVzNBYllJRlFXRjUzWkJvd3RYMFFleGFrTGNzRlhB",
+   "id": "7e44d001dcacedc17f44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw",
+   "id": "21e5f7df4b859ea85322",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Pope Calls for Peace During Christmas Eve Mass",
+   "url": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+   "id": "a7fb25955e692d43df8c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+   "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+   "id": "08d2fa65467bf8d771b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "The North Koreans risking all on the perilous journey to reach South Korea",
+   "url": "https://abcnews.com/International/wireStory/north-koreans-risking-perilous-journey-reach-south-korea-139176181",
+   "id": "ae382f063cd26cb0bcb7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "对话奥斯卡中国评委：只有《龙餐馆》冲奥没走这条路",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRmFnSExrUnh1N2cwV3dhSHVtYjJzZ2lYU3VlT3FXODk2UVBMYVJXMm5tY0hESkpzUGZQejFnLVBMcklfZUNDdUgzc1cwazM0SUZNVDVId0NCVXhuM005QUNHRnZOV1pvaVE",
+   "id": "cccf675df9c7e86b3bba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-25T17:24+08:00"
+}

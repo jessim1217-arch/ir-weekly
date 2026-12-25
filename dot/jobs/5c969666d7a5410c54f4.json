@@ -1,0 +1,267 @@
+{
+ "batch": "5c969666d7a5410c54f4",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "今晚，油价将下调！",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TMk02c1JzMjN6cVRZb0tKbU5XZU9jNHh6djlXYVhheW9CNUlTM0tlbzYxdDJiazlvSHM4ZUFud0p6OWZzclpQT0xDWmRZS25Rel84WTc0RGtjSE13UGViSF9kMEJWQQ",
+   "id": "1e02b3593bd9caa73752",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "李茜",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fVHlObHhfTDNLN2d2dWhRdUdRRF9wOUhQbi14cXdDdDlPaG0tbV9vQnpCOG5USE14ekZRY1NhMHNSLUhSU2Q0VjRxcVEzVWNWY3cw",
+   "id": "7abd450b91b7fc6cb504",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄乌在白俄罗斯进行新一轮遗体交换",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1WXZONTV4d0tSbDQzWmJjZWVIX2FwR1dDbFFSaUZDYzhwUHJQUUJUZS1jUjNoTjRQbkpGaDJGT3RWUjhQeVE4NmEtV3pEUm4wTTlCczA5STl4c2tWVFR1aVFLbmJjRzE5MHNiakZZVENPdFk",
+   "id": "c3ffb214a3e9e7f428fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“想看外星人”？印度籍司机开车连撞45车致21伤，被新加坡警方击毙",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMjVERnpTRmhOaUhCVWh3NzlGNk5fd0V2ZzN4RWNHOVIzZl9jS19UMW5sb1kwOGFIY0hGMW83UVI4cDF1Rm5QWUdrMUV3SFZ0RWRMRzNjZVdNb2RmakZhSUxPQk5KLWJfbjdCME1pa0h3NkU",
+   "id": "ffc2560cef4a4db947d0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国挡不住中国的科技进步",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JbnU1eGh1eHZUTHNZNWMwQk1EREVDYzVuamc5T29kcTd0eU9kUW9WSmlxSmFoUWpodGo0bXplWjMzRFBfQks1VTA4SWVHenJDT2todFg4SGk5M1htaElWc3pnaG5RdzNtSG40Z2kzZHFLWUE",
+   "id": "af4bd74a96cef669e4f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "相知无远近，万里尚为邻——2026年“中非人文交流年”回望",
+   "url": "https://www.news.cn/world/20261224/b3f82d08199643ce8285b3d15a140242/c.html",
+   "id": "377fee0a572e6b2c34e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "列国鉴丨年终观察：“唐罗主义”逆流在拉美遇阻",
+   "url": "https://www.news.cn/world/20261224/bb95a7e5bfac4efc998dd1d05d13bf11/c.html",
+   "id": "f454cd72c8ecc877cf1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "列国鉴丨年终观察：战事延宕 中东寻求更大战略自主",
+   "url": "https://www.news.cn/world/20261224/61b12ad4e1ac4c889731a4530172de8c/c.html",
+   "id": "2d803d77e5923fe58816",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "格鲁吉亚总理：中国是值得信赖的伙伴",
+   "url": "https://www.news.cn/world/20261224/0efe688d1d284f61bd2950b9dce7934c/c.html",
+   "id": "1ccfa3c557ce1044fce6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄罗斯扩大禁止入境名单以回应欧盟",
+   "url": "https://www.news.cn/world/20261224/4730957b208c4ea68fc48eb6079eb8cf/c.html",
+   "id": "ffa324501aa24f19d075",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "乌克兰提议“不间断”节日停火 俄方称未讨论该安排",
+   "url": "https://www.news.cn/world/20261224/c8898c5fabf34bfe94713c97447885ee/c.html",
+   "id": "f2ae11d49c6cc445a5aa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "巴基斯坦总理下令对自杀式爆炸袭击展开调查",
+   "url": "https://www.news.cn/world/20261224/2c6e2ba36d944e7e83ea9afb5e92ee55/c.html",
+   "id": "3edd5c935725935f6391",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "现场直击丨日法院轻判引广泛质疑",
+   "url": "https://www.news.cn/world/20261224/43f5687a0a6f4f74be8e2fd57cb94653/c.html",
+   "id": "c7811c049cd51d4d1349",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：美中情局长与住房署长在海湖庄园激烈冲突",
+   "url": "https://www.news.cn/world/20261224/af028526ae9d45878dc9b5742b0ec7ae/c.html",
+   "id": "2cdec26536e7509eac51",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "31岁女子被父亲雇人掳至戒瘾机构：中国已进入数字社会，一些人还活在过去",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uUmV0U3BVU0k4UmV0OFlZVUFzR2owWGNEaTdIbHo5SWZ2SVZWZTlzaGcxWGppZFJhY2xKeFVzUmdfc2lybVNxdDUyNW1pa2k1Y2lPX0RlNGhHSUZLRmFqS1Q1WTZLZm5OMkhfZ1Fhc2FMby05UkE",
+   "id": "fc15d14c12c06d60626b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "大模型奔向10万亿参数，“极度紧张”的国产算力顶得住吗？",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EUDhYbUZ3RmxoeFFkNHpnN2JEcjBGbjZsYTN0V3dSXzhydGdjMWRUdVNnT1UxTEE5QlF3ZUlYdDRGU0hDQkpqQi1rdUJGWTA5Z040bklMMzcyck56U1JYamlFdEc",
+   "id": "2bd06eb70756e839e2a7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "越南启用AI“女警”机器人，本土团队研发",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWEhzUzhfMkpYNWVpOEtXYVJxZXBMUlFxRUpVMkFmTEdveVpxcmNTRkt0dkFjTGZCZThsc1Bacy1URG5jN3dKcjBGOXlVVjloMmNwUTFCRHNPa0pXa3VFc0dOdHF5RHd4Z2VIUVgwaUNqS2pMRHJiQndSX2JHQzZDWVJSaw",
+   "id": "0120d7d7f4d50c1cf774",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "LV在华销售额或骤降23%，母公司全面检讨中国经营策略",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNGVxSHo1NWhUUk9fc3cwUWRHXzM3OS1RU1RnM0VJbHNnMkEzazd6OS02a253cDFST2hnbjNQWXRoUHJDVnprdklaQU1Ib1l4OWF1V3FOTnc3TVpXd3BaV3JKNmZMWFptdHo0cnJnaXFLZnh1",
+   "id": "ab5b764147cae56518ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "难以招架，全球网安公司爆单了",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56Nm85V1Bjb1pib0JFbDF6SzRnVW9WRTdFd0Ywem1MMlZuRTkxcHQ1MFdpdEQ1Q2swR1lRSElQUGNBWjRZQ1cwUkQyZDhjdUpLaXd6TThVSm9ldFU4T0tWWFljOTNyaUplajhEaUFQQkk3VDho",
+   "id": "98ed1de7c5f573bbf439",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "英伟达CEO再次空缺怎么办？黄仁勋最新回应",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdWV5bkNDbndnVEktZGZtUHBGM0xxUmJwM01jWlZfSXhtRC1TbmxRdUtYSlpieUtQSkE0Q0lxaDdlaF9LNG9TNlp3Tmh3ek5ZNGhVX1V0c0txLWFzdjdlOXUyQ0Rib0NXdHlOY3o5dlQ5YjhvX2VIRjRxVml1djlWa2w2VQ",
+   "id": "c50a1ab8f737fd01f436",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-25T17:24+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "1adb64344929bfb740fd",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
+   "id": "f0d350cc89461d94933d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "秘鲁南部泥石流灾害已致64人死亡 逾万人与外界失联",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754475.shtml",
+   "id": "df54b6ec005d508af757",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国30年期贷款利率升至7.21%",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
+   "id": "968a7a20807e42b94e39",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "柬埔寨拓展国际航线推动旅游业复苏",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754472.shtml",
+   "id": "8f1b56d66f848138ef1f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+   "id": "13ab7160cd734b14d0ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+   "id": "ff19d9f2916693636e0e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+   "id": "caf41826e4bd72ccdd0f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Belgium's king uses Christmas message to call for end to political crisis",
+   "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+   "id": "9a6d39467f6cea345891",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+   "id": "70a2e1db22725320be0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Storms spark US holiday travel chaos",
+   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334",
+   "id": "029dbd044bd7e4adb8b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas",
+   "id": "83a249199999dbc6f04d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+   "id": "31323992a4bb419c4156",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure",
+   "id": "84464c0328f738213002",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+   "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+   "id": "f3ffa0a91c0d528bde18",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters",
+   "id": "923bc9a89dd699601977",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+   "id": "f2559f239f7ad2f0a5b5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Yemen’s children take on the burden of feeding families as war rages",
+   "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages",
+   "id": "3c544b57ae89970da009",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears",
+   "id": "52a0af5d906868d43070",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
+   "id": "e9a08bc0db02796b2f47",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34781794",
+   "id": "3e04ae0a6e6d27497fbd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "日本民众在首相官邸前举行集会，反对修宪扩军",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34781205",
+   "id": "7af243d3895a1e46406b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Bunker Talk: Keep An Eye On The Chimney Edition",
+   "url": "https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
+   "id": "f5d1b3f0ad3c4413a424",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+   "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
+   "id": "51b8bed0c8773462eb80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB",
+   "id": "4ad92761ec47393cdd94",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-25T17:24+08:00"
+}

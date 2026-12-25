@@ -1,0 +1,43 @@
+{
+ "batch": "ddbde3862394951adfd2",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
+   "url": "https://www.cfr.org/articles/how-the-war-in-ukraine-changed-in-2026-in-seven-charts",
+   "id": "fc879699cfd97b941ad3",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Why Japan Needs a Robust New Security Strategy",
+   "url": "https://www.cfr.org/articles/why-japan-needs-a-robust-new-security-strategy",
+   "id": "c61d8739d62b708938db",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "ECFR",
+   "title": "The year in review: ECFR readers’ top choices of 2026",
+   "url": "https://ecfr.eu/article/the-year-in-review-ecfr-readers-top-choices-of-2026/",
+   "id": "fae1a1527ba7f43b49ec",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-25T17:24+08:00"
+}

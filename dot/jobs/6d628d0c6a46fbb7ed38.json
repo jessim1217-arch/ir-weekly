@@ -1,0 +1,29 @@
+{
+ "batch": "6d628d0c6a46fbb7ed38",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "遭内塔尼亚胡点名抨击 以新任安全部长成刺杀目标",
+   "url": "https://www.news.cn/world/20261221/5fa1633a7de846f7af53032c65a2d4f7/c.html",
+   "id": "9ce8ac7afa4881cbd571",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "超3700吨弹药及军备运抵以色列，包括“海鹰”直升机",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bmF5STZPLWd4TUtueVRJampGTktQU2NoQmRpQzB1WWV0SWlEWVhrbU84aUhfbktKYkZmV1hONDc2Ynp2d2lZVnhLNllocDBHT0l6aTlXNjZydlVEbF9IWVV4b3VKeVpOMHUtSTBEbW0wRm8",
+   "id": "09e0f4f7e2f8922f2154",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-25T17:24+08:00"
+}

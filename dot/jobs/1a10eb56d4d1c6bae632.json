@@ -1,0 +1,114 @@
+{
+ "batch": "1a10eb56d4d1c6bae632",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Democratic decline and democratic futures in Asia and Africa: notes towards a transregional conjunctural analysis",
+   "url": "https://doi.org/10.1080/14747731.2026.2778238",
+   "id": "9f634ae33f03f68a8ec9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "From the high seas to the Moon: a game-theoretic design of international commons governance for lunar mineral resources",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101809",
+   "id": "93a689b2291e971cf470",
+   "tasks": [
+    "translation"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Journal of Conflict Resolution",
+   "title": "How Gender Norms Shape Rebel Performance",
+   "url": "https://doi.org/10.1177/00220027261517142",
+   "id": "5a120cdca8a3c6476bf8",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Çağlayan Başer",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Strategic Studies",
+   "title": "Security cooperation in an era of great power competition: Understanding partner choice",
+   "url": "https://doi.org/10.1080/01402390.2026.2776452",
+   "id": "a77b01a876ed57755819",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Strategic Studies",
+   "title": "Drone exports as instruments of foreign policy: Iran and Turkey in the Russia-Ukraine war",
+   "url": "https://doi.org/10.1080/01402390.2026.2774447",
+   "id": "999c9f2f0711b4819638",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "en",
+   "source": "Pacific Review",
+   "title": "Punching above its weight: Viet Nam’s norm entrepreneurship at the United Nations Security Council",
+   "url": "https://doi.org/10.1080/09512748.2026.2778531",
+   "id": "fc374d3f44cf954c664a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "en",
+   "source": "Global Policy",
+   "title": "From Norm Advocacy to Treaty Strengthening: The Basel Convention Plastic Waste Amendments",
+   "url": "https://doi.org/10.1111/1758-5899.70282",
+   "id": "e6cdca9c18e7868b86e0",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Simon Beaudoin, Peter Dauvergne",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "en",
+   "source": "Global Policy",
+   "title": "The Deep Divide Over Gender and Sexuality Governance and UN Human Rights Council Transformation",
+   "url": "https://doi.org/10.1111/1758-5899.70274",
+   "id": "9a51361283204ed4d929",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Ha Eun Choi, Andrea Liese",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Global Policy",
+   "title": "Global Governance Transformation in a Contested World: Comparing Reform Agendas in 10 International Institutions",
+   "url": "https://doi.org/10.1111/1758-5899.70285",
+   "id": "08d3fcd4ed074c87ab0b",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Hylke Dijkstra, Andrea Liese, Thomas Sommerer, Clara Weinhardt",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-25T17:24+08:00"
+}
