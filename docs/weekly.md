@@ -6,7 +6,7 @@
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 0 | 0 |
 | 智库 | 153 | 48 |
-| 新闻 | 1392 | 1338 |
+| 新闻 | 1547 | 1493 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -31,22 +31,22 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 298 条、国际安全 227 条、冲突与和平 194 条、军事议题 144 条、选举政治 84 条、科技治理 77 条
+按发表日统计，议题可以重叠。外交政策 330 条、国际安全 249 条、冲突与和平 221 条、军事议题 146 条、选举政治 94 条、科技治理 87 条
 
-- [乌拉圭将于2027年1月1日起对中国公民免签](https://world.people.com.cn/n1/2026/1224/c1002-40856816.html) · 人民网 · 2026-12-24
-- [美国富有活动人士的律师请求爱尔兰法院判定对其都柏林住所的搜查非法](https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition) · The Guardian · 2026-12-24
-- [和平委员会官员：国际部队将最迟于2月部署至加沙](https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official) · Al Jazeera · 2026-12-24
-- [俄国防部宣布24日至26日特别军事行动全线临时停火](https://www.thepaper.cn/newsDetail_forward_34773346) · 澎湃新闻 · 2026-12-24
-- [美国法官暂时叫停特朗普驱逐索马里难民的行动](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM) · Reuters · 2026-12-24
-- [特朗普施压古巴更换领导人，卡斯特罗家族一名继承人走到前台](https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html) · The New York Times · 2026-12-24
+- [荷兰禁止销售Meta智能眼镜](https://www.bbc.co.uk/news/articles/cqdrrd642v36o) · BBC · 2026-12-25
+- [阿曼近海油轮遇袭后两名印度船员失踪](https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast) · Al Jazeera · 2026-12-25
+- [比利时议员批评美方“敲诈勒索”，美大使放狠话：你们在玩火，别考验我和特朗普](https://www.chinanews.com.cn/gj/2026/12-24/10754218.shtml) · 中国新闻网 · 2026-12-24
+- [国际观察：构筑“硅幕”就是自绝于创新的空气](https://world.people.com.cn/n1/2026/1224/c1002-40857329.html) · 人民网 · 2026-12-24
+- [中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议](https://www.news.cn/world/20261224/da70de69e377413eaae868e2cb857446/c.html) · 新华网 · 2026-12-24
+- [泽连斯基呼吁乌克兰与俄罗斯实施为期两周的圣诞停火](https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia) · The Guardian · 2026-12-24
 
 ## 学术书籍
 
-已核实 145 本，本周入库 68 本，按出版日计算本周出版 0 本。另有 1783 条候选书目待核。
+已核实 155 本，本周入库 78 本，按出版日计算本周出版 0 本。另有 1773 条候选书目待核。
 
 ## 数据状态
 
-期刊核对日 2026-12-25，智库核对日 2026-12-25，新闻采集时间 2026-12-25 10:53。
-全库待补译题名 472 条，待分类学术和智库记录 18 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+期刊核对日 2026-12-25，智库核对日 2026-12-25，新闻采集时间 2026-12-25 17:53。
+全库待补译题名 425 条，待分类学术和智库记录 18 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1946 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1968 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。

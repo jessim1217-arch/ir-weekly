@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-25T17:24+08:00",
+ "generatedBeijing": "2026-12-25T19:48+08:00",
  "start": "2026-12-19",
  "end": "2026-12-25",
  "firstIndexed": {
   "cn": 0,
   "en": 0,
   "think": 153,
-  "news": 1392
+  "news": 1547
  },
  "published": {
   "cn": 0,
   "en": 0,
   "think": 48,
-  "news": 1338
+  "news": 1493
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-25 10:53",
+ "newsCheck": "2026-12-25 17:53",
  "thinkCheck": "2026-12-25",
  "zeroOrFailedJournals": [
   "国际论坛",
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 472,
- "missingTitlesAll": 472,
+ "pendingTitles": 425,
+ "missingTitlesAll": 425,
  "missingAcademicAnalysisAll": 18,
  "topics": {
   "cn": [],
@@ -73,27 +73,27 @@
   "news": [
    [
     "外交政策",
-    298
+    330
    ],
    [
     "国际安全",
-    227
+    249
    ],
    [
     "冲突与和平",
-    194
+    221
    ],
    [
     "军事议题",
-    144
+    146
    ],
    [
     "选举政治",
-    84
+    94
    ],
    [
     "科技治理",
-    77
+    87
    ]
   ]
  },
@@ -177,92 +177,92 @@
   },
   {
    "group": "news",
-   "source": "人民网",
-   "title": "乌拉圭将于2027年1月1日起对中国公民免签",
-   "alternate": "Uruguay to grant visa-free entry to Chinese citizens starting January 1, 2027",
-   "published": "2026-12-24",
-   "indexed": "2026-12-24",
+   "source": "BBC",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "alternate": "荷兰禁止销售Meta智能眼镜",
+   "published": "2026-12-25",
+   "indexed": "2026-12-25",
    "topics": [
-    "外交政策",
-    "移民与难民"
+    "科技治理"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40856816.html"
-  },
-  {
-   "group": "news",
-   "source": "The Guardian",
-   "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
-   "alternate": "美国富有活动人士的律师请求爱尔兰法院判定对其都柏林住所的搜查非法",
-   "published": "2026-12-24",
-   "indexed": "2026-12-24",
-   "topics": [
-    "国际法"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition"
+   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "International force to deploy to Gaza by February: Board of Peace official",
-   "alternate": "和平委员会官员：国际部队将最迟于2月部署至加沙",
-   "published": "2026-12-24",
-   "indexed": "2026-12-24",
+   "title": "Two Indian crew missing after tankers struck off Oman coast",
+   "alternate": "阿曼近海油轮遇袭后两名印度船员失踪",
+   "published": "2026-12-25",
+   "indexed": "2026-12-25",
    "topics": [
     "国际安全",
     "冲突与和平"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
   },
   {
    "group": "news",
-   "source": "澎湃新闻",
-   "title": "俄国防部宣布24日至26日特别军事行动全线临时停火",
-   "alternate": "Russian Defense Ministry announces a temporary ceasefire across the entire special military operation front from December 24 to 26",
+   "source": "中国新闻网",
+   "title": "比利时议员批评美方“敲诈勒索”，美大使放狠话：你们在玩火，别考验我和特朗普",
+   "alternate": "Belgian Lawmaker Accuses U.S. of ‘Extortion’; U.S. Ambassador Warns: You Are Playing with Fire, Do Not Test Me and Trump",
    "published": "2026-12-24",
    "indexed": "2026-12-24",
    "topics": [
-    "冲突与和平"
+    "外交政策",
+    "大国关系"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34773346"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754218.shtml"
   },
   {
    "group": "news",
-   "source": "Reuters",
-   "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
-   "alternate": "美国法官暂时叫停特朗普驱逐索马里难民的行动",
+   "source": "人民网",
+   "title": "国际观察：构筑“硅幕”就是自绝于创新的空气",
+   "alternate": "International Commentary: Building a ‘Silicon Curtain’ Means Cutting Oneself Off from the Air of Innovation",
    "published": "2026-12-24",
    "indexed": "2026-12-24",
    "topics": [
-    "移民与难民"
+    "经济安全",
+    "科技治理"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM"
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857329.html"
   },
   {
    "group": "news",
-   "source": "The New York Times",
-   "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-   "alternate": "特朗普施压古巴更换领导人，卡斯特罗家族一名继承人走到前台",
+   "source": "新华网",
+   "title": "中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议",
+   "alternate": "Chinese Embassy in Japan: Strong Protest Lodged with Japan over Verdict in the Kota Murata Case",
    "published": "2026-12-24",
    "indexed": "2026-12-24",
    "topics": [
-    "国际安全",
     "外交政策"
    ],
-   "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html"
+   "url": "https://www.news.cn/world/20261224/da70de69e377413eaae868e2cb857446/c.html"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+   "alternate": "泽连斯基呼吁乌克兰与俄罗斯实施为期两周的圣诞停火",
+   "published": "2026-12-24",
+   "indexed": "2026-12-24",
+   "topics": [
+    "冲突与和平"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 145,
-  "firstIndexed": 68,
+  "total": 155,
+  "firstIndexed": 78,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1783
+  "pending": 1773
  },
  "abstractQueueAtLastCheckpoint": {
-  "total": 2700,
-  "translated": 1946,
-  "updated": "2026-12-25T07:34:41Z"
+  "total": 2684,
+  "translated": 1968,
+  "updated": "2026-12-25T11:48:47Z"
  },
  "originalAbstracts": {
   "cn": 958,
