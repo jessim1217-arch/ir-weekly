@@ -1,0 +1,243 @@
+{
+  "batch": "231fd620575e2d3148c4",
+  "records": [
+    {
+      "id": "67f2f5122dd7213a259f",
+      "translation": "特朗普将签署限制中国获取人工智能芯片的法案，北京警告将采取反制措施",
+      "topics": [
+        "科技治理",
+        "经济安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "6df92d324dbbad93cb0d",
+      "translation": "特朗普签署备忘录，寻求防止白领岗位外迁的办法",
+      "topics": [
+        "经济安全"
+      ]
+    },
+    {
+      "id": "875b40067ad89f83a56d",
+      "translation": "刚果首都本周洪灾致115人死亡，卫生部报告显示",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "83276d89a20b057a37c5",
+      "translation": "利比亚哈利法·哈夫塔尔正式将指挥权交给儿子，巩固家族对权力的掌控",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b491326f2238cc058caf",
+      "translation": "加拿大2026/27财年前七个月预算赤字为109.7亿加元",
+      "topics": []
+    },
+    {
+      "id": "2cf30cfa27a300207f82",
+      "translation": "迄今为止，乌克兰圣诞停火大体得以维持",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9c5ea2a6f589c5f7d6cb",
+      "translation": "你可能错过的重要气候新闻",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "d77a652615b86b25b0d1",
+      "translation": "真主党暂停有关解除武装僵局的抗议活动，贝鲁特更换被烧毁的圣诞树",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "497e4860a5ba642ac877",
+      "translation": "据报道，英国一市议会要求圣诞集市不要过于突出基督教色彩",
+      "topics": []
+    },
+    {
+      "id": "7415a4ffb3c8c5ca70f1",
+      "translation": "英国一所学校的圣诞午餐引发关于英国文化认同的更广泛争论",
+      "topics": []
+    },
+    {
+      "id": "55f60c8b6c7c33e3836d",
+      "translation": "生活困境加剧，古巴民众在这个节日季难以找到庆祝的理由",
+      "topics": []
+    },
+    {
+      "id": "570cc7781dbc74d77abd",
+      "translation": "刚果首都金沙萨连日洪水已造成至少115人死亡",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "67496832ea98ce8fc9f0",
+      "translation": "Netanyahu Says He Has No Intention of Running for President of Israel",
+      "topics": []
+    },
+    {
+      "id": "bd34734524e428c9949f",
+      "topics": [
+        "国际安全",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "e4da7f20916fc58fe77d",
+      "translation": "Russia and Ukraine Accuse Each Other of Violations on First Day of Holiday Ceasefire; Differences Remain over Monitoring Mechanism and Ceasefire Arrangements",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d990fcc1977f1bf72e5f",
+      "translation": "Russia Responds to Japanese Sanctions by Announcing Entry Bans on 16 People",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "1c3c9bbac29ed2045013",
+      "translation": "Putin Speaks Out: Ceasefire Has Taken Effect and Both Sides Are Generally Observing It",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "7ce2edd596cfa694eaaf",
+      "translation": "Cuba Says It Is Ready to Respond to Any Possible US Military Action",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7c9ffeb2b226bc92d4e8",
+      "translation": "Heavy Rain in the Capital of the Democratic Republic of the Congo Kills at Least 115",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "b768153d4d350895f267",
+      "translation": "Magnitude 5.3 Earthquake Strikes Waters Off Southern Philippines, Felt in Multiple Areas",
+      "topics": []
+    },
+    {
+      "id": "732d85261f807e37bfc5",
+      "translation": "Trump: Decision on Whether to Take Military Action Against Cuba Will Be Made in a Few Weeks",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "103a6afd18aac7533349",
+      "translation": "Rome, Italy: A Colorful Holiday Season",
+      "topics": []
+    },
+    {
+      "id": "916ccae6359c5acc6629",
+      "translation": "Visiting Traditional Villages in Russia's Komi Republic",
+      "topics": []
+    },
+    {
+      "id": "73e612a0903d4ac3e4ae",
+      "translation": "Trump Says He Will Decide in a Few Weeks Whether to Take Military Action Against Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美国拟签署限制中国获取AI芯片法案",
+      "summary": "报道指出，美国总统特朗普拟签署限制中国获取人工智能芯片的法案，中方警告将采取反制措施。",
+      "topics": [
+        "科技治理",
+        "经济安全",
+        "大国关系"
+      ],
+      "ids": [
+        "67f2f5122dd7213a259f"
+      ]
+    },
+    {
+      "name": "美国研究防止白领岗位外迁",
+      "summary": "美国总统特朗普签署备忘录，寻求防止白领工作岗位外迁的办法，具体政策尚待进一步明确。",
+      "topics": [
+        "经济安全"
+      ],
+      "ids": [
+        "6df92d324dbbad93cb0d"
+      ]
+    },
+    {
+      "name": "利比亚哈夫塔尔移交指挥权",
+      "summary": "据报道，利比亚哈利法·哈夫塔尔正式将指挥权移交给儿子，报道认为此举巩固家族权力。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "83276d89a20b057a37c5"
+      ]
+    },
+    {
+      "name": "俄乌节日停火实施与争议",
+      "summary": "俄乌节日停火开始后双方互指违规，监测安排仍存分歧；普京表示双方总体遵守停火。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "2cf30cfa27a300207f82",
+        "e4da7f20916fc58fe77d",
+        "1c3c9bbac29ed2045013"
+      ]
+    },
+    {
+      "name": "黎巴嫩真主党暂停抗议",
+      "summary": "据报道，围绕解除武装的争议仍在持续，真主党暂停抗议活动，贝鲁特更换了被烧毁的圣诞树。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "d77a652615b86b25b0d1"
+      ]
+    },
+    {
+      "name": "俄罗斯回应日本制裁",
+      "summary": "俄罗斯宣布禁止十六人入境以回应日本制裁，题名未提供相关人员身份及具体措施期限。",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ],
+      "ids": [
+        "d990fcc1977f1bf72e5f"
+      ]
+    },
+    {
+      "name": "美古就潜在军事行动表态",
+      "summary": "特朗普表示将在数周内决定是否对古巴采取军事行动，古巴方面称已准备应对任何可能行动。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "7ce2edd596cfa694eaaf",
+        "732d85261f807e37bfc5",
+        "73e612a0903d4ac3e4ae"
+      ]
+    }
+  ]
+}
