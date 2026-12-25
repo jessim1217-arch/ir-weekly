@@ -1,0 +1,72 @@
+{
+ "batch": "44934b4d1a1a71bfcd5b",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "酷玩推荐官：越南姑娘打卡绝美雾凇",
+   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857382.html",
+   "id": "0969e4097a14f8736ce6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中俄经贸合作创造新历史的一年",
+   "url": "https://www.news.cn/world/20261224/1549476359db400e910291ba31f26a9f/c.html",
+   "id": "38392a34f5babb621d70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "原天猫总裁靖捷加盟苏泊尔，任总经理",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53dkZQSE4zR0NhSGdFU1djU05XeHNZTjAyRm1TdExBdnZaNWp1S0diTVYwTVpDSS1xMVlUQUtXOWZhOG1rcTY3aUVPbUdFa3AtNlFBZDR0b1EzbjFfRHhjeXRvSWc",
+   "id": "e34be9e8b4b5c94572d9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“上海的士”叫车入口发布，多家出租车企业接入",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NWHhQV3JVM2RKT296WC1IUDhZM3IzZXZrRjlKeXU0ei1IRTZpY3kwU2VTb25RWldxMDdtUzh3eFdoajdlS21aX2hyLTFHTFpPekxET2d5X3Q5SW1nSndUUmg2N05JNm5iSDFET3ZEZzdKNWVF",
+   "id": "4625ed0ecc1bec056d83",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "北京税务部门：多次尝试联系，潘张欣不接听税务机关来电",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CRGk5V1c4c3Q1c3U4WlVYeDVWU2k3X2Q0bmI0bmhhM2dqTm9UUzNNeTJSUVNEM0d1aXdWbzhRbWoxTUEtY1UtckUtdmZjSEFTcm10SktHWThIRDJHa0s3bzhEcjN3dw",
+   "id": "f9ca5cc72bbc039c0f6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

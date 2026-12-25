@@ -1,0 +1,205 @@
+{
+ "batch": "e3fe97d821b2041aef64",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754137.shtml",
+   "id": "e3c6e0ca18125e23ed6d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "新加坡警方开枪击毙危险驾驶巴士司机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753901.shtml",
+   "id": "f703a4dccc4bf8204e06",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "波兰采购价值约20亿美元火控雷达",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753897.shtml",
+   "id": "94a4b5c92d4b6f54d0a3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+   "id": "45b2eb845b8d8495278e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+   "url": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+   "id": "8b1ccc4ce545d91dfaec",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile",
+   "id": "5a6de21089455504dae5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Bomb kills at least 18 people at funeral ceremony in northwestern Pakistan",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+   "id": "1ecd8bde33252548f4cb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+   "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+   "id": "7db4464f6aad614b2dfb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Finland shoots down flying object, probes suspected airspace violation",
+   "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation",
+   "id": "d04c60cb64ac14ceb0c0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "孟加拉国签署采购中国歼-10CE协议，“战机20架，总预算约23亿美元”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IR2JmRXdPeW9nUUhUODk3SmR2TGdNbXlZTEw3clF5a2VNSk0zdjdUYUl2LXFmc0Z5a1Q1S1hUT2NtSmVfUFdQX3hyeFV0YmFUZU1mWjRMaVl6MjdhbDhPOHpoN3A2XzZyQ01Yd2VxTHFNWk0",
+   "id": "007c251801f26e92b1c0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美军演习逼近古巴，哈瓦那战备：“准备好用牛群运输武器补给”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34774452",
+   "id": "585950704642f4b0c627",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "At least 13 killed in bombing in northwest Pakistan, police say",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI",
+   "id": "c9621d054dee2e37e6a5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two dead in Ukrainian drone strikes on Russia, governors say",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdnpVVWJ2ZFVMa1dLUDVPTnl0ZFItSDVJY3YxdnVfZTh3Vzk3ODBFQ0xEYTlQd2FGR2JQZjBTNTlWSzhPbzk3SXdXS056TlVVMENDS0hTVUktMThsNGgwblg5cGl3UDlReTFydVhNU0FZd1hRbVZQQ2lzNnVHZFdCZzRvaWttMVY0eVk4UHAxVmEyd1lIRHJKRGF3Y2F4QVE1YkFsNA",
+   "id": "6f49c9d4687f15fd62af",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF",
+   "id": "f800333da35f951792d6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Singapore police shoot dead bus driver after 21 injured by dangerous driving",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejZuYXBscU56aWFYWERRbVp1NjBzSVFRalZvdWtVdC1KRkp1RjZ6U2g1TzBKNHJFVGFkZnpNcTJIRWp1Zng4d0k2WjM0OTdBN1p4bnYxUVFGc2FNLUdUNTRfZGFPOVczUnhxd3BMS0JpOFo5aGh5aGhrNzFaYndFNl9KVUdkZVhJZ2t6LVR3TmZMSkFMN3BWRjAtZDNyemRLX010Q2k1c3ZhaEhsUm55ejZuTU02QlVVZDRaZUh3U2NXeXl2TFhQOGNqaw",
+   "id": "8329a557f47d1d8b4e3c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Japan defends 'bold' pivot to drones as navy shrinks",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLVdjT1JrU3ZjTENSSDF5OTdmcC0yOUZ5UFlwZjJfZkZOVmpfdjA5WTVqV3d5LXp3WFp6d1RlWWdVeC1Jc2xraEN5QzQ1NjZScldWSlh4dXBmdmZBUVZ2OUtCN1lCWloyVHlaWVJlVHlyUzE0ZUgtcWNJX3FIWmprNWZQNXc5UXNRRzVObWRxMEhVS2hzcGxn",
+   "id": "0cb7d804fd55b99c8165",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Bomb kills 10 people at a funeral gathering in northwestern Pakistan",
+   "url": "https://abcnews.com/International/wireStory/bomb-kills-10-people-funeral-gathering-northwestern-pakistan-139163466",
+   "id": "02c04a168ffb03f4433d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Singapore police kill bus driver after he rams 45 vehicles and injures 21 people",
+   "url": "https://abcnews.com/International/wireStory/singapore-police-kill-indian-bus-driver-after-rams-139163465",
+   "id": "6ccc48f1139adf73c837",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

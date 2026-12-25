@@ -1,0 +1,105 @@
+{
+ "batch": "f2a09cd6fb39bed48532",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691279831",
+   "source": "Princeton University Press",
+   "title": "Elites and Democracy",
+   "author": "Hugo Drochon",
+   "isbn": [
+    "9780691279831"
+   ],
+   "registered": "2025-10-30",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "c0bbb15265d5158c7697"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/kief21984",
+   "source": "Columbia University Press",
+   "title": "Triangle Republics: Cross-Border Literary Transits Between the Cold War Koreas and Japan",
+   "author": "I Jonathan Kief",
+   "isbn": [
+    "9780231562935"
+   ],
+   "registered": "2025-09-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "db03bc1d6dccafd747b1"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300283570",
+   "source": "Yale University Press",
+   "title": "No More Napoleons: How Britain Managed Europe from Waterloo to World War One",
+   "author": "Andrew Lambert",
+   "isbn": [
+    "9780300283570"
+   ],
+   "registered": "2025-06-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "1adcc4984d926692824b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674305335",
+   "source": "Harvard University Press",
+   "title": "Pentagon Capitalism: How the Cold War US Military Modeled Itself on Private Business",
+   "author": "A. J. Murphy",
+   "isbn": [
+    "9780674305335"
+   ],
+   "registered": "2026-08-04",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "1eccd395956dac37e598"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003690450",
+   "source": "Routledge",
+   "title": "Administration, Mobility, and Knowledge across Borders, 1500–1800: Swedish Statecraft in a European Context",
+   "author": "Mans Jansson, Jacob Orrje",
+   "isbn": [
+    "9781003690450"
+   ],
+   "registered": "2026-11-26",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003690450",
+   "tasks": [
+    "book"
+   ],
+   "id": "f08ed76f03f14fd0641a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009513760",
+   "source": "Cambridge University Press",
+   "title": "Another Cold War Liberalism: Freedom and Democracy in South Korea",
+   "author": "Sung Ho Kim",
+   "isbn": [
+    "9781009513760",
+    "9781009513791",
+    "9781009513777"
+   ],
+   "registered": "2026-09-30",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009513760/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "f23e1cdaea78da312b1a"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

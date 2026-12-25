@@ -1,0 +1,205 @@
+{
+ "batch": "b722ff59a41ab6b82ece",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli strikes kill five people in Gaza, health ministry says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR",
+   "id": "9cfa54e7641098683b3b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "South African police say nine bodies found in suspected mass shooting",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbndzU2ZpVGo3cVNuWUtxNmRsV3ctWEFiVVp0S3JyeEI4Z2JVTkQ3Q192clhvLXBYbjI1NHpwMGdhbFotUE1maExHVXhyandNcjZIWXRqcEJvbEFneHctQkwyVG9tdXRnc0c0ejBpUXQtVWVfMkpGWldqN2NNUDJxWkpOaFBWYW1EeURtZXhRc2RWZkJlU2NCYWpLUjd6NF9GS2dMLWlZSk9RbjkxVTB0ZTJzS01RZw",
+   "id": "f608c0ce44cbfd7dd43f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6",
+   "id": "8149486ad21b004903c0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nepal receives bodies of four peacekeepers killed in Israeli strike",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlJTeHpldjVTcWh4SVlzS00xT3NzZTB5SjkyQzYyTndiRjdVaFFEY2s1RTdfQXhTZkhQeERXRW1ZUmZMcDBiRzVYRUs5RlVzS0FfSktxaEc5NGpjOVpMdF90d3N2RXN2eVEyb1ZTeGk1SkhRTm1obVcwbDJuTE83UTN2WWlfMHBZcThrUjU5eW5jQnAzc1BZR2ZGOHRVcjc1aEZWaHQtQThjNXBUYlVFX0JuQTZXcUk",
+   "id": "fa86a27cedbd56177def",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US military says it struck vessel in Caribbean, killing two",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ",
+   "id": "c86b95884a46bcb174cb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+   "id": "46fa4062dbe6f2338f4d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "id": "9fa5a0ace7a6716e52b6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+   "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+   "id": "6208ce425abd8c91f8fd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Finnish fighter jets shoot down suspected drone flying over Finland's airspace",
+   "url": "https://abcnews.com/International/wireStory/finnish-fighter-jets-shoot-suspected-drone-flying-finlands-139143095",
+   "id": "a817a3d58fffadc2c07c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
+   "url": "https://abcnews.com/International/wireStory/south-african-police-9-suspected-illegal-miners-shot-139144601",
+   "id": "934f6fccd21a3ce65477",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "与那霸惠子",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CeC1zUnJjenZxWm12NUd6RXBZN1BtMWw3bnNzQUowR0Y4SU1XajJZZDV1aDZZZnM4Mnc1X3A5U2ZhcE9iMWMxUjdlOFc1MkNaQTVWaA",
+   "id": "adf791369bb381a4eed8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+   "id": "97ca835e649396b36742",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘Our mission was to hold on as long as we could’: 320 days in a bunker on Ukraine’s frontline",
+   "url": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+   "id": "f959181f843b5082316b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+   "url": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids",
+   "id": "73cfc2d075802e360a80",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+   "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi",
+   "id": "21cd66a310fdaa3eb713",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+   "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military",
+   "id": "7a481168547e1f2a8f94",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "澳大利亚网红自曝登上英国航母藏追踪器，英国海军紧急调查",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34759896",
+   "id": "13287a826ec9b4d6e98b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two Latvians held over suspected arson plot against engineering firm in Germany",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbktOcEpoYmF0TG5rbFhzTkM0RVRfWFpRLUdGQ3NGOG0tbk4xeHh4eHI1UXNlbVNmVDZHNHRMUnhlNGh3RHNTb3FwVEdpNjI1TlRkeERoODhZNWJNZXdfUXVIQWw2LXZKOW1jT01IUEcxZVF4TXdiTEoyTEliUzZkWVNEWm01Y0dTX2tXRFYtNHRXYVN5ZHBYNzFxU3RhNElFQTktVEFUUnk2Q0RxeXZR",
+   "id": "4495ac7ccfd724e0bf4b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

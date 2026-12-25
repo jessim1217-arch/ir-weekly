@@ -1,0 +1,106 @@
+{
+ "batch": "0c89f95a8398c27d7270",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197915240.001.0001",
+   "source": "Oxford University Press",
+   "title": "Economists and the End of Empire, 1905-35: How a Handful of Economists Influenced World War I, Revolution, and Imperial Break-Up",
+   "author": "Alan Bollard",
+   "isbn": [
+    "9780197915219",
+    "9780197915240"
+   ],
+   "registered": "2026-09-21",
+   "publisherPage": "https://academic.oup.com/book/63393",
+   "tasks": [
+    "book"
+   ],
+   "id": "a1c3251ce970b8861a79"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111702919",
+   "source": "De Gruyter",
+   "title": "Mission Marginalized: Gender Bias in NATO Operations",
+   "author": "Meaghan Shoemaker",
+   "isbn": [
+    "9783111702629",
+    "9783111702919",
+    "9783111703183"
+   ],
+   "registered": "2026-07-01",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111702919/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "3ad53fd667ec720aa42a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501781322",
+   "source": "Cornell University Press",
+   "title": "The Finnish Front Line: Kekkonen, Kennedy, and Krushchev's Cold War Showdown",
+   "author": "Gordon Sander",
+   "isbn": [
+    "9781501781322"
+   ],
+   "registered": "2025-11-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "48447b7e2960ee2f15ec"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643710",
+   "source": "Stanford University Press",
+   "title": "The Geopolitics of Fear: From Security to Solidarity at Europe's Racial Borders",
+   "author": "Berna Turam",
+   "isbn": [
+    "9781503643710"
+   ],
+   "registered": "2025-09-24",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "199eca16965f07146c91"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691278001",
+   "source": "Princeton University Press",
+   "title": "The Hollow Parties: The Many Pasts and Disordered Present of American Party Politics",
+   "author": "Daniel Schlozman, Sam Rosenfeld",
+   "isbn": [
+    "9780691278001"
+   ],
+   "registered": "2025-10-28",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "7f685f3e9f69014d07b1"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/clad21332",
+   "source": "Columbia University Press",
+   "title": "Radical Romanticism: Democracy, Religion, and the Environmental Imagination",
+   "author": "Mark S. Cladis",
+   "isbn": [
+    "9780231559836"
+   ],
+   "registered": "2025-09-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b7d4c5a1848eb38a29db"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

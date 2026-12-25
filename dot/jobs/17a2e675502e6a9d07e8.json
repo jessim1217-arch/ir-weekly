@@ -1,0 +1,319 @@
+{
+ "batch": "17a2e675502e6a9d07e8",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "在巴黎，走进古蜀文明的世界",
+   "url": "https://www.news.cn/world/20261225/19ecbce7013d4846abb3b908bbafe5ef/c.html",
+   "id": "88b1c9a4228c85b50ce1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：美方应立即停止对古巴的武力威胁",
+   "url": "https://www.news.cn/world/20261225/01b29fecddaf4910b7af29cff587b5df/c.html",
+   "id": "91608b4bb7050e92c5ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称不允许古巴对美国构成“任何威胁”",
+   "url": "https://www.news.cn/world/20261225/17440a1030f041f8934a38b4d4251a0a/c.html",
+   "id": "3c5419eb4b5573176afc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴国家主席：必须继续加强战备应对威胁",
+   "url": "https://www.news.cn/world/20261225/9d7d7a2a0e9342e8a0aa4720a1cde333/c.html",
+   "id": "0c9cd070fb5d5016756e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+   "url": "https://www.news.cn/world/20261225/05ec259918d64a089cd2790239447039/c.html",
+   "id": "9bf73acfaf0b88f28b29",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄外交部：不会对日方扩充攻击能力等举动坐视不理",
+   "url": "https://www.news.cn/world/20261225/dfd12bc191424d238d1e6c1bfa3a6dd3/c.html",
+   "id": "6fa8699fff6ec86737fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "通胀阴影笼罩北美圣诞购物季",
+   "url": "https://www.news.cn/world/20261225/4e0916f45b7a4528acfea67b7fd6c5ea/c.html",
+   "id": "af3270dbf657404b57d7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊拉克领海内油轮连遭无人机袭击 损失数亿美元",
+   "url": "https://www.news.cn/world/20261225/d73c38c11ada4571ac4c67525ab9ca2e/c.html",
+   "id": "b48440e8d5afb7f16f2b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "无视批评 五角大楼继续支援移民执法",
+   "url": "https://www.news.cn/world/20261225/886233f3adaf46aaa3307543142078bf/c.html",
+   "id": "bf12a173af3d3d002a0f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "荷兰禁止销售美国元宇宙公司多款智能眼镜",
+   "url": "https://www.news.cn/world/20261225/dd560f92549f42d68c2e94d5b8af5957/c.html",
+   "id": "17a31e379b5c24da69c3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
+   "id": "0708719ee160ec980f79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+   "id": "cbaef75f0540767d866b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+   "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+   "id": "34b3132d53afdf0955ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+   "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+   "id": "0ef853ced016edee955a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+   "id": "c74717eccf1f1b313c75",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+   "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+   "id": "760f751b3ab803a28f72",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+   "id": "fea665606fd4b8ed5e8b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+   "id": "8696ba1760982fbd9bf2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+   "id": "a366c4d983e5e4840efc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue",
+   "id": "4aa68d8d23d581ace3dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+   "id": "6cf8d154b448215852bd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq’s prime minister says army to be deployed across country",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country",
+   "id": "ec8684dbd879b0842a00",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war",
+   "id": "64a24865e3cbf5e4fe98",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+   "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents",
+   "id": "8e8c4f94741a29b79861",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

@@ -1,0 +1,205 @@
+{
+ "batch": "06e74899001f1ed71f89",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects",
+   "url": "https://abcnews.com/International/wireStory/afghanistan-claims-retaliatory-overnight-strikes-pakistani-intelligence-site-139162769",
+   "id": "9e53945ac883e0eb36ff",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗称已摧毁、缴获美军4艘无人艇 击落60架MQ-9型“死神”无人机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754355.shtml",
+   "id": "d3539aed2b6de929eeeb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754239.shtml",
+   "id": "058a8445af7e74ccdd76",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+   "id": "718eaac15e055c42fa63",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+   "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+   "id": "5653650a7095847c0a4d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
+   "id": "f4b3e0b1b9ba265fdb67",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Turkiye begins transfer of Russian S-400 missile systems",
+   "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems",
+   "id": "ffaf9afbaeaa0ac7cf5a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "叙利亚首都一出租车发生爆炸2人死亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34780464",
+   "id": "e14d6f2b0a17552202f6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+   "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+   "id": "c0dc8a5057b1194ff3af",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+   "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+   "id": "e710aaec3f18ba64ff17",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Speaker Details: EmTech AI 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHBzdHVVeThoRGFCWFJkRGdjeXZEN0k5NDRBbXVWaFNmZk1ramtVRFFTVEg3OUxzUS02SHFjaFlNbHVtRDl2c2I3TllIWkxqNkhlQXFyc1ctNTd0YkVCdEQ2ZUNqVGJnS0JhSXlNTmVhZmRuUk0wRzVzTU93RE9mOFdWZW1qdw",
+   "id": "3d8a4cf62ed13cebddff",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+   "id": "61b6e21b9b362b0d5ad8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+   "id": "7054e448bda895413d7e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+   "url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+   "id": "27753cd6f392c0de1e03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt",
+   "id": "b71d630137275a38b521",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "id": "3054738ccf0ddd9ad01a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
+   "id": "a788ad0b96e85d652888",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks kill at least five people in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza",
+   "id": "697f0595c0323988419d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

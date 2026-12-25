@@ -1,0 +1,319 @@
+{
+ "batch": "4cb9751c8eb2acbfaa20",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+   "id": "eebe388c32a53741236c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+   "id": "887dd27b37436c015cba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+   "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households",
+   "id": "2918dd21004250dabc19",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+   "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel",
+   "id": "ea068e2e83517b1242fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美方威胁对古巴动武，中方回应：坚决反对",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vZWZIUkd2dTRRblAwaEI2eEZiRHMydGtKaGc0VEx3cldyZTdhbWR3VjVyeEJoeVJ1MEprLWcyT2hPS2pCcE50WFFER0ZBdklKOERGODNtYmNJdklDVng4UzBpSXdZZw",
+   "id": "230fe0da4f6d887aa640",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“在巴西，我坐上了毒贩的车，连线人都不愿同行”",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1LTNCaXlwRnVpT2l1bmFtOHNvVHBtcDlFXzhabmRJZ0M1Zl9QNEVXc2VaSFlaYzNhMkc2VUhHYW1SaC1mS3VXTnYxUkg5RExCZFY0YTVYbGtkV1NFOGM5MFNkNWh2TzdkckJrbg",
+   "id": "34d12b0dd560bfa6ad0f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "娃哈哈下沙基地停产最新进展：杭州市钱塘区工作组进驻",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yNjJfbmVaTWJnTEZjcWh0NHdKcWhGR2N3VTRObndBSmt0OVEwVXV2YnhGcnNvRHdRcWZYUVJicDVXZXJDbnJOY081UDh4RjFlNG9oREhyMW5meTZxUmtHYXpDaXNKUQ",
+   "id": "dba553764eacc32bd79d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "零下25℃停暖，普京追问市政官员：“钱去哪儿了？”",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY3hkOWZncy11Z0dxb3QzSTZXYXEyeFBvbkFYb3VpbUlRNVludW1jcDM0c3BJUWxHMkFJYmd4d1JzUXp1aFptMXhvUWFIVVZ0S1ZjZ1ByUy0yakZnTHBtazhIM3pDQ2t6VjBYcXdndHowTnBuQmE2Q3A0VUdYXzdWZ2k4NA",
+   "id": "05ea43a3724de18f2333",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "日本开展“慰灵”活动追悼战犯，外交部：公然践踏人类良知，必然会遭到各国共同抵制",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hSlo3LXluUlJDMmE3bEdraXg1S3YxR0V2SV9YLUVvSFUzdm1uX1B5QkhxT0hodzNZWk1rZFVFZHdSZ3dOMm5oUkRKQ1FGZDhBYklaX0JHWC1IS1E2X2tfRmd6SW54bWFUYllGcUs5LTVFSDA",
+   "id": "969f55e208620e4e1f6e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "暴涨近5成，日本防卫预算超13万亿日元创新高",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxQXBkbEppU0NGYVR0T2F0SHNlU3d3eWV4ZU9CcGV6R3RuQlBoR2ZocGlBckRYNjFWc04tUkpLeGljNDQ2RHBlTFV2bWFvejRoQ1I0ZDNEaWxRM3A4R01SNmIxSm1oWGJPZGo1SUM4OWVfLWM",
+   "id": "2a465a29964e6326ed95",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "在日本，犯下国际社会闻所未闻的恶性事件，连牢都不用坐？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84NHRiQXdRRi15TEJUNGdHRV9ZYnJ5c3NxcXp3MEp5ckJ3ZlFJQm1CNjdvdkZOU0tRUTdQc3YzYUN5TExzQVpTdnVvelE1dHlLcWJ6NjJhSVhwUU1WSlFCUUJ5Z01XZFRkMElIVk5SQjJGbEU",
+   "id": "429ed280e5e31837c06c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "运一名旅客赚不到一杯咖啡钱：全球航司为何“白忙活”？",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBRWxMUmxoUHNDQW53c3hrZGtrSFNTSldoMnV5Z2pjVEtZb3FYRnlhRGZ6aWs2OXVvYl9ab0NGZGQ2N1VpTVVnczZrRzNoam9RT0ZFWDAzdUl2ODBOcG54aGV3",
+   "id": "816da1af2036e7bb9629",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "安德烈·科尔图诺夫：苏联真正的解体，直到今天还在发生",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HNVFyYjI2R2dfd0FKRXRTVkhST21TNlhxSDhiUnJrRXdLYmlxWkJubEtFaDNwbHFnNndieEZMTkZEVU85TEplZDgwZW9INWtGclN5LTE1NG51amQ3T3JaTF9uak4",
+   "id": "8041d9a5d7d7dce880cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国游客仍是澳大利亚“最大金主”，但“多待一晚”成新考题",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XRWh5UGFnTllzcmtmLU5mMDR1SEs3MURFS0dSOGpuaF9QTWdiOXNnTlpwci02cVBrREN1V29xNHNNRjlnMVlRaU1pWF8za051bW5TZlFtRUxwUl9VOXR4MUdn",
+   "id": "5986c44b9b6252700b0e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "500万中国游客目标落空，泰国能否打回“安全牌”？",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9obUdfRVdfVjIzalVaT25IcldjWlZzUmJGMU80OTNSMVU5S0x1MTFuXzY5VFcwV1dlSHJfZU9OcF9xQ2NPSkRnUmpFNTZsWHlIemxFbW9aR2R3cHVQYVVieXN3",
+   "id": "971f8d0a11d68de85964",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "外交部：若美方法案落地生效，中方必将坚决反制",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5LUlFc3dLUzBfX2hoc3FlN2hIXy1JaDBZS1hfOGVWVkN4WGN4dDlZd1FnNVMzbEVnWVRlS054aE9IaUFmVGRTcHVZekFycERvTk5sSG9BN0ZDRXpQTkpWNTZsdXg5UQ",
+   "id": "44dcf54192f0b8da2170",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美加宇航员未完成空间站维修任务：遭遇装置卡死",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1WERZRkFIWTlvVVFKVUc4WVdDbjh6blVJS2ZrQl9yZ1RFOWlHTkp2RDg1eXUtcnhUSWcxempyNVFuQ0xaUDBEbHItSG4ycXo1TjV3RW4xcFZRQU94ZEcxTEloVHBMVnFBckhlSlBGSjdHOTA",
+   "id": "97c3437892efaf8b9a86",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "韩国拟扩展数字“橡皮擦”，助删父母“晒娃”痕迹",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34786405",
+   "id": "35263abe68a8c33cbab4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "白宫新宴会厅施工意外暴露地下掩体，9·11袭击后小布什曾在该处避险",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34784036",
+   "id": "20d521d21065da7435eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普称“心存疑虑”但仍将签署芯片管制法案，阿斯麦将游说力保中国部分业务",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34783336",
+   "id": "b4949bc2b617fabd9527",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "古巴：反对特立尼达和多巴哥与古巴断交",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34783712",
+   "id": "2b746209fb26c98d7e71",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1",
+   "id": "081ae617ebecbe57f8a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc",
+   "id": "173059d5fa580dcc384e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVcwY19EMUJqZllNaWlCc1lIVVNOQWxCQ1o2amQ0cDctamVPb2o4U3R6UlB3b19UeFVmTmU5Q0wzVnNpUHF1dU1jUURjdU80V05uWnRadS1rNGpzZW9xdjZzLS1OLUNHTjE0bXNBSTduV01mTE5EMnp4bXZuTUZsbVJLeEx1eUNPUWR4Si16Rzd1dzJNMGt5N0cxRWxoZzV5MHNfVEF2RGlidHV4QWF6aTYzeUVHWWd5ZEE",
+   "id": "1bfff9f8b08c2b720b53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

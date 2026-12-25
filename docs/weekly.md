@@ -1,12 +1,12 @@
 # IR Weekly · 最近七天
-2026-12-19 至 2026-12-25（北京时间）
+2026-12-20 至 2026-12-26（北京时间）
 
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 0 | 0 |
-| 智库 | 153 | 48 |
-| 新闻 | 1547 | 1493 |
+| 智库 | 148 | 40 |
+| 新闻 | 1307 | 1268 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -20,7 +20,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 15 条、外交政策 12 条、国内政治与公共政策 9 条、冲突与和平 4 条、科技治理 4 条、国际秩序与战略 4 条
+按发表日统计，议题可以重叠。国际安全 11 条、外交政策 9 条、国内政治与公共政策 8 条、冲突与和平 4 条、科技治理 3 条、金融与投资 3 条
 
 - [摩尔多瓦的欧洲未来始于国内](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXllN3ByeUlQdHBwRk5CU0RvQ05hRHB4ekpDODB0QzAxdVc5Tlp1dnhTMURuekFlbFVCZHItLXgyOVNxLWtia3V6eUR0WVQzWVY4RzBuamRDc2FCbHJmcW15SldvenpFZXk2SDNxSzJYYVZvTXFtV3JyUDNMUUQyLXZQZG1KSXVrT2YxUFhxZ0c1dmhqaE5N) · Carnegie · 2026-12-23
 - [尼日利亚2027年选举如何成为重建选民对民主治理信任的跳板？](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTZmUS1MUlhNTzlVOFBIbXdmUVFQVFhnTnlLT2Z4S0RKM1JRMjl0OVJPZWk2cU8xS1hBX2tUTjZPYWtyRTItNlYyb1BLRy1sRFFwa1h0ZTBmdG9FXzFUTmpGT3daQ0ZxUjRiMzRHVktXelZiMUhicDQtZUVjamJ2LVN3MjZCS1E3TGFaWmZzWC04cENMbWdYbWlhOXdwRVJvR2tDUUhDd2VBZkYyb3g4em1hZWFhZ0g2aUE) · Chatham House · 2026-12-23
@@ -31,7 +31,7 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 330 条、国际安全 249 条、冲突与和平 221 条、军事议题 146 条、选举政治 94 条、科技治理 87 条
+按发表日统计，议题可以重叠。外交政策 272 条、国际安全 209 条、冲突与和平 181 条、军事议题 107 条、选举政治 85 条、科技治理 81 条
 
 - [荷兰禁止销售Meta智能眼镜](https://www.bbc.co.uk/news/articles/cqdrrd642v36o) · BBC · 2026-12-25
 - [阿曼近海油轮遇袭后两名印度船员失踪](https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast) · Al Jazeera · 2026-12-25
@@ -42,11 +42,11 @@
 
 ## 学术书籍
 
-已核实 155 本，本周入库 78 本，按出版日计算本周出版 0 本。另有 1773 条候选书目待核。
+已核实 155 本，本周入库 68 本，按出版日计算本周出版 0 本。另有 1773 条候选书目待核。
 
 ## 数据状态
 
-期刊核对日 2026-12-25，智库核对日 2026-12-25，新闻采集时间 2026-12-25 17:53。
-全库待补译题名 425 条，待分类学术和智库记录 18 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+期刊核对日 2026-12-25，智库核对日 2026-12-25，新闻采集时间 2026-12-26 01:03。
+全库待补译题名 490 条，待分类学术和智库记录 18 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
 原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1968 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。

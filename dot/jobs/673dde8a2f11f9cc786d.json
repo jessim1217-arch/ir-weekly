@@ -1,0 +1,319 @@
+{
+ "batch": "673dde8a2f11f9cc786d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Detained former Ugandan military chief and opposition leader released",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVBTQjNaOHllbDVETWFJa1RDeDNTaFZiYTZ3ZV9HYXJtOGhUQVNXcTNiWFEyU1A1UlhPQXNlamFSalU1YWRNMHFmZXdNa2tjand0cVdPUnNpd0QtSWp6bkFIVTRyNENFZnhZQlZIdlN2QU5PS1RhY09QM19uNU5sQmJfdUlhNk4yck8yWm9ibjByMUcxRTlXeHRUUklIangyU3FoNWFMRjljMGliOHRGdF80d1c",
+   "id": "85fd4d5f6d74b5a12c99",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Japan agrees record $10 bln in US troop hosting payment",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA",
+   "id": "d1f37873d39d316a72f9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Japan's record budget rides tax windfall, but long-term fiscal risks loom",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYzZPR0lKVVRkeU9jUUQ5dUFWVjlUWlZVU1hnUnRZRlRfM0tRUHpVUVc3cVFWZHJHS05MQTN5QlhENXpBRW5Ka1VyMlNoY2NSeXBiV25XWDUxdkFVSXVsZkhZQTdwUEdMak5ObENYS1drQkhiYndfTDc0X1FxSkFjdExDVjc3SXE0TkxSdmNPMDkyQ3VVeFc2OFZDSmVxckZvN2NpNnZBQWZFVVpXU25HVnpR",
+   "id": "49b8d5e690042d369db6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Five killed in Iraq militia incident, cause disputed",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ",
+   "id": "25ff96a72b252fdbb91a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn",
+   "id": "89a3f7f9be61e1ba9b70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+   "id": "c39cf9b4cf12ee37d8f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+   "id": "22fc8638587159dc0887",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+   "id": "cbbbf53226d18fbfd0de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+   "id": "74c14efb03851549bdf9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "At a Mass Burial Site in Nepal, Some Families are Finding Closure",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-bodies-dna.html",
+   "id": "f2d3305cb9c917cbf7b5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+   "id": "e19af909c4c8eff8c86a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Photos: Christmas Celebrations Around the World",
+   "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+   "id": "152dc9dd31867cf313c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
+   "url": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
+   "id": "a2492c2fa036dc3f7237",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+   "id": "3c10b626b45610968ad2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
+   "id": "c35974162f07679dd271",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "多家银行系统遭入侵 柬埔寨国家银行实施临时转账限额",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml",
+   "id": "b6796f60e1186bcaa223",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "【科教文卫】西藏和平解放75周年图片国际巡展尼泊尔站开幕",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755029.shtml",
+   "id": "67303e86477f3a6bfccd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "乌兹别克斯坦将推行新工业政策 加快产业转型",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755030.shtml",
+   "id": "4de3ee5b6a9e23469b09",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚2026年预计迎来17家新航空公司 着力打造亚太航空枢纽",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755042.shtml",
+   "id": "5291802f00c4f6d16323",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755052.shtml",
+   "id": "c5a94f81b01694a56a37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马斯克预测：2027年AI将几乎全方面超越人类",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755006.shtml",
+   "id": "48adfbc5d77f094b233e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国首尔一住宅发生火灾致7人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754997.shtml",
+   "id": "35c49e26abbc7b44a709",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "荷兰法院叫停Meta智能眼镜销售：担忧隐蔽拍摄侵犯隐私",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754949.shtml",
+   "id": "e69c3fe81448f1d055e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
+   "url": "https://www.news.cn/world/20261225/a6c1ac97cfaa46f29d6e7b2dc32a837e/c.html",
+   "id": "665d431ff2ee4acdbde8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

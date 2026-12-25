@@ -1,0 +1,319 @@
+{
+ "batch": "1192d03a465b52fbe7b9",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+   "id": "87f3b9603b6f2cd73082",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+   "id": "5e542c5678c762fb2fd6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+   "id": "1f9897c4b0dfa6ed12fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "id": "6017d7f2d8b19a97123a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+   "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+   "id": "d701efaedbb042645f32",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国上调寒潮灾害预警级别",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754737.shtml",
+   "id": "b5c0e4fc3594a2b7e260",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国西南部海域两船相撞致重油泄漏",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml",
+   "id": "3942e9ab53d95d1de23d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国海关申报网站遭黑客攻击 约86万人信息或遭泄露",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754883.shtml",
+   "id": "1ddc7155ddc35e0d008a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日媒：日本新政党“自由党”正式成立",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754882.shtml",
+   "id": "f81138b343e1a810c4f3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "中美经贸磋商联合安排延期有助“降风险、减压力、强预期”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754819.shtml",
+   "id": "f1d12a52bd414d0f7662",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754788.shtml",
+   "id": "835fa2e0e50ce3981d18",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特写丨在土耳其感受“中文热”升温",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754810.shtml",
+   "id": "a5e6a89268f124135084",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本2027财年防卫预算创新高 意在强化跨区域主动进攻力量",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754785.shtml",
+   "id": "dfd19c7d78e093d501e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754782.shtml",
+   "id": "9b6a37bcda5e29519ab8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普平安夜谈伊朗和委内瑞拉：我们正取得一场巨大的胜利",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754813.shtml",
+   "id": "f306105fa335bae18b1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国西南部海域两船相撞造成重油泄漏",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754707.shtml",
+   "id": "60eec8b50890db056401",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本正在撕下“和平国家”假面",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754677.shtml",
+   "id": "23740d28cc6e6e46e468",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本民众在首相官邸前举行集会 反对修宪扩军",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754673.shtml",
+   "id": "60fad2d4ba230a6a7a35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本政府大幅增加防卫费遭批：加重国民负担 极不负责",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml",
+   "id": "3325a11e5ba1dc5f8986",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "利比亚的黎波里国际机场时隔12年重新开放",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754687.shtml",
+   "id": "3df74b7fa903b3386c9b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印尼总统普拉博沃：我就任总统的第一个月就拒绝了10亿美元贿赂",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754684.shtml",
+   "id": "3c384a5c00701b01ce29",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754655.shtml",
+   "id": "17cdc06ad1852a2a6610",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美加宇航员未完成空间站故障模块更换任务",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754653.shtml",
+   "id": "467c3d32338329c2c352",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄乌圣诞停火首日互指对方违规：乌方记录俄方超百次，俄方称乌方违规346次",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml",
+   "id": "1da9b7afc7710c0086a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

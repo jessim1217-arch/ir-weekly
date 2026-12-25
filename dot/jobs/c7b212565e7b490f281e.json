@@ -1,0 +1,205 @@
+{
+ "batch": "c7b212565e7b490f281e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia hits bridge in Ukraine's Zaporizhzhia, cargo ships, defence ministry says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNVFXOEp5RWUzT3N1Y2hnb0xYclI4SThIaTVyVzBjdHJ5SEhyLTZ4NjhFNmJ4UGxrdm9hZG94ejl0Umg1SUM4dzdTRzZfNWE3S29ScGRQaWR3bkhHNWpHY0FWX2JpM2VTcVUtZFFDYVlkT3VTdXBldnpBSTFWS0h3U1l2UDh3MW10eU9tNVdHZk5LUGJMemJVQnlwdy1ZN0RtY05tazhoWlBIY2hla2YtYkFRZEZjc3M",
+   "id": "363f83cd0649a3ffd229",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "东观军情 | 先装“垂发”再“谋核” 日本潜艇扩军野心浮现",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753212.shtml",
+   "id": "68481782ac8026847663",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
+   "id": "91ba8a2001ee8f760dc8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHRacjd0NE56R0ZuNks5M2lFOGNUam1pbmZiWVdwb0tueWxyUmxZaG1ua0lzNTA4NW55NXZiMnY5cTQ1UkNvS2xEMGxFaFF6N0ZlT2huYkZpb3ozQUdGSnNDY1NUTmhUZWZ5eG1hMjdGVTY3SXVaSkdWM08xVGgzYnJmaHAzMDJkZXBwa2piX1dDQ1AwUFQ5Y3JabjFEVkw3V0NCcXJRWQ",
+   "id": "3c1d1c655eec67d95884",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "German authorities thwart a potential arson attack on a drone component manufacturer",
+   "url": "https://abcnews.com/International/wireStory/german-authorities-thwart-potential-arson-attack-drone-component-139121163",
+   "id": "fc28fe0be7dd88eb66eb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+   "url": "https://abcnews.com/International/wireStory/zelenskyy-claims-successful-strike-russian-target-ukrainian-made-139116534",
+   "id": "bf187a120bef1fdfa66b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two killed in vehicle explosion near Iran's capital",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF",
+   "id": "c8658a2b07fc7775e51e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+   "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329",
+   "id": "06de8d5a78b2a924cbb2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
+   "url": "https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
+   "id": "d12415b7e8a969be66a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+   "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+   "id": "354a9fb1081428475f36",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "乌军证实对克里米亚大桥发动打击 铁路运输中断",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752147.shtml",
+   "id": "18359ff5e4879caf96c8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+   "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
+   "id": "8b5a31b1dde89e1d8258",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "一艘油轮在伊拉克领海遭不明来源无人机袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752194.shtml",
+   "id": "d3831555286176d19606",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "西线枪击、东线挖壕，印度两头戒备",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRUmx1VHJOQjBDUEtVaUYtQ0s4SmZ3TlZOVlJZRjcwRHR3WlFxbjlVeXU3LTVfLWhyQlVPX0RnQXJQZm1mMS05Sjk5R19vcnhFQ2d2NDZuVFZEWDdrckNCMkhzdXBZVEx5YzMyM0xnZkUyMlU",
+   "id": "91e764d1d87bb786f628",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM",
+   "id": "ba2492626ee760d08a8f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+   "url": "https://www.foxnews.com/world/iran-threatens-us-navy-fleet-stark-warning-after-releasing-chilling-gulf-mine-video",
+   "id": "bdb502973dfa06fdece1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "沙特称吉赞港口遭袭已致一人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1221/c1002-40855155.html",
+   "id": "8774c7c3c5711488cdde",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+   "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+   "id": "a9e8cb85a48677bd5e89",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-25T23:11+08:00",
- "start": "2026-12-19",
- "end": "2026-12-25",
+ "generatedBeijing": "2026-12-26T04:03+08:00",
+ "start": "2026-12-20",
+ "end": "2026-12-26",
  "firstIndexed": {
   "cn": 0,
   "en": 0,
-  "think": 153,
-  "news": 1547
+  "think": 148,
+  "news": 1307
  },
  "published": {
   "cn": 0,
   "en": 0,
-  "think": 48,
-  "news": 1493
+  "think": 40,
+  "news": 1268
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-25 17:53",
+ "newsCheck": "2026-12-26 01:03",
  "thinkCheck": "2026-12-25",
  "zeroOrFailedJournals": [
   "国际论坛",
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 425,
- "missingTitlesAll": 425,
+ "pendingTitles": 490,
+ "missingTitlesAll": 490,
  "missingAcademicAnalysisAll": 18,
  "topics": {
   "cn": [],
@@ -47,15 +47,15 @@
   "think": [
    [
     "国际安全",
-    15
+    11
    ],
    [
     "外交政策",
-    12
+    9
    ],
    [
     "国内政治与公共政策",
-    9
+    8
    ],
    [
     "冲突与和平",
@@ -63,37 +63,37 @@
    ],
    [
     "科技治理",
-    4
+    3
    ],
    [
-    "国际秩序与战略",
-    4
+    "金融与投资",
+    3
    ]
   ],
   "news": [
    [
     "外交政策",
-    330
+    272
    ],
    [
     "国际安全",
-    249
+    209
    ],
    [
     "冲突与和平",
-    221
+    181
    ],
    [
     "军事议题",
-    146
+    107
    ],
    [
     "选举政治",
-    94
+    85
    ],
    [
     "科技治理",
-    87
+    81
    ]
   ]
  },
@@ -254,7 +254,7 @@
  "books": {
   "checked": "2026-12-16",
   "total": 155,
-  "firstIndexed": 78,
+  "firstIndexed": 68,
   "published": 0,
   "failedPrefixes": [],
   "pending": 1773

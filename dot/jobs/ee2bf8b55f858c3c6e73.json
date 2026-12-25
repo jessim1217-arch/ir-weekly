@@ -1,0 +1,319 @@
+{
+ "batch": "ee2bf8b55f858c3c6e73",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "秘鲁泥石流冲击公路灾害死亡人数上升至64人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754620.shtml",
+   "id": "80a92f2e2bcdfc53b984",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国邮政银行因保险合同违规被处以650万欧元罚款",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754544.shtml",
+   "id": "7bf598a31e587af3d1ef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "加拿大本财年前七个月赤字同比降约四成",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754517.shtml",
+   "id": "96905dc60801d73f8c4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "2026年警民座谈会在迪拜成功举办",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40858099.html",
+   "id": "7376c98e4fb43c23de88",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际观察：“再平衡”成为审视中德关系关键词",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40858093.html",
+   "id": "4f376a4aae361cc8530d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "两座滑雪场，双倍乐趣！韩国欧尼在吉林畅享冬季运动",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40858071.html",
+   "id": "7483757876557a106398",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“千年丝路·睦邻友好：历史视域下的中哈命运共同体构建”国际研讨会在西安召开",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40858056.html",
+   "id": "477f28ad6721f95cbfba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中央党史和文献研究院信息资料馆与中国传媒大学共建“日本馆藏中共党史档案文献数据库”启动仪式在京举行",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857879.html",
+   "id": "ffd07911f3c462babd35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "味蕾识中国 汉语结乡情",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857748.html",
+   "id": "00e73b3cc826a52e884d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "第一站：在长春市动植物公园遇到“西游记”",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857672.html",
+   "id": "b0d4732f626fe23264ef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "和音：稳健前行，当好世界经济增长的“稳定锚”",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857482.html",
+   "id": "8ef0f91dba7a46533201",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "战事延宕 中东寻求更大战略自主",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857773.html",
+   "id": "cc402e224d330ec3fac7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "叙利亚首都一出租车发生爆炸致3死7伤",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857790.html",
+   "id": "705a1a3326e649c0784b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "要读懂中国，先走近中国",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857830.html",
+   "id": "287c844469be3c419ff6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中老铁路上的中国名片",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857821.html",
+   "id": "96cdec13a13b137af405",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "环球热点：读懂中国，青年在场",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857829.html",
+   "id": "5e5e0cd31f222f528efe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "一颗牛油果，见证中肯互利共赢",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857480.html",
+   "id": "ef6ce14ec4c6922b7996",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "元首外交引领中美建设性战略稳定关系新进程",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857481.html",
+   "id": "839ea09db3eaada4c907",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际视点：非洲多举措应对能源短缺",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857516.html",
+   "id": "99f8f23de7fbca21e43f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本2027财年防卫预算达13万亿日元创新高",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857785.html",
+   "id": "4ec3f52f504a31ca9144",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "俄罗斯扩大禁止入境名单以回应欧盟制裁",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857727.html",
+   "id": "6473b3f69c14e1015d4d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "就村田晃大判决结果向日方提出强烈抗议",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857518.html",
+   "id": "db719bc977a2a873345f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴基斯坦自杀式爆炸已致27人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857769.html",
+   "id": "86b2ee8d6552fabbd510",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧洲圣诞消费承压 经济复苏挑战重重",
+   "url": "https://www.news.cn/world/20261225/1eb7b3e4c59140349d4e6d65d1093056/c.html",
+   "id": "4b3f821bbfb719e0d2a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

@@ -1,0 +1,108 @@
+{
+ "batch": "2c5e8dc96fe0f0f75de2",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003777793",
+   "source": "Routledge",
+   "title": "Democracy as a Way of Life: Rethinking Democratic Theory and Practice",
+   "author": "Albano Pina",
+   "isbn": [
+    "9781003777793"
+   ],
+   "registered": "2026-11-26",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003777793",
+   "tasks": [
+    "book"
+   ],
+   "id": "582d07536ab7bc5ea8a9"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009448871",
+   "source": "Cambridge University Press",
+   "title": "Interrogating Nazism: Spies, Soldiers and War Criminals in Second World War Britain",
+   "author": "Artemis Photiadou",
+   "isbn": [
+    "9781009448871",
+    "9781009448840",
+    "9781009448857"
+   ],
+   "registered": "2026-10-01",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009448871/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "48b8a153995e4efe6cde"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780198953432.001.0001",
+   "source": "Oxford University Press",
+   "title": "Regional and General International Law",
+   "author": "Janina Barkholdt",
+   "isbn": [
+    "9780198953401",
+    "9780198953432"
+   ],
+   "registered": "2026-09-23",
+   "publisherPage": "https://academic.oup.com/book/63417",
+   "tasks": [
+    "book"
+   ],
+   "id": "921bd9a93cf64426d292"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112254103",
+   "source": "De Gruyter",
+   "title": "Leading with AI in the EU: Governance, Practices, and Compliance",
+   "author": "Alessio Buscemi, Daniele Proverbio",
+   "isbn": [
+    "9783112254097",
+    "9783112254103",
+    "9783112254110"
+   ],
+   "registered": "2026-07-01",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112254103/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "b1451e96417cb766c1db"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501783791",
+   "source": "Cornell University Press",
+   "title": "Orchestrating Power: The American Associational State in the First World War",
+   "author": "Nathan K. Finney",
+   "isbn": [
+    "9781501783791"
+   ],
+   "registered": "2025-11-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "c7bc4ca0b459d94f0746"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643765",
+   "source": "Stanford University Press",
+   "title": "Justice in the Balance: Democracy, Rule of Law, and the European Court of Human Rights",
+   "author": "Jessica Greenberg",
+   "isbn": [
+    "9781503643765"
+   ],
+   "registered": "2025-11-05",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "6ea680b3e2e930ea0fa2"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}

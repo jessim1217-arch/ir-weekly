@@ -1,0 +1,319 @@
+{
+ "batch": "2a10b2991e12c27d0a0c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+   "url": "https://www.news.cn/world/20261225/d03429ed26c745a5870dd319fbd56da8/c.html",
+   "id": "e201bbf8a4d80a213d9f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "China warns of global economic chaos over US chip law",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "id": "feb345935a0478c61c27",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+   "id": "f9ff2c2c21d2b12cfa82",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "id": "d1aaf31992f81602b1b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "The Nairobi roundabout home to 50 churches",
+   "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+   "id": "aef6bafc142e6d1e3140",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+   "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+   "id": "80a45d347ec2e3d664be",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "id": "7a595f3d3e074641b5ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+   "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739",
+   "id": "93cb79c0b0b6777f0776",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Iran: Victims without justice one year after protests",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "id": "c22de7f5c1c28e6247c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Georgia's surrogacy industry is booming, but at what cost?",
+   "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971",
+   "id": "235ec2ec147116e723bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "id": "a94a1eff6fd39f70c32c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+   "id": "2eb6f4b69101c1cb3fcd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia says ceasefire holding as both sides report thousands of violations",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+   "id": "23cdd56b3ebb377b3c0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+   "id": "9ded435bc27a5d637b41",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+   "id": "dbe8c5662905bdf05039",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant",
+   "id": "6d7b94d0bb774aea37cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+   "id": "9893b84b5046d4d0edba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
+   "id": "05cdc3b01c817b5a9961",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+   "id": "42dca1637d1282c3102c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel finds its military most likely killed captive soldier in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+   "id": "956d68e9aa4a3cfbf44b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄外交部：日本加速推进再军事化，俄方不会坐视不管",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KSnVqX1d5TTlRN09zTjJaTHZmT25Va3RXX3g3T1JmbU8zZEp1NGFyaUdxb1VtRGVyWHZBLWRwOHRvUGpkNFZoOV84QVJLcnNxX3AtSW5DRmV5TFU0Tzg5ZUdNVzJkUVh6QnhWVFZadGtFUGM",
+   "id": "6241b8ff4a46e27a400a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "优步再携中国企业：联手小马智行进军柏林Robotaxi市场",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94TnViUUl5SDJRWFNWWDNBX01Ca2c5Z0hWN0wtOUdVUlpJWXFBRTBwcUJTc3QyanRLenYwTXdQLXpabkhJdTNBMldMNXlkZnVnUXdhd1ExbVdhUlRVRzlnSTlTcU9Dcnl5UXZKWGN3OWR2QQ",
+   "id": "dfe67e5783e02da28a17",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "证监会与央行、国资委等部门交流：进一步完善资本市场稳市机制",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0weTAxMWVOMEdIaWJKOEhKUnBXVENkMFB3MmFzQXcyaVFMTmMtWXlWLU82VEZEbEZpT2VkZlV4MzkxcEpmRVVvak5QNDI4MHNQY25Bam9vckpJUGQtRm80UmFoNU1JSnNmaWl1OHFjZWhYSHQycGc",
+   "id": "8438417f80adef363667",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "缅甸妙瓦底电诈犯罪抬头，中缅泰联合抓获478人",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaUEpNeE02c0RtdmpoRkdtRDhmb2ExNmgyMVI5d0x0bG1rN3FWbFFSeHhVdHppYWR6Qlh0WlNpV3RSa05fdWRPcDhjSl94b0RZWHFTQnVsMmNvV1NyNVE0Q1l4TlBCWmZkX3B2bFd6NHlqa3c",
+   "id": "c50cc9cb77fdb1a18de5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-26T04:03+08:00"
+}
