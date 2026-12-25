@@ -1,0 +1,40 @@
+{
+  "batch": "5e19c7abf9ff31cf1ff6",
+  "records": [
+    {
+      "id": "befaa40c946ff09b23b3",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "cf06de77cc2395dfdbac",
+      "topics": [
+        "前沿科技治理",
+        "人权与人道事务"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "db9866dc5d1b00405898",
+      "topics": [
+        "外交政策",
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [
+        "US=US"
+      ],
+      "kind": 0
+    }
+  ]
+}
