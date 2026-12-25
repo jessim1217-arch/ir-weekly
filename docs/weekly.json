@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-26T04:03+08:00",
+ "generatedBeijing": "2026-12-26T05:37+08:00",
  "start": "2026-12-20",
  "end": "2026-12-26",
  "firstIndexed": {
   "cn": 0,
-  "en": 0,
-  "think": 148,
-  "news": 1307
+  "en": 27,
+  "think": 151,
+  "news": 1400
  },
  "published": {
   "cn": 0,
-  "en": 0,
-  "think": 40,
-  "news": 1268
+  "en": 23,
+  "think": 42,
+  "news": 1361
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -38,66 +38,157 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 490,
- "missingTitlesAll": 490,
- "missingAcademicAnalysisAll": 18,
+ "pendingTitles": 367,
+ "missingTitlesAll": 367,
+ "missingAcademicAnalysisAll": 30,
  "topics": {
   "cn": [],
-  "en": [],
+  "en": [
+   [
+    "冲突与和平",
+    4
+   ],
+   [
+    "国际安全",
+    4
+   ],
+   [
+    "区域一体化",
+    2
+   ],
+   [
+    "国际贸易",
+    1
+   ],
+   [
+    "经济安全",
+    1
+   ],
+   [
+    "前沿科技治理",
+    1
+   ]
+  ],
   "think": [
    [
     "国际安全",
-    11
+    14
+   ],
+   [
+    "国内政治与公共政策",
+    12
    ],
    [
     "外交政策",
     9
    ],
    [
-    "国内政治与公共政策",
-    8
-   ],
-   [
-    "冲突与和平",
+    "科技治理",
     4
    ],
    [
-    "科技治理",
-    3
+    "军事议题",
+    4
    ],
    [
     "金融与投资",
-    3
+    4
    ]
   ],
   "news": [
    [
     "外交政策",
-    272
+    300
    ],
    [
     "国际安全",
-    209
+    232
    ],
    [
     "冲突与和平",
-    181
+    198
    ],
    [
     "军事议题",
-    107
+    111
+   ],
+   [
+    "科技治理",
+    91
    ],
    [
     "选举政治",
     85
-   ],
-   [
-    "科技治理",
-    81
    ]
   ]
  },
  "reading": [
+  {
+   "group": "en",
+   "source": "International Affairs",
+   "title": "Embracing vulnerability: towards a deeper understanding of power in peacekeeping",
+   "alternate": "拥抱脆弱性：迈向对维和行动中权力的更深刻理解",
+   "published": "2026-12-24",
+   "indexed": "2026-12-25",
+   "topics": [
+    "冲突与和平"
+   ],
+   "url": "https://doi.org/10.1093/ia/iiag179"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Organizations",
+   "title": "The dynamics and determinants of country preferences over international wildlife-trade regulation",
+   "alternate": "各国对国际野生动物贸易监管偏好的动态及其决定因素",
+   "published": "2026-12-24",
+   "indexed": "2026-12-25",
+   "topics": [
+    "国际贸易"
+   ],
+   "url": "https://doi.org/10.1007/s11558-026-09664-0"
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Democratic decline and democratic futures in Asia and Africa: notes towards a transregional conjunctural analysis",
+   "alternate": "亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记",
+   "published": "2026-12-24",
+   "indexed": "2026-12-25",
+   "topics": [],
+   "url": "https://doi.org/10.1080/14747731.2026.2778238"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "Measuring religious statecraft: Introducing the Religious Soft Power Index",
+   "alternate": "衡量宗教治国术：宗教软实力指数的引入",
+   "published": "2026-12-23",
+   "indexed": "2026-12-25",
+   "topics": [],
+   "url": "https://doi.org/10.1017/s0260210526102587"
+  },
+  {
+   "group": "en",
+   "source": "International Theory",
+   "title": "Atoms and void: towards a quantum phenomenology for international relations",
+   "alternate": "原子与虚空：迈向国际关系的量子现象学",
+   "published": "2026-12-23",
+   "indexed": "2026-12-25",
+   "topics": [
+    "前沿科技治理"
+   ],
+   "url": "https://doi.org/10.1017/s1752971926100475"
+  },
+  {
+   "group": "en",
+   "source": "Politics",
+   "title": "Does near equal dear? Introducing the concept of regional affective polarization",
+   "alternate": "地理上的接近是否等于情感上的亲近？区域情感极化概念的引入",
+   "published": "2026-12-23",
+   "indexed": "2026-12-25",
+   "topics": [],
+   "url": "https://doi.org/10.1177/02633957261516428"
+  },
   {
    "group": "think",
    "source": "Carnegie",
@@ -106,9 +197,23 @@
    "published": "2026-12-23",
    "indexed": "2026-12-24",
    "topics": [
-    "冲突与和平"
+    "区域一体化",
+    "国内政治与公共政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXllN3ByeUlQdHBwRk5CU0RvQ05hRHB4ekpDODB0QzAxdVc5Tlp1dnhTMURuekFlbFVCZHItLXgyOVNxLWtia3V6eUR0WVQzWVY4RzBuamRDc2FCbHJmcW15SldvenpFZXk2SDNxSzJYYVZvTXFtV3JyUDNMUUQyLXZQZG1KSXVrT2YxUFhxZ0c1dmhqaE5N"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Update to Driving to Safety: How Many Miles of Driving Would It Take to Demonstrate Autonomous Vehicle Reliability? - RAND",
+   "alternate": "《迈向安全驾驶》更新：需要多少英里的驾驶里程才能证明自动驾驶汽车的可靠性？",
+   "published": "2026-12-23",
+   "indexed": "2026-12-24",
+   "topics": [
+    "科技治理",
+    "国内政治与公共政策"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bnY1MnZ5eHR6V0VzMmRaVE95M3g1NXhlZ1RrMVc3aXNLTElHWUlFdWMwYVBCWGlTSUljbmVDVFZYb1Vyc3RvMzd0eUc2bGdsajdBZ202WG5iNDFieVVYNlV1U0ZRc1E"
   },
   {
    "group": "think",
@@ -118,9 +223,23 @@
    "published": "2026-12-23",
    "indexed": "2026-12-24",
    "topics": [
-    "选举政治"
+    "选举政治",
+    "国内政治与公共政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTZmUS1MUlhNTzlVOFBIbXdmUVFQVFhnTnlLT2Z4S0RKM1JRMjl0OVJPZWk2cU8xS1hBX2tUTjZPYWtyRTItNlYyb1BLRy1sRFFwa1h0ZTBmdG9FXzFUTmpGT3daQ0ZxUjRiMzRHVktXelZiMUhicDQtZUVjamJ2LVN3MjZCS1E3TGFaWmZzWC04cENMbWdYbWlhOXdwRVJvR2tDUUhDd2VBZkYyb3g4em1hZWFhZ0g2aUE"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Russian Media Threaten to Nuke UK 'Off the World Map' - Royal United Services Institute (RUSI)",
+   "alternate": "俄罗斯媒体威胁用核武器将英国“从世界地图上抹去”",
+   "published": "2026-12-23",
+   "indexed": "2026-12-24",
+   "topics": [
+    "国际安全",
+    "传播与舆论"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk05M2wtNjNnb1NrU0MtSFRLc0lmWVBlcmZUNDhoM2pDeVN5aktleFdKWm0tS1lWdE5XWnBFZkpJbnVzZl9WbTdGRXd3LWphY2FyTjFVMXBUc3ZVeFBDMUU4ejA1V1M4aVBSZkR3WUlUN2pydDYxTDdFMXM4b1lILV9yalJrcUtMR1kyVXJn"
   },
   {
    "group": "think",
@@ -134,32 +253,6 @@
     "外交政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXdhUnZOQ1ROWTdMdFVHVUZ6VWc0anJoU3dkWXNGVjU4WHJ6bXVadFFvUkl6cWRuaWVfQ0wwRXBwOTJHc2NuazkxTmMwR3dSY3d1NzJ4czlJTmU2WWZMb2R0dzYybzZOS0c3eWU3ay1WaVNIR3NoQnFONFUzUjg5eTNXVzJHOTZJY2RiQg"
-  },
-  {
-   "group": "think",
-   "source": "RUSI",
-   "title": "Can Mauritania Stay Neutral? - Royal United Services Institute (RUSI)",
-   "alternate": "毛里塔尼亚能否保持中立？",
-   "published": "2026-12-22",
-   "indexed": "2026-12-23",
-   "topics": [
-    "外交政策",
-    "国际秩序与战略"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ydl91cWNiNFBrbEozS3dTLTZZMURxcERDZjc3a3VjVlk2Zm0weHdLVEloYXpoc1phYXpiS3hvUTA0RzFZWEJhTk9Yc2lCXzM0d0VmZ2VFeGhDVW50LUdXQ3ktVFBLVEdTVm52UEJn"
-  },
-  {
-   "group": "think",
-   "source": "RAND",
-   "title": "Stricter School Cell Phone Policies Linked to Broader Student Benefits - RAND",
-   "alternate": "更严格的校园手机政策与学生获得更广泛的益处相关",
-   "published": "2026-12-21",
-   "indexed": "2026-12-22",
-   "topics": [
-    "教育与文化",
-    "国内政治与公共政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0FNTjR1d2ZKc0J2LTZaa0hrcFRCUWU2V2JKYlphWDBBNENEb0xKUnhmUGtmVUFteTVWbUdiekw4WmhXNWlUdVNEYjliSDFMSTFlcV9CaHhZX1JZVVpKWVp1R0oyLTFzTGhGcmNncFkwd0lNWUNFdmJwbUROOGlWSHlTWldRRGJTeFNRczl1b19jZlFFWFJPMm5kT2FYekk"
   },
   {
    "group": "think",
@@ -177,78 +270,78 @@
   },
   {
    "group": "news",
-   "source": "BBC",
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "alternate": "荷兰禁止销售Meta智能眼镜",
+   "source": "中国新闻网",
+   "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+   "alternate": "Trump Says He Will Decide in a Few Weeks Whether to Take Military Action Against Cuba",
    "published": "2026-12-25",
    "indexed": "2026-12-25",
    "topics": [
-    "科技治理"
+    "国际安全",
+    "外交政策"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml"
   },
   {
    "group": "news",
-   "source": "Al Jazeera",
-   "title": "Two Indian crew missing after tankers struck off Oman coast",
-   "alternate": "阿曼近海油轮遇袭后两名印度船员失踪",
+   "source": "BBC",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "alternate": "“我们一直处于战备状态”：停火开始，乌克兰前线附近度过不安的圣诞节",
    "published": "2026-12-25",
    "indexed": "2026-12-25",
    "topics": [
     "国际安全",
     "冲突与和平"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno"
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "比利时议员批评美方“敲诈勒索”，美大使放狠话：你们在玩火，别考验我和特朗普",
-   "alternate": "Belgian Lawmaker Accuses U.S. of ‘Extortion’; U.S. Ambassador Warns: You Are Playing with Fire, Do Not Test Me and Trump",
-   "published": "2026-12-24",
-   "indexed": "2026-12-24",
+   "source": "DW",
+   "title": "Storms spark US holiday travel chaos",
+   "alternate": "风暴引发美国假期出行混乱",
+   "published": "2026-12-25",
+   "indexed": "2026-12-25",
    "topics": [
-    "外交政策",
-    "大国关系"
+    "气候与环境"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754218.shtml"
+   "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334"
   },
   {
    "group": "news",
-   "source": "人民网",
-   "title": "国际观察：构筑“硅幕”就是自绝于创新的空气",
-   "alternate": "International Commentary: Building a ‘Silicon Curtain’ Means Cutting Oneself Off from the Air of Innovation",
-   "published": "2026-12-24",
-   "indexed": "2026-12-24",
+   "source": "Al Jazeera",
+   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "alternate": "猛烈风暴导致美国超过25万户家庭在圣诞节前断电",
+   "published": "2026-12-25",
+   "indexed": "2026-12-25",
    "topics": [
-    "经济安全",
-    "科技治理"
+    "气候与环境"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1224/c1002-40857329.html"
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas"
   },
   {
    "group": "news",
-   "source": "新华网",
-   "title": "中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议",
-   "alternate": "Chinese Embassy in Japan: Strong Protest Lodged with Japan over Verdict in the Kota Murata Case",
-   "published": "2026-12-24",
-   "indexed": "2026-12-24",
+   "source": "澎湃新闻",
+   "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
+   "alternate": "Trump Says He Will Decide in a Few Weeks Whether to Take Military Action Against Cuba",
+   "published": "2026-12-25",
+   "indexed": "2026-12-25",
    "topics": [
+    "国际安全",
     "外交政策"
    ],
-   "url": "https://www.news.cn/world/20261224/da70de69e377413eaae868e2cb857446/c.html"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34781794"
   },
   {
    "group": "news",
-   "source": "The Guardian",
-   "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
-   "alternate": "泽连斯基呼吁乌克兰与俄罗斯实施为期两周的圣诞停火",
-   "published": "2026-12-24",
-   "indexed": "2026-12-24",
+   "source": "TWZ",
+   "title": "Bunker Talk: Keep An Eye On The Chimney Edition",
+   "alternate": "地堡闲谈：留意烟囱这一期",
+   "published": "2026-12-25",
+   "indexed": "2026-12-25",
    "topics": [
-    "冲突与和平"
+    "军事议题"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+   "url": "https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition"
   }
  ],
  "books": {
@@ -266,6 +359,6 @@
  },
  "originalAbstracts": {
   "cn": 958,
-  "en": 2684
+  "en": 2700
  }
 }

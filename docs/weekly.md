@@ -4,9 +4,9 @@
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
 | 中文期刊 | 0 | 0 |
-| 外文期刊 | 0 | 0 |
-| 智库 | 148 | 40 |
-| 新闻 | 1307 | 1268 |
+| 外文期刊 | 27 | 23 |
+| 智库 | 151 | 42 |
+| 新闻 | 1400 | 1361 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -17,28 +17,36 @@
 
 ## 外文期刊
 
+按发表日统计，议题可以重叠。冲突与和平 4 条、国际安全 4 条、区域一体化 2 条、国际贸易 1 条、经济安全 1 条、前沿科技治理 1 条
+
+- [拥抱脆弱性：迈向对维和行动中权力的更深刻理解](https://doi.org/10.1093/ia/iiag179) · International Affairs · 2026-12-24
+- [各国对国际野生动物贸易监管偏好的动态及其决定因素](https://doi.org/10.1007/s11558-026-09664-0) · Review of International Organizations · 2026-12-24
+- [亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记](https://doi.org/10.1080/14747731.2026.2778238) · Globalizations · 2026-12-24
+- [衡量宗教治国术：宗教软实力指数的引入](https://doi.org/10.1017/s0260210526102587) · Review of International Studies · 2026-12-23
+- [原子与虚空：迈向国际关系的量子现象学](https://doi.org/10.1017/s1752971926100475) · International Theory · 2026-12-23
+- [地理上的接近是否等于情感上的亲近？区域情感极化概念的引入](https://doi.org/10.1177/02633957261516428) · Politics · 2026-12-23
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 11 条、外交政策 9 条、国内政治与公共政策 8 条、冲突与和平 4 条、科技治理 3 条、金融与投资 3 条
+按发表日统计，议题可以重叠。国际安全 14 条、国内政治与公共政策 12 条、外交政策 9 条、科技治理 4 条、军事议题 4 条、金融与投资 4 条
 
 - [摩尔多瓦的欧洲未来始于国内](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXllN3ByeUlQdHBwRk5CU0RvQ05hRHB4ekpDODB0QzAxdVc5Tlp1dnhTMURuekFlbFVCZHItLXgyOVNxLWtia3V6eUR0WVQzWVY4RzBuamRDc2FCbHJmcW15SldvenpFZXk2SDNxSzJYYVZvTXFtV3JyUDNMUUQyLXZQZG1KSXVrT2YxUFhxZ0c1dmhqaE5N) · Carnegie · 2026-12-23
+- [《迈向安全驾驶》更新：需要多少英里的驾驶里程才能证明自动驾驶汽车的可靠性？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bnY1MnZ5eHR6V0VzMmRaVE95M3g1NXhlZ1RrMVc3aXNLTElHWUlFdWMwYVBCWGlTSUljbmVDVFZYb1Vyc3RvMzd0eUc2bGdsajdBZ202WG5iNDFieVVYNlV1U0ZRc1E) · RAND · 2026-12-23
 - [尼日利亚2027年选举如何成为重建选民对民主治理信任的跳板？](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTZmUS1MUlhNTzlVOFBIbXdmUVFQVFhnTnlLT2Z4S0RKM1JRMjl0OVJPZWk2cU8xS1hBX2tUTjZPYWtyRTItNlYyb1BLRy1sRFFwa1h0ZTBmdG9FXzFUTmpGT3daQ0ZxUjRiMzRHVktXelZiMUhicDQtZUVjamJ2LVN3MjZCS1E3TGFaWmZzWC04cENMbWdYbWlhOXdwRVJvR2tDUUhDd2VBZkYyb3g4em1hZWFhZ0g2aUE) · Chatham House · 2026-12-23
+- [俄罗斯媒体威胁用核武器将英国“从世界地图上抹去”](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk05M2wtNjNnb1NrU0MtSFRLc0lmWVBlcmZUNDhoM2pDeVN5aktleFdKWm0tS1lWdE5XWnBFZkpJbnVzZl9WbTdGRXd3LWphY2FyTjFVMXBUc3ZVeFBDMUU4ejA1V1M4aVBSZkR3WUlUN2pydDYxTDdFMXM4b1lILV9yalJrcUtMR1kyVXJn) · RUSI · 2026-12-23
 - [普尔瓦·伊斯克拉爆炸事件后，西方应直面俄罗斯](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXdhUnZOQ1ROWTdMdFVHVUZ6VWc0anJoU3dkWXNGVjU4WHJ6bXVadFFvUkl6cWRuaWVfQ0wwRXBwOTJHc2NuazkxTmMwR3dSY3d1NzJ4czlJTmU2WWZMb2R0dzYybzZOS0c3eWU3ay1WaVNIR3NoQnFONFUzUjg5eTNXVzJHOTZJY2RiQg) · CSIS · 2026-12-22
-- [毛里塔尼亚能否保持中立？](https://news.google.com/rss/articles/CBMibkFVX3lxTE5ydl91cWNiNFBrbEozS3dTLTZZMURxcERDZjc3a3VjVlk2Zm0weHdLVEloYXpoc1phYXpiS3hvUTA0RzFZWEJhTk9Yc2lCXzM0d0VmZ2VFeGhDVW50LUdXQ3ktVFBLVEdTVm52UEJn) · RUSI · 2026-12-22
-- [更严格的校园手机政策与学生获得更广泛的益处相关](https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0FNTjR1d2ZKc0J2LTZaa0hrcFRCUWU2V2JKYlphWDBBNENEb0xKUnhmUGtmVUFteTVWbUdiekw4WmhXNWlUdVNEYjliSDFMSTFlcV9CaHhZX1JZVVpKWVp1R0oyLTFzTGhGcmNncFkwd0lNWUNFdmJwbUROOGlWSHlTWldRRGJTeFNRczl1b19jZlFFWFJPMm5kT2FYekk) · RAND · 2026-12-21
 - [工厂布局：欧盟如何使其与印度的协议取得实效](https://ecfr.eu/article/factory-setting-how-the-eu-can-make-its-india-deal-work/) · ECFR · 2026-12-21
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 272 条、国际安全 209 条、冲突与和平 181 条、军事议题 107 条、选举政治 85 条、科技治理 81 条
+按发表日统计，议题可以重叠。外交政策 300 条、国际安全 232 条、冲突与和平 198 条、军事议题 111 条、科技治理 91 条、选举政治 85 条
 
-- [荷兰禁止销售Meta智能眼镜](https://www.bbc.co.uk/news/articles/cqdrrd642v36o) · BBC · 2026-12-25
-- [阿曼近海油轮遇袭后两名印度船员失踪](https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast) · Al Jazeera · 2026-12-25
-- [比利时议员批评美方“敲诈勒索”，美大使放狠话：你们在玩火，别考验我和特朗普](https://www.chinanews.com.cn/gj/2026/12-24/10754218.shtml) · 中国新闻网 · 2026-12-24
-- [国际观察：构筑“硅幕”就是自绝于创新的空气](https://world.people.com.cn/n1/2026/1224/c1002-40857329.html) · 人民网 · 2026-12-24
-- [中国驻日使馆：就村田晃大判决结果向日方提出强烈抗议](https://www.news.cn/world/20261224/da70de69e377413eaae868e2cb857446/c.html) · 新华网 · 2026-12-24
-- [泽连斯基呼吁乌克兰与俄罗斯实施为期两周的圣诞停火](https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia) · The Guardian · 2026-12-24
+- [特朗普称将在几周内决定是否对古巴采取军事行动](https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml) · 中国新闻网 · 2026-12-25
+- [“我们一直处于战备状态”：停火开始，乌克兰前线附近度过不安的圣诞节](https://www.bbc.co.uk/news/articles/cmd77n2q87qno) · BBC · 2026-12-25
+- [风暴引发美国假期出行混乱](https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334) · DW · 2026-12-25
+- [猛烈风暴导致美国超过25万户家庭在圣诞节前断电](https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas) · Al Jazeera · 2026-12-25
+- [特朗普称将在几周内决定是否对古巴采取军事行动](https://www.thepaper.cn/newsDetail_forward_34781794) · 澎湃新闻 · 2026-12-25
+- [地堡闲谈：留意烟囱这一期](https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition) · TWZ · 2026-12-25
 
 ## 学术书籍
 
@@ -47,6 +55,6 @@
 ## 数据状态
 
 期刊核对日 2026-12-25，智库核对日 2026-12-25，新闻采集时间 2026-12-26 01:03。
-全库待补译题名 490 条，待分类学术和智库记录 18 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 367 条，待分类学术和智库记录 30 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2684 篇。外文已译 1968 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2700 篇。外文已译 1968 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
