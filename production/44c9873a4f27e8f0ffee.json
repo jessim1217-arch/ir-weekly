@@ -1,0 +1,69 @@
+{
+  "batch": "44c9873a4f27e8f0ffee",
+  "records": [
+    {
+      "id": "bb99cb086d8339c39f15",
+      "status": "unavailable"
+    },
+    {
+      "id": "7e533e22dad3d2b59c1b",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/rise-and-fall-of-tunisian-democracy/431C4FB1013B2D598ACB495F9698EA77",
+      "date": "2026-10-07",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "突尼斯民主的兴衰：民粹主义、政治极化与权力分享的风险",
+      "summary": "本书追问为何阿拉伯之春后实现民主转型的突尼斯在2021年走向民主崩溃。作者利用政治精英访谈、三项全国代表性调查和1942至2020年民主转型的跨国数据，论证权力分享在转型初期能够促成共识，但持续过久可能削弱选民信心，为民粹主义和政治极化创造条件。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "dbacc1a1faab9305a317",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63424",
+      "date": "2026-09-28",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "时间与性别的全球治理：照护与家务劳动量化的生命政治",
+      "summary": "作者从十九世纪时间使用调查追溯至当代联合国统计指标，考察照护和家庭劳动的量化过程如何参与性别治理。研究指出，看似中性的测量实践可能以欧洲中心主义和父权知识为基础，产生分类、等级和权力关系，并以生命政治视角讨论女性主义对数字治理的替代实践。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "69d5f6bc385ef26ac53a",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111613031/html",
+      "date": "2026-08-31",
+      "edition": "在线出版",
+      "subjects": [
+        "国家安全",
+        "国际关系"
+      ],
+      "translation": "德古意特网络冲突与战争手册",
+      "summary": "本书汇集不同国家的研究者和实践者，讨论网络空间在当代国家间冲突与安全治理中的地位。从国家主权、战略稳定、伦理规范以及公共政策等跨学科视角梳理争议，着重厘清网络活动如何改变安全议题的边界，并提出未来研究方向。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "5c3efedde97c47bd8506",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691272535/democracys-foot-soldiers",
+      "date": "2025-11-18",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "民主的步兵：第一次世界大战与大加勒比地区的帝国政治",
+      "summary": "作者以英国殖民地加勒比志愿军及其战后政治参与为对象，利用加勒比、英国与美国档案考察一战动员如何推动殖民地社会改革。研究指出，退伍军人与家庭、民间盟友借帝国公民身份和爱国话语争取种族平等及劳动权益，揭示战争与帝国政治、跨国民主运动之间的联系。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "3947e5a4f8f84dc0c9a7",
+      "status": "unavailable"
+    }
+  ]
+}
