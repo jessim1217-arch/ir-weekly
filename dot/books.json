@@ -514,7 +514,9 @@
   ],
   "date": "2026-12-01",
   "url": "https://www.taylorfrancis.com/books/9781003609094",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.4324/9781003646617": {
   "doi": "10.4324/9781003646617",
@@ -529,7 +531,9 @@
   ],
   "date": "2026-11-27",
   "url": "https://www.taylorfrancis.com/books/9781003646617",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.4324/9781003690450": {
   "doi": "10.4324/9781003690450",
@@ -861,23 +865,6 @@
   "retry": "2026-12-31",
   "status": "excluded"
  },
- "10.1515/9783111613031": {
-  "doi": "10.1515/9783111613031",
-  "isbn": [
-   "9783111612577",
-   "9783111613031",
-   "9783111613826"
-  ],
-  "source": "De Gruyter",
-  "title": "De Gruyter Handbook of Cyber Conflict and Warfare",
-  "author": "Nicholas Michael Sambaluk",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-09-01",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111613031/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9781501787720": {
   "doi": "10.1515/9781501787720",
   "isbn": [
@@ -979,23 +966,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-25"
- },
- "10.1515/9783111380889": {
-  "doi": "10.1515/9783111380889",
-  "isbn": [
-   "9783111380506",
-   "9783111380889",
-   "9783111381145"
-  ],
-  "source": "De Gruyter",
-  "title": "Operativer Luftkrieg: Luftwaffe Doctrine, Bomber Deployment and Combined Arms Operations during World War II",
-  "author": "Milena A. Jakšić",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-07-20",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111380889/html",
-  "seen": "2026-12-16"
  },
  "10.1515/9781501787546": {
   "doi": "10.1515/9781501787546",
@@ -1658,7 +1628,9 @@
   ],
   "date": "2025-11-12",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.1515/9781501781322": {
   "doi": "10.1515/9781501781322",
@@ -1688,22 +1660,9 @@
   ],
   "date": "2025-11-12",
   "url": "",
-  "seen": "2026-12-16"
- },
- "10.1515/9780691274096": {
-  "doi": "10.1515/9780691274096",
-  "isbn": [
-   "9780691274096"
-  ],
-  "source": "Princeton University Press",
-  "title": "Love, War, and Diplomacy: The Discovery of the Amarna Letters and the Bronze Age World They Revealed",
-  "author": "Eric H. Cline",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2025-11-11",
-  "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.1515/9781503643765": {
   "doi": "10.1515/9781503643765",
@@ -1750,7 +1709,9 @@
   ],
   "date": "2025-11-05",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.1515/9783111726069": {
   "doi": "10.1515/9783111726069",
@@ -1816,7 +1777,9 @@
   ],
   "date": "2025-11-05",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.1515/9780691279831": {
   "doi": "10.1515/9780691279831",
@@ -2111,22 +2074,6 @@
   ],
   "date": "2025-11-25",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783986122805/html",
-  "seen": "2026-12-16"
- },
- "10.1515/9780691272535": {
-  "doi": "10.1515/9780691272535",
-  "isbn": [
-   "9780691272535"
-  ],
-  "source": "Princeton University Press",
-  "title": "Democracy’s Foot Soldiers: World War I and the Politics of Empire in the Greater Caribbean",
-  "author": "Reena N. Goldthree",
-  "subjects": [
-   "国际关系史",
-   "政治学"
-  ],
-  "date": "2025-11-18",
-  "url": "",
   "seen": "2026-12-16"
  },
  "10.1515/9783111320021": {
@@ -3142,40 +3089,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-31"
- },
- "10.1017/9781009887687": {
-  "doi": "10.1017/9781009887687",
-  "isbn": [
-   "9781009887687",
-   "9781009887656",
-   "9781009887649"
-  ],
-  "source": "Cambridge University Press",
-  "title": "The Rise and Fall of Tunisian Democracy: Populism, Polarization, and the Perils of Power-Sharing",
-  "author": "Sharan Grewal",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-10-07",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009887687/type/book",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009837460": {
-  "doi": "10.1017/9781009837460",
-  "isbn": [
-   "9781009837460",
-   "9781009837453",
-   "9781009837484"
-  ],
-  "source": "Cambridge University Press",
-  "title": "We Have the Rights: Protest and Democracy in Three African Cities",
-  "author": "Marcus Walton",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-10-01",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009837460/type/book",
-  "seen": "2026-12-16"
  },
  "10.1017/9781009448871": {
   "doi": "10.1017/9781009448871",
@@ -8061,39 +7974,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780197910429.001.0001": {
-  "doi": "10.1093/9780197910429.001.0001",
-  "isbn": [
-   "9780197910412",
-   "9780197910429"
-  ],
-  "source": "Oxford University Press",
-  "title": "Global Governance of Time and Gender: The Biopolitics of Quantifying Care and Household Labor",
-  "author": "Friederike Beier",
-  "subjects": [
-   "国际关系",
-   "政治学"
-  ],
-  "date": "2026-09-28",
-  "url": "https://academic.oup.com/book/63424",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197913291.001.0001": {
-  "doi": "10.1093/9780197913291.001.0001",
-  "isbn": [
-   "9780197913291",
-   "9780197913260"
-  ],
-  "source": "Oxford University Press",
-  "title": "The Legacy of the Attic Orators in Early Hellenistic Athens: Rhetoric, Democracy, and the Politics of Memory",
-  "author": "Antonio Iacoviello",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-25",
-  "url": "https://academic.oup.com/book/63414",
-  "seen": "2026-12-16"
- },
  "10.1093/9780198953432.001.0001": {
   "doi": "10.1093/9780198953432.001.0001",
   "isbn": [
@@ -12311,21 +12191,6 @@
   "attempts": 1,
   "retry": "2026-12-31"
  },
- "10.7312/furl21986": {
-  "doi": "10.7312/furl21986",
-  "isbn": [
-   "9780231562942"
-  ],
-  "source": "Columbia University Press",
-  "title": "Inside Salafi-Jihadist Governance: The Strategies and Characteristics of Islamist Insurgent Rule",
-  "author": "Marta Furlan",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-09-23",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.7312/clad21332": {
   "doi": "10.7312/clad21332",
   "isbn": [
@@ -12648,7 +12513,9 @@
   ],
   "date": "2025-05-02",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.12987/9780300304787": {
   "doi": "10.12987/9780300304787",
@@ -12684,21 +12551,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.12987/9780300283792": {
-  "doi": "10.12987/9780300283792",
-  "isbn": [
-   "9780300283792"
-  ],
-  "source": "Yale University Press",
-  "title": "Patriots Before Revolution: The Rise of Party Politics in the British Atlantic, 1714-1763",
-  "author": "Amy Watson",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-06-20",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/9780300283570": {
   "doi": "10.12987/9780300283570",
@@ -12838,7 +12690,9 @@
   ],
   "date": "2025-03-04",
   "url": "https://direct.mit.edu/books/book/5926/The-Weaponization-of-ExpertiseHow-Elites-Fuel",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-01"
  },
  "10.4324/9781003406242": {
   "doi": "10.4324/9781003406242",
