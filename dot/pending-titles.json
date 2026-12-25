@@ -1,5 +1,582 @@
 {
- "papers": [],
+ "papers": [
+  {
+   "source": "International Affairs",
+   "url": "https://doi.org/10.1093/ia/iiag179",
+   "title": "Embracing vulnerability: towards a deeper understanding of power in peacekeeping",
+   "author": "Maximilian Stoller, David Curran, Hubert Annen, Allard Duursma",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-24",
+   "cn": false,
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "International Affairs",
+   "url": "https://doi.org/10.1093/ia/iiag180",
+   "title": "Colonial and anti-colonial discourses of peace in Russia’s war against Ukraine",
+   "author": "Bohdana Kurylo, Kseniya Oksamytna, Yulia Ioffe",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-24",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "JCMS-Journal of Common Market Studies",
+   "url": "https://doi.org/10.1111/jcms.70212",
+   "title": "Democratic Regression and Exit From the European Union",
+   "author": "Tore Vincents Olsen",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [
+     "区域一体化"
+    ],
+    [],
+    [
+     "定量分析"
+    ]
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "JCMS-Journal of Common Market Studies",
+   "url": "https://doi.org/10.1111/jcms.70214",
+   "title": "From Breakthrough to Delivery: Implementing the EU's Recovery and Resilience Facility",
+   "author": "Lucas Schramm",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-20",
+   "cn": false,
+   "tags": [
+    [
+     "区域一体化"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "JCMS-Journal of Common Market Studies",
+   "url": "https://doi.org/10.1111/jcms.70217",
+   "title": "Navigating Strategic Ambiguity in European Development Policy: Can Informal Governance Provide Direction?",
+   "author": "Svea Koch, Julian Bergmann, Benedikt Erforth, Christine Hackenesch, Niels Keijzer",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "JCMS-Journal of Common Market Studies",
+   "url": "https://doi.org/10.1111/jcms.70200",
+   "title": "Paying for Euroscepticism",
+   "author": "Andrés Rodríguez‐Pose, Lewis Dijkstra, Chiara Dorati",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-20",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Review of International Organizations",
+   "url": "https://doi.org/10.1007/s11558-026-09664-0",
+   "title": "The dynamics and determinants of country preferences over international wildlife-trade regulation",
+   "author": "Daria Blinova, Benjamin E. Bagozzi",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-24",
+   "cn": false,
+   "tags": [
+    [
+     "国际贸易"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Security Studies",
+   "url": "https://doi.org/10.1080/09636412.2026.2757675",
+   "title": "Response to “Neorealism Out of the Comfort Zone: Haudenosaunee’s Adaptation to European Conquest”",
+   "author": "Andrew A. Szarejko",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-21",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Security Studies",
+   "url": "https://doi.org/10.1080/09636412.2026.2755943",
+   "title": "Nationalization as a Strategy to Resist Economic Sanctions",
+   "author": "Jeffrey J. Love",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-21",
+   "cn": false,
+   "tags": [
+    [
+     "经济安全"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Journal of Peace Research",
+   "url": "https://doi.org/10.1093/jopres/xjag074",
+   "title": "Target and divide? (Un)even repression and opposition (dis)coordination in authoritarian regimes",
+   "author": "Maryhen Jiménez",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Review of International Studies",
+   "url": "https://doi.org/10.1017/s0260210526102587",
+   "title": "Measuring religious statecraft: Introducing the Religious Soft Power Index",
+   "author": "Sefa Secen",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "source": "Review of International Studies",
+   "url": "https://doi.org/10.1017/s0260210526102551",
+   "title": "Civilization-speak and world-making: What wenming does in China’s Global Civilization Initiative",
+   "author": "William A. Callahan",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [],
+    [
+     "建构主义"
+    ],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "source": "Review of International Studies",
+   "url": "https://doi.org/10.1017/s026021052610254x",
+   "title": "Visual insecurities: Speaking back to securitisation in postcolonial Pakistan",
+   "author": "Saadia Gardezi",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-21",
+   "cn": false,
+   "tags": [
+    [],
+    [
+     "安全化"
+    ],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "source": "International Theory",
+   "url": "https://doi.org/10.1017/s1752971926100475",
+   "title": "Atoms and void: towards a quantum phenomenology for international relations",
+   "author": "James Der Derian, Jayson C. Waters",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0"
+  },
+  {
+   "source": "Politics",
+   "url": "https://doi.org/10.1177/02633957261516428",
+   "title": "Does near equal dear? Introducing the concept of regional affective polarization",
+   "author": "Christoph Nguyen, Johanna Schnabel, Antonios Souris",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "source": "New Political Economy",
+   "url": "https://doi.org/10.1080/13563467.2026.2781967",
+   "title": "Asset populism and balance-sheet dependence: housing, debt, and authoritarian resilience in Turkey",
+   "author": "Ali Osman Solak",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "New Political Economy",
+   "url": "https://doi.org/10.1080/13563467.2026.2780312",
+   "title": "Why liberal states cannot restrict immigration: a colonial political economy account",
+   "author": "Erica Consterdine",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-19",
+   "cn": false,
+   "tags": [
+    [
+     "移民与难民"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "New Political Economy",
+   "url": "https://doi.org/10.1080/13563467.2026.2780313",
+   "title": "The dependency map: structural constraints and state capacity in the multipolar transition",
+   "author": "Emiliano López",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-18",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Globalizations",
+   "url": "https://doi.org/10.1080/14747731.2026.2778238",
+   "title": "Democratic decline and democratic futures in Asia and Africa: notes towards a transregional conjunctural analysis",
+   "author": "Alf Gunvald Nilsen",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-24",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Space Policy",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101809",
+   "title": "From the high seas to the Moon: a game-theoretic design of international commons governance for lunar mineral resources",
+   "author": "Yong Jiang, Yalin Lei, Chuanwang Liu, Junli Zhang",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    [
+     "形式模型"
+    ]
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Journal of Conflict Resolution",
+   "url": "https://doi.org/10.1177/00220027261517142",
+   "title": "How Gender Norms Shape Rebel Performance",
+   "author": "Çağlayan Başer",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    [
+     "定量分析"
+    ]
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Journal of Strategic Studies",
+   "url": "https://doi.org/10.1080/01402390.2026.2776452",
+   "title": "Security cooperation in an era of great power competition: Understanding partner choice",
+   "author": "Daniel Byman",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "大国关系"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Journal of Strategic Studies",
+   "url": "https://doi.org/10.1080/01402390.2026.2774447",
+   "title": "Drone exports as instruments of foreign policy: Iran and Turkey in the Russia-Ukraine war",
+   "author": "David Erik Liljensten, Farid Guliyev",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "外交政策",
+     "冲突与和平",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Pacific Review",
+   "url": "https://doi.org/10.1080/09512748.2026.2778531",
+   "title": "Punching above its weight: Viet Nam’s norm entrepreneurship at the United Nations Security Council",
+   "author": "Anh Tuan Ha, Thi Phuong Anh Ho",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-20",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "国际组织"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2026-12-25"
+  },
+  {
+   "source": "Global Policy",
+   "url": "https://doi.org/10.1111/1758-5899.70282",
+   "title": "From Norm Advocacy to Treaty Strengthening: The Basel Convention Plastic Waste Amendments",
+   "author": "Simon Beaudoin, Peter Dauvergne",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-21",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Global Policy",
+   "url": "https://doi.org/10.1111/1758-5899.70274",
+   "title": "The Deep Divide Over Gender and Sexuality Governance and UN Human Rights Council Transformation",
+   "author": "Ha Eun Choi, Andrea Liese",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-17",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    [
+     "历史研究"
+    ]
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Global Policy",
+   "url": "https://doi.org/10.1111/1758-5899.70285",
+   "title": "Global Governance Transformation in a Contested World: Comparing Reform Agendas in 10 International Institutions",
+   "author": "Hylke Dijkstra, Andrea Liese, Thomas Sommerer, Clara Weinhardt",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-21",
+   "cn": false,
+   "tags": [
+    [
+     "全球治理"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2026-12-25",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ ],
  "items": [
   {
    "source": "BBC",
@@ -4910,7 +5487,10 @@
     [],
     []
    ],
-   "seen": "2026-12-23"
+   "seen": "2026-12-23",
+   "aliases": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYURFOXVYVlVkYkhhNkJOMm12WU5DNEtpOVhjWEpjd09tc0lSNV9xYlB0Zk9TY1dyWkxxM0k1UEQ2bEEwOFM2YnFnZEFqYWxWdGZ1eUttVUFXSnhJX3BWQkx0NkVpRVdvaXhLM3JhcmFtU1FpVnhPWXR0YlE2NjZIWTVBWFlnS1o2WnJ4Tnk4YXZYcU5ycjBvNEZDTWo3cGFTWHZsbUxMWGQ3ZVlENm9J"
+   ]
   },
   {
    "source": "中国新闻网",
@@ -5785,6 +6365,21 @@
    "date": "2026-12-23",
    "basis": "新闻索引",
    "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-25"
+  },
+  {
+   "title": "Bahaa Hariri Initiative for the Levant - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHhiQnhTMVRNcnRWOXpxRUFTb1NYWUQ0WDFERm1VNWM4OUdHb3ZzWWZiaXRTMGV5QzRRNzl3UEdCVVNNeFl1R1Z6MWpXQml1dFkyOUc1ZVd4Z25MUVFSQzIwUi0yRE9vZ1dwYVdtMGtjUGI2NG5SQk45bDlpeTdOVVNIQy1FN1NF",
+   "source": "RUSI",
+   "month": "2026-12",
+   "date": "2026-12-23",
+   "basis": "新闻索引",
+   "kind": "think",
    "tags": [
     [],
     [],
@@ -7387,6 +7982,21 @@
    "seen": "2026-12-24"
   },
   {
+   "title": "Higher Doses of Buprenorphine May Be Needed to Address Fentanyl Addiction - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjBIckpjM1lpVWlOUDJ2MkY2dWJLanpmX0h4MVVHWWM2cHhmVzRlQl9uZ1NmcWt3Qm9Ib3VBN3h2RkdjRVNHcjhRaVVPLXBhdDVoOTREUmcxZnJ6dU04YXNxVXdtY1ltRHA3Zy1hQXFaUHFsaFlqX2lxV1BHUGRlYVE5clp0c2NWSUlhLXdfbFZjZFlYWm5NaDRZcUFYaEV3LTVYRWE3SENiQQ",
+   "source": "RAND",
+   "month": "2026-12",
+   "date": "2026-12-21",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-25"
+  },
+  {
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -7676,6 +8286,23 @@
    "seen": "2026-12-23"
   },
   {
+   "title": "Russia's Security Services and the Elites Who Run Them - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHJqdkJaUGtIQk0xX1VoWmUtZlpfcmgtN050MkRQQkw1eDJUYUZ5UDFQSFprQXNmUTRzb01FTmVQWkNHemNWVXNXQk5TbjJnanZqV3NDelJWc25LZG83VmFyV1Y4RjFTalltQXo1amlfM2dHTG9SbGEwRl85eVBlaXRtbTlZeXFyVWtzdTJqQkZ0RmtaMVg5SDNUdlM",
+   "source": "CSIS",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-25"
+  },
+  {
    "title": "Cristina Di Silvio - Royal United Services Institute (RUSI)",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBcnUzN0ZMZk1RaDVzZlpQaTRtVFE4RFNYdEd4RFU2SHBWUEdSQ1VvSm9TSFFMdE9qTDFzNmZOelYxZUxTOE5BbnViNEp4Zw",
    "source": "RUSI",
@@ -7736,6 +8363,21 @@
     []
    ],
    "seen": "2026-12-23"
+  },
+  {
+   "title": "The Growing Reach of Middle East Mediators - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44d1RRVFJiSXA0cHozR3ZKV0cxdG5PV2xDTTZ1bXhtSUFDcnp3aDR1Uk5obWNKaVVvX1o3Y1NTVUpiX2hNejBEWE5peUNPQ2VsS3RsRzQ3TWZaQ2JyNENxMTRmTERaRTBaLU5wWExxWnNrU28",
+   "source": "CSIS",
+   "month": "2026-12",
+   "date": "2026-12-17",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-25"
   },
   {
    "title": "U.S.-Australia Economic Dashboard - CSIS | Center for Strategic and International Studies",
