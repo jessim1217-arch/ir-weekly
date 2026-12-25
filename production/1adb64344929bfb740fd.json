@@ -1,0 +1,257 @@
+{
+  "batch": "1adb64344929bfb740fd",
+  "records": [
+    {
+      "id": "f0d350cc89461d94933d",
+      "translation": "Trump Says He Will Decide in a Few Weeks Whether to Take Military Action Against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "df54b6ec005d508af757",
+      "translation": "Mudslides in Southern Peru Have Killed 64, Leaving More Than 10,000 Cut Off from the Outside World",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "968a7a20807e42b94e39",
+      "translation": "US 30-Year Mortgage Rate Rises to 7.21%",
+      "topics": []
+    },
+    {
+      "id": "8f1b56d66f848138ef1f",
+      "translation": "Cambodia Expands International Air Routes to Boost Tourism Recovery",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "13ab7160cd734b14d0ce",
+      "translation": "“我们一直处于战备状态”：停火开始，乌克兰前线附近度过不安的圣诞节",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ff19d9f2916693636e0e",
+      "translation": "美国平安夜风暴引发航班混乱和洪水预警",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "caf41826e4bd72ccdd0f",
+      "translation": "网络攻击预警后，加拿大银行力图缓解现金短缺担忧",
+      "topics": [
+        "经济安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "9a6d39467f6cea345891",
+      "translation": "比利时国王在圣诞致辞中呼吁结束政治危机",
+      "topics": []
+    },
+    {
+      "id": "70a2e1db22725320be0c",
+      "translation": "国际空间站的“不听使唤”的连接器扰乱平安夜太空行走",
+      "topics": []
+    },
+    {
+      "id": "029dbd044bd7e4adb8b6",
+      "translation": "风暴引发美国假期出行混乱",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "83a249199999dbc6f04d",
+      "translation": "猛烈风暴导致美国超过25万户家庭在圣诞节前断电",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "31323992a4bb419c4156",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "84464c0328f738213002",
+      "translation": "不明飞行物信息公开，还是转移政治注意力？批评者质疑特朗普披露信息",
+      "topics": []
+    },
+    {
+      "id": "f3ffa0a91c0d528bde18",
+      "translation": "宇航员出舱维修国际空间站冷却设备",
+      "topics": []
+    },
+    {
+      "id": "923bc9a89dd699601977",
+      "translation": "黎巴嫩总理谴责暴乱者之际，真主党暂停圣诞节期间抗议活动",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f2559f239f7ad2f0a5b5",
+      "translation": "埃塞俄比亚总理阿比警告苏丹准军事组织快速支援部队远离边境",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3c544b57ae89970da009",
+      "translation": "战争持续之际，也门儿童担起养家糊口的重担",
+      "topics": [
+        "冲突与和平",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "52a0af5d906868d43070",
+      "translation": "荷兰法院因隐私担忧责令Meta停售智能眼镜",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "e9a08bc0db02796b2f47",
+      "translation": "埃塞俄比亚为何要求埃及为尼罗河水利项目支付225亿美元？",
+      "topics": [
+        "外交政策",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "3e04ae0a6e6d27497fbd",
+      "translation": "Trump Says He Will Decide in a Few Weeks Whether to Take Military Action Against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "7af243d3895a1e46406b",
+      "translation": "Japanese Citizens Rally Outside Prime Minister's Office Against Constitutional Revision and Military Expansion",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "f5d1b3f0ad3c4413a424",
+      "translation": "地堡闲谈：留意烟囱这一期",
+      "topics": []
+    },
+    {
+      "id": "51b8bed0c8773462eb80",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4ad92761ec47393cdd94",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "特朗普称将决定是否对古巴采取军事行动",
+      "summary": "美国总统特朗普表示，将在未来数周内决定是否对古巴采取军事行动；题名未说明美国已作出相关决定。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "f0d350cc89461d94933d",
+        "3e04ae0a6e6d27497fbd"
+      ]
+    },
+    {
+      "name": "柬埔寨扩大国际航空联通",
+      "summary": "柬埔寨拓展国际航线，旨在推动该国旅游产业复苏，题名未提供新增航线与实施成效。",
+      "topics": [
+        "发展与援助"
+      ],
+      "ids": [
+        "8f1b56d66f848138ef1f"
+      ]
+    },
+    {
+      "name": "乌克兰圣诞节停火",
+      "summary": "报道指出，圣诞节停火开始后，乌克兰前线附近仍弥漫紧张气氛，当地人员表示仍保持警戒。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "13ab7160cd734b14d0ce"
+      ]
+    },
+    {
+      "name": "埃塞俄比亚警告苏丹快速支援部队",
+      "summary": "埃塞俄比亚总理阿比要求苏丹快速支援部队远离边境，反映该国对苏丹冲突外溢的关切。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "f2559f239f7ad2f0a5b5"
+      ]
+    },
+    {
+      "name": "荷兰法院责令Meta停售智能眼镜",
+      "summary": "荷兰法院以隐私担忧为由要求Meta停止销售智能眼镜，涉及新兴消费技术的隐私监管问题。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "52a0af5d906868d43070"
+      ]
+    },
+    {
+      "name": "埃塞俄比亚与埃及尼罗河争议",
+      "summary": "报道关注埃塞俄比亚要求埃及支付尼罗河水利项目费用一事，涉及跨境水资源及项目成本分配争议。",
+      "topics": [
+        "外交政策",
+        "气候与环境"
+      ],
+      "ids": [
+        "e9a08bc0db02796b2f47"
+      ]
+    },
+    {
+      "name": "日本民众反对修宪扩军",
+      "summary": "日本民众在首相官邸前举行集会，表达对修改宪法及扩大军事力量的反对立场。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "7af243d3895a1e46406b"
+      ]
+    },
+    {
+      "name": "土耳其向印度尼西亚转让防务装备的报道",
+      "summary": "消息人士称土耳其拟向印度尼西亚转让防务装备，报道尚未确认该转让安排已经完成。",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ],
+      "ids": [
+        "4ad92761ec47393cdd94"
+      ]
+    }
+  ]
+}
