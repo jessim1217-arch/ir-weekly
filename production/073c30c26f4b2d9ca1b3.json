@@ -1,0 +1,241 @@
+{
+  "batch": "073c30c26f4b2d9ca1b3",
+  "records": [
+    {
+      "id": "1c5a690812cb76a48277",
+      "topics": [
+        "军事议题",
+        "国际安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "c5af51f73e32cf43f1ed",
+      "translation": "马斯克证实乌克兰星链服务速度放缓：基辅是否违反了SpaceX的合同？",
+      "topics": [
+        "科技治理",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "d3138348068e4db13eaa",
+      "translation": "数百名巴勒斯坦人在伯利恒参加平安夜庆祝活动",
+      "topics": []
+    },
+    {
+      "id": "a08223d16a6cdb430915",
+      "translation": "“旧瓶装新酒”：欧盟和以色列同意在艾森科特执政时期重启双边关系",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "606b9a1f3c82ad691708",
+      "translation": "广告和商业如何塑造圣诞节传统",
+      "topics": []
+    },
+    {
+      "id": "0cdc8f895ee1221491b8",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "85ed081a08f113ed11ad",
+      "translation": "以色列对加沙发动袭击致两人死亡，儿童医院发电机发生故障",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0e5574251752d0e11538",
+      "translation": "俄罗斯与乌克兰停火开始，历史表明这类协议很少持久",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2afda09884eddd8f9753",
+      "translation": "风暴席卷美国，假日旅客面临延误",
+      "topics": []
+    },
+    {
+      "id": "f564f9764a795d0b1e7f",
+      "translation": "China Life Property & Casualty’s Kaifeng central branch fined 500,000 yuan for fabricating agricultural insurance records",
+      "topics": []
+    },
+    {
+      "id": "ddb29cc526d81278b98d",
+      "translation": "Three Girls Assault Mother of Three on New York Subway: Fears of Becoming the Next Liang Jiecai",
+      "topics": []
+    },
+    {
+      "id": "4ac94422fa460a054449",
+      "translation": "From technological revelry to widespread anxiety: what happened to AI in 2026?",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "5919e8aac0312e8a14e2",
+      "translation": "Russia announces indefinite entry bans on 15 Japanese citizens and one British citizen",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cc2226bfef75034cac8a",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "254be84363a1015a3441",
+      "translation": "有关美国可能采取军事行动的传闻使古巴民众紧张不安",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1bedd40e6dcda75ea47d",
+      "translation": "Meta被勒令停止在荷兰销售智能眼镜",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "c789db62aa8cbe168b10",
+      "translation": "独家：消息人士称，有意竞选美国总统的卡纳将提出全民医保和提高富人税收的方案",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "f125d9fb46519c89bdb9",
+      "translation": "圣诞节前夕，贸易乐观情绪和大型科技股上涨推动华尔街股市上扬",
+      "topics": [
+        "国际贸易",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "1756282517dc2dc869c5",
+      "translation": "摇滚歌手Kid Rock、高尔夫与一项赦免：特朗普的赦免绕开规则，甚至惠及惯犯",
+      "topics": []
+    },
+    {
+      "id": "487196aa1cf1bad5300a",
+      "translation": "黎巴嫩真主党因圣诞节假期暂停抗议活动",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8837cde6aeb93d38fb5a",
+      "translation": "沙特国防大臣访问北京，中国呼吁加强军事关系",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4a33b03496efcaafb6c3",
+      "translation": "为应对巴基斯坦领空限制，印度航空将把孟买出发的国际航班增加至两倍以上",
+      "topics": [
+        "外交政策",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "48378d6ca5cd8df35999",
+      "translation": "美元有望创2022年以来最佳年度表现，人民币因贸易休战而上涨",
+      "topics": [
+        "金融与投资",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "d664b61a8a6b0a569916",
+      "translation": "加州家乡居民缅怀克林特·伊斯特伍德，称其是一位能干而谦逊的市长",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "土耳其调整军备采购安排",
+      "summary": "有关报道关注土耳其调整军备采购政策及其可能对俄罗斯国际军贸地位产生的影响。",
+      "topics": [
+        "国际安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "1c5a690812cb76a48277"
+      ]
+    },
+    {
+      "name": "欧盟与以色列同意重启关系",
+      "summary": "欧盟与以色列同意在艾森科特执政时期重新调整关系，报道讨论这一安排的实际意义。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "a08223d16a6cdb430915"
+      ]
+    },
+    {
+      "name": "俄乌停火开始",
+      "summary": "俄罗斯和乌克兰的停火安排已经开始，报道结合历史经验对停火能否持久提出疑问。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "0e5574251752d0e11538"
+      ]
+    },
+    {
+      "name": "俄方无限期限制部分日英公民入境",
+      "summary": "俄罗斯宣布对十五名日本公民和一名英国公民实施无限期入境限制措施。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "5919e8aac0312e8a14e2"
+      ]
+    },
+    {
+      "name": "荷兰要求停止销售Meta智能眼镜",
+      "summary": "Meta收到在荷兰停止销售智能眼镜的命令，涉及该科技产品在当地市场的销售。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "1bedd40e6dcda75ea47d"
+      ]
+    },
+    {
+      "name": "中方呼吁加强中沙军事关系",
+      "summary": "沙特阿拉伯国防大臣访问北京期间，中方表示希望进一步加强两国军事关系。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "8837cde6aeb93d38fb5a"
+      ]
+    },
+    {
+      "name": "印度航空调整孟买国际航班计划",
+      "summary": "印度航空计划将孟买出发的国际航班增加到两倍以上，以应对巴基斯坦的领空限制。",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ],
+      "ids": [
+        "4a33b03496efcaafb6c3"
+      ]
+    }
+  ]
+}
