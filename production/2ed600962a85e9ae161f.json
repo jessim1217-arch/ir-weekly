@@ -1,0 +1,251 @@
+{
+  "batch": "2ed600962a85e9ae161f",
+  "records": [
+    {
+      "id": "0a4d631f04cfb2f5a9ca",
+      "translation": "被罢黜的孟加拉国总理谢赫·哈西娜的助手称，她计划于周六回国",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "22c6a39a8a40d333baba",
+      "translation": "尼泊尔洪灾死亡人数升至4568人",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "44bff0d18584b6003a8a",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4a47940147a6df316e99",
+      "translation": "韩国学生抗议弹劾最高法院院长",
+      "topics": []
+    },
+    {
+      "id": "9427ef42752b9e1ae3f0",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "4f1ad879c145d5002fee",
+      "translation": "“这并不容易”：前往国际法院赢得罕见种族灭绝裁决的罗兴亚人",
+      "topics": [
+        "国际法",
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "a911ef862fe59f28ce53",
+      "translation": "马来西亚最高元首要求已辞职的部长在政治争端中继续留任",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "76e97904ca227a95ee3e",
+      "translation": "“他又想讲故事了”：阅读活动如何帮助加沙儿童",
+      "topics": [
+        "冲突与和平",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "74889a5b7149024b5b05",
+      "translation": "俄罗斯与乌克兰在经历一天致命袭击后开始圣诞停火",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c94045a4c6252e816521",
+      "translation": "塞尔维亚央行前行长德扬·绍什基奇获邀组建下届政府",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "e9281738021287cc04cf",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "7eecf115e7beca20020c",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f92987d054876aa66801",
+      "translation": "萨赫勒地区分裂后，西非能否保持经济团结？",
+      "topics": [
+        "区域一体化",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "4feff11a98bc74a32565",
+      "translation": "SpaceX称因“未经授权使用无人机”而放缓星链在乌克兰的服务速度",
+      "topics": [
+        "科技治理",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f29d6516ebbae58289d6",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9eb6219d22ae6c8dd48e",
+      "translation": "Heavy Rain, Mudslides and High Temperatures: El Niño Causes Abnormal Weather Across South America",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "a815d8c961dbc82a10b3",
+      "translation": "South Korea’s ‘Divorce Settlement of the Century’ Concludes as SK Group Chairman Chey Tae-won Pays 4.7 Billion Yuan in Divorce Settlement",
+      "topics": []
+    },
+    {
+      "id": "e38002b3b9a63ef765c4",
+      "translation": "Trump: Russia-Ukraine Christmas Ceasefire Is in Effect",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "343dc82ed1775f41eba3",
+      "translation": "South Korea’s Former President Yoon Suk Yeol Acquitted in Final Ruling on Allegedly Receiving Free Polling Services",
+      "topics": []
+    },
+    {
+      "id": "b0ca1243a5cc602c0a03",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b443f854fbd1228707f6",
+      "translation": "饱受战争摧残的乌克兰迎来正式生效的圣诞停火",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "31666e51a4f5a52c282f",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "5a913f8cf81d0b116dea",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "7eba0c97378d59bc6e2a",
+      "translation": "韩联社称首尔法院判处统一教领导人28个月监禁",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "孟加拉国前总理拟回国",
+      "summary": "据其助手称，被罢黜的孟加拉国总理谢赫·哈西娜计划于周六返回孟加拉国。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "0a4d631f04cfb2f5a9ca"
+      ]
+    },
+    {
+      "name": "国际法院种族灭绝裁决报道",
+      "summary": "报道关注前往国际法院争取种族灭绝案件裁决的罗兴亚人，以及获得有关裁决的经历。",
+      "topics": [
+        "国际法",
+        "移民与难民"
+      ],
+      "ids": [
+        "4f1ad879c145d5002fee"
+      ]
+    },
+    {
+      "name": "马来西亚最高元首要求辞职部长留任",
+      "summary": "马来西亚发生政治争端后，最高元首要求已经提出辞职的部长继续留在政府任职。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "a911ef862fe59f28ce53"
+      ]
+    },
+    {
+      "name": "俄乌圣诞停火生效",
+      "summary": "多个媒体报道俄乌已经开始实施圣诞停火，美国总统特朗普也表示该停火已生效。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "74889a5b7149024b5b05",
+        "e38002b3b9a63ef765c4",
+        "b443f854fbd1228707f6"
+      ]
+    },
+    {
+      "name": "塞尔维亚组阁人选",
+      "summary": "塞尔维亚前央行行长德扬·绍什基奇获邀组建下一届政府，涉及国家政府组成的变化。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "c94045a4c6252e816521"
+      ]
+    },
+    {
+      "name": "芬兰调查涉嫌侵犯领空事件",
+      "summary": "芬兰正在调查一起涉嫌侵犯其领空的事件，该事件涉及该国领空安全和国家防务。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "7eecf115e7beca20020c"
+      ]
+    },
+    {
+      "name": "孟加拉国与中国签署军事采购协议",
+      "summary": "据报道孟加拉国与中国签署军事采购协议，涉及两国在国防领域的合作安排。",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ],
+      "ids": [
+        "f29d6516ebbae58289d6"
+      ]
+    },
+    {
+      "name": "星链在乌克兰调整服务",
+      "summary": "SpaceX公司表示其调整了乌克兰的星链服务，涉及该服务在冲突中的使用与管理。",
+      "topics": [
+        "科技治理",
+        "国际安全"
+      ],
+      "ids": [
+        "4feff11a98bc74a32565"
+      ]
+    }
+  ]
+}
