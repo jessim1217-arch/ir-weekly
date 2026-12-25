@@ -1,0 +1,247 @@
+{
+  "batch": "6feacfcb6b70833ae410",
+  "records": [
+    {
+      "id": "f27a999aa518f2331759",
+      "translation": "新加坡将起诉英伟达芯片走私丑闻核心涉事云计算公司Megaspeed",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际法"
+      ]
+    },
+    {
+      "id": "404ac52c7ae5c8eeddf1",
+      "translation": "美中贸易休战提振圣诞股市",
+      "topics": [
+        "国际贸易",
+        "大国关系",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "0c4a2f0d9ffa48b54c0a",
+      "translation": "马来西亚最高元首要求已辞职的内阁部长留在政府任职",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "3aa3d5643142abe13cad",
+      "translation": "嘉士伯印度公司上市首秀亮眼，提振市场对酒类公司首次公开募股的兴趣",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "61f257b1dc16a49cc3f5",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "220925eda1f80e89864a",
+      "translation": "中国在台湾以东海域开展海上执法",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "7b683629b448067feb36",
+      "translation": "美元走弱推动金价上涨；美联储加息忧虑仍存",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "49c98ffde206994897bc",
+      "translation": "日本放送协会报道，本田已接触日产探讨合作，包括资本合作",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "f1e6deae3d577736b67d",
+      "topics": []
+    },
+    {
+      "id": "5be50fa082980af950fe",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "cc7072fa7db86b635905",
+      "translation": "美国通胀数据强化加息预期，印度股市表现低迷",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "7b6c78a5b53ac349e19f",
+      "translation": "有报道称日产与丰田洽谈合作，日产股价创两年来最大涨幅",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "a0fe5ed60c55021c5910",
+      "translation": "独家：消息人士称印度考虑放宽针对新航空公司的飞行员和机队规定",
+      "topics": []
+    },
+    {
+      "id": "d7f3abecba7dc75d0b24",
+      "translation": "泰国法院判处3名活动人士各2年监禁，罪名为诽谤君主制",
+      "topics": []
+    },
+    {
+      "id": "f7ba417aeda610a3e505",
+      "translation": "联合国延长非盟驻索马里维和任务授权，资金疑虑仍存",
+      "topics": [
+        "国际组织",
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1bad3e9727eee93a7161",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "861f4a5a122cf788270f",
+      "topics": []
+    },
+    {
+      "id": "f090da310109b07e587e",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a894a4e6fc982c59d5d0",
+      "translation": "泰国采取措施遏制缅甸稀土矿的有毒废水外流",
+      "topics": [
+        "气候与环境",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "c66fec6b3976c44ccbf9",
+      "translation": "The Global ‘Map of Attraction’ Is Being Redrawn: China Looks Different in the Eyes of Generation Z",
+      "topics": []
+    },
+    {
+      "id": "2ca8b6e46dd149fc670a",
+      "translation": "Global Media Focus | Foreign Media Note China’s Accelerating AI Adoption, with Innovation Benefiting More People",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "ae74b83e4f436b64251a",
+      "translation": "Chinese and Cambodian Archaeological Teams Join Hands for the First Time to Explore Prehistoric Civilizations",
+      "topics": []
+    },
+    {
+      "id": "f592178f4dd80bdb9944",
+      "translation": "Malaysia’s King Orders Ministers and Deputy Ministers to Stay On; UMNO Reiterates Position on Leaving Unity Government",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "b5d1e950b8b892c721be",
+      "translation": "Chinese Embassy in Uzbekistan Reminds Chinese Citizens to Strengthen Safety Precautions During the New Year Period",
+      "topics": [
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "新加坡拟起诉云计算公司",
+      "summary": "新加坡将起诉英伟达芯片走私丑闻所涉云计算公司Megaspeed，涉及科技贸易监管。",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "国际法"
+      ],
+      "ids": [
+        "f27a999aa518f2331759"
+      ]
+    },
+    {
+      "name": "美中贸易休战带动市场",
+      "summary": "报道指出，美中贸易休战消息在圣诞期间对股市表现产生了提振作用，涉及双边经贸关系。",
+      "topics": [
+        "国际贸易",
+        "大国关系",
+        "金融与投资"
+      ],
+      "ids": [
+        "404ac52c7ae5c8eeddf1"
+      ]
+    },
+    {
+      "name": "马来西亚最高元首要求部长留任",
+      "summary": "马来西亚最高元首要求正副部长留任，巫统方面则重申退出团结政府的既有立场。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "0c4a2f0d9ffa48b54c0a",
+        "f592178f4dd80bdb9944"
+      ]
+    },
+    {
+      "name": "中国开展海上执法",
+      "summary": "中国在台湾以东海域开展海上执法，有关行动受到国际新闻媒体的关注。",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ],
+      "ids": [
+        "220925eda1f80e89864a"
+      ]
+    },
+    {
+      "name": "联合国延长索马里维和任务授权",
+      "summary": "联合国延长非盟在索马里的维和任务授权，但有关维和行动经费的疑虑仍然存在。",
+      "topics": [
+        "国际组织",
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "f7ba417aeda610a3e505"
+      ]
+    },
+    {
+      "name": "阿富汗与巴基斯坦对报复行动表态",
+      "summary": "阿富汗声称已对巴基斯坦采取报复行动，伊斯兰堡对此予以否认，双方说法存在分歧。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "f090da310109b07e587e"
+      ]
+    },
+    {
+      "name": "泰国处理缅甸稀土矿污染问题",
+      "summary": "泰国采取措施遏制来自缅甸稀土矿的有毒废水外流，涉及跨境环境治理和资源问题。",
+      "topics": [
+        "气候与环境",
+        "经济安全"
+      ],
+      "ids": [
+        "a894a4e6fc982c59d5d0"
+      ]
+    }
+  ]
+}
