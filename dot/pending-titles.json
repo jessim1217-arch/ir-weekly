@@ -579,6 +579,86 @@
  ],
  "items": [
   {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+   "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea",
+   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+   "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
    "source": "中国新闻网",
    "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754476.shtml",
    "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
@@ -3336,6 +3416,956 @@
    "seen": "2026-12-25"
   },
   {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+   "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755094.shtml",
+   "title": "从旅行计划到合作清单 外媒关键词里的2027：中国经济向新向优 世界共享发展机遇",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755025.shtml",
+   "title": "多家银行系统遭入侵 柬埔寨国家银行实施临时转账限额",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755029.shtml",
+   "title": "【科教文卫】西藏和平解放75周年图片国际巡展尼泊尔站开幕",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755030.shtml",
+   "title": "乌兹别克斯坦将推行新工业政策 加快产业转型",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755042.shtml",
+   "title": "马来西亚2026年预计迎来17家新航空公司 着力打造亚太航空枢纽",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755052.shtml",
+   "title": "马斯克警告日本“正在走向衰亡”！出生人数十年锐减三成，日本社会承压加剧",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10755006.shtml",
+   "title": "马斯克预测：2027年AI将几乎全方面超越人类",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754997.shtml",
+   "title": "韩国首尔一住宅发生火灾致7人受伤",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754949.shtml",
+   "title": "荷兰法院叫停Meta智能眼镜销售：担忧隐蔽拍摄侵犯隐私",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/a6c1ac97cfaa46f29d6e7b2dc32a837e/c.html",
+   "title": "商务部回应美拟签署2026年出口管制现代化法案：坚决反对 坚决反制",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "经济安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/d03429ed26c745a5870dd319fbd56da8/c.html",
+   "title": "商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "经济安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+   "title": "China warns of global economic chaos over US chip law",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+   "title": "DR Congo floods kill at least 115 in Kinshasa",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
+   "title": "The Nairobi roundabout home to 50 churches",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+   "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "科技治理",
+     "冲突与和平",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations",
+   "title": "Russian attacks kill two in Ukraine amid claims of Christmas truce violations",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739",
+   "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560",
+   "title": "Iran: Victims without justice one year after protests",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971",
+   "title": "Georgia's surrogacy industry is booming, but at what cost?",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing",
+   "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+   "title": "Russia says ceasefire holding as both sides report thousands of violations",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+   "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty",
+   "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant",
+   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
+   "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "外交政策"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian",
+   "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+   "title": "Israel finds its military most likely killed captive soldier in Gaza",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KSnVqX1d5TTlRN09zTjJaTHZmT25Va3RXX3g3T1JmbU8zZEp1NGFyaUdxb1VtRGVyWHZBLWRwOHRvUGpkNFZoOV84QVJLcnNxX3AtSW5DRmV5TFU0Tzg5ZUdNVzJkUVh6QnhWVFZadGtFUGM",
+   "title": "俄外交部：日本加速推进再军事化，俄方不会坐视不管",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "外交政策",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94TnViUUl5SDJRWFNWWDNBX01Ca2c5Z0hWN0wtOUdVUlpJWXFBRTBwcUJTc3QyanRLenYwTXdQLXpabkhJdTNBMldMNXlkZnVnUXdhd1ExbVdhUlRVRzlnSTlTcU9Dcnl5UXZKWGN3OWR2QQ",
+   "title": "优步再携中国企业：联手小马智行进军柏林Robotaxi市场",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0weTAxMWVOMEdIaWJKOEhKUnBXVENkMFB3MmFzQXcyaVFMTmMtWXlWLU82VEZEbEZpT2VkZlV4MzkxcEpmRVVvak5QNDI4MHNQY25Bam9vckpJUGQtRm80UmFoNU1JSnNmaWl1OHFjZWhYSHQycGc",
+   "title": "证监会与央行、国资委等部门交流：进一步完善资本市场稳市机制",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaUEpNeE02c0RtdmpoRkdtRDhmb2ExNmgyMVI5d0x0bG1rN3FWbFFSeHhVdHppYWR6Qlh0WlNpV3RSa05fdWRPcDhjSl94b0RZWHFTQnVsMmNvV1NyNVE0Q1l4TlBCWmZkX3B2bFd6NHlqa3c",
+   "title": "缅甸妙瓦底电诈犯罪抬头，中缅泰联合抓获478人",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16T3BTRHd2UUhVY0pJZW91SnBocThHbVFSWXltc19YTlk0dEFhMDdYTlVoVC1JbEJkQ2VsZ0ZvZEJQeklmNU9EdEJWNmM0VTU0TjdSTkg5dEhBVjlkWGtoMzJtaTVJdw",
+   "title": "商务部：相关立法如若实施，美方应承担全部责任",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iekZWRUdXclZRcUJxd0NVOG1YcEQ0VFVObFFwUldsYUhOS25OOHQ1M2dBd2ZzVGxMaS04UElESHNhZVp1TkRoT1VPRmF5OXBrczJQUHJnc2J5aHVpa0NKMFhHaWdUVDZtTHM5UU04aUI3VHJ4QWc",
+   "title": "商务部：美芯片相关立法如若实施，美方应承担全部责任",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZVlZ3endYMzlMV3k4eEJhZUFtRldFVmF0dlZmMHRPVy1YRGFkbEFVYjJFV3BPMDdKYTN4SzNROUk5RDRaRXlzVW5PZzd2MnJLRWMzNXNqV2VKbmRFMXN5czZR",
+   "title": "业务换道引发“在中国隐身”猜测，Booking.com缤客独家回应",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34788729",
+   "title": "英国新禁烟法新年生效，违者最低罚200英镑",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0",
+   "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw",
+   "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN",
+   "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc",
+   "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk",
+   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "科技治理",
+     "冲突与和平",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP",
+   "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0RnR1c3U2NfM054TWgzV0pUc0x0ZzVzNzE0RG1JWmZzekdmcm9ENE85emFsWEM2TDI0aTAyU29fS0tLUmpraElPS2xEbk45Ql9fR0NaWHNSR0pSZ3RPQlNkTHEzeWx0NnB0UU10Qm1zODJyRmpSYnNpeUUyMjJyRTlrNk5jQ3B6RC1IM0hZN0JSd0ZSN0Rod0JQd0MwRk0",
+   "title": "Limited traffic resumes on Crimea bridge, Russia says",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako",
+   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA",
+   "title": "China's central bank vows to maintain financial market stability",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcnNFcmxodzRtZnY2S05PU2MzWk5GVmIwTTEta3VlYUhUclg1dXdaaDNIekVoZzdzY2FSNmI4SElXOE9vX3FKY2V0dUNLbXp0Y2tKelpoOTlZcmVUVFozOEduaWhyS0RCaTZxaEF4VDFWMTNTMkZtRVVaaVNSM3poVmg2UTV0bm5nZGJHSlotTmZFWGVPUV9lUGo2eGhmQXc2SUZ4UHNld01XMkdBeEJCYVBn",
+   "title": "Uzbek president promises banking privatisations and IPOs in 2027",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
+   "title": "The Priest Who Became a D.J.",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+   "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
+   "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+   "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+   "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际贸易",
+     "冲突与和平",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409",
+   "title": "Japan defense minister admits communication failures as army death scandal widens",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际贸易"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340",
+   "title": "Finnish president says downed object was likely a Russian cruise missile",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+   "title": "This Is What a Quantum Guitar Sounds Like",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDJKcHB5a0ZrLVlGdDBzR2pDa2FSQ0NxbWpidGZ3Q3NpemJLSU8zVlgybk1nXzltdllDUVlVS1gyOGMtOHRhYTd5MlRld2lhSktfT3RZYzM1U0Y3UGZyc2NENDAtU1dXX0NNcGotbFVEZlFjVTlZNWdYZzkwTHVGZl9XU1Qyb3VjeGJmV0RhV1ljQjdL0gGaAUFVX3lxTE1MR2F0cXpncUVNeFZCZW1kVndkUWk1SGhCWnJrTi1BR2VRNlpxNldmTHNKT1BsdlZsckhlNmYyQllEQXE4Z1pyUzhLa1RtcUYzbGp2OUlLM3c1RnpQN2JORGtFVHplcUE5ZE9yRjVXZ0UwSU5ULU10aHRqNHZvME95enhzNjN5UHNuQmdidTgzbEpmQ3Q3Sk1LUkE",
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -4808,6 +5838,21 @@
     []
    ],
    "seen": "2026-12-25"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NWHhQV3JVM2RKT296WC1IUDhZM3IzZXZrRjlKeXU0ei1IRTZpY3kwU2VTb25RWldxMDdtUzh3eFdoajdlS21aX2hyLTFHTFpPekxET2d5X3Q5SW1nSndUUmg2N05JNm5iSDFET3ZEZzdKNWVF",
+   "title": "“上海的士”叫车入口发布，多家出租车企业接入",
+   "month": "2026-12",
+   "date": "2026-12-24",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
   },
   {
    "source": "BBC",
