@@ -1,0 +1,49 @@
+{
+  "batch": "ddbde3862394951adfd2",
+  "records": [
+    {
+      "id": "fc879699cfd97b941ad3",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "UA=Ukraine"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "c61d8739d62b708938db",
+      "topics": [
+        "国际安全",
+        "国际秩序与战略"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "JP=Japan"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "fae1a1527ba7f43b49ec",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1,
+      "status": "notArticle"
+    }
+  ]
+}
