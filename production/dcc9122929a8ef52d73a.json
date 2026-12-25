@@ -1,0 +1,266 @@
+{
+  "batch": "dcc9122929a8ef52d73a",
+  "records": [
+    {
+      "id": "5307b8c01511fe13de5d",
+      "translation": "荷兰禁止销售Meta智能眼镜",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "c17f3e096b2b37e2f179",
+      "translation": "阿曼近海油轮遇袭后两名印度船员失踪",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "fb123f1af8a266eb1407",
+      "translation": "Belgian Lawmaker Accuses U.S. of ‘Extortion’; U.S. Ambassador Warns: You Are Playing with Fire, Do Not Test Me and Trump",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "385c9357c8d10fb79fd3",
+      "translation": "Vicente Sotto Sworn In as the Philippines’ 16th Vice President",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "f688a1e9817be5a5d2c6",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "542423475086ea786916",
+      "translation": "Zelenskyy Says Ukraine Is Willing to Extend Holiday Ceasefire Beyond January 8",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "748f442d9291b2ee2a1e",
+      "translation": "Soskic Nominated for Serbian Prime Minister",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "57ac5c9fb58a7f090ad0",
+      "translation": "Yoon Suk Yeol Acquitted in Final Ruling in Case of Allegedly Unlawful Receipt of Polling Services",
+      "topics": []
+    },
+    {
+      "id": "d6fc3e842ebf76580b7a",
+      "translation": "Remote and Isolated Tibet? Pakistani Journalist: Fake News! | News Interview Room",
+      "topics": []
+    },
+    {
+      "id": "3380d6d66e2e5fd91de1",
+      "translation": "Yemeni Government Forces and Houthis Continue Fierce Fighting in Taiz Province",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "bb21c918013fd0dfc15c",
+      "translation": "Latest Survey: More Than 70 Percent of South Korean Visitors to China Satisfied with Their Trips",
+      "topics": []
+    },
+    {
+      "id": "6887484d42561d2a2038",
+      "translation": "Trump: Russia-Ukraine Christmas Ceasefire Is in Effect; Expects Both Sides to Fully Honor Commitments",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "2ae4ee3e4e51c2cfc1c8",
+      "translation": "North Korea Issues Memorandum Condemning Japan’s Accelerating Transformation into a War-Oriented State",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fd4331ba5029aa7bac7c",
+      "translation": "Japanese Media: Details of Japan’s Share of U.S. Military Stationing Costs Revealed, Totaling About 1.66 Trillion Yen",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "bfe5eb1254e7828190e8",
+      "translation": "Brazilian Foreign Ministry Condemns U.S. Statements Threatening Military Action Against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f32f8dd1c683bb692233",
+      "translation": "Afghanistan Says It Launched Retaliatory Airstrikes Against Pakistan",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a7eb616ae6d10f7a97bb",
+      "translation": "North Korea Issues Memorandum Exposing Dangerous Intentions of Japanese Neo-Militarism",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "daec3e977af95b2704b5",
+      "translation": "Building Walls and Checkpoints Exposes Hegemonic Anxiety | New Cartoon Commentary",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "418254b137ff20d65619",
+      "translation": "More Than Ten Killed After Bus Falls into Ditch in Mexico’s Chiapas State",
+      "topics": []
+    },
+    {
+      "id": "57a199aeb621442940cd",
+      "translation": "Mexican Writer Arrested over ‘Reader’s Murder,’ Sparking Outrage; Prosecutors Drop Charges",
+      "topics": []
+    },
+    {
+      "id": "ecf93938033eed7de2a2",
+      "topics": []
+    },
+    {
+      "id": "59da7e4477971c4e600b",
+      "translation": "France’s Borrowing in 2027 Expected to Reach €340 Billion",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "80c4e12b0c433dfae16b",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0d471e8d8069e94503f2",
+      "translation": "More Than 250 Sea Turtles Die in Nearly One Month in Romblon Province, Central Philippines",
+      "topics": [
+        "气候与环境"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "荷兰禁止销售Meta智能眼镜",
+      "summary": "荷兰禁止销售美国科技公司Meta的智能眼镜产品，涉及科技产品市场监管。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "5307b8c01511fe13de5d"
+      ]
+    },
+    {
+      "name": "比利时议员与美国大使交锋",
+      "summary": "比利时议员指责美方施压，美国驻比利时大使则公开警告不要考验其本人和特朗普。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "fb123f1af8a266eb1407"
+      ]
+    },
+    {
+      "name": "菲律宾副总统就职",
+      "summary": "维森特·索托宣誓就任菲律宾第十六任副总统，菲律宾政坛出现新的领导层人事变动。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "385c9357c8d10fb79fd3"
+      ]
+    },
+    {
+      "name": "俄乌节日停火",
+      "summary": "特朗普称俄乌圣诞停火生效，泽连斯基称乌克兰愿意将节日停火延长至一月八日之后。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "542423475086ea786916",
+        "6887484d42561d2a2038"
+      ]
+    },
+    {
+      "name": "塞尔维亚总理候选人获提名",
+      "summary": "绍什基奇获提名成为塞尔维亚总理候选人，该国政府领导层人选安排受到关注。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "748f442d9291b2ee2a1e"
+      ]
+    },
+    {
+      "name": "朝鲜批评日本军事政策",
+      "summary": "朝鲜通过发布备忘录批评日本的军事政策走向，并声称日本正在加速转向战争国家。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "2ae4ee3e4e51c2cfc1c8",
+        "a7eb616ae6d10f7a97bb"
+      ]
+    },
+    {
+      "name": "巴西谴责美国威胁古巴",
+      "summary": "巴西外交部公开谴责美国威胁对古巴采取军事行动的言论，表明对有关事态的外交立场。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "bfe5eb1254e7828190e8"
+      ]
+    },
+    {
+      "name": "阿富汗声称对巴基斯坦采取报复行动",
+      "summary": "阿富汗声称已经对巴基斯坦采取报复行动，两国之间的安全紧张局势受到关注。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "f32f8dd1c683bb692233"
+      ]
+    },
+    {
+      "name": "日本承担驻日美军相关费用",
+      "summary": "据日本媒体报道，日本承担的美军驻留相关经费总额约为一点六六万亿日元。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "fd4331ba5029aa7bac7c"
+      ]
+    }
+  ]
+}
