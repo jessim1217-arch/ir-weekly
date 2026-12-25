@@ -1,0 +1,208 @@
+{
+  "batch": "8eea36b56159342807f0",
+  "records": [
+    {
+      "id": "c425d1e83f61cdc210dc",
+      "translation": "美国敦促以人道主义理由释放被监禁的香港活动人士黎智英",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5f3673896dc9c1f95d70",
+      "translation": "被自身成功吞噬的智利矿业城镇",
+      "topics": []
+    },
+    {
+      "id": "53e299afb5cca7a3f16c",
+      "translation": "特朗普如何为其驱逐移民行动找到联合国合作伙伴",
+      "topics": [
+        "移民与难民",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "41c54c9bd31cdffc3d7c",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d53c1383d50f0c1b8e12",
+      "translation": "当今战争中，禁止袭击平民目标的规则正在遭到侵蚀",
+      "topics": [
+        "国际法",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9eb0a4f836b3920c9f29",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "e15af3441f5f40c274ac",
+      "translation": "流亡前领导人谢赫·哈西娜誓言回国后，孟加拉国加强安保",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "11c08e6ae65d58eee401",
+      "translation": "加拿大《激烈竞争》流媒体平台Crave背后的美国高管",
+      "topics": []
+    },
+    {
+      "id": "3f83168ab54f5ebe07a6",
+      "translation": "可能是亚里士多德任教之处的学校出土巨幅马赛克",
+      "topics": []
+    },
+    {
+      "id": "a58789fd1e6a57814f52",
+      "translation": "赫卡比从圣地传递信仰和希望的圣诞祝福",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1a41704a862c0b960d26",
+      "translation": "特朗普斡旋的乌克兰停火协议生效，泽连斯基报告“俄方违规”",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9183b903325ea30fa75a",
+      "translation": "助手称孟加拉国被罢黜的领导人哈西娜计划结束在印度的流亡生活，于周六回国",
+      "topics": [
+        "外交政策",
+        "选举政治"
+      ]
+    },
+    {
+      "id": "121e4b38d77a2a1705d1",
+      "translation": "数千人怀着谨慎的希望聚集伯利恒庆祝圣诞节",
+      "topics": []
+    },
+    {
+      "id": "358e4f37c737c65bca5a",
+      "translation": "南非足球比赛遭雷击，6人死亡、11人受伤",
+      "topics": []
+    },
+    {
+      "id": "103b315ae9d55df70242",
+      "translation": "塞尔维亚新领导层面临解决科索沃争端的挑战",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "de316b03c07d572da096",
+      "translation": "荷兰法院以隐私顾虑为由禁止在荷兰销售Meta眼镜",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "78a6c7513ed43accfb10",
+      "translation": "硅谷正在经历一场精神反思，而这始于教皇",
+      "topics": []
+    },
+    {
+      "id": "4c1362b85dbaa8da908d",
+      "translation": "来自深空的神秘射电暴历经110亿年抵达地球",
+      "topics": []
+    },
+    {
+      "id": "5b77061a8ae61fc09a84",
+      "translation": "人工智能正在让人们经历极端的未来冲击",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "103aca2d380ba86f5013",
+      "topics": []
+    },
+    {
+      "id": "33dc0c24c8f47d38a586",
+      "topics": []
+    },
+    {
+      "id": "866164c1c2623c7e594f",
+      "translation": "Shanghai Reports: Vehicle Response Rate Exceeds 97%, Average Pickup Time Extends to 15 Minutes, Discounted Orders Fall by 60%",
+      "topics": []
+    },
+    {
+      "id": "baaf7db50d5845054182",
+      "translation": "More Seniors, More Children, and Young People Are Coming Too: A Cruise Ship Reveals New Consumption Trends",
+      "topics": []
+    },
+    {
+      "id": "36d72f8bfd0e74d928dd",
+      "translation": "An American Who Has Lived in China for 25 Years on U.S.-China AI Competition: The Deciding Factor Is Not Models, but Society’s Capacity to Absorb the Shock",
+      "topics": [
+        "前沿科技治理",
+        "大国关系"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美国呼吁出于人道理由释放黎智英",
+      "summary": "美国方面敦促以人道主义理由释放被监禁的香港活动人士黎智英，向中方表达相关立场。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "c425d1e83f61cdc210dc"
+      ]
+    },
+    {
+      "name": "泽连斯基指责俄罗斯违反停火协议",
+      "summary": "乌克兰总统泽连斯基称，美国斡旋的停火协议生效后，俄罗斯方面出现违反协议的行为。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "1a41704a862c0b960d26"
+      ]
+    },
+    {
+      "name": "哈西娜拟结束流亡并返回孟加拉国",
+      "summary": "哈西娜的助手称其计划结束在印度的流亡并回国，孟加拉国政府加强相关安保安排。",
+      "topics": [
+        "外交政策",
+        "选举政治"
+      ],
+      "ids": [
+        "e15af3441f5f40c274ac",
+        "9183b903325ea30fa75a"
+      ]
+    },
+    {
+      "name": "塞尔维亚新领导层面临科索沃争端",
+      "summary": "塞尔维亚新领导层面临处理与科索沃有关的争端这一外交和地区政治挑战。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "103b315ae9d55df70242"
+      ]
+    },
+    {
+      "name": "荷兰法院以隐私问题禁止Meta眼镜销售",
+      "summary": "荷兰法院以隐私问题为由，禁止Meta智能眼镜在荷兰市场继续销售。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "de316b03c07d572da096"
+      ]
+    }
+  ]
+}
