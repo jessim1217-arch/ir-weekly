@@ -1,0 +1,247 @@
+{
+  "batch": "1192d03a465b52fbe7b9",
+  "records": [
+    {
+      "id": "87f3b9603b6f2cd73082",
+      "translation": "美国风暴导致逾20万人停电，圣诞节出行受阻",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "5e542c5678c762fb2fd6",
+      "translation": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷",
+      "topics": [
+        "冲突与和平",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "1f9897c4b0dfa6ed12fa",
+      "translation": "疑似人工智能黑客攻击导致86万赴韩旅客数据泄露",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "6017d7f2d8b19a97123a",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "d701efaedbb042645f32",
+      "translation": "尼日利亚圣诞慈善活动发生踩踏，至少19人死亡",
+      "topics": []
+    },
+    {
+      "id": "b5c0e4fc3594a2b7e260",
+      "translation": "South Korea Raises Cold Wave Disaster Alert Level",
+      "topics": []
+    },
+    {
+      "id": "3942e9ab53d95d1de23d",
+      "translation": "Two Ships Collide off Southwestern South Korea, Causing Heavy Oil Spill",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "1ddc7155ddc35e0d008a",
+      "translation": "South Korean Customs Declaration Website Hit by Hackers, Data of About 860,000 People May Have Been Leaked",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "f81138b343e1a810c4f3",
+      "translation": "Japanese Media: New Japanese Political Party ‘Liberal Party’ Officially Established",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "f1d12a52bd414d0f7662",
+      "translation": "Extension of the Joint Arrangements in China–US Economic and Trade Consultations Helps ‘Reduce Risks, Ease Pressure and Strengthen Expectations’",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "835fa2e0e50ce3981d18",
+      "translation": "Russian Foreign Ministry Spokesperson: Japan Is Attempting to Rewrite History as an Excuse to Accelerate ‘Remilitarization’",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a5e6a89268f124135084",
+      "translation": "Feature: Experiencing the Growing Enthusiasm for Learning Chinese in Türkiye",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "dfd19c7d78e093d501e9",
+      "translation": "Japan’s Fiscal 2027 Defense Budget Hits Record High, Aiming to Strengthen Cross-Regional Offensive Capabilities",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "9b6a37bcda5e29519ab8",
+      "translation": "Japan’s Defense Budget Hits Record High for 15th Consecutive Year, Promoting ‘New Forms of Warfare’",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "f306105fa335bae18b1d",
+      "translation": "Trump Talks Iran and Venezuela on Christmas Eve: We Are Achieving a Huge Victory",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "60eec8b50890db056401",
+      "translation": "Two Ships Collide off Southwestern South Korea, Causing Heavy Oil Spill",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "23740d28cc6e6e46e468",
+      "translation": "Japan Is Tearing Off Its Mask as a ‘Peaceful Nation’",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "60fad2d4ba230a6a7a35",
+      "translation": "Japanese Citizens Rally Outside Prime Minister’s Official Residence Against Constitutional Revision and Military Expansion",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3325a11e5ba1dc5f8986",
+      "translation": "Japanese Government Criticized for Sharp Increase in Defense Spending: Burdening Citizens and Being Highly Irresponsible",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3df74b7fa903b3386c9b",
+      "translation": "Libya’s Tripoli International Airport Reopens After 12 Years",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "3c384a5c00701b01ce29",
+      "translation": "Indonesian President Prabowo: I Rejected a $1 Billion Bribe in My First Month in Office",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "17cdc06ad1852a2a6610",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "467c3d32338329c2c352",
+      "translation": "US and Canadian Astronauts Fail to Complete Replacement of Faulty Space Station Module",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "1da9b7afc7710c0086a9",
+      "translation": "Russia and Ukraine Accuse Each Other of Violations on First Day of Christmas Ceasefire: Ukraine Records Over 100 Russian Violations, Russia Claims 346 Ukrainian Violations",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "韩国海关申报网站疑遭攻击",
+      "summary": "报道称韩国海关申报网站疑遭黑客攻击，约八十六万名赴韩旅客个人信息可能泄露。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "1f9897c4b0dfa6ed12fa",
+        "1ddc7155ddc35e0d008a"
+      ]
+    },
+    {
+      "name": "中美经贸磋商安排延期",
+      "summary": "相关报道认为，中美经贸磋商联合安排的延期有助于缓解压力并稳定政策预期。",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ],
+      "ids": [
+        "f1d12a52bd414d0f7662"
+      ]
+    },
+    {
+      "name": "俄方批评日本历史立场",
+      "summary": "俄罗斯外交部发言人指责日本企图篡改历史，为加速再军事化寻找理由。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "835fa2e0e50ce3981d18"
+      ]
+    },
+    {
+      "name": "日本防卫预算创新高并引发争议",
+      "summary": "报道指出日本新财年防卫预算创新高，国内一些民众集会反对扩军并批评额外财政负担。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "dfd19c7d78e093d501e9",
+        "9b6a37bcda5e29519ab8",
+        "60fad2d4ba230a6a7a35",
+        "3325a11e5ba1dc5f8986"
+      ]
+    },
+    {
+      "name": "利比亚的黎波里机场恢复开放",
+      "summary": "利比亚的黎波里国际机场在关闭十二年后重新开放，恢复当地国际航空交通。",
+      "topics": [
+        "发展与援助"
+      ],
+      "ids": [
+        "3df74b7fa903b3386c9b"
+      ]
+    },
+    {
+      "name": "俄乌相互指责违反圣诞停火",
+      "summary": "圣诞停火首日俄乌互相指责对方违反停火安排，双方各自公布违规次数。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "1da9b7afc7710c0086a9"
+      ]
+    }
+  ]
+}
