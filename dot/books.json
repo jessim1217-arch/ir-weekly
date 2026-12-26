@@ -548,7 +548,9 @@
   ],
   "date": "2026-11-26",
   "url": "https://www.taylorfrancis.com/books/9781003690450",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-02"
  },
  "10.4324/9781003628644": {
   "doi": "10.4324/9781003628644",
@@ -578,7 +580,9 @@
   ],
   "date": "2026-11-26",
   "url": "https://www.taylorfrancis.com/books/9781003777793",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-02"
  },
  "10.4324/9781003767503": {
   "doi": "10.4324/9781003767503",
@@ -1034,40 +1038,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.1515/9783111702919": {
-  "doi": "10.1515/9783111702919",
-  "isbn": [
-   "9783111702629",
-   "9783111702919",
-   "9783111703183"
-  ],
-  "source": "De Gruyter",
-  "title": "Mission Marginalized: Gender Bias in NATO Operations",
-  "author": "Meaghan Shoemaker",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-07-01",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111702919/html",
-  "seen": "2026-12-16"
- },
- "10.1515/9783112254103": {
-  "doi": "10.1515/9783112254103",
-  "isbn": [
-   "9783112254097",
-   "9783112254103",
-   "9783112254110"
-  ],
-  "source": "De Gruyter",
-  "title": "Leading with AI in the EU: Governance, Practices, and Compliance",
-  "author": "Alessio Buscemi, Daniele Proverbio",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-07-01",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112254103/html",
-  "seen": "2026-12-16"
  },
  "10.1515/9783111215228": {
   "doi": "10.1515/9783111215228",
@@ -1596,7 +1566,9 @@
   ],
   "date": "2025-11-12",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-02"
  },
  "10.1515/9781501784798": {
   "doi": "10.1515/9781501784798",
@@ -1645,7 +1617,9 @@
   ],
   "date": "2025-11-12",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-02"
  },
  "10.1515/9781501784200": {
   "doi": "10.1515/9781501784200",
@@ -1677,7 +1651,9 @@
   ],
   "date": "2025-11-05",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-02"
  },
  "10.1515/9781503644434": {
   "doi": "10.1515/9781503644434",
@@ -1781,21 +1757,6 @@
   "attempts": 1,
   "retry": "2027-01-01"
  },
- "10.1515/9780691279831": {
-  "doi": "10.1515/9780691279831",
-  "isbn": [
-   "9780691279831"
-  ],
-  "source": "Princeton University Press",
-  "title": "Elites and Democracy",
-  "author": "Hugo Drochon",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-10-30",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9780691248646": {
   "doi": "10.1515/9780691248646",
   "isbn": [
@@ -1824,7 +1785,10 @@
   ],
   "date": "2025-10-28",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-02",
+  "status": "excluded"
  },
  "10.1515/9783111575490": {
   "doi": "10.1515/9783111575490",
@@ -2106,7 +2070,9 @@
   ],
   "date": "2025-09-24",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-02"
  },
  "10.1515/9780691264363": {
   "doi": "10.1515/9780691264363",
@@ -3089,41 +3055,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-31"
- },
- "10.1017/9781009448871": {
-  "doi": "10.1017/9781009448871",
-  "isbn": [
-   "9781009448871",
-   "9781009448840",
-   "9781009448857"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Interrogating Nazism: Spies, Soldiers and War Criminals in Second World War Britain",
-  "author": "Artemis Photiadou",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-10-01",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009448871/type/book",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009513760": {
-  "doi": "10.1017/9781009513760",
-  "isbn": [
-   "9781009513760",
-   "9781009513791",
-   "9781009513777"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Another Cold War Liberalism: Freedom and Democracy in South Korea",
-  "author": "Sung Ho Kim",
-  "subjects": [
-   "国际关系史",
-   "政治学"
-  ],
-  "date": "2026-09-30",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009513760/type/element",
-  "seen": "2026-12-16"
  },
  "10.1017/9781009617734": {
   "doi": "10.1017/9781009617734",
@@ -7974,22 +7905,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780198953432.001.0001": {
-  "doi": "10.1093/9780198953432.001.0001",
-  "isbn": [
-   "9780198953401",
-   "9780198953432"
-  ],
-  "source": "Oxford University Press",
-  "title": "Regional and General International Law",
-  "author": "Janina Barkholdt",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-09-23",
-  "url": "https://academic.oup.com/book/63417",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197848609.001.0001": {
   "doi": "10.1093/9780197848609.001.0001",
   "isbn": [
@@ -8004,22 +7919,6 @@
   ],
   "date": "2026-09-21",
   "url": "https://academic.oup.com/book/63395",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197915240.001.0001": {
-  "doi": "10.1093/9780197915240.001.0001",
-  "isbn": [
-   "9780197915219",
-   "9780197915240"
-  ],
-  "source": "Oxford University Press",
-  "title": "Economists and the End of Empire, 1905-35: How a Handful of Economists Influenced World War I, Revolution, and Imperial Break-Up",
-  "author": "Alan Bollard",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-09-21",
-  "url": "https://academic.oup.com/book/63393",
   "seen": "2026-12-16"
  },
  "10.1093/9780197917138.001.0001": {
@@ -12191,36 +12090,6 @@
   "attempts": 1,
   "retry": "2026-12-31"
  },
- "10.7312/clad21332": {
-  "doi": "10.7312/clad21332",
-  "isbn": [
-   "9780231559836"
-  ],
-  "source": "Columbia University Press",
-  "title": "Radical Romanticism: Democracy, Religion, and the Environmental Imagination",
-  "author": "Mark S. Cladis",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-09-16",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.7312/kief21984": {
-  "doi": "10.7312/kief21984",
-  "isbn": [
-   "9780231562935"
-  ],
-  "source": "Columbia University Press",
-  "title": "Triangle Republics: Cross-Border Literary Transits Between the Cold War Koreas and Japan",
-  "author": "I Jonathan Kief",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2025-09-16",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.7312/sing19200": {
   "doi": "10.7312/sing19200",
   "isbn": [
@@ -12326,8 +12195,8 @@
   "date": "2026-08-04",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-23"
+  "attempts": 2,
+  "retry": "2027-01-02"
  },
  "10.4159/9780674305274": {
   "doi": "10.4159/9780674305274",
@@ -12551,21 +12420,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.12987/9780300283570": {
-  "doi": "10.12987/9780300283570",
-  "isbn": [
-   "9780300283570"
-  ],
-  "source": "Yale University Press",
-  "title": "No More Napoleons: How Britain Managed Europe from Waterloo to World War One",
-  "author": "Andrew Lambert",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2025-06-20",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/9780300281439": {
   "doi": "10.12987/9780300281439",
