@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-27T04:28+08:00",
+ "generatedBeijing": "2026-12-27T07:00+08:00",
  "start": "2026-12-21",
  "end": "2026-12-27",
  "firstIndexed": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-27 00:01",
+ "newsCheck": "2026-12-27 04:39",
  "thinkCheck": "2026-12-26",
  "zeroOrFailedJournals": [
   "国际论坛",
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 335,
- "missingTitlesAll": 335,
+ "pendingTitles": 360,
+ "missingTitlesAll": 360,
  "missingAcademicAnalysisAll": 6,
  "topics": {
   "cn": [],
