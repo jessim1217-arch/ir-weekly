@@ -1,0 +1,34 @@
+{
+  "batch": "44934b4d1a1a71bfcd5b",
+  "records": [
+    {
+      "id": "0969e4097a14f8736ce6",
+      "translation": "Cool Travel Recommender: Vietnamese Woman Visits a Stunning Rime Landscape",
+      "topics": []
+    },
+    {
+      "id": "38392a34f5babb621d70",
+      "translation": "A Year of New Milestones in China-Russia Economic and Trade Cooperation",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "e34be9e8b4b5c94572d9",
+      "translation": "Former Tmall President Jing Jie Joins Supor as General Manager",
+      "topics": []
+    },
+    {
+      "id": "4625ed0ecc1bec056d83",
+      "translation": "Shanghai Taxi Ride-Hailing Portal Launches, with Multiple Taxi Companies Connected",
+      "topics": []
+    },
+    {
+      "id": "f9ca5cc72bbc039c0f6b",
+      "translation": "Beijing Tax Authorities: Pan Zhangxin Has Not Answered Calls from Tax Authorities Despite Multiple Attempts to Contact Her",
+      "topics": []
+    }
+  ],
+  "events": []
+}
