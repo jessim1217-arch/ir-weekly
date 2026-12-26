@@ -1,0 +1,265 @@
+{
+  "batch": "9181474c6fd09d933532",
+  "records": [
+    {
+      "id": "656bebbc51da579a472e",
+      "translation": "Japan's military expansion draws widespread criticism: defence spending continues to soar while government neglects people's livelihoods",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fe9d599b0292ea11bf82",
+      "translation": "Opening a new 'golden decade' of Lancang-Mekong Cooperation through modernized water governance",
+      "topics": [
+        "区域一体化",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "f2d4a5706fdede2a2269",
+      "translation": "Village-level results of Lancang-Mekong poverty reduction cooperation",
+      "topics": [
+        "发展与援助",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "98ba8c3b25c2aee8a3d5",
+      "translation": "Putin signs presidential decree to conscript 286,000 people",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "80393fb1f6983008b4db",
+      "translation": "Israeli defence minister calls for investigation into Netanyahu's order to prepare for war with Iran before leaving office",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0b9852a251a715ca3b7a",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e3dfccb3baeb74fe2554",
+      "translation": "New UK smoking ban takes effect in the new year, with fines starting at £200",
+      "topics": []
+    },
+    {
+      "id": "37fd6aca51838a8524a1",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "0012e43395f8f0c92dc1",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "5cf5d04815f9284c6673",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "43bc6720dfb0ae70bcb9",
+      "translation": "支持统一的政党同意组建北塞浦路斯政府",
+      "topics": [
+        "区域一体化",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ec64ecc23cc39cadaa25",
+      "translation": "巴西圣诞节遭遇酷热，里约热内卢发布最高级别高温预警",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "31816dc359092d9d5129",
+      "translation": "Are Japan's ambitions limited to military expansion? This 72-page Defence Ministry document reveals a broader agenda",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "d36da8531c51144710c9",
+      "translation": "Wang Shikai: How does a 5,000-year-old civilization view the world differently from Westerners?",
+      "topics": []
+    },
+    {
+      "id": "8e710984683dfc8430fd",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "8d2fdba0324349870703",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "650e03d95c6c3819aeaa",
+      "translation": "朝鲜领导人金正恩称滑雪度假村开业是“革命性”成就",
+      "topics": []
+    },
+    {
+      "id": "b4b9b394df6cfc558203",
+      "translation": "尼日利亚圣诞节踩踏事件造成至少19人死亡",
+      "topics": []
+    },
+    {
+      "id": "eb3dcf3d60fa9a49a9e8",
+      "translation": "基督教团体警告：苏格兰拟议学校指导意见或使圣诞颂歌退出学校集会",
+      "topics": []
+    },
+    {
+      "id": "b5fd019ae93624dc2a48",
+      "translation": "古巴开展防空演练和学校应急演练，为美国可能发动军事打击做好准备",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "93a9283855ba2affac5f",
+      "translation": "据报道，普京下令2027年大规模征兵，为俄罗斯十年来第二大规模征召",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "a924f3d3b5fa77f3c9ab",
+      "translation": "美国与古巴军事紧张局势加剧之际，一个加勒比国家降低与古巴的外交关系级别",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e6e436ae345cc60c5915",
+      "translation": "为何全球看似不可动摇的大国可能比表面上更脆弱",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "8c8c7906305267196238",
+      "translation": "Japan's auto parts imports surge 70% in five years, with sourcing from China becoming an industry trend",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "日本军费增长引发批评",
+      "summary": "中国新闻网报道，日本扩张军备受到多方批评，批评者认为政府持续增加军费而忽视民生。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "656bebbc51da579a472e"
+      ]
+    },
+    {
+      "name": "俄罗斯发布征兵决定",
+      "summary": "俄罗斯总统普京签署征兵总统令，相关新闻同时报道了俄罗斯下一年度的征兵政策安排。",
+      "topics": [
+        "军事议题"
+      ],
+      "ids": [
+        "98ba8c3b25c2aee8a3d5",
+        "93a9283855ba2affac5f"
+      ]
+    },
+    {
+      "name": "以色列防长要求调查对伊政策",
+      "summary": "据新华网报道，以色列国防部长呼吁调查内塔尼亚胡卸任前要求为同伊朗发生战争作准备一事。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "80393fb1f6983008b4db"
+      ]
+    },
+    {
+      "name": "北约宣布加强防御",
+      "summary": "据《卫报》报道，北约在发生涉及芬兰的安全事件后宣布加强防御安排，相关归因仍有待核实。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "37fd6aca51838a8524a1"
+      ]
+    },
+    {
+      "name": "基辅市长通报安全事件",
+      "summary": "据半岛电视台与路透社报道，基辅市长称乌克兰首都遭遇袭击，相关消息来自乌方。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "0012e43395f8f0c92dc1",
+        "8d2fdba0324349870703"
+      ]
+    },
+    {
+      "name": "北塞浦路斯组建政府协议",
+      "summary": "据半岛电视台报道，北塞浦路斯支持统一的政党已达成组建政府的协议。",
+      "topics": [
+        "区域一体化",
+        "冲突与和平"
+      ],
+      "ids": [
+        "43bc6720dfb0ae70bcb9"
+      ]
+    },
+    {
+      "name": "古巴面临军事紧张局势",
+      "summary": "据路透社与福克斯新闻报道，古巴面临美国可能发动军事行动的担忧，并开展民防准备。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "8e710984683dfc8430fd",
+        "b5fd019ae93624dc2a48"
+      ]
+    },
+    {
+      "name": "加勒比国家降低与古巴外交关系级别",
+      "summary": "据福克斯新闻报道，在美国与古巴军事紧张局势加剧的背景下，一个加勒比国家降低与古巴的外交关系级别。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "a924f3d3b5fa77f3c9ab"
+      ]
+    }
+  ]
+}
