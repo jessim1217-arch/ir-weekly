@@ -450,6 +450,381 @@
    "seen": "2026-12-26"
   },
   {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
+   "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
+   "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261226/7ffcb13000554bd6afd56f7f4369d8f6/c.html",
+   "title": "以水治理现代化开启澜湄合作新“金色十年”",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261226/9d89d04c19c64cd5bee524b18c33c716/c.html",
+   "title": "澜湄减贫合作的村庄答卷",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261226/84cfe75e19994766a25f455836532df6/c.html",
+   "title": "普京签署总统令征兵28.6万人",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261226/1734c8fc269d4bbf8541292971ec22ee/c.html",
+   "title": "以防长呼吁调查内塔尼亚胡卸任前下令备战伊朗一事",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261226/ad3d781d56dc49fa9eb301c013b1100c/c.html",
+   "title": "也门政府军与胡塞武装激战致数十人死亡",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "央视网",
+   "url": "https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml",
+   "title": "英国新禁烟法新年生效 违者最低罚200英镑",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际组织",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTlBHNXBSMUFaMUI1b1Fnc2U0NzZsSHVfS0xteUpzekpIdHllMC1CNDljdFBkRF9tYTZacE1OZFp3ZzR1UGZzaFctNWdjbTlfU2x5aGExZ0l5OW9aMC03THFRdk5keER3WHc",
+   "title": "日本野心只是扩军？防卫省这份72页文件揭示更大图谋",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwc3BsdUFoVW9IQXFUc0hCQVI2Q3A4X1dEckR5V1BKTEhtU1lTZzhBeVJRdFZzUGZ0NHBWVkczeXViRE9LNnBHSlowc1ZFcjNtY1UyWGI2WW1EeE9LaUxyUThqTlFMUzRF",
+   "title": "汪仕凯：5000年文明看世界，和西方人有什么不一样？",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ",
+   "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc",
+   "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
+   "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+   "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+   "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+   "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "外交政策",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
    "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
@@ -3191,6 +3566,99 @@
    "month": "2026-12",
    "date": "2026-12-25",
    "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/c8798c298af847db966a6d9286d7b0ee/c.html",
+   "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/8b93263c30c64cb98888415b867ffeac/c.html",
+   "title": "年终报道｜2026，全球军事发展五大趋势",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/e715b19697ed4f53b1ae47a44c05e3a0/c.html",
+   "title": "中阿友好杰出贡献者系列访谈｜沙特亲王班达尔·本·苏尔坦",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/29d908930ed449baa56fb0c80c53313f/c.html",
+   "title": "中东战地手记丨圣诞季的伯利恒店主：“愿生活好起来”",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/a2981c12748c46ed8f42f6a5b6859c0f/c.html",
+   "title": "中缅泰警方合作在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-26"
+  },
+  {
+   "source": "新华网",
+   "url": "https://www.news.cn/world/20261225/967697d3f12b4cf4aaf97a1fef5a0e8d/c.html",
+   "title": "新华鲜报丨探索印度洋“生命迁徙十字路口”：中国大洋101航次起航",
+   "month": "2026-12",
+   "date": "2026-12-25",
+   "basis": "栏目目录",
    "kind": "news",
    "tags": [
     [],
