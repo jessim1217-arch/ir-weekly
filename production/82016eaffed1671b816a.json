@@ -1,0 +1,184 @@
+{
+  "batch": "82016eaffed1671b816a",
+  "records": [
+    {
+      "id": "fad33f3a4023e7149bb5",
+      "translation": "Ministry of Commerce: If the relevant legislation is implemented, the U.S. side should bear full responsibility",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "ab2f472e52eeea517d85",
+      "translation": "Ministry of Commerce: If U.S. chip-related legislation is implemented, the U.S. side should bear full responsibility",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d0469c77884f2ca01275",
+      "translation": "Business shift sparks speculation that Booking.com is disappearing from China; Booking.com responds exclusively",
+      "topics": []
+    },
+    {
+      "id": "17a42970dcf5f787a5de",
+      "translation": "New UK smoking ban takes effect in the new year, with fines starting at £200",
+      "topics": []
+    },
+    {
+      "id": "cefab7e5a64785c629fe",
+      "translation": "尼日利亚发生踩踏事故，虚假的圣诞食品发放消息导致19人死亡",
+      "topics": []
+    },
+    {
+      "id": "65eb0a0f2c0c1e276f92",
+      "translation": "被罢黜的孟加拉国前总理谢赫·哈西娜计划不顾风险于周一回国",
+      "topics": []
+    },
+    {
+      "id": "d1b9cd5352c2f840f568",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "32873f50114ba9fe065e",
+      "translation": "英国国王查尔斯在圣诞致辞中警告，人工智能不能凌驾于人类之上",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "fa50bd759a790d601928",
+      "translation": "教宗利奥在圣诞节就人工智能与全球战争发出警示",
+      "topics": [
+        "科技治理",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2ff8a516240c3cc1cd59",
+      "translation": "俄罗斯与乌克兰就圣诞停火相互指责",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2703331f65fd6a900d5c",
+      "translation": "俄罗斯称克里米亚大桥已恢复有限通行",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "5c9cf50d37da39821b8a",
+      "translation": "为何谢赫·哈西娜计划返回孟加拉国一事存在争议？",
+      "topics": []
+    },
+    {
+      "id": "ce2f52a2250a0a7f60bf",
+      "translation": "中国央行承诺维护金融市场稳定",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "fa3593802e532cce534b",
+      "translation": "乌兹别克斯坦总统承诺2027年推进银行私有化和首次公开募股",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "c1b44dc4f4e1a6a138ed",
+      "translation": "成为唱片骑师的神父",
+      "topics": []
+    },
+    {
+      "id": "85cfa4c0c7a8b5e10374",
+      "translation": "教宗利奥在圣诞节呼吁人类重新发现生命的意义",
+      "topics": []
+    },
+    {
+      "id": "3307b2a764f5cf906d91",
+      "translation": "想低价购入被查扣的汽车？或与毒品犯罪有关的酒店？这场拍卖为你而设。",
+      "topics": []
+    },
+    {
+      "id": "6623532d746fa27faadd",
+      "translation": "争斗与财富：炸薯条企业女继承人将家族公司告上法庭",
+      "topics": []
+    },
+    {
+      "id": "ce12fc3677422cea5edf",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0d082f6d83c5836e9bb9",
+      "translation": "日本防卫大臣承认沟通不畅，陆上自卫队死亡事件丑闻继续扩大",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "b8f7f8d4b7d173172e30",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f0e46c6a4dc2a3806c02",
+      "translation": "芬兰总统称被击落的物体很可能是一枚俄罗斯巡航导弹",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "2e0b22ee349058075019",
+      "translation": "量子吉他听起来是这样的",
+      "topics": []
+    },
+    {
+      "id": "52ca6ddfd3e7e96a7dfb",
+      "translation": "微型追踪器正在揭示昆虫的生活",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "中国商务部回应美国芯片出口管制相关立法",
+      "summary": "中国商务部就美国芯片相关立法作出回应，表示如果有关立法付诸实施，美国方面应承担由此产生的全部责任。",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "外交政策"
+      ],
+      "ids": [
+        "fad33f3a4023e7149bb5",
+        "ab2f472e52eeea517d85"
+      ]
+    },
+    {
+      "name": "俄乌就节日停火执行相互指责",
+      "summary": "多家媒体报道，俄罗斯与乌克兰互相指责对方违反圣诞停火。相关指责来自冲突当事方，停火执行情况仍存在争议。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "2ff8a516240c3cc1cd59",
+        "ce12fc3677422cea5edf",
+        "b8f7f8d4b7d173172e30"
+      ]
+    }
+  ]
+}
