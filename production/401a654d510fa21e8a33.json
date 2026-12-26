@@ -1,0 +1,102 @@
+{
+  "batch": "401a654d510fa21e8a33",
+  "records": [
+    {
+      "id": "de1a0a32cabd9ca10f40",
+      "topics": [
+        "国际安全",
+        "传播与舆论"
+      ],
+      "concepts": [
+        "安全化",
+        "后殖民与去殖民"
+      ],
+      "methods": [],
+      "regions": [
+        "南亚"
+      ],
+      "countries": [
+        "PK=Pakistan"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "4b0eb69d366414045b3a",
+      "topics": [
+        "国际关系学科与方法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "7b46730fa05c95e5cd56",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "极化与党派"
+      ],
+      "methods": [
+        "理论构建与概念分析=Introducing the concept"
+      ],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "5ec53ed396a10df26572",
+      "topics": [
+        "政治经济与产业",
+        "国内政治与公共政策",
+        "金融与投资"
+      ],
+      "concepts": [
+        "民粹主义",
+        "依赖与脆弱性",
+        "韧性"
+      ],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "TR=Turkey"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "5a92099f0b50c8b467a1",
+      "topics": [
+        "移民与难民",
+        "政治经济与产业"
+      ],
+      "concepts": [
+        "后殖民与去殖民",
+        "自由主义"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "56058f779f4ada1ad3a0",
+      "topics": [
+        "国际秩序与战略",
+        "政治经济与产业"
+      ],
+      "concepts": [
+        "国家能力",
+        "依赖与脆弱性",
+        "国际秩序"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
