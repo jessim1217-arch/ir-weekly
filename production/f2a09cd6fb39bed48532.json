@@ -1,0 +1,67 @@
+{
+  "batch": "f2a09cd6fb39bed48532",
+  "records": [
+    {
+      "id": "c0bbb15265d5158c7697",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691279831/elites-and-democracy",
+      "date": "2026-01-06",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "精英与民主",
+      "summary": "本书从民主社会持续存在精英统治这一矛盾出发，重新审视莫斯卡、帕累托、米歇尔斯及后续民主理论家的论述。作者将精英竞争与社会运动同政治机构的互动置于分析中心，提出动态民主理论，用以理解当代民粹主义挑战及民主政治变化。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "db03bc1d6dccafd747b1",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/triangle-republics/9780231219853/",
+      "date": "2025-09-16",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史"
+      ],
+      "translation": "三角共和国：冷战时期朝韩与日本之间的跨境文学流动",
+      "summary": "本书追踪1945年至20世纪80年代朝鲜、韩国与日本之间的文本传播，考察作家、批评家和学者如何通过日本的多族群文化网络维持交流。研究以文学及思想史材料说明，冷战边界与民族国家的制度隔离并未完全阻断跨境文化联系，进而重新理解东亚冷战秩序的复杂性。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "1adcc4984d926692824b",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300283570/no-more-napoleons/",
+      "date": "2025-07-22",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "不再有拿破仑：英国如何从滑铁卢到第一次世界大战管理欧洲",
+      "summary": "本书研究拿破仑战争结束后英国维持欧洲秩序的外交战略。作者从英国政策制定者、财政约束及海洋国家的历史地位出发，考察英国如何参与欧洲均势体系，并在长期相对稳定的环境中发展全球贸易与影响力，直至这一秩序在第一次世界大战之初瓦解。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "1eccd395956dac37e598",
+      "status": "unavailable"
+    },
+    {
+      "id": "f08ed76f03f14fd0641a",
+      "status": "unavailable"
+    },
+    {
+      "id": "f23e1cdaea78da312b1a",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/abs/another-cold-war-liberalism/2EB7A808BB92622EDE116EF47F02DC6C",
+      "date": "2026-10-21",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系史"
+      ],
+      "translation": "另一种冷战自由主义：韩国的自由与民主",
+      "summary": "本书从概念史角度研究冷战韩国的自由与民主，考察建国宪法、韩国式民主、民众运动及民主转型等历史阶段。作者讨论民族主义、发展主义和现代化理念与自由主义的互动，论证韩国经验能够揭示北大西洋自由主义理论叙事未能充分呈现的内部张力。",
+      "basis": "出版社摘要"
+    }
+  ]
+}
