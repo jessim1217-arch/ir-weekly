@@ -1,0 +1,264 @@
+{
+  "batch": "4cb9751c8eb2acbfaa20",
+  "records": [
+    {
+      "id": "eebe388c32a53741236c",
+      "translation": "特朗普将签署芯片出口法案，中国指责美国将贸易“武器化”",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "887dd27b37436c015cba",
+      "translation": "美国与古巴紧张关系加剧之际，特立尼达和多巴哥降低与古巴的关系级别",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "2918dd21004250dabc19",
+      "translation": "刚果（金）首都洪灾造成至少115人死亡，5600户家庭受影响",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "ea068e2e83517b1242fb",
+      "translation": "艾森科特与美国民主党高层会谈，寻求对以色列的“广泛”支持",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "230fe0da4f6d887aa640",
+      "translation": "China responds to U.S. threat of military action against Cuba: Firm opposition",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "34d12b0dd560bfa6ad0f",
+      "translation": "“In Brazil, I Got into a Drug Dealer’s Car—Even My Informant Would Not Come Along”",
+      "topics": []
+    },
+    {
+      "id": "dba553764eacc32bd79d",
+      "translation": "Latest on the suspension of production at Wahaha’s Xiasha base: Hangzhou’s Qiantang District sends in a working group",
+      "topics": []
+    },
+    {
+      "id": "05ea43a3724de18f2333",
+      "translation": "Heating cut off at minus 25°C, Putin presses municipal officials: “Where did the money go?”",
+      "topics": []
+    },
+    {
+      "id": "969f55e208620e4e1f6e",
+      "translation": "Japan holds memorial activities to commemorate war criminals; China’s foreign ministry: A flagrant affront to human conscience that will inevitably meet collective opposition from countries worldwide",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "2a465a29964e6326ed95",
+      "translation": "Surging nearly 50 percent, Japan’s defense budget hits a record above 13 trillion yen",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "429ed280e5e31837c06c",
+      "translation": "In Japan, you can commit a heinous act unheard of by the international community without even serving jail time?",
+      "topics": []
+    },
+    {
+      "id": "816da1af2036e7bb9629",
+      "translation": "Carrying one passenger earns less than a cup of coffee: Why are global airlines working for practically nothing?",
+      "topics": []
+    },
+    {
+      "id": "8041d9a5d7d7dce880cb",
+      "translation": "Andrey Kortunov: The Real Disintegration of the Soviet Union Is Still Unfolding Today",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "5986c44b9b6252700b0e",
+      "translation": "Chinese tourists remain Australia’s biggest spenders, but getting them to stay one more night is a new challenge",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "971f8d0a11d68de85964",
+      "translation": "Target of five million Chinese tourists falls short: Can Thailand win back travelers with safety?",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "44dcf54192f0b8da2170",
+      "translation": "Foreign Ministry: China will resolutely retaliate if the U.S. bill is enacted and takes effect",
+      "topics": [
+        "经济安全",
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "97c3437892efaf8b9a86",
+      "translation": "U.S. and Canadian astronauts fail to complete space station repair after a device jams",
+      "topics": []
+    },
+    {
+      "id": "35263abe68a8c33cbab4",
+      "translation": "South Korea plans to expand its digital ‘eraser’ to help remove traces of parents posting photos of their children online",
+      "topics": []
+    },
+    {
+      "id": "20d521d21065da7435eb",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "b4949bc2b617fabd9527",
+      "translation": "Trump says he has reservations but will sign chip control bill; ASML to lobby to preserve some of its China business",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "2b746209fb26c98d7e71",
+      "translation": "Cuba: Opposition to Trinidad and Tobago severing diplomatic ties with Cuba",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "081ae617ebecbe57f8a6",
+      "translation": "韩国称疑似涉及人工智能的网络攻击泄露86万名旅客数据",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "173059d5fa580dcc384e",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "1bfff9f8b08c2b720b53",
+      "translation": "以色列总理艾森科特与民主党高层杰弗里斯和舒默会谈，以重塑关系",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中方反对美国芯片出口管制法案",
+      "summary": "中方批评美国将贸易工具用于政治目的，美方总统表示将签署芯片管制法案，相关企业寻求维持部分在华业务。",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "大国关系"
+      ],
+      "ids": [
+        "eebe388c32a53741236c",
+        "44dcf54192f0b8da2170",
+        "b4949bc2b617fabd9527"
+      ]
+    },
+    {
+      "name": "特立尼达和多巴哥对古巴关系降级",
+      "summary": "据报道，特立尼达和多巴哥在美国与古巴关系紧张背景下降低与古巴关系级别，古巴方面表达反对。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "887dd27b37436c015cba",
+        "2b746209fb26c98d7e71"
+      ]
+    },
+    {
+      "name": "刚果（金）首都洪灾",
+      "summary": "刚果（金）首都发生洪灾，报道指至少一百一十五人死亡，数千家庭受到影响。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "2918dd21004250dabc19"
+      ]
+    },
+    {
+      "name": "以色列总理与美国民主党高层会谈",
+      "summary": "以色列总理艾森科特同美国民主党高层人士会谈，希望重建关系并争取更广泛的政治支持。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "ea068e2e83517b1242fb",
+        "1bfff9f8b08c2b720b53"
+      ]
+    },
+    {
+      "name": "中方回应美方对古巴的威胁",
+      "summary": "中国外交部回应美方对古巴的武力威胁，明确表示反对以武力处理国际争端。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "230fe0da4f6d887aa640"
+      ]
+    },
+    {
+      "name": "中方回应日本悼念战犯活动",
+      "summary": "中国外交部批评日本开展悼念战犯的活动，并表示有关做法将遭到各国共同抵制。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "969f55e208620e4e1f6e"
+      ]
+    },
+    {
+      "name": "日本防卫预算创新高",
+      "summary": "报道指日本防卫预算增幅接近五成，总规模超过十三万亿日元，达到历史新高。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "2a465a29964e6326ed95"
+      ]
+    },
+    {
+      "name": "韩国通报旅客数据泄露",
+      "summary": "韩国方面称疑似涉及人工智能的网络攻击导致八十六万名旅客的数据泄露。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "081ae617ebecbe57f8a6"
+      ]
+    }
+  ]
+}
