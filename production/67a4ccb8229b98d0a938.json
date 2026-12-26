@@ -1,0 +1,91 @@
+{
+  "batch": "67a4ccb8229b98d0a938",
+  "records": [
+    {
+      "id": "00efcdf9fd3f7d48d589",
+      "topics": [
+        "气候与环境",
+        "国际法",
+        "全球治理"
+      ],
+      "concepts": [
+        "国际规范",
+        "国际制度"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "c7f2fcb9ae1ef562a948",
+      "topics": [
+        "性别政治",
+        "人权与人道事务",
+        "国际组织"
+      ],
+      "concepts": [
+        "国际制度"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "85c8c256088874fc75c7",
+      "topics": [
+        "全球治理",
+        "国际组织"
+      ],
+      "concepts": [
+        "国际制度"
+      ],
+      "methods": [
+        "比较研究=Comparing Reform Agendas"
+      ],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "e2bb10fc202dbfc6f3ba",
+      "topics": [
+        "前沿科技治理",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "d7d57c53fd9a375beade",
+      "topics": [
+        "公共卫生"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "0416203eddad20d1b407",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "concepts": [
+        "冲突解决"
+      ],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [],
+      "kind": 3
+    }
+  ]
+}
