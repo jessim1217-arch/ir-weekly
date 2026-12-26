@@ -1,0 +1,86 @@
+{
+  "batch": "70b21d309c716815fcc2",
+  "records": [
+    {
+      "id": "01342c552f1623703d27",
+      "topics": [
+        "气候与环境",
+        "国际贸易",
+        "全球治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "ee1264d2f543032dc48e",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "11387211e4711299b640",
+      "topics": [
+        "经济安全",
+        "政治经济与产业"
+      ],
+      "concepts": [
+        "经济治国术"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "86f9c36fa97ba8e594d4",
+      "topics": [
+        "国内政治与公共政策",
+        "人权与人道事务"
+      ],
+      "concepts": [
+        "政体与民主化"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "ecb0e602e0ef9e5583cd",
+      "topics": [
+        "外交政策",
+        "民族与宗教"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "448113653c68def474c3",
+      "topics": [
+        "外交政策",
+        "国际秩序与战略"
+      ],
+      "concepts": [
+        "话语与叙事",
+        "国际秩序"
+      ],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=China"
+      ],
+      "kind": 0
+    }
+  ]
+}
