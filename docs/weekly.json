@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-27T03:01+08:00",
+ "generatedBeijing": "2026-12-27T04:28+08:00",
  "start": "2026-12-21",
  "end": "2026-12-27",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
-  "think": 97,
-  "news": 1368
+  "think": 103,
+  "news": 1415
  },
  "published": {
   "cn": 0,
   "en": 20,
-  "think": 42,
-  "news": 1317
+  "think": 45,
+  "news": 1364
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -38,35 +38,35 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 388,
- "missingTitlesAll": 388,
- "missingAcademicAnalysisAll": 30,
+ "pendingTitles": 335,
+ "missingTitlesAll": 335,
+ "missingAcademicAnalysisAll": 6,
  "topics": {
   "cn": [],
   "en": [
    [
-    "冲突与和平",
-    4
+    "国内政治与公共政策",
+    5
    ],
    [
     "国际安全",
+    4
+   ],
+   [
+    "外交政策",
+    4
+   ],
+   [
+    "冲突与和平",
     3
    ],
    [
-    "区域一体化",
-    1
+    "全球治理",
+    3
    ],
    [
-    "国际贸易",
-    1
-   ],
-   [
-    "经济安全",
-    1
-   ],
-   [
-    "前沿科技治理",
-    1
+    "传播与舆论",
+    2
    ]
   ],
   "think": [
@@ -83,42 +83,42 @@
     9
    ],
    [
-    "科技治理",
-    4
-   ],
-   [
-    "军事议题",
-    4
-   ],
-   [
     "金融与投资",
+    5
+   ],
+   [
+    "冲突与和平",
+    4
+   ],
+   [
+    "科技治理",
     4
    ]
   ],
   "news": [
    [
     "外交政策",
-    282
+    291
    ],
    [
     "国际安全",
-    229
+    245
    ],
    [
     "冲突与和平",
-    174
+    180
    ],
    [
     "军事议题",
-    98
+    109
    ],
    [
     "科技治理",
-    96
+    97
    ],
    [
     "选举政治",
-    75
+    77
    ]
   ]
  },
@@ -131,7 +131,8 @@
    "published": "2026-12-24",
    "indexed": "2026-12-25",
    "topics": [
-    "冲突与和平"
+    "冲突与和平",
+    "国际安全"
    ],
    "url": "https://doi.org/10.1093/ia/iiag179"
   },
@@ -143,7 +144,9 @@
    "published": "2026-12-24",
    "indexed": "2026-12-25",
    "topics": [
-    "国际贸易"
+    "气候与环境",
+    "国际贸易",
+    "全球治理"
    ],
    "url": "https://doi.org/10.1007/s11558-026-09664-0"
   },
@@ -154,7 +157,9 @@
    "alternate": "亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记",
    "published": "2026-12-24",
    "indexed": "2026-12-25",
-   "topics": [],
+   "topics": [
+    "国内政治与公共政策"
+   ],
    "url": "https://doi.org/10.1080/14747731.2026.2778238"
   },
   {
@@ -164,7 +169,10 @@
    "alternate": "衡量宗教治国术：宗教软实力指数的引入",
    "published": "2026-12-23",
    "indexed": "2026-12-25",
-   "topics": [],
+   "topics": [
+    "外交政策",
+    "民族与宗教"
+   ],
    "url": "https://doi.org/10.1017/s0260210526102587"
   },
   {
@@ -175,7 +183,7 @@
    "published": "2026-12-23",
    "indexed": "2026-12-25",
    "topics": [
-    "前沿科技治理"
+    "国际关系学科与方法"
    ],
    "url": "https://doi.org/10.1017/s1752971926100475"
   },
@@ -186,21 +194,23 @@
    "alternate": "地理上的接近是否等于情感上的亲近？区域情感极化概念的引入",
    "published": "2026-12-23",
    "indexed": "2026-12-25",
-   "topics": [],
+   "topics": [
+    "国内政治与公共政策"
+   ],
    "url": "https://doi.org/10.1177/02633957261516428"
   },
   {
    "group": "think",
    "source": "Carnegie",
-   "title": "Moldova’s European Future Begins at Home - Carnegie Endowment for International Peace",
-   "alternate": "摩尔多瓦的欧洲未来始于国内",
-   "published": "2026-12-23",
-   "indexed": "2026-12-24",
+   "title": "Sinking or Digging In? Russia’s Trajectory After Five Years of War - Carnegie Endowment for International Peace",
+   "alternate": "走向衰落，还是固守不退？五年战争后的俄罗斯走向",
+   "published": "2026-12-24",
+   "indexed": "2026-12-26",
    "topics": [
-    "区域一体化",
-    "国内政治与公共政策"
+    "国际安全",
+    "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXllN3ByeUlQdHBwRk5CU0RvQ05hRHB4ekpDODB0QzAxdVc5Tlp1dnhTMURuekFlbFVCZHItLXgyOVNxLWtia3V6eUR0WVQzWVY4RzBuamRDc2FCbHJmcW15SldvenpFZXk2SDNxSzJYYVZvTXFtV3JyUDNMUUQyLXZQZG1KSXVrT2YxUFhxZ0c1dmhqaE5N"
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw"
   },
   {
    "group": "think",
@@ -270,76 +280,82 @@
   },
   {
    "group": "news",
-   "source": "BBC",
-   "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-   "alternate": "美国风暴导致逾20万人停电，圣诞节出行受阻",
+   "source": "中国新闻网",
+   "title": "普京签署总统令征召28.6万人入伍",
+   "alternate": "Putin signs presidential decree calling up 286,000 people for military service",
    "published": "2026-12-26",
    "indexed": "2026-12-26",
    "topics": [
-    "气候与环境"
+    "国际安全",
+    "军事议题"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "alternate": "俄罗斯与乌克兰的圣诞节休战结束，未有重大袭击的报道",
+   "published": "2026-12-26",
+   "indexed": "2026-12-26",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-   "alternate": "疑似人工智能黑客攻击导致86万赴韩旅客数据泄露",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "alternate": "特朗普再次威胁伊朗，2027年的战争前景如何？",
    "published": "2026-12-26",
    "indexed": "2026-12-26",
    "topics": [
-    "科技治理"
+    "国际安全",
+    "外交政策",
+    "冲突与和平"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea"
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "韩国西南部海域两船相撞致重油泄漏",
-   "alternate": "Two Ships Collide off Southwestern South Korea, Causing Heavy Oil Spill",
-   "published": "2026-12-25",
-   "indexed": "2026-12-25",
+   "source": "澎湃新闻",
+   "title": "芬兰称一俄罗斯军机涉嫌侵犯芬领空",
+   "alternate": "Finland says a Russian military aircraft is suspected of violating Finnish airspace",
+   "published": "2026-12-26",
+   "indexed": "2026-12-26",
    "topics": [
-    "气候与环境"
-   ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml"
-  },
-  {
-   "group": "news",
-   "source": "人民网",
-   "title": "国际观察：“再平衡”成为审视中德关系关键词",
-   "alternate": "International Observation: ‘Rebalancing’ Becomes a Keyword for Examining China–Germany Relations",
-   "published": "2026-12-25",
-   "indexed": "2026-12-25",
-   "topics": [
-    "国际贸易",
+    "国际安全",
     "大国关系"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40858093.html"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34790081"
   },
   {
    "group": "news",
-   "source": "新华网",
-   "title": "欧洲圣诞消费承压 经济复苏挑战重重",
-   "alternate": "European Christmas Consumption Under Pressure as Economic Recovery Faces Multiple Challenges",
-   "published": "2026-12-25",
-   "indexed": "2026-12-25",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "alternate": "独家：塞尔维亚总统选举领跑者称爆炸原因不明，现在归咎于俄罗斯为时过早",
+   "published": "2026-12-26",
+   "indexed": "2026-12-26",
    "topics": [
-    "金融与投资"
+    "外交政策",
+    "选举政治"
    ],
-   "url": "https://www.news.cn/world/20261225/1eb7b3e4c59140349d4e6d65d1093056/c.html"
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3"
   },
   {
    "group": "news",
-   "source": "The Guardian",
-   "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-   "alternate": "中国罕见全白大熊猫“惊人地”存活至成年",
-   "published": "2026-12-25",
-   "indexed": "2026-12-25",
+   "source": "Associated Press",
+   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
+   "alternate": "因担忧美国军事干预，特立尼达和多巴哥从古巴撤回外交官",
+   "published": "2026-12-26",
+   "indexed": "2026-12-26",
    "topics": [
-    "气候与环境"
+    "国际安全",
+    "外交政策"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0"
   }
  ],
  "books": {

@@ -5,8 +5,8 @@
 |---|---:|---:|
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 27 | 20 |
-| 智库 | 97 | 42 |
-| 新闻 | 1368 | 1317 |
+| 智库 | 103 | 45 |
+| 新闻 | 1415 | 1364 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -17,7 +17,7 @@
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。冲突与和平 4 条、国际安全 3 条、区域一体化 1 条、国际贸易 1 条、经济安全 1 条、前沿科技治理 1 条
+按发表日统计，议题可以重叠。国内政治与公共政策 5 条、国际安全 4 条、外交政策 4 条、冲突与和平 3 条、全球治理 3 条、传播与舆论 2 条
 
 - [拥抱脆弱性：迈向对维和行动中权力的更深刻理解](https://doi.org/10.1093/ia/iiag179) · International Affairs · 2026-12-24
 - [各国对国际野生动物贸易监管偏好的动态及其决定因素](https://doi.org/10.1007/s11558-026-09664-0) · Review of International Organizations · 2026-12-24
@@ -28,9 +28,9 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 14 条、国内政治与公共政策 12 条、外交政策 9 条、科技治理 4 条、军事议题 4 条、金融与投资 4 条
+按发表日统计，议题可以重叠。国际安全 14 条、国内政治与公共政策 12 条、外交政策 9 条、金融与投资 5 条、冲突与和平 4 条、科技治理 4 条
 
-- [摩尔多瓦的欧洲未来始于国内](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXllN3ByeUlQdHBwRk5CU0RvQ05hRHB4ekpDODB0QzAxdVc5Tlp1dnhTMURuekFlbFVCZHItLXgyOVNxLWtia3V6eUR0WVQzWVY4RzBuamRDc2FCbHJmcW15SldvenpFZXk2SDNxSzJYYVZvTXFtV3JyUDNMUUQyLXZQZG1KSXVrT2YxUFhxZ0c1dmhqaE5N) · Carnegie · 2026-12-23
+- [走向衰落，还是固守不退？五年战争后的俄罗斯走向](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw) · Carnegie · 2026-12-24
 - [《迈向安全驾驶》更新：需要多少英里的驾驶里程才能证明自动驾驶汽车的可靠性？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bnY1MnZ5eHR6V0VzMmRaVE95M3g1NXhlZ1RrMVc3aXNLTElHWUlFdWMwYVBCWGlTSUljbmVDVFZYb1Vyc3RvMzd0eUc2bGdsajdBZ202WG5iNDFieVVYNlV1U0ZRc1E) · RAND · 2026-12-23
 - [尼日利亚2027年选举如何成为重建选民对民主治理信任的跳板？](https://news.google.com/rss/articles/CBMiugFBVV95cUxQWTZmUS1MUlhNTzlVOFBIbXdmUVFQVFhnTnlLT2Z4S0RKM1JRMjl0OVJPZWk2cU8xS1hBX2tUTjZPYWtyRTItNlYyb1BLRy1sRFFwa1h0ZTBmdG9FXzFUTmpGT3daQ0ZxUjRiMzRHVktXelZiMUhicDQtZUVjamJ2LVN3MjZCS1E3TGFaWmZzWC04cENMbWdYbWlhOXdwRVJvR2tDUUhDd2VBZkYyb3g4em1hZWFhZ0g2aUE) · Chatham House · 2026-12-23
 - [俄罗斯媒体威胁用核武器将英国“从世界地图上抹去”](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRk05M2wtNjNnb1NrU0MtSFRLc0lmWVBlcmZUNDhoM2pDeVN5aktleFdKWm0tS1lWdE5XWnBFZkpJbnVzZl9WbTdGRXd3LWphY2FyTjFVMXBUc3ZVeFBDMUU4ejA1V1M4aVBSZkR3WUlUN2pydDYxTDdFMXM4b1lILV9yalJrcUtMR1kyVXJn) · RUSI · 2026-12-23
@@ -39,14 +39,14 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 282 条、国际安全 229 条、冲突与和平 174 条、军事议题 98 条、科技治理 96 条、选举政治 75 条
+按发表日统计，议题可以重叠。外交政策 291 条、国际安全 245 条、冲突与和平 180 条、军事议题 109 条、科技治理 97 条、选举政治 77 条
 
-- [美国风暴导致逾20万人停电，圣诞节出行受阻](https://www.bbc.co.uk/news/articles/ck055pjm7gyno) · BBC · 2026-12-26
-- [疑似人工智能黑客攻击导致86万赴韩旅客数据泄露](https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea) · Al Jazeera · 2026-12-26
-- [韩国西南部海域两船相撞致重油泄漏](https://www.chinanews.com.cn/gj/2026/12-25/10754733.shtml) · 中国新闻网 · 2026-12-25
-- [国际观察：“再平衡”成为审视中德关系关键词](https://world.people.com.cn/n1/2026/1225/c1002-40858093.html) · 人民网 · 2026-12-25
-- [欧洲圣诞消费承压 经济复苏挑战重重](https://www.news.cn/world/20261225/1eb7b3e4c59140349d4e6d65d1093056/c.html) · 新华网 · 2026-12-25
-- [中国罕见全白大熊猫“惊人地”存活至成年](https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood) · The Guardian · 2026-12-25
+- [普京签署总统令征召28.6万人入伍](https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml) · 中国新闻网 · 2026-12-26
+- [俄罗斯与乌克兰的圣诞节休战结束，未有重大袭击的报道](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo) · BBC · 2026-12-26
+- [特朗普再次威胁伊朗，2027年的战争前景如何？](https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027) · Al Jazeera · 2026-12-26
+- [芬兰称一俄罗斯军机涉嫌侵犯芬领空](https://www.thepaper.cn/newsDetail_forward_34790081) · 澎湃新闻 · 2026-12-26
+- [独家：塞尔维亚总统选举领跑者称爆炸原因不明，现在归咎于俄罗斯为时过早](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3) · Reuters · 2026-12-26
+- [因担忧美国军事干预，特立尼达和多巴哥从古巴撤回外交官](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0) · Associated Press · 2026-12-26
 
 ## 学术书籍
 
@@ -55,6 +55,6 @@
 ## 数据状态
 
 期刊核对日 2026-12-25，智库核对日 2026-12-26，新闻采集时间 2026-12-27 00:01。
-全库待补译题名 388 条，待分类学术和智库记录 30 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 335 条，待分类学术和智库记录 6 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
 原摘要归档：中文 958 篇，外文 2700 篇。外文已译 1991 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
