@@ -1,0 +1,58 @@
+{
+  "batch": "2c5e8dc96fe0f0f75de2",
+  "records": [
+    {
+      "id": "582d07536ab7bc5ea8a9",
+      "status": "unavailable"
+    },
+    {
+      "id": "48b8a153995e4efe6cde",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/interrogating-nazism/D1029910F32B5462A4B716D854A4D173",
+      "date": "2026-10-08",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "审问纳粹主义：第二次世界大战时期英国的间谍、士兵与战犯",
+      "summary": "本书以英国档案中的战时审讯记录为主要材料，研究英国如何理解纳粹德国及其意识形态，并考察不同被审讯者的经历与责任问题。作者指出，审讯记录既反映战时情报机构对敌方社会的认识，也揭示自由国家在战争环境中面临的伦理矛盾。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "921bd9a93cf64426d292",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63417",
+      "date": "2026-09-23",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系"
+      ],
+      "translation": "区域国际法与一般国际法",
+      "summary": "本书探讨区域规则与一般国际法如何相互作用。作者结合不同地区与法律领域的实践，提出识别区域及区域国际法的标准，并分析区域规则对普遍法律秩序的挑战。研究主张借助国际法次级规则厘清区域实践的效力，在尊重区域差异的同时维护各国平等参与一般国际法发展的机会。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "b1451e96417cb766c1db",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112254103/html",
+      "date": "2026-08-17",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "在欧盟引领人工智能应用：治理、实践与合规",
+      "summary": "本书面向欧洲组织管理者，讨论生成式人工智能应用中的制度约束与组织治理。作者结合欧盟的数据保护及行业监管环境，从应用场景、风险评估、组织责任与人员素养等方面说明如何把合规要求纳入实施过程，强调持续问责与制度适配对人工智能长期应用的意义。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "c7bc4ca0b459d94f0746",
+      "status": "unavailable"
+    },
+    {
+      "id": "6ea680b3e2e930ea0fa2",
+      "status": "unavailable"
+    }
+  ]
+}
