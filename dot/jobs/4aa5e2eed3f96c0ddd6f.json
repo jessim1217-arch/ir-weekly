@@ -1,0 +1,106 @@
+{
+ "batch": "4aa5e2eed3f96c0ddd6f",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197917138.001.0001",
+   "source": "Oxford University Press",
+   "title": "Gatekeeping Global Health Partnerships: Civil Society in Multistakeholder Global Governance",
+   "author": "Mao Suzuki",
+   "isbn": [
+    "9780197917145",
+    "9780197917138"
+   ],
+   "registered": "2026-09-18",
+   "publisherPage": "https://academic.oup.com/book/63389",
+   "tasks": [
+    "book"
+   ],
+   "id": "05fc3636099c3bad237b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112222874",
+   "source": "De Gruyter",
+   "title": "Reclaiming Liberal Democracy in the Postfactual Age",
+   "author": "Maximilian Conrad, Saul Newman",
+   "isbn": [
+    "9783112222966",
+    "9783112222874",
+    "9783112222942"
+   ],
+   "registered": "2026-06-22",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112222874/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "272d51d69e4005e3c446"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691264363",
+   "source": "Princeton University Press",
+   "title": "Rural Versus Urban: The Growing Divide That Threatens Democracy",
+   "author": "Suzanne Mettler, Trevor E. Brown",
+   "isbn": [
+    "9780691264363"
+   ],
+   "registered": "2025-09-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "f993478ebcc3091553c8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501783845",
+   "source": "Cornell University Press",
+   "title": "The Remote Revolution: Drones and Modern Statecraft",
+   "author": "Erik Lin-Greenberg",
+   "isbn": [
+    "9781501783845"
+   ],
+   "registered": "2025-10-13",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "feeedc7a26ae84e3cc56"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/good22002",
+   "source": "Columbia University Press",
+   "title": "Democracy and Beauty: The Political Aesthetics of W. E. B. Du Bois",
+   "author": "Robert Gooding-Williams",
+   "isbn": [
+    "9780231563024"
+   ],
+   "registered": "2025-06-03",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b4c8a1d393d90db68588"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643093",
+   "source": "Stanford University Press",
+   "title": "New York Nouveau: How Postwar French Literature Became American",
+   "author": "Sara Kippur",
+   "isbn": [
+    "9781503643093"
+   ],
+   "registered": "2025-06-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "12e315dc281d3a274308"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}

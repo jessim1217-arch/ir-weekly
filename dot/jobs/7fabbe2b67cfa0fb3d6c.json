@@ -1,0 +1,205 @@
+{
+ "batch": "7fabbe2b67cfa0fb3d6c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+   "id": "8170f0133743ce4b05d6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754655.shtml",
+   "id": "b6911218551f222349c3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "叙利亚首都一出租车发生爆炸致3死7伤",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857790.html",
+   "id": "b5914b1298511ccfe689",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴基斯坦自杀式爆炸已致27人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857769.html",
+   "id": "6ffa9b46c7139ad4f89c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊拉克领海内油轮连遭无人机袭击 损失数亿美元",
+   "url": "https://www.news.cn/world/20261225/d73c38c11ada4571ac4c67525ab9ca2e/c.html",
+   "id": "97244450c00e790793e5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+   "id": "30b8519f77ae1ec6b8a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "白宫新宴会厅施工意外暴露地下掩体，9·11袭击后小布什曾在该处避险",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34784036",
+   "id": "2df63e0ee6c0ce64a853",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sudan's military says RSF crossed border from Ethiopia and fighting continues",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc",
+   "id": "2be113c3830a9370d8f9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
+   "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
+   "id": "13869b14b6dc86ad3717",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Finland says it likely shot down an armed Russian cruise missile",
+   "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+   "id": "6625b7763b6dfe0bd2cf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+   "id": "8872669028d002cf53c6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN",
+   "id": "e1896e1d9d96f5fe22b2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+   "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire",
+   "id": "5469296af95500252b38",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "id": "e0f77da78de0bb4ab30f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10754137.shtml",
+   "id": "e3c6e0ca18125e23ed6d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "新加坡警方开枪击毙危险驾驶巴士司机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753901.shtml",
+   "id": "f703a4dccc4bf8204e06",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "波兰采购价值约20亿美元火控雷达",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-24/10753897.shtml",
+   "id": "94a4b5c92d4b6f54d0a3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+   "id": "45b2eb845b8d8495278e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}

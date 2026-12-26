@@ -1,0 +1,319 @@
+{
+ "batch": "be55aa19ded5837964dd",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本舆论反对防卫预算增加 担忧影响经济民生",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755411.shtml",
+   "id": "fa80455df3a9b498a8ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "世界发展越快，越需长远眼光",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755410.shtml",
+   "id": "a101205b1e0cd21ca675",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "英媒：全球舆论朝对中国有利方向转变",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755403.shtml",
+   "id": "9dcda34446baf0b5134f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄罗斯国防部：俄发射“联盟-2.1b”运载火箭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755386.shtml",
+   "id": "d59fdf7a1114b882ffc0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本新版“安保三文件”的三重危险转向（环球热点）",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755302.shtml",
+   "id": "302362d94c5384420028",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本2027财年防卫预算再创新高 民众集会抗议扩军备武",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755301.shtml",
+   "id": "e1946f73a3d971898cef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+   "id": "dddc4619e17356ad092c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+   "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+   "id": "8a8b0da7737d915acc95",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Bruce Willis' wife calls for US dementia registry",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
+   "id": "77ca2d517b2697f17e4a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+   "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+   "id": "3398a07a31f7661730d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "China hopes boosting childcare will address looming demographic crisis",
+   "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+   "id": "166e31dd7e3b6f25ac49",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Pakistan bans Al Jazeera from operating in country in move that ‘undermines press freedom’",
+   "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+   "id": "d767b71aee27bdb06a33",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Fact check: Did you fall for these viral fakes in 2026?",
+   "url": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048",
+   "id": "3500d17df3b53d3019a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "North Korea's Kim opens ski resort in tourism drive",
+   "url": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900",
+   "id": "a38f6f47ea24747a2da3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Far right in power: How Europe's parties compare to AfD",
+   "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507",
+   "id": "dd28e58d65ff0bafb2c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+   "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642",
+   "id": "0e3d8cace9b87bd39ae5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+   "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295",
+   "id": "5f4efe61cb8b3b68f5cd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+   "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl",
+   "id": "fd96856e0b8512d48674",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What to expect as Serbia heads to key presidential election?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election",
+   "id": "197ed316a10fcde40bf7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy",
+   "id": "d2e450c554babb4ce337",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "As the US threatens Cuba, what are the possible scenarios?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
+   "id": "62ad8e62fa5edc1fbaed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ebola death toll surpasses 7,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo",
+   "id": "cb16d1c37bc350c510be",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+   "id": "065a57bcdaacbb583e23",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What’s happening along the Sudan-Ethiopia border?",
+   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+   "id": "1c069ae91b76eb982a68",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}

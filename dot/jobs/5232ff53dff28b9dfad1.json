@@ -1,0 +1,105 @@
+{
+ "batch": "5232ff53dff28b9dfad1",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/sing19200",
+   "source": "Columbia University Press",
+   "title": "Tianjin Cosmopolis: An Alternative History of Globalization",
+   "author": "Pierre Singaravélou",
+   "isbn": [
+    "9780231549608"
+   ],
+   "registered": "2025-07-08",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "264fa6a9d6f4d8ea8a69"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643147",
+   "source": "Stanford University Press",
+   "title": "Cold War Refugees: Connected Histories of Displacement and Migration across Postcolonial Asia",
+   "author": "Yumi Moon",
+   "isbn": [
+    "9781503643147"
+   ],
+   "registered": "2025-06-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "bf47c4f21e87ce92e71f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300281439",
+   "source": "Yale University Press",
+   "title": "The Business of Killing Indians: Scalp Warfare and the Violent Conquest of North America",
+   "author": "William S. Kiser",
+   "isbn": [
+    "9780300281439"
+   ],
+   "registered": "2025-05-06",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "7554c6cdf1f0eb2f017f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674305274",
+   "source": "Harvard University Press",
+   "title": "Harnessing the State: Oppressed Groups and the Pursuit of Radical Democracy",
+   "author": "Hari Ramesh",
+   "isbn": [
+    "9780674305274"
+   ],
+   "registered": "2026-06-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "ea9833323024c0b6f954"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781042027316",
+   "source": "Routledge",
+   "title": "Tibet’s Climate Crisis: Power, Politics, and China’s Environmental Statecraft",
+   "author": "Jagannath Panda",
+   "isbn": [
+    "9781042027316"
+   ],
+   "registered": "2026-11-25",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781042027316",
+   "tasks": [
+    "book"
+   ],
+   "id": "3be1555b49cf7be0e154"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009871587",
+   "source": "Cambridge University Press",
+   "title": "The Development of Military History in Britain: Writing and Studying War, 1815–1914",
+   "author": "Adam Dighton",
+   "isbn": [
+    "9781009871587",
+    "9781009871594",
+    "9781009871570"
+   ],
+   "registered": "2026-09-22",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009871587/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "afdf39e03fac74a34211"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}

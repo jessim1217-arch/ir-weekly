@@ -1,0 +1,319 @@
+{
+ "batch": "6e0aca519b555909b7f6",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+   "id": "f57c57699ae49dd50763",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "庭审曝光印军丑闻：印巴冲突期间，一空军少校装病抗命",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxam83VFc1NEFWT1M2UU9uM3VVUGtJdVctb05iS2pyZE5vd3puVFo0YURmZXVFSXRsQlpJYjM4U1hObW1jOFdqMTVYemdFeEM4SEJ6dkxCYjhEVmZOX1Y3Y0Q2SjhIQ21NSy1JUjh0ZmVDVGs",
+   "id": "97b9fd23d84a6a390025",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "戴丽婷：靠一部出口管制法，美国拼得出“AI北约”吗？",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sMjNYa3RZRW9qZkdGdzJOZTRUXy1tbWFhYWpkUkFNWnFvNWp5OFZjZ1g4RC02YjVLUnpTTG8yeHI1cWFjRzdlODdHLS14aVVHY0NZUUVoQWU3YzRSMUJTYUdUb0doZXc",
+   "id": "4a26031648f7dcf0dea6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "拉斐尔·切：美国想要拉美“去中国化”，自己却拿不出任何替代方案",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83SEF1eldyTEp5Zm11YkptcGlXR3JPX2l0TVdLXzFHWTlSZ2ZkS080QTRTUGRzeFI0WE5KUDByR0NxR2NwS3AtZGJwdWhpN3ByYU1FQU1ZcWowQjAxZGVMWVlRaHU0dw",
+   "id": "8e1f6951c0f59a7f5714",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34794608",
+   "id": "bbd2e3049a1a3b98f92f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国大使馆受威胁，伊拉克加强首都安保",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34794329",
+   "id": "aa416a1ec8f9e0b75d88",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国古巴紧张局势加剧，美军舰现身古巴近海",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34793801",
+   "id": "27ad57d656f1780c5d24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "冬季风暴致美国上万航班取消或延误，降雪还在继续",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34793809",
+   "id": "7fc131739cebe0a0209a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "受超级厄尔尼诺事件影响，阿根廷超万人因河水水位暴涨被迫撤离",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34793755",
+   "id": "f38b51c07b107154ec90",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "普京签署总统令征兵28.6万人，释放何种信号？",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34793440",
+   "id": "d200a18537314f39a2e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy",
+   "id": "f8072a2128d17be7e8dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E",
+   "id": "86b0791d813057f9ac9c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E",
+   "id": "ccf2324686d5e2dc5a58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ",
+   "id": "6d3bdc9ac23b7fa12d33",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE",
+   "id": "50511c1f2f1b75cf776f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c",
+   "id": "913bd148e34cefbb8583",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3",
+   "id": "8fabaa1d344b3b794598",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLU1fYWYyVWxjbXRWZUdRQzZaWUJNek9VY3k3RVBnYXRaWXhIdmZtSEVyekh0YkVLZW4wa09xNVJjbWgwdWp4ck1hVFMwaEo2NnZyRDU1SXBQVnJjalEwSGlCdzR2V2I3R0xPRy1CMzBETjg5QTVUMVo3Q0dKSjJySS1yeVZpRW9ZVzVZakJFS0VqMzVwdUVNbTFsbWd2M2JXcmZUNWduR21jalNTZm9SXzdUSTFISkRXYWl1LXdBR2d0WlBXVnBZ",
+   "id": "ca99b8ccf2445a93cd06",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "From desert skies to Gulf buyers, Libya's falcons offer lifeline to hard-up workers",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjVBdTU3OVZtT25seW9ReFEzRnA5OTFwb1RFVklPc05oUC1RekRkZXhiY2thUkg1VHc4SlpScXNsOWJsZ3Rja1Z6R0pHVnY2UUNtMlZyalppNDd3N2E3LUE1NEhrcnFIS1ZHakJhUFRSZ3dVZ2IyWEowTDlUdGFaS19YUWV1a0plaVRnMnBjWHlNNGN6S280c24tYTZmbS1pZTBmN3VTRFh4R2tNODlGV01fZVR2eE93TXk4d1B5Z3N4Zw",
+   "id": "62c1f618dd40b8ae5d93",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Avalanche, falling boulder kill seven in Indian Kashmir after heavy snowfall",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN29BQnV5WWZ5UWEtNk1HaWtWZ1d4d2c5Q2ZXcF8xbDlaMDRveDFZcnItYkZVUTVnZVMyaUx0UjVhX2FWX3hfS0dGSXZlUjFTczRZTVJBMG5GbWdIR2gtV3NvUE1mNjlFNFJYRVBsYXpjWEIxV3ZLTnBmQkh6ZjQxVlprdjhpY0J4bWRNdExBQ0dIX1lkUm12QWstTnhxa2hUUjkzV3Vra2tYMEpHamIyYW5SMm43Qm1uQThVaA",
+   "id": "aa715c9974d8fa3774e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "id": "2e5b99be1999cdb2ca0a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+   "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+   "id": "2d8dd6411b75226ba7b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+   "id": "d89934a558b89512f543",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "id": "0bebe1cb95153ee4d57f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}

@@ -1,0 +1,202 @@
+{
+ "batch": "eb6d08e8ded842db9f58",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Good Advice",
+   "url": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
+   "id": "046140367fd563835478",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Best of 2026, Canada Edition",
+   "url": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
+   "id": "ad2929f4fb6c0f46fb00",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "id": "416c0acf195b8200c6ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+   "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+   "id": "9e07703534434c9a059c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+   "url": "https://www.foxnews.com/world/russia-launches-deadly-ballistic-missile-attack-ukraine-immediately-after-christmas-ceasefire-ends",
+   "id": "06df75229c44e59f635d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
+   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
+   "id": "d8175e5cf03a3ac33718",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "id": "a1cbcab0604fa4fd7325",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died",
+   "url": "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059",
+   "id": "dcb3dd9d5f53977a22cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "id": "aece891aa624fcd3274f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+   "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+   "id": "ebbc41519463fde434dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+   "url": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+   "id": "33998908b1365ec9c284",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "现实版“是，大臣”：有人狂赚七份外快，百余名英议员捞金830万镑",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JUC1wZkw4c1pCSGxuNThSUEo3VHJGSERQWnVmamtVUnFQVXV4eUVRS1hrMTQ3MnJxYU9xa2dKODJKN3ZKSVlsNVFCZzVXMWNRemVmX1Rvd0lpcHpPTnl5Q1hreVRxQkRpamVWUzFBNFl0ajQ",
+   "id": "5c67011c6b8a0f621a48",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中金资本降价73%急甩百亿私募包袱，从愚人节挂到圣诞节仍无人接盘",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxLUh6cm1TQVh5YkhKbEswZll2V0VMcHcwbkpscmxvV1EyM0oycnhyMndjR3AzczBUS0FNOHhmNHF2dWVCVXJJWHlsOE5ESXJZUWRTbWNOYnZZLW5qLW01YWNXRF8",
+   "id": "a161299ea9c19848c2ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "不顾中欧日“一致反对”，特朗普要签字",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16TFpld0lZQnpHZllTVXFNOWRKMWxqTG42UzJCZ2lfMno4NFRQZkMxTVcybWtJdk9HS2twTExNQzBQQnJJc1JFbGh4QlV0clB0Yy0wNExlWTBtNDdhWXNLRm56VHVJZnJLX3NZc1ZfZnJGbzA",
+   "id": "8320b771970f6a4b6ad3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "迈克尔·赫德森&拉迪卡·德赛：美国其实就是中央集权的计划经济，但由华尔街操盘",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QMGFtOWxIVTJUaXcxTDZ4RFJSMmJXTHJobVJBa1YzRF9ackUwSDdKUTJ3UVBVQ3R5M2ljd1ZkRUJtMGdTTzlKcWk1eGhfNEtlWUpYbGNTODItVVd4V1YyMEhfbkFJZE1FbWNpNg",
+   "id": "5d6bf3257b584068cdec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}

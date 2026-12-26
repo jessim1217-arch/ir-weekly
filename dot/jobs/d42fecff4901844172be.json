@@ -1,0 +1,319 @@
+{
+ "batch": "d42fecff4901844172be",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
+   "id": "d017d42feebd54a3c6ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦 | 外媒热议：中国正掌握全球机器人竞赛的“钥匙”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755282.shtml",
+   "id": "861fb1a354f9b3a708a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本黄瓜价格飞涨创纪录，行业人士：40年来首见",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755213.shtml",
+   "id": "a5b39ebce564d842599a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "胡塞武装旗下媒体称也门两港口遭沙特空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
+   "id": "46781011e9df164ced77",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "泰国沙功那空府举行圣诞星灯巡游吸引各国游客",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755167.shtml",
+   "id": "cea5918d5e519d46e914",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本防卫预算连续第15年创新高 暴露“再军事化”野心",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755183.shtml",
+   "id": "a098f605d9680516ba58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "第七届“武藏野和平与战争展”举行 日本民间呼吁正视历史",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755181.shtml",
+   "id": "b7e1b8528c22cb592dae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "专访丨军备扩张只会让日本更不安全——访日本上智大学教授中野晃一",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755178.shtml",
+   "id": "e7b7089f310d3a8a992f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "国际锐评丨所谓“贸易失衡”怪不到中国头上",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755177.shtml",
+   "id": "17b2a4e65194eb852596",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "文心话年·2026｜中国情缘让老外不见外",
+   "url": "https://world.people.com.cn/n1/2026/1226/c1002-40858362.html",
+   "id": "5917ba81044a925145b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "“为建设高效、普惠国际能源供给体系提供重要指引”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（二）",
+   "url": "https://www.news.cn/world/20261226/a1d81aef05e54be3985e0892e63de6fb/c.html",
+   "id": "ac25d153fdee8fb5abea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美军军舰被拍摄到出现在古巴近海",
+   "url": "https://www.news.cn/world/20261226/8d8f9482cbd646308833e54ef6d9ffcc/c.html",
+   "id": "5fe6e71cadfdf86d03dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "通讯丨一张马来西亚东海岸铁路车票的“分量”",
+   "url": "https://www.news.cn/world/20261226/451b6b4d800140ad85df894b94d17f5a/c.html",
+   "id": "79adb08f0ef6beef6e03",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "韩国启动核潜艇建造程序",
+   "url": "https://www.news.cn/world/20261226/4fe03115dc004c9baaa123c7a49e5f31/c.html",
+   "id": "dd5a16077ca256083c5d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本政务平台再遭入侵 约30万人信息或外泄",
+   "url": "https://www.news.cn/world/20261226/7d8350f41e2549ecb9a9039630746f1b/c.html",
+   "id": "c13291d4ec8f87865bf3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨2026，世界经济在变局中承压前行",
+   "url": "https://www.news.cn/world/20261226/76430f76a59e41e29bbe917537752b0f/c.html",
+   "id": "8c220fbd0a63d5d2eafb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "id": "593e720c31a983df844a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Harry Potter fans and critics give their verdicts on new TV show",
+   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+   "id": "08108d8aea9b8ba3b091",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+   "id": "5e9863f885239f941ebe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+   "id": "02ffb96914646efa1d11",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Japan's defence minister admits communication failures in soldier's death",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+   "id": "da03b59af446c769e599",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+   "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+   "id": "67a93a12c62b09188978",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "id": "d9bb0ece61434f557ab0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "At least 14 die in retirement home fire in Brazil",
+   "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+   "id": "01d3f0f960eb61235e36",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}

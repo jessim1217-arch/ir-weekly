@@ -1,0 +1,108 @@
+{
+ "batch": "cf0dd66e05409a19d782",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003628644",
+   "source": "Routledge",
+   "title": "On the Significance of Religion for Populism",
+   "author": "Pauline Kollontai, Ayla Göl, Mark Dawson",
+   "isbn": [
+    "9781003628644"
+   ],
+   "registered": "2026-11-26",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003628644",
+   "tasks": [
+    "book"
+   ],
+   "id": "c11f66607fe32a2ec350"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009617734",
+   "source": "Cambridge University Press",
+   "title": "International Relations of the Middle East: Theories and Case Studies",
+   "author": "May Darwich, Adham Saouli",
+   "isbn": [
+    "9781009617734",
+    "9781009617697",
+    "9781009617703"
+   ],
+   "registered": "2026-09-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "cbbb5b52ad1360d2a0bc"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197848609.001.0001",
+   "source": "Oxford University Press",
+   "title": "Forging Protestant Allies: How the Cold War Recast South Korea as a Landscape of Christian Vitality",
+   "author": "Paul S Cha",
+   "isbn": [
+    "9780197848579",
+    "9780197848609"
+   ],
+   "registered": "2026-09-21",
+   "publisherPage": "https://academic.oup.com/book/63395",
+   "tasks": [
+    "book"
+   ],
+   "id": "62186a557f29bf13cb87"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111215228",
+   "source": "De Gruyter",
+   "title": "Race and Gender in Modern Western Warfare",
+   "author": "Bobby Wintermute, David Ulbrich, D’Ann Campbell",
+   "isbn": [
+    "9783111214474",
+    "9783111215228",
+    "9783111215754"
+   ],
+   "registered": "2026-06-24",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111215228/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "2f9b58cc6e99849073c1"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691248646",
+   "source": "Princeton University Press",
+   "title": "Haunted by the Civil War: Cultural Testimony in the Nineteenth-Century United States",
+   "author": "Shirley Samuels",
+   "isbn": [
+    "9780691248646"
+   ],
+   "registered": "2025-10-28",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "38ce0ed04aba6b0a0fe8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501784156",
+   "source": "Cornell University Press",
+   "title": "Autocracy 2.0: How China's Rise Reinvented Tyranny",
+   "author": "Jennifer Lind",
+   "isbn": [
+    "9781501784156"
+   ],
+   "registered": "2025-10-13",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "a285f4b0a036e79eee1e"
+  }
+ ],
+ "created": "2026-12-27T03:01+08:00"
+}
