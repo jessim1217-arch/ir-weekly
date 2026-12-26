@@ -1,0 +1,104 @@
+{
+  "batch": "e411012c0b066525e519",
+  "records": [
+    {
+      "id": "8e019de54298fecbd788",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "concepts": [
+        "权力与霸权",
+        "依赖与脆弱性"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "a4607453018ad3932b5a",
+      "topics": [
+        "冲突与和平",
+        "传播与舆论"
+      ],
+      "concepts": [
+        "后殖民与去殖民",
+        "话语与叙事"
+      ],
+      "methods": [],
+      "regions": [
+        "俄罗斯与高加索",
+        "欧洲"
+      ],
+      "countries": [
+        "RU=Russia",
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "908b80fc71aa1ce82413",
+      "topics": [
+        "区域一体化",
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "政体与民主化"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "22aab057782c6dc87fbd",
+      "topics": [
+        "区域一体化",
+        "政治经济与产业"
+      ],
+      "concepts": [
+        "韧性"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "af5da18e98fc311c2870",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ],
+      "concepts": [
+        "风险与不确定性",
+        "国际制度"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "6745ee262c07f8d2d5fc",
+      "topics": [
+        "区域一体化",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [],
+      "kind": 3
+    }
+  ]
+}
