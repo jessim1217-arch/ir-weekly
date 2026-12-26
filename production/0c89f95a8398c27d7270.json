@@ -1,0 +1,59 @@
+{
+  "batch": "0c89f95a8398c27d7270",
+  "records": [
+    {
+      "id": "a1c3251ce970b8861a79",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63393",
+      "date": "2026-09-21",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际政治经济学"
+      ],
+      "translation": "经济学家与帝国的终结，1905—1935年：少数经济学家如何影响第一次世界大战、革命和帝国解体",
+      "summary": "本书以1905年至1935年间多位经济学家的生涯和思想为线索，考察第一次世界大战、革命及帝国解体中的经济因素，比较不同帝国的转型轨迹，并在国际联盟的历史背景下讨论帝国秩序的替代方案，说明经济知识如何参与政治变迁。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "3ad53fd667ec720aa42a",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111702919/html",
+      "date": "2026-10-05",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全",
+        "政治学"
+      ],
+      "translation": "任务中的边缘化：北约行动中的性别偏见",
+      "summary": "本书从批判女性主义角度审视北约及成员国落实性别平等政策时的制度障碍。作者通过对军事人员的问卷调查以及相关政策制定者的访谈，比较加拿大和丹麦等地的制度安排和人员经验，揭示正式平等承诺与组织文化中隐性抵制之间的落差。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "48447b7e2960ee2f15ec",
+      "status": "unavailable"
+    },
+    {
+      "id": "199eca16965f07146c91",
+      "status": "unavailable"
+    },
+    {
+      "id": "7f685f3e9f69014d07b1",
+      "status": "excluded"
+    },
+    {
+      "id": "b7d4c5a1848eb38a29db",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/radical-romanticism/9780231213332/",
+      "date": "2025-09-16",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "激进浪漫主义：民主、宗教与环境想象",
+      "summary": "作者将浪漫主义文学与政治理论、宗教研究及环境人文学结合，细读卢梭、华兹华斯、杜波依斯及美洲原住民作家的作品，追踪有关民主、生态和种族正义的思想传统，借此重新理解文学叙事对政治伦理与环境实践的意义，提出重构激进浪漫主义的主张。",
+      "basis": "出版社书介"
+    }
+  ]
+}
