@@ -1,0 +1,100 @@
+{
+  "batch": "720b3e8b965f3231f19c",
+  "records": [
+    {
+      "id": "8027f63b587371603be6",
+      "translation": "孟加拉国被罢黜的总理谢赫·哈西娜虽被判死刑，仍计划回国",
+      "topics": [
+        "外交政策",
+        "选举政治"
+      ]
+    },
+    {
+      "id": "e676e04007c8689e9806",
+      "translation": "Xinhua Commentary | How China's proposals answer the question of achieving growth for the global economy",
+      "topics": [
+        "全球治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "9ea16b4ffd5704969472",
+      "translation": "Year-end report | Five trends in global military development in 2026",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "69946e6b51456887f9f7",
+      "translation": "Interviews with outstanding contributors to China-Arab friendship | Saudi Prince Bandar bin Sultan",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4d3dfb2151e2584dc265",
+      "translation": "Middle East field notes | Bethlehem shopkeepers during the Christmas season: 'May life get better'",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "892e10d8ce64ec564f0c",
+      "translation": "Chinese, Myanmar and Thai police cooperate to arrest 478 suspected fraud offenders in Myawaddy, Myanmar",
+      "topics": [
+        "国际安全",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "d2d152ef0ff7254bcd8b",
+      "translation": "Xinhua Dispatch | Exploring the Indian Ocean's 'crossroads of life migration': China's 101st ocean expedition sets sail",
+      "topics": [
+        "气候与环境",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "e0dc118852b884ef5960",
+      "translation": "Market stabilization: PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing meet to discuss stabilizing the capital market",
+      "topics": [
+        "金融与投资"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "孟加拉国前总理哈西娜表示计划回国",
+      "summary": "据路透社报道，孟加拉国被罢黜的前总理谢赫·哈西娜虽被判死刑，仍表示计划返回国内。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "8027f63b587371603be6"
+      ]
+    },
+    {
+      "name": "中缅泰联合打击跨境诈骗",
+      "summary": "据新华社报道，中国、缅甸与泰国警方开展合作，在缅甸妙瓦底抓获478名涉嫌诈骗犯罪的嫌疑人。",
+      "topics": [
+        "国际安全",
+        "全球治理"
+      ],
+      "ids": [
+        "892e10d8ce64ec564f0c"
+      ]
+    },
+    {
+      "name": "中国大洋101航次赴印度洋科考",
+      "summary": "据新华社报道，中国大洋101航次启航，将探索印度洋海洋生物迁徙的交汇区域。",
+      "topics": [
+        "气候与环境",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "d2d152ef0ff7254bcd8b"
+      ]
+    }
+  ]
+}
