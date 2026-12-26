@@ -1,0 +1,79 @@
+{
+ "batch": "401a654d510fa21e8a33",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "Visual insecurities: Speaking back to securitisation in postcolonial Pakistan",
+   "url": "https://doi.org/10.1017/s026021052610254x",
+   "id": "de1a0a32cabd9ca10f40",
+   "license": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Saadia Gardezi",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "en",
+   "source": "International Theory",
+   "title": "Atoms and void: towards a quantum phenomenology for international relations",
+   "url": "https://doi.org/10.1017/s1752971926100475",
+   "id": "4b0eb69d366414045b3a",
+   "license": "https://creativecommons.org/licenses/by/4.0",
+   "author": "James Der Derian, Jayson C. Waters",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "en",
+   "source": "Politics",
+   "title": "Does near equal dear? Introducing the concept of regional affective polarization",
+   "url": "https://doi.org/10.1177/02633957261516428",
+   "id": "7b46730fa05c95e5cd56",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Christoph Nguyen, Johanna Schnabel, Antonios Souris",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Asset populism and balance-sheet dependence: housing, debt, and authoritarian resilience in Turkey",
+   "url": "https://doi.org/10.1080/13563467.2026.2781967",
+   "id": "5ec53ed396a10df26572",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Why liberal states cannot restrict immigration: a colonial political economy account",
+   "url": "https://doi.org/10.1080/13563467.2026.2780312",
+   "id": "5a92099f0b50c8b467a1",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-19"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "The dependency map: structural constraints and state capacity in the multipolar transition",
+   "url": "https://doi.org/10.1080/13563467.2026.2780313",
+   "id": "56058f779f4ada1ad3a0",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-18"
+  }
+ ],
+ "created": "2026-12-26T16:56+08:00"
+}

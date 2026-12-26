@@ -1,0 +1,319 @@
+{
+ "batch": "9181474c6fd09d933532",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml",
+   "id": "656bebbc51da579a472e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以水治理现代化开启澜湄合作新“金色十年”",
+   "url": "https://www.news.cn/world/20261226/7ffcb13000554bd6afd56f7f4369d8f6/c.html",
+   "id": "fe9d599b0292ea11bf82",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "澜湄减贫合作的村庄答卷",
+   "url": "https://www.news.cn/world/20261226/9d89d04c19c64cd5bee524b18c33c716/c.html",
+   "id": "f2d4a5706fdede2a2269",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "普京签署总统令征兵28.6万人",
+   "url": "https://www.news.cn/world/20261226/84cfe75e19994766a25f455836532df6/c.html",
+   "id": "98ba8c3b25c2aee8a3d5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以防长呼吁调查内塔尼亚胡卸任前下令备战伊朗一事",
+   "url": "https://www.news.cn/world/20261226/1734c8fc269d4bbf8541292971ec22ee/c.html",
+   "id": "80393fb1f6983008b4db",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "也门政府军与胡塞武装激战致数十人死亡",
+   "url": "https://www.news.cn/world/20261226/ad3d781d56dc49fa9eb301c013b1100c/c.html",
+   "id": "0b9852a251a715ca3b7a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "英国新禁烟法新年生效 违者最低罚200英镑",
+   "url": "https://news.cctv.com/2026/12/26/ARTI4N9Q2hT2xI8Cm3G7KP4n261226.shtml",
+   "id": "e3dfccb3baeb74fe2554",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "id": "37fd6aca51838a8524a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+   "id": "0012e43395f8f0c92dc1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "id": "5cf5d04815f9284c6673",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government",
+   "id": "43bc6720dfb0ae70bcb9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert",
+   "id": "ec64ecc23cc39cadaa25",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "日本野心只是扩军？防卫省这份72页文件揭示更大图谋",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCTlBHNXBSMUFaMUI1b1Fnc2U0NzZsSHVfS0xteUpzekpIdHllMC1CNDljdFBkRF9tYTZacE1OZFp3ZzR1UGZzaFctNWdjbTlfU2x5aGExZ0l5OW9aMC03THFRdk5keER3WHc",
+   "id": "31816dc359092d9d5129",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "汪仕凯：5000年文明看世界，和西方人有什么不一样？",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwc3BsdUFoVW9IQXFUc0hCQVI2Q3A4X1dEckR5V1BKTEhtU1lTZzhBeVJRdFZzUGZ0NHBWVkczeXViRE9LNnBHSlowc1ZFcjNtY1UyWGI2WW1EeE9LaUxyUThqTlFMUzRF",
+   "id": "d36da8531c51144710c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ",
+   "id": "8e710984683dfc8430fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ",
+   "id": "8d2fdba0324349870703",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUxnMEt3ckxqUVdZS1h3WWl3STI4MzNYOGpsdU1sTk5teEhEallONno0dU5faERuZmFZYUpPOVFaUUM5YVB4ODhaay1nYkwya0piM3BScEVQOFNOd3Jid3JUSXpDZ0xTbEs1UnhzTHBTM1k5N0ZoVjZ6dVFNUGFPYkJQZnVIZlE4UU0xdzJ2c2l4VFZmczZsdTBiMlJlSnFPbS15LW56YkQ4RVFadFRXUTlkYlpTc3kzdWc",
+   "id": "650e03d95c6c3819aeaa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+   "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+   "id": "b4b9b394df6cfc558203",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+   "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
+   "id": "eb3dcf3d60fa9a49a9e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+   "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+   "id": "b5fd019ae93624dc2a48",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
+   "url": "https://www.foxnews.com/world/putin-orders-massive-military-draft-2027-second-largest-russian-call-up-decade-report",
+   "id": "93a9283855ba2affac5f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
+   "url": "https://www.foxnews.com/world/caribbean-nation-downgrades-diplomatic-ties-cuba-us-military-tensions-mount",
+   "id": "a924f3d3b5fa77f3c9ab",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+   "id": "e6e436ae345cc60c5915",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "日本汽车零部件进口五年激增70%，采购中国产品成行业趋势",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GanN2WkxfQzU1Q1Vzc1RSUmtJOVdJTS11RHducGl2UUEwcmkyTW1fNzgxMC1XaWtFdkg3NEpZcFZpNGpFSlVKVDRIM283cUxtMUMyME96cFdrcW12U2x5VTBB",
+   "id": "8c8c7906305267196238",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-26T16:56+08:00"
+}

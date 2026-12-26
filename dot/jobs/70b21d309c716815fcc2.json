@@ -1,0 +1,79 @@
+{
+ "batch": "70b21d309c716815fcc2",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Review of International Organizations",
+   "title": "The dynamics and determinants of country preferences over international wildlife-trade regulation",
+   "url": "https://doi.org/10.1007/s11558-026-09664-0",
+   "id": "01342c552f1623703d27",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "en",
+   "source": "Security Studies",
+   "title": "Response to “Neorealism Out of the Comfort Zone: Haudenosaunee’s Adaptation to European Conquest”",
+   "url": "https://doi.org/10.1080/09636412.2026.2757675",
+   "id": "ee1264d2f543032dc48e",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "en",
+   "source": "Security Studies",
+   "title": "Nationalization as a Strategy to Resist Economic Sanctions",
+   "url": "https://doi.org/10.1080/09636412.2026.2755943",
+   "id": "11387211e4711299b640",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Peace Research",
+   "title": "Target and divide? (Un)even repression and opposition (dis)coordination in authoritarian regimes",
+   "url": "https://doi.org/10.1093/jopres/xjag074",
+   "id": "86f9c36fa97ba8e594d4",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Maryhen Jiménez",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "Measuring religious statecraft: Introducing the Religious Soft Power Index",
+   "url": "https://doi.org/10.1017/s0260210526102587",
+   "id": "ecb0e602e0ef9e5583cd",
+   "license": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Sefa Secen",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "Civilization-speak and world-making: What wenming does in China’s Global Civilization Initiative",
+   "url": "https://doi.org/10.1017/s0260210526102551",
+   "id": "448113653c68def474c3",
+   "license": "https://creativecommons.org/licenses/by/4.0",
+   "author": "William A. Callahan",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-26T16:56+08:00"
+}

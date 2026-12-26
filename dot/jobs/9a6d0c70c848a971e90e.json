@@ -1,0 +1,205 @@
+{
+ "batch": "9a6d0c70c848a971e90e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+   "id": "a68ddf4ecc7ce9720aaf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+   "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
+   "id": "2fa611b0bfcf011f4482",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB",
+   "id": "aa345f957a57b0eddfdb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "液化天然气运输船“沙马尔号”被击中后 卡塔尔“气炸”了",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754515.shtml",
+   "id": "5276c411c13427db2a0e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "id": "5db1e6ece53557140150",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
+   "id": "9fa549bcf5944d1e048e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+   "id": "833b94dd97a0a5d8d256",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+   "id": "457505607660d8292eed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "NASA Goes Picking For SR-71 Parts At Museums As Signs Of Blackbird Revival Grow",
+   "url": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
+   "id": "501037e3e68e6938588c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons",
+   "url": "https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons",
+   "id": "3ac95960ff5fad4c267a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II",
+   "url": "https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii",
+   "id": "2dfd73a565be218815b5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Canada says Russian drone strike damaged diplomatic accommodation in Kyiv",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnRvZ0g5TUt1bHpPUFRsLW5uMEFWby1nV2liZ1FPOGhSN2JZdVVTeW4tR3I5ZEpReC1QUUR3QTY3SU9nWHJ5dlFVcTVERDNLWElYalc1YmRBTU12QUVfRXIzVFJYR19uMmhHblFjcHZ4Q01PMklBREtjMjI2NnhsMGpCYkc5Q2V0V3FyX1A3YWdSd1JNb0RCMGh4OEdTeWtmMks0eWxONVFmUE51bkkwNTVEaVU5eGxqaVNGbWl3",
+   "id": "e7500a71cfdae7c0c7fa",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmpkNmVHUDV1Q0hwZVFaTGRBNXNsU3pFdXItWnNabld4a213UGhoN2twZGhtZEdGeFhieFJPVVpnd1p6ZzRJSVNUXzlSQ1h0SG42cWt5T3hDY2N0TFVjMHpGVmNmQkFDU2lER3VRRU1sOXcwd2JweFpLNzJQNGNHdzlOUkNVUks5QjB1WFM1WnhkWmREWmRiSk1wN2xYZmUzbVdUeG9sTHZEQjVvNDI2WXRtZHlYVmlWOGUwbnVmSQ",
+   "id": "d2c6f9955f1b0c732158",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+   "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
+   "id": "3110047cf5562f0701ed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗革命卫队称两艘油轮在霍尔木兹海峡触雷爆炸",
+   "url": "https://www.news.cn/world/20261224/f1ba707a8f4e46ae953182f524a5ae61/c.html",
+   "id": "684e41e8ba3a9b7a6050",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "阿富汗称对巴基斯坦实施报复性空袭 摧毁目标内约有60人",
+   "url": "https://www.news.cn/world/20261224/caa415c398ee4fd78f1a0281ca093719/c.html",
+   "id": "2c3d95e950092017f5b2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+   "id": "ace1a4e2d6ace7a96576",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "戴丽婷",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xZDMzVGlCOXNvMEVtSWJhdUprbmpVRV9aRHhIS1gtM1ZxUkZzbFFoaFl5TGN4TFFrWE00eFZ4UVhKSmRtbG5jVEpWdFJuNVg2",
+   "id": "0b30ec52a0b39b037041",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-26T16:56+08:00"
+}

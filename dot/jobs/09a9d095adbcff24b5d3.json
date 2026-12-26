@@ -1,0 +1,75 @@
+{
+ "batch": "09a9d095adbcff24b5d3",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Democratic decline and democratic futures in Asia and Africa: notes towards a transregional conjunctural analysis",
+   "url": "https://doi.org/10.1080/14747731.2026.2778238",
+   "id": "42d65914dc5a4079dcdf",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "From the high seas to the Moon: a game-theoretic design of international commons governance for lunar mineral resources",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101809",
+   "id": "a1dc1bba63ff8335ca92",
+   "tasks": [
+    "study"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Journal of Conflict Resolution",
+   "title": "How Gender Norms Shape Rebel Performance",
+   "url": "https://doi.org/10.1177/00220027261517142",
+   "id": "594e48239dc4263e8045",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Çağlayan Başer",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Strategic Studies",
+   "title": "Security cooperation in an era of great power competition: Understanding partner choice",
+   "url": "https://doi.org/10.1080/01402390.2026.2776452",
+   "id": "a1f86482aced840fec1a",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Strategic Studies",
+   "title": "Drone exports as instruments of foreign policy: Iran and Turkey in the Russia-Ukraine war",
+   "url": "https://doi.org/10.1080/01402390.2026.2774447",
+   "id": "9ec08269e4662172afc1",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "en",
+   "source": "Pacific Review",
+   "title": "Punching above its weight: Viet Nam’s norm entrepreneurship at the United Nations Security Council",
+   "url": "https://doi.org/10.1080/09512748.2026.2778531",
+   "id": "1e841ff84a5d2a9760ff",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-26T16:56+08:00"
+}

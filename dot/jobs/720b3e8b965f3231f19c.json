@@ -1,0 +1,111 @@
+{
+ "batch": "720b3e8b965f3231f19c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ",
+   "id": "8027f63b587371603be6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华述评｜为世界经济谋增长，中国方案如何作答",
+   "url": "https://www.news.cn/world/20261225/c8798c298af847db966a6d9286d7b0ee/c.html",
+   "id": "e676e04007c8689e9806",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道｜2026，全球军事发展五大趋势",
+   "url": "https://www.news.cn/world/20261225/8b93263c30c64cb98888415b867ffeac/c.html",
+   "id": "9ea16b4ffd5704969472",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中阿友好杰出贡献者系列访谈｜沙特亲王班达尔·本·苏尔坦",
+   "url": "https://www.news.cn/world/20261225/e715b19697ed4f53b1ae47a44c05e3a0/c.html",
+   "id": "69946e6b51456887f9f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中东战地手记丨圣诞季的伯利恒店主：“愿生活好起来”",
+   "url": "https://www.news.cn/world/20261225/29d908930ed449baa56fb0c80c53313f/c.html",
+   "id": "4d3dfb2151e2584dc265",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中缅泰警方合作在缅甸妙瓦底抓获478名涉诈犯罪嫌疑人",
+   "url": "https://www.news.cn/world/20261225/a2981c12748c46ed8f42f6a5b6859c0f/c.html",
+   "id": "892e10d8ce64ec564f0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华鲜报丨探索印度洋“生命迁徙十字路口”：中国大洋101航次起航",
+   "url": "https://www.news.cn/world/20261225/967697d3f12b4cf4aaf97a1fef5a0e8d/c.html",
+   "id": "d2d152ef0ff7254bcd8b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "事关稳市！央行行长潘功胜与证监会主席吴清会谈，共同研究资本市场稳市工作",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50a21KQU02SXc0Mk53Q29NU01SMTlpMmJJUUMtbDJscTNMa2lQWl9ITk9scnh4M0dqM2liOW5fZnA2Q3NQSFlQOVVkcU1lelQ0N1lQMjNnYnUwMDJqLXpuM3ZxcEpKU2R3YkNkSE43ejBVMlJu",
+   "id": "e0dc118852b884ef5960",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-26T16:56+08:00"
+}

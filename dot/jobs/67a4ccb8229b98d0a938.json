@@ -1,0 +1,79 @@
+{
+ "batch": "67a4ccb8229b98d0a938",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Global Policy",
+   "title": "From Norm Advocacy to Treaty Strengthening: The Basel Convention Plastic Waste Amendments",
+   "url": "https://doi.org/10.1111/1758-5899.70282",
+   "id": "00efcdf9fd3f7d48d589",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Simon Beaudoin, Peter Dauvergne",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "en",
+   "source": "Global Policy",
+   "title": "The Deep Divide Over Gender and Sexuality Governance and UN Human Rights Council Transformation",
+   "url": "https://doi.org/10.1111/1758-5899.70274",
+   "id": "c7f2fcb9ae1ef562a948",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Ha Eun Choi, Andrea Liese",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "group": "en",
+   "source": "Global Policy",
+   "title": "Global Governance Transformation in a Contested World: Comparing Reform Agendas in 10 International Institutions",
+   "url": "https://doi.org/10.1111/1758-5899.70285",
+   "id": "85c8c256088874fc75c7",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Hylke Dijkstra, Andrea Liese, Thomas Sommerer, Clara Weinhardt",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Potential Uses of Brain-Computer Interfaces for Military Applications - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90X0VYckpVTHBYbVJoaUJGaFdid0c2OUlwRTNwWnJjMzNTTS11YTN3dVVBOS1vd1c4T2RPTHZxY3o2S0hMQXIxd1FnYXVWRWNwcFZkUGRGVjJYTTJ1NnZRd3o0ZHlEN3lH",
+   "id": "e2bb10fc202dbfc6f3ba",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "think",
+   "source": "RAND",
+   "title": "Higher Doses of Buprenorphine May Be Needed to Address Fentanyl Addiction - RAND",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjBIckpjM1lpVWlOUDJ2MkY2dWJLanpmX0h4MVVHWWM2cHhmVzRlQl9uZ1NmcWt3Qm9Ib3VBN3h2RkdjRVNHcjhRaVVPLXBhdDVoOTREUmcxZnJ6dU04YXNxVXdtY1ltRHA3Zy1hQXFaUHFsaFlqX2lxV1BHUGRlYVE5clp0c2NWSUlhLXdfbFZjZFlYWm5NaDRZcUFYaEV3LTVYRWE3SENiQQ",
+   "id": "d7d57c53fd9a375beade",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "The Growing Reach of Middle East Mediators - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44d1RRVFJiSXA0cHozR3ZKV0cxdG5PV2xDTTZ1bXhtSUFDcnp3aDR1Uk5obWNKaVVvX1o3Y1NTVUpiX2hNejBEWE5peUNPQ2VsS3RsRzQ3TWZaQ2JyNENxMTRmTERaRTBaLU5wWExxWnNrU28",
+   "id": "0416203eddad20d1b407",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-26T16:56+08:00"
+}
