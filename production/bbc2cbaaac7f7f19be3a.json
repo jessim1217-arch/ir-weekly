@@ -1,0 +1,250 @@
+{
+  "batch": "bbc2cbaaac7f7f19be3a",
+  "records": [
+    {
+      "id": "398cef1812e26caac232",
+      "translation": "Putin signs presidential decree calling up 286,000 people for military service",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "af8c560aee833c39e19a",
+      "translation": "俄罗斯与乌克兰的圣诞节休战结束，未有重大袭击的报道",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0f505afdc10008a2f970",
+      "translation": "南非网红、33岁的斯巴赫莱·姆皮萨内被发现死于约翰内斯堡",
+      "topics": []
+    },
+    {
+      "id": "dc48816fdcfcf1337a34",
+      "translation": "沙特流行音乐蓬勃发展，但其发展的原因正当吗？",
+      "topics": []
+    },
+    {
+      "id": "20c4e4e95f61298728d1",
+      "translation": "出生率下降：俄罗斯引发争议的反堕胎运动",
+      "topics": []
+    },
+    {
+      "id": "d4be5b36b281d83aa5bb",
+      "topics": [
+        "国际安全",
+        "科技治理",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0f08f5e2d1c4f2202934",
+      "translation": "特朗普再次威胁伊朗，2027年的战争前景如何？",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b0eb835d44205c43b3f5",
+      "translation": "半岛电视台“强烈谴责”巴基斯坦关闭其伊斯兰堡办事处的举措",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "772e66c1e6940d8cff2e",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ddf7c6a5c866d72757a9",
+      "translation": "尼日利亚圣诞节慈善活动发生踩踏事件，19人死亡",
+      "topics": []
+    },
+    {
+      "id": "903fcbc10f3e03a703ad",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e0de9267dcc44b397e3b",
+      "translation": "Finland says a Russian military aircraft is suspected of violating Finnish airspace",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "8f6fea34d7fa52d3fabf",
+      "translation": "Putin signs presidential decree to conscript 286,000 people",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "70dab00660de7d099a25",
+      "topics": []
+    },
+    {
+      "id": "17ec4fbb34ab4eee5bd4",
+      "translation": "独家：塞尔维亚总统选举领跑者称爆炸原因不明，现在归咎于俄罗斯为时过早",
+      "topics": [
+        "选举政治",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f685b2b84ed59363d255",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "3c91c948db7588943510",
+      "translation": "乌克兰休战让6岁的达维德第一次惊叹于一棵大圣诞树",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d36ddadc5d2528616bed",
+      "translation": "当地媒体报道，印度梅加拉亚邦煤矿爆炸造成至少五名工人死亡",
+      "topics": []
+    },
+    {
+      "id": "5349f531038f9722a93a",
+      "translation": "因担忧美国军事干预，特立尼达和多巴哥从古巴撤回外交官",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "049638934cd82b90c912",
+      "translation": "查尔斯国王在圣诞致辞中警告人工智能的危险",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "ddd4475022e88e702c98",
+      "topics": [
+        "国际安全",
+        "科技治理",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8fd1ead59a79e479ac46",
+      "translation": "巴基斯坦因监管问题关闭半岛电视台伊斯兰堡办事处",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8a664507e969a868f3cc",
+      "translation": "因担忧美国军事干预，特立尼达和多巴哥从古巴撤回外交官",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c56f8475aa9220245536",
+      "translation": "Heavy rainfall on Ecuador's northern coast has left eight people dead",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "普京签署新征兵令",
+      "summary": "俄罗斯总统普京签署征兵总统令，宣布此次征召人数为二十八万六千人。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "398cef1812e26caac232",
+        "8f6fea34d7fa52d3fabf"
+      ]
+    },
+    {
+      "name": "俄乌圣诞休战结束",
+      "summary": "报道指出俄罗斯与乌克兰的圣诞节休战结束，期间未有重大袭击报道。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "af8c560aee833c39e19a"
+      ]
+    },
+    {
+      "name": "伊朗对美方发出警告",
+      "summary": "伊朗方面就可能重启的战争向美国发出警告，相关报道关注科技基础设施风险。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "d4be5b36b281d83aa5bb",
+        "ddd4475022e88e702c98"
+      ]
+    },
+    {
+      "name": "巴基斯坦关闭半岛电视台办事处",
+      "summary": "巴基斯坦以监管问题为由关闭半岛电视台伊斯兰堡办事处，半岛电视台表示强烈谴责。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "b0eb835d44205c43b3f5",
+        "8fd1ead59a79e479ac46"
+      ]
+    },
+    {
+      "name": "芬兰指俄军机涉嫌侵犯领空",
+      "summary": "芬兰方面称俄罗斯军机涉嫌侵犯本国领空，相关指控尚不能据题名认定为事实。",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ],
+      "ids": [
+        "e0de9267dcc44b397e3b"
+      ]
+    },
+    {
+      "name": "特立尼达和多巴哥撤回驻古巴外交官",
+      "summary": "特立尼达和多巴哥因担忧美国可能实施军事干预而从古巴撤回外交官。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "5349f531038f9722a93a",
+        "8a664507e969a868f3cc"
+      ]
+    },
+    {
+      "name": "英国国王圣诞致辞谈人工智能风险",
+      "summary": "英国国王查尔斯在圣诞致辞中警告人工智能的危险，公开表达对其风险的担忧。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "049638934cd82b90c912"
+      ]
+    }
+  ]
+}
