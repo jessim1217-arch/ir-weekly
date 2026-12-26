@@ -1,0 +1,212 @@
+{
+  "batch": "ee2bf8b55f858c3c6e73",
+  "records": [
+    {
+      "id": "80a92f2e2bcdfc53b984",
+      "translation": "Death Toll from Mudslide Disaster on Peruvian Highway Rises to 64",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "7bf598a31e587af3d1ef",
+      "translation": "France’s La Banque Postale Fined €6.5 Million over Insurance Contract Violations",
+      "topics": []
+    },
+    {
+      "id": "96905dc60801d73f8c4f",
+      "translation": "Canada’s Deficit in First Seven Months of Current Fiscal Year Falls About 40% Year on Year",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "7376c98e4fb43c23de88",
+      "translation": "2026 Police–Community Dialogue Successfully Held in Dubai",
+      "topics": []
+    },
+    {
+      "id": "4f376a4aae361cc8530d",
+      "translation": "International Observation: ‘Rebalancing’ Becomes a Keyword for Examining China–Germany Relations",
+      "topics": [
+        "大国关系",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "7483757876557a106398",
+      "translation": "Two Ski Resorts, Twice the Fun! Korean Women Enjoy Winter Sports in Jilin",
+      "topics": []
+    },
+    {
+      "id": "477f28ad6721f95cbfba",
+      "translation": "International Symposium on ‘Millennial Silk Road and Good-Neighborly Friendship: Building a China–Kazakhstan Community with a Shared Future from a Historical Perspective’ Held in Xi’an",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ffd07911f3c462babd35",
+      "translation": "Launch Ceremony in Beijing for ‘Database of Chinese Communist Party History Archives and Documents Held in Japan,’ Jointly Developed by the Information and Documentation Center of the Institute of Party History and Literature of the CPC Central Committee and Communication University of China",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "00e73b3cc826a52e884d",
+      "translation": "Discovering China Through Taste, Connecting Hometowns Through Chinese",
+      "topics": []
+    },
+    {
+      "id": "b0d4732f626fe23264ef",
+      "translation": "First Stop: Encountering ‘Journey to the West’ at Changchun Zoological and Botanical Park",
+      "topics": []
+    },
+    {
+      "id": "8ef0f91dba7a46533201",
+      "translation": "Heyin: Advancing Prudently and Acting as a ‘Stable Anchor’ for Global Economic Growth",
+      "topics": [
+        "全球治理",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "cc402e224d330ec3fac7",
+      "translation": "As War Drags On, the Middle East Seeks Greater Strategic Autonomy",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "705a1a3326e649c0784b",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "287c844469be3c419ff6",
+      "translation": "To Understand China, First Get Closer to China",
+      "topics": []
+    },
+    {
+      "id": "96cdec13a13b137af405",
+      "translation": "China’s Calling Card on the China–Laos Railway",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "5e5e0cd31f222f528efe",
+      "translation": "Global Hotspot: Young People Are Taking Part in Understanding China",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ef6ce14ec4c6922b7996",
+      "translation": "An Avocado Bears Witness to Mutual Benefit and Win-Win Cooperation Between China and Kenya",
+      "topics": [
+        "国际贸易",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "839ea09db3eaada4c907",
+      "translation": "Head-of-State Diplomacy Leads a New Stage in Constructive and Strategically Stable China–US Relations",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "99f8f23de7fbca21e43f",
+      "translation": "International Perspective: Africa Takes Multiple Measures to Address Energy Shortages",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "4ec3f52f504a31ca9144",
+      "translation": "Japan’s Fiscal 2027 Defense Budget Reaches a Record 13 Trillion Yen",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "6473b3f69c14e1015d4d",
+      "translation": "Russia Expands Entry Ban List in Response to EU Sanctions",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ]
+    },
+    {
+      "id": "db719bc977a2a873345f",
+      "translation": "Strong Protest Lodged with Japan over Verdict in Kota Murata Case",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "86b2ee8d6552fabbd510",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "4b3f821bbfb719e0d2a3",
+      "translation": "European Christmas Consumption Under Pressure as Economic Recovery Faces Multiple Challenges",
+      "topics": [
+        "金融与投资"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中哈国际研讨会在西安召开",
+      "summary": "以历史视角讨论中哈命运共同体建设的国际研讨会在西安召开，主题涉及丝路与睦邻友好。",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ],
+      "ids": [
+        "477f28ad6721f95cbfba"
+      ]
+    },
+    {
+      "name": "日本新财年防卫预算创新高",
+      "summary": "日本二零二七财年防卫预算达到十三万亿日元，报道指出这一规模创下新高。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "4ec3f52f504a31ca9144"
+      ]
+    },
+    {
+      "name": "俄方回应欧盟制裁",
+      "summary": "俄罗斯宣布扩大禁止入境人员名单，以此回应欧盟针对俄罗斯实施的制裁。",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ],
+      "ids": [
+        "6473b3f69c14e1015d4d"
+      ]
+    },
+    {
+      "name": "日方判决结果引发抗议",
+      "summary": "报道指有关方面就村田晃大案件的判决结果向日方提出强烈抗议，争议涉及外交关系。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "db719bc977a2a873345f"
+      ]
+    }
+  ]
+}
