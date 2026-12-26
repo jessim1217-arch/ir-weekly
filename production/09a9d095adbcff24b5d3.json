@@ -1,0 +1,107 @@
+{
+  "batch": "09a9d095adbcff24b5d3",
+  "records": [
+    {
+      "id": "42d65914dc5a4079dcdf",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "政体与民主化"
+      ],
+      "methods": [],
+      "regions": [
+        "亚洲",
+        "非洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "a1dc1bba63ff8335ca92",
+      "topics": [
+        "太空治理",
+        "全球治理",
+        "海洋治理"
+      ],
+      "concepts": [
+        "国际合作"
+      ],
+      "methods": [
+        "形式模型=game-theoretic design"
+      ],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "594e48239dc4263e8045",
+      "topics": [
+        "性别政治",
+        "冲突与和平"
+      ],
+      "concepts": [
+        "种族与性别"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "a1f86482aced840fec1a",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ],
+      "concepts": [
+        "战略竞争",
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "9ec08269e4662172afc1",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东",
+        "欧洲",
+        "俄罗斯与高加索"
+      ],
+      "countries": [
+        "IR=Iran",
+        "TR=Turkey",
+        "RU=Russia",
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "1e841ff84a5d2a9760ff",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ],
+      "concepts": [
+        "国际规范"
+      ],
+      "methods": [],
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "VN=Viet Nam"
+      ],
+      "kind": 0
+    }
+  ]
+}
