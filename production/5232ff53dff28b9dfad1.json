@@ -1,0 +1,60 @@
+{
+  "batch": "5232ff53dff28b9dfad1",
+  "records": [
+    {
+      "id": "264fa6a9d6f4d8ea8a69",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/tianjin-cosmopolis/9780231192019/",
+      "date": "2025-07-08",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "天津国际都会：全球化的另一种历史",
+      "summary": "作者从义和团运动后天津的多国临时行政体制出发，考察帝国列强的合作与竞争如何同地方社会互动。通过城市规划、公共卫生、商业交换和行政改革等领域的历史研究，本书揭示殖民扩张与国际化之间的张力，提出理解二十世纪初帝国全球化的地方视角。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "bf47c4f21e87ce92e71f",
+      "status": "unavailable"
+    },
+    {
+      "id": "7554c6cdf1f0eb2f017f",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300281439/the-business-of-killing-indians/",
+      "date": "2025-03-18",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "杀戮印第安人的生意：剥头皮战争与北美的暴力征服",
+      "summary": "本书从十七世纪中叶到十九世纪后期的北美殖民史入手，考察殖民行政机构、国家财政资源与私人逐利动机之间的关系。作者指出，官方支持的暴力削弱了原住民社会的力量，造成了严重的人口损失及被迫迁徙，并讨论其在殖民征服过程中的政治经济作用。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "ea9833323024c0b6f954",
+      "status": "unavailable"
+    },
+    {
+      "id": "3be1555b49cf7be0e154",
+      "status": "unavailable"
+    },
+    {
+      "id": "afdf39e03fac74a34211",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/the-development-of-military-history-in-britain/502C907D4F646034C900B56E62CAFA63",
+      "date": "2026-09-22",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "英国军事史学的发展：1815—1914年的战争书写与研究",
+      "summary": "作者利用英国军队教育资料、大学课程及面向公众的通俗史著，追溯十九世纪英国军事史学如何形成并走向分化。研究考察这一学科在军官教育与学术机构中的地位，以及军事历史书写如何影响公众对战争、陆军和帝国的认识，揭示知识生产与帝国治理的关联。",
+      "basis": "出版社书介"
+    }
+  ]
+}
