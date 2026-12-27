@@ -1,0 +1,252 @@
+{
+  "batch": "be55aa19ded5837964dd",
+  "records": [
+    {
+      "id": "fa80455df3a9b498a8ea",
+      "translation": "Japanese public opinion opposes increased defense spending amid concerns over the economy and livelihoods",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "a101205b1e0cd21ca675",
+      "translation": "The faster the world develops, the more it needs a long-term perspective",
+      "topics": []
+    },
+    {
+      "id": "9dcda34446baf0b5134f",
+      "translation": "British media: Global public opinion is shifting in China's favor",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d59fdf7a1114b882ffc0",
+      "translation": "Russian Defense Ministry: Russia launches a Soyuz-2.1b carrier rocket",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "302362d94c5384420028",
+      "translation": "Three dangerous shifts in Japan's revised three security documents (Global Hot Topics)",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "e1946f73a3d971898cef",
+      "translation": "Japan's fiscal 2027 defense budget hits another record high as demonstrators protest military expansion",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "dddc4619e17356ad092c",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8a8b0da7737d915acc95",
+      "translation": "《爱情盲选》南非版引发关于支付彩礼的争论",
+      "topics": []
+    },
+    {
+      "id": "77ca2d517b2697f17e4a",
+      "translation": "布鲁斯·威利斯的妻子呼吁美国建立失智症登记系统",
+      "topics": []
+    },
+    {
+      "id": "3398a07a31f7661730d3",
+      "translation": "经济困境加深，绰号“T-Pain”的尼日利亚总统寻求连任",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "166e31dd7e3b6f25ac49",
+      "translation": "中国希望加强托育服务以应对迫在眉睫的人口危机",
+      "topics": []
+    },
+    {
+      "id": "d767b71aee27bdb06a33",
+      "translation": "巴基斯坦禁止半岛电视台在该国运营，此举被指“损害新闻自由”",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3500d17df3b53d3019a9",
+      "translation": "事实核查：2026年你是否被这些疯传的虚假信息骗过？",
+      "topics": []
+    },
+    {
+      "id": "a38f6f47ea24747a2da3",
+      "translation": "朝鲜领导人金正恩开设滑雪度假村以推动旅游业发展",
+      "topics": []
+    },
+    {
+      "id": "dd28e58d65ff0bafb2c8",
+      "translation": "极右翼执政：欧洲各政党与德国选择党有何异同？",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "0e3d8cace9b87bd39ae5",
+      "translation": "刚果民主共和国：埃博拉疫情死亡人数超过7000人",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "5f4efe61cb8b3b68f5cd",
+      "translation": "苏丹：敌对军队在埃塞俄比亚边境附近发生冲突，双方均声称获胜",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fd96856e0b8512d48674",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "197ed316a10fcde40bf7",
+      "translation": "塞尔维亚即将举行关键总统选举，有何看点？",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "d2e450c554babb4ce337",
+      "translation": "伊朗支持的武装人员发出威胁，伊拉克加强巴格达全城安保",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "62ad8e62fa5edc1fbaed",
+      "translation": "美国威胁古巴，可能出现哪些情形？",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "cb16d1c37bc350c510be",
+      "translation": "刚果民主共和国埃博拉疫情死亡人数超过7000人",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "065a57bcdaacbb583e23",
+      "translation": "致命抗议活动持续之际，被罢黜的总理谢赫·哈西娜誓言返回孟加拉国",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "1c069ae91b76eb982a68",
+      "translation": "苏丹与埃塞俄比亚边境发生了什么？",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "日本防卫预算创新高引发抗议",
+      "summary": "日本2027财年防卫预算再次创下新高；日本民众举行集会抗议军事扩张，担忧增加预算影响经济民生。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "fa80455df3a9b498a8ea",
+        "e1946f73a3d971898cef"
+      ]
+    },
+    {
+      "name": "芬兰指责俄罗斯侵犯领空",
+      "summary": "据英国广播公司报道，芬兰指责俄罗斯再次侵犯其领空，相关指控尚待进一步核实。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "dddc4619e17356ad092c"
+      ]
+    },
+    {
+      "name": "巴基斯坦禁止半岛电视台运营",
+      "summary": "据《卫报》报道，巴基斯坦禁止半岛电视台在该国运营，此举引发有关新闻自由的批评。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "d767b71aee27bdb06a33"
+      ]
+    },
+    {
+      "name": "苏丹冲突引发边境局势担忧",
+      "summary": "据德国之声报道，苏丹敌对军队发生冲突，双方均宣称取得胜利，战事结果尚不明确。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "5f4efe61cb8b3b68f5cd"
+      ]
+    },
+    {
+      "name": "塞尔维亚即将举行总统选举",
+      "summary": "半岛电视台报道，塞尔维亚即将举行一场关键的总统选举，相关政治走向受到关注。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "197ed316a10fcde40bf7"
+      ]
+    },
+    {
+      "name": "伊拉克加强首都安全措施",
+      "summary": "半岛电视台报道，伊拉克在受到伊朗支持的武装人员威胁后加强了首都的安全措施。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "d2e450c554babb4ce337"
+      ]
+    },
+    {
+      "name": "刚果民主共和国埃博拉疫情持续",
+      "summary": "德国之声和半岛电视台报道，刚果民主共和国埃博拉疫情死亡人数已超过七千人。",
+      "topics": [
+        "全球治理"
+      ],
+      "ids": [
+        "0e3d8cace9b87bd39ae5",
+        "cb16d1c37bc350c510be"
+      ]
+    },
+    {
+      "name": "哈西娜表示将返回孟加拉国",
+      "summary": "据半岛电视台报道，在孟加拉国发生致命抗议活动之际，被罢黜的前总理谢赫·哈西娜誓言回国。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "065a57bcdaacbb583e23"
+      ]
+    }
+  ]
+}
