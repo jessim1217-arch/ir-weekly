@@ -1,0 +1,256 @@
+{
+  "batch": "717d60b3f7a6b98c1de8",
+  "records": [
+    {
+      "id": "f5264d2ad0ffb2a7298e",
+      "translation": "在深圳电子市场，中国梦与美国的烦恼",
+      "topics": [
+        "科技治理",
+        "经济安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "f4a92f43a36a46845b19",
+      "translation": "塞尔维亚新政府会挑战俄罗斯吗？",
+      "topics": [
+        "外交政策",
+        "选举政治"
+      ]
+    },
+    {
+      "id": "4748a2bd2bbb060bcf61",
+      "translation": "教宗利奥有时仍只是鲍勃·普雷沃斯特",
+      "topics": []
+    },
+    {
+      "id": "272d3cf11f47f13fb428",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "171f9df19b29b79713c8",
+      "translation": "塞尔维亚在致命工厂爆炸事故后举行总统选举",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "145676a9b24e1fe01973",
+      "translation": "日本北海道一座城镇发生火灾，至少两人死亡",
+      "topics": []
+    },
+    {
+      "id": "efaf587fec0f1fff7479",
+      "translation": "尼日利亚两天内发生第二起圣诞节踩踏事故，至少20人死亡",
+      "topics": []
+    },
+    {
+      "id": "706221407fff100d90de",
+      "translation": "Modi recalls excitedly: Trump kept staring at me at the time, and I was really confident",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "2f7f7192fc43689299f0",
+      "translation": "Ice and snow showcase new vitality in China's consumer market",
+      "topics": []
+    },
+    {
+      "id": "fe56de364e41b9c6877d",
+      "translation": "A cultural exchange delegation from China's Xinjiang visits Uzbekistan",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cb89d8533af485b961b1",
+      "translation": "South Korea initiates the nuclear-powered submarine construction process",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "61956acb618c503429e4",
+      "translation": "Reporter's notes | The hospital ship that connects China and Kenya in friendship",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "c2fe9d5c779bccd1ea21",
+      "translation": "President Xi Jinping opens a new chapter in friendship between the Chinese people and peoples of other countries",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "eaf3c24054c4cb56ad7b",
+      "translation": "Japan's defense budget surges, making its military expansion course ever clearer",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "95d807f46d44fe3d4a02",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "5720769d31707a79915f",
+      "translation": "U.S. Federal Aviation Administration imposes restrictions on flights to Miami",
+      "topics": []
+    },
+    {
+      "id": "e3305c598dc1007e1b4f",
+      "topics": [
+        "国际安全",
+        "经济安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "57dea3ebefd40cd58f6a",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d4c5eb5a86b8817c57ed",
+      "translation": "U.S. embassy faces threats as Iraq tightens security in its capital",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9970ad06b7dbe24ec0de",
+      "translation": "Heavy snowfall in many parts of Japan causes numerous flight cancellations and train suspensions",
+      "topics": []
+    },
+    {
+      "id": "0deb1e9b78dc9986e7de",
+      "translation": "We asked various AI systems to review the year's biggest news stories; the results are hard to describe... and some AI even played dirty",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "7f0c4e89206a3fcb4c4c",
+      "translation": "Bessent mocks Iran, which responds: You should be called the 'Secretary of Debt'",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "aaef01bc3990de0d1c61",
+      "translation": "Ministry of Finance: Greater emphasis will be placed next year on investing in people and improving their well-being",
+      "topics": []
+    },
+    {
+      "id": "8dbe7a9fa95906c4fbc9",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "塞尔维亚举行总统选举",
+      "summary": "据报道，塞尔维亚在发生造成伤亡的工厂爆炸事故后，举行总统选举。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "171f9df19b29b79713c8"
+      ]
+    },
+    {
+      "name": "中国新疆文化交流团访问乌兹别克斯坦",
+      "summary": "人民网报道，中国新疆文化交流团访问乌兹别克斯坦，开展文化交流。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "fe56de364e41b9c6877d"
+      ]
+    },
+    {
+      "name": "韩国启动核潜艇建造程序",
+      "summary": "据人民网报道，韩国启动核潜艇建造程序，涉及其海上防务政策的发展。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "cb89d8533af485b961b1"
+      ]
+    },
+    {
+      "name": "日本防卫预算增加",
+      "summary": "新华社报道，日本的防卫预算大幅增长，报道认为日本扩军政策方向愈加明确。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "eaf3c24054c4cb56ad7b"
+      ]
+    },
+    {
+      "name": "伊朗称霍尔木兹海峡发生海上安全事件",
+      "summary": "据新华社报道，伊朗称霍尔木兹海峡发生一起涉及多艘油轮的海上安全事件。",
+      "topics": [
+        "国际安全",
+        "经济安全"
+      ],
+      "ids": [
+        "e3305c598dc1007e1b4f"
+      ]
+    },
+    {
+      "name": "伊拉克加强首都安全保障",
+      "summary": "新华社报道，美国驻伊拉克大使馆受到威胁，伊拉克方面因此加强了首都的安全保障。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "d4c5eb5a86b8817c57ed"
+      ]
+    },
+    {
+      "name": "以色列与黎巴嫩真主党冲突持续",
+      "summary": "据福克斯新闻报道，以色列军方对黎巴嫩真主党采取军事行动，双方冲突持续。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "272d3cf11f47f13fb428"
+      ]
+    },
+    {
+      "name": "俄罗斯称挫败乌方袭击图谋",
+      "summary": "据观察者网报道，俄罗斯方面称挫败了一起由乌方策划的袭击图谋，并拘留了相关嫌疑人。",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ],
+      "ids": [
+        "8dbe7a9fa95906c4fbc9"
+      ]
+    }
+  ]
+}
