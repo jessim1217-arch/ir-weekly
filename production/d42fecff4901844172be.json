@@ -1,0 +1,248 @@
+{
+  "batch": "d42fecff4901844172be",
+  "records": [
+    {
+      "id": "d017d42feebd54a3c6ad",
+      "translation": "Global media focus | US chip export control bill threatens global supply chain stability",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "861fb1a354f9b3a708a9",
+      "translation": "Global media focus | Foreign media discuss how China is gaining the 'key' to the global robotics race",
+      "topics": [
+        "前沿科技治理",
+        "科技治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "a5b39ebce564d842599a",
+      "translation": "Japan's cucumber prices soar to record highs; industry insiders say first such occurrence in 40 years",
+      "topics": []
+    },
+    {
+      "id": "46781011e9df164ced77",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "cea5918d5e519d46e914",
+      "translation": "Thailand's Sakon Nakhon Province holds Christmas star lantern parade, attracting visitors from around the world",
+      "topics": []
+    },
+    {
+      "id": "a098f605d9680516ba58",
+      "translation": "Japan's defence budget reaches a record high for the 15th consecutive year, exposing its 'remilitarisation' ambitions",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b7e1b8528c22cb592dae",
+      "translation": "Seventh 'Musashino Peace and War Exhibition' held as Japanese citizens call for facing history",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e7b7089f310d3a8a992f",
+      "translation": "Interview | Arms expansion will only make Japan less secure: Interview with Sophia University Professor Koichi Nakano",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "17b2a4e65194eb852596",
+      "translation": "International commentary | So-called 'trade imbalances' cannot be blamed on China",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "5917ba81044a925145b8",
+      "translation": "Year in words and images · 2026 | Foreigners feel at home through their bonds with China",
+      "topics": []
+    },
+    {
+      "id": "ac25d153fdee8fb5abea",
+      "translation": "'Providing important guidance for building an efficient and inclusive international energy supply system' — President Xi Jinping's important speech at the G20 Leaders' Summit continues to inspire enthusiastic international responses (II)",
+      "topics": [
+        "全球治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "5fe6e71cadfdf86d03dd",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "79adb08f0ef6beef6e03",
+      "translation": "Dispatch | The 'weight' of a ticket on Malaysia's East Coast Rail Link",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "dd5a16077ca256083c5d",
+      "translation": "South Korea launches nuclear submarine construction process",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "c13291d4ec8f87865bf3",
+      "translation": "Japan's government service platform suffers another intrusion, with information on around 300,000 people potentially leaked",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "8c220fbd0a63d5d2eafb",
+      "translation": "Year-end report | 2026: The world economy advances under pressure amid changing circumstances",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "593e720c31a983df844a",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "08108d8aea9b8ba3b091",
+      "translation": "《哈利·波特》粉丝和评论家对新电视剧作出评价",
+      "topics": []
+    },
+    {
+      "id": "5e9863f885239f941ebe",
+      "translation": "半岛电视台被禁止在巴基斯坦运营",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "02ffb96914646efa1d11",
+      "translation": "巴西南部养老院火灾造成至少14名老人死亡",
+      "topics": []
+    },
+    {
+      "id": "da03b59af446c769e599",
+      "translation": "日本防卫大臣承认在士兵死亡事件中存在沟通失误",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "67a93a12c62b09188978",
+      "translation": "蟑螂、网络迷因与板球：2026年印度人都在谈论什么",
+      "topics": []
+    },
+    {
+      "id": "d9bb0ece61434f557ab0",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "01d3f0f960eb61235e36",
+      "translation": "巴西养老院火灾造成至少14人死亡",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "美国芯片出口管制法案引发关注",
+      "summary": "中国新闻网转述全球媒体观点，认为美国涉及芯片出口管制的法案对全球供应链稳定构成威胁。",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ],
+      "ids": [
+        "d017d42feebd54a3c6ad"
+      ]
+    },
+    {
+      "name": "胡塞武装方面称也门遭沙特空袭",
+      "summary": "据中国新闻网报道，胡塞武装旗下媒体称也门遭沙特空袭，该说法来自冲突一方。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "46781011e9df164ced77"
+      ]
+    },
+    {
+      "name": "日本扩大防卫预算引发质疑",
+      "summary": "据中国新闻网报道，日本防卫预算连续十五年创新高，日本学者中野晃一对军备扩张的安全影响提出批评。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "a098f605d9680516ba58",
+        "e7b7089f310d3a8a992f"
+      ]
+    },
+    {
+      "name": "韩国启动核潜艇建造程序",
+      "summary": "据新华社报道，韩国已启动核潜艇建造程序，这一消息涉及其国防发展政策。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "dd5a16077ca256083c5d"
+      ]
+    },
+    {
+      "name": "日本政务平台遭入侵",
+      "summary": "据新华社报道，日本政务平台再次遭到入侵，约三十万人信息可能外泄。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "c13291d4ec8f87865bf3"
+      ]
+    },
+    {
+      "name": "乍得军方称博科圣地发动袭击",
+      "summary": "据英国广播公司及《卫报》报道，乍得军方称博科圣地发动袭击，涉及当地恐怖主义暴力与安全局势。",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ],
+      "ids": [
+        "593e720c31a983df844a",
+        "d9bb0ece61434f557ab0"
+      ]
+    },
+    {
+      "name": "巴基斯坦禁止半岛电视台运营",
+      "summary": "据英国广播公司报道，半岛电视台被禁止在巴基斯坦境内运营，该消息涉及跨境媒体活动。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "5e9863f885239f941ebe"
+      ]
+    }
+  ]
+}
