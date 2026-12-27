@@ -1,0 +1,150 @@
+{
+  "batch": "eb6d08e8ded842db9f58",
+  "records": [
+    {
+      "id": "046140367fd563835478",
+      "translation": "良言",
+      "topics": []
+    },
+    {
+      "id": "ad2929f4fb6c0f46fb00",
+      "translation": "2026年度精选：加拿大篇",
+      "topics": []
+    },
+    {
+      "id": "416c0acf195b8200c6ac",
+      "translation": "为扩张帝国，鲁比奥和特朗普将历史视为强者的胜利",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9e07703534434c9a059c",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "06df75229c44e59f635d",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "d8175e5cf03a3ac33718",
+      "translation": "刚果民主共和国埃博拉疫情死亡人数超过7000人",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "a1cbcab0604fa4fd7325",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "dcb3dd9d5f53977a22cf",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "aece891aa624fcd3274f",
+      "translation": "今后你需要更加频繁地更新手机",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "ebbc41519463fde434dc",
+      "translation": "社交媒体正经历自己的“大烟草时刻”",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "33998908b1365ec9c284",
+      "translation": "她曾帮助降低乌干达孕产妇死亡率，随后气候变化来袭",
+      "topics": [
+        "气候与环境",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "5c67011c6b8a0f621a48",
+      "translation": "A real-life 'Yes, Minister': One person earns handsomely from seven side jobs, as over a hundred British MPs rake in £8.3 million",
+      "topics": []
+    },
+    {
+      "id": "a161299ea9c19848c2ca",
+      "translation": "CICC Capital cuts the price by 73% to offload a 10-billion private equity burden, with no buyer from April Fools' Day through Christmas",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "8320b771970f6a4b6ad3",
+      "translation": "Ignoring the 'unanimous opposition' of China, Europe and Japan, Trump is set to sign",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "5d6bf3257b584068cdec",
+      "translation": "Michael Hudson and Radhika Desai: The United States is in fact a centrally planned economy, but Wall Street is at the controls",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "美国与古巴紧张局势持续",
+      "summary": "福克斯新闻报道，美国与古巴之间的紧张局势引发外界对军事冲突风险的担忧。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "9e07703534434c9a059c"
+      ]
+    },
+    {
+      "name": "俄乌停火局势引发关注",
+      "summary": "福克斯新闻和美国广播公司报道，俄罗斯与乌克兰之间的冲突仍在持续，停火进程面临挑战。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "06df75229c44e59f635d",
+        "a1cbcab0604fa4fd7325"
+      ]
+    },
+    {
+      "name": "刚果民主共和国埃博拉疫情持续",
+      "summary": "据美国广播公司报道，刚果民主共和国埃博拉疫情的累计死亡人数已超过七千人。",
+      "topics": [
+        "全球治理"
+      ],
+      "ids": [
+        "d8175e5cf03a3ac33718"
+      ]
+    },
+    {
+      "name": "乍得发生博科圣地相关暴力事件",
+      "summary": "据美国广播公司报道，乍得发生博科圣地袭击事件，该国安全局势受到影响。",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ],
+      "ids": [
+        "dcb3dd9d5f53977a22cf"
+      ]
+    }
+  ]
+}
