@@ -1,0 +1,68 @@
+{
+  "batch": "cf0dd66e05409a19d782",
+  "records": [
+    {
+      "id": "c11f66607fe32a2ec350",
+      "status": "unavailable"
+    },
+    {
+      "id": "cbbb5b52ad1360d2a0bc",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/highereducation/books/international-relations-of-the-middle-east/58C48108F9EF2F5DBE33D1CE9E9BD18D",
+      "date": "2026-09-23",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "中东国际关系：理论与案例研究",
+      "summary": "本书以中东国家及区域政治中的具体问题检验国际关系理论的解释力。各章将现实主义、自由主义等主流理论与历史社会学、建构主义、女性主义等批判性视角联系起来，讨论不同框架对理解该地区冲突、外交政策与身份认同的贡献及局限。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "62186a557f29bf13cb87",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63395",
+      "date": "2026-09-21",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "打造新教盟友：冷战如何将韩国重塑为基督教蓬勃发展的国度",
+      "summary": "作者结合档案研究，探讨韩国在冷战中获得新教兴盛声誉的历史过程。美国传教组织、宗教援助机构和韩国教会通过农业改革、医疗与家庭救助等活动建立跨国合作。作者指出，反共联盟及其对外表述塑造了韩国基督教的国际形象，也伴随着不平等的权力关系。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "2f9b58cc6e99849073c1",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111215228/html",
+      "date": "2026-07-20",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "现代西方战争中的种族与性别",
+      "summary": "修订版以十九世纪至二十一世纪的历史案例讨论战争与社会身份的互动，扩充两次世界大战、冷战及后殖民时期的相关研究。作者关注种族和性别观念如何塑造军事组织，并考察冲突如何反过来改变社会认同，纳入此前西方军事史研究较少关注的群体经验。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "38ce0ed04aba6b0a0fe8",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691248646/haunted-by-the-civil-war-pdf",
+      "date": "2025-10-28",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "内战的幽影：十九世纪美国的文化见证",
+      "summary": "本书把十九世纪的文学作品、绘画以及报刊图像置于美国内战与民主观念的历史中进行解读。作者关注种族与性别排斥、奴隶制及公民权利等问题如何在文化表达中持续显现，并由此解释内战记忆对美国民主想象和当代公共争议的长期影响。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a285f4b0a036e79eee1e",
+      "status": "unavailable"
+    }
+  ]
+}
