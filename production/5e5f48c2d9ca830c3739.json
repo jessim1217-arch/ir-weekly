@@ -1,0 +1,250 @@
+{
+  "batch": "5e5f48c2d9ca830c3739",
+  "records": [
+    {
+      "id": "ab0e56262e355ae73c76",
+      "translation": "Putin signs decree announcing the conscription of 286,000 Russian citizens for military service",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "9d8f6c583b0788514b80",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "edaaf66f9fd5be6d96df",
+      "translation": "Large crowds in Japan rally to criticize problems in the Self-Defense Forces and oppose military expansion and constitutional revision",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "cd88f89d8b2d176b1fd1",
+      "translation": "Cuban president: Cuba will neither surrender nor be caught unprepared",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "4069e786af3fb277e34a",
+      "translation": "Second stop: A stroll through history and modern development",
+      "topics": []
+    },
+    {
+      "id": "1886296c1c505657d53a",
+      "translation": "International observation: A decade of Lancang-Mekong friendship, a shared heart along one river",
+      "topics": [
+        "区域一体化",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "ae965b0f1b82d2477eec",
+      "translation": "International observation | Ten years of Lancang-Mekong cooperation: A practical example of Global South solidarity and self-reliance",
+      "topics": [
+        "区域一体化",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "b567089c9cdbc5767f70",
+      "translation": "Yujian | What does China's successful UNESCO heritage bid for Chinese cuisine really mean?",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "f7249e2b96d95f135b1a",
+      "translation": "Photo exhibition marking the 75th anniversary of Tibet's peaceful liberation opens in Kathmandu",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "91cdd7630d00aa2618fb",
+      "translation": "Chinese-built Saramacca Canal ship lock and sluice rehabilitation project in Suriname completed",
+      "topics": [
+        "发展与援助",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "26739227cb29678c022e",
+      "translation": "First converter transformer for Brazil's northeastern ultra-high-voltage project successfully arrives on site",
+      "topics": [
+        "发展与援助",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "800c3d5e22c308406de0",
+      "translation": "Chinese enterprises are participating more broadly in global development",
+      "topics": [
+        "发展与援助",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "977c604cdbf1812648f4",
+      "translation": "China-Russia youth dialogue held in Moscow",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "2f157792314724bb95e7",
+      "translation": "An Iranian café owner's New Year wish",
+      "topics": []
+    },
+    {
+      "id": "f9e509009400835c84c7",
+      "translation": "The most reliable guardians in white",
+      "topics": []
+    },
+    {
+      "id": "d8f29865f926b03896c8",
+      "translation": "Light and shadow as a bridge: Chinese stories move Polish audiences",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "872d1ee5ee15d64c3f1b",
+      "translation": "Making multilateral cooperation more responsive to real-world needs",
+      "topics": [
+        "全球治理",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "f510d60ec6ed80463aa1",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "bdfed2a7ecae32263847",
+      "translation": "Train rear-end collision in northern Egypt leaves one dead and one injured",
+      "topics": []
+    },
+    {
+      "id": "b34d93797f0083109e0e",
+      "translation": "Over 10,000 people forced to evacuate in Argentina as river levels surge",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "cc524286b62d514ec898",
+      "translation": "Heavy snow in parts of Japan causes widespread flight cancellations and train suspensions",
+      "topics": []
+    },
+    {
+      "id": "dda822db0a71b3663c6c",
+      "translation": "More than 100 dead in Ecuador's latest El Niño-related disasters",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "d96ef3a54205d9a13406",
+      "translation": "China-Russia youth dialogue held in Moscow",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "839a353fcf6891978499",
+      "translation": "An Iranian café owner's New Year wish",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "俄罗斯宣布新一轮征兵",
+      "summary": "据中国新闻网报道，俄罗斯总统普京签署征兵令，宣布征召28.6万俄罗斯公民参军服役。",
+      "topics": [
+        "军事议题"
+      ],
+      "ids": [
+        "ab0e56262e355ae73c76"
+      ]
+    },
+    {
+      "name": "日本民众反对扩军修宪",
+      "summary": "据中国新闻网报道，大批日本民众举行集会，批评自卫队相关问题并反对扩军与修改宪法。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "edaaf66f9fd5be6d96df"
+      ]
+    },
+    {
+      "name": "古巴总统重申国家立场",
+      "summary": "据中国新闻网报道，古巴国家主席表示，古巴不会投降，也不会在面临挑战时措手不及。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "cd88f89d8b2d176b1fd1"
+      ]
+    },
+    {
+      "name": "澜湄合作十周年",
+      "summary": "人民网刊发两篇国际观察文章，回顾澜沧江—湄公河合作十年历程，强调区域合作和全球南方团结。",
+      "topics": [
+        "区域一体化",
+        "发展与援助"
+      ],
+      "ids": [
+        "1886296c1c505657d53a",
+        "ae965b0f1b82d2477eec"
+      ]
+    },
+    {
+      "name": "苏里南运河修复项目竣工",
+      "summary": "据人民网报道，由中国企业承建的苏里南萨拉玛卡运河船闸及水闸修复项目已经竣工。",
+      "topics": [
+        "发展与援助",
+        "金融与投资"
+      ],
+      "ids": [
+        "91cdd7630d00aa2618fb"
+      ]
+    },
+    {
+      "name": "中俄青年对话会举行",
+      "summary": "据人民网和新华网报道，中俄青年对话会在俄罗斯莫斯科举行，涉及两国青年交流。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "977c604cdbf1812648f4",
+        "d96ef3a54205d9a13406"
+      ]
+    },
+    {
+      "name": "南美灾害与气候风险",
+      "summary": "据新华网报道，厄瓜多尔本轮厄尔尼诺相关灾害已造成逾百人死亡，显示灾害影响仍在持续。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "dda822db0a71b3663c6c"
+      ]
+    }
+  ]
+}
