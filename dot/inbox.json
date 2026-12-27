@@ -1,55 +1,6 @@
 {
  "jobs": [
   {
-   "batch": "7fabbe2b67cfa0fb3d6c",
-   "category": "news",
-   "count": 18,
-   "file": "dot/jobs/7fabbe2b67cfa0fb3d6c.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "1f54d4f4cd1d44de9b23",
-   "category": "news",
-   "count": 18,
-   "file": "dot/jobs/1f54d4f4cd1d44de9b23.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "3f6111cb46bd07494eea",
-   "category": "news",
-   "count": 18,
-   "file": "dot/jobs/3f6111cb46bd07494eea.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "5a281a1ee1311754115e",
-   "category": "news",
-   "count": 18,
-   "file": "dot/jobs/5a281a1ee1311754115e.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "e1ce694e2f1ff546eb9e",
-   "category": "news",
-   "count": 18,
-   "file": "dot/jobs/e1ce694e2f1ff546eb9e.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "818c83b8a6328b93ff2f",
-   "category": "news",
-   "count": 6,
-   "file": "dot/jobs/818c83b8a6328b93ff2f.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "0d2c4e7924da97e4a937",
-   "category": "report",
-   "count": 8,
-   "file": "dot/jobs/0d2c4e7924da97e4a937.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
    "batch": "c639b27b0fc076a9aa5a",
    "category": "news",
    "count": 18,
@@ -106,97 +57,6 @@
    "deadline": "2026-12-28T02:30+08:00"
   },
   {
-   "batch": "1d351b7688492e40106e",
-   "category": "academic",
-   "count": 6,
-   "file": "dot/jobs/1d351b7688492e40106e.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "d46b601f837e12f8274f",
-   "category": "academic",
-   "count": 6,
-   "file": "dot/jobs/d46b601f837e12f8274f.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "3ca3c033618020839655",
-   "category": "academic",
-   "count": 6,
-   "file": "dot/jobs/3ca3c033618020839655.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "661ca9fbd6c7ba902af5",
-   "category": "academic",
-   "count": 6,
-   "file": "dot/jobs/661ca9fbd6c7ba902af5.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "d42fecff4901844172be",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/d42fecff4901844172be.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "402ff627208e5a4901a5",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/402ff627208e5a4901a5.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "be55aa19ded5837964dd",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/be55aa19ded5837964dd.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "6e0aca519b555909b7f6",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/6e0aca519b555909b7f6.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "eb6d08e8ded842db9f58",
-   "category": "news",
-   "count": 15,
-   "file": "dot/jobs/eb6d08e8ded842db9f58.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "0b136a5bc68e4209845d",
-   "category": "report",
-   "count": 1,
-   "file": "dot/jobs/0b136a5bc68e4209845d.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "cf0dd66e05409a19d782",
-   "category": "book",
-   "count": 6,
-   "file": "dot/jobs/cf0dd66e05409a19d782.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "5232ff53dff28b9dfad1",
-   "category": "book",
-   "count": 6,
-   "file": "dot/jobs/5232ff53dff28b9dfad1.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
-   "batch": "4aa5e2eed3f96c0ddd6f",
-   "category": "book",
-   "count": 6,
-   "file": "dot/jobs/4aa5e2eed3f96c0ddd6f.json",
-   "deadline": "2026-12-27T14:30+08:00"
-  },
-  {
    "batch": "2ec2daac3e4d7aec516d",
    "category": "academic",
    "count": 6,
@@ -248,20 +108,21 @@
  ],
  "generated": "2026-12-27T17:17+08:00",
  "lastReview": {
-  "time": "2026-12-27T04:28+08:00",
+  "time": "2026-12-27T19:27+08:00",
   "accepted": {
-   "translation": 47,
-   "reportTitle": 6,
-   "study": 30,
-   "topics": 56,
-   "eventReviews": 56
+   "translation": 97,
+   "abstractZh": 24,
+   "topics": 111,
+   "eventReviews": 111,
+   "bookDeferred": 9,
+   "book": 9
   },
   "needsBackup": {
-   "translation": 64,
-   "privateTranslation": 1
+   "translation": 110
   },
   "needsDotRetry": {
-   "reportTitle": 56
+   "reportTitle": 8,
+   "reportReview": 1
   }
  },
  "abstractBacklog": {

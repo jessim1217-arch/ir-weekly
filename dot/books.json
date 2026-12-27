@@ -565,7 +565,9 @@
   ],
   "date": "2026-11-26",
   "url": "https://www.taylorfrancis.com/books/9781003628644",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03"
  },
  "10.4324/9781003777793": {
   "doi": "10.4324/9781003777793",
@@ -612,7 +614,9 @@
   ],
   "date": "2026-11-25",
   "url": "https://www.taylorfrancis.com/books/9781042027316",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03"
  },
  "10.4324/9781003570509": {
   "doi": "10.4324/9781003570509",
@@ -1039,23 +1043,6 @@
   "attempts": 1,
   "retry": "2026-12-26"
  },
- "10.1515/9783111215228": {
-  "doi": "10.1515/9783111215228",
-  "isbn": [
-   "9783111214474",
-   "9783111215228",
-   "9783111215754"
-  ],
-  "source": "De Gruyter",
-  "title": "Race and Gender in Modern Western Warfare",
-  "author": "Bobby Wintermute, David Ulbrich, D’Ann Campbell",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-06-24",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111215228/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9781503646841": {
   "doi": "10.1515/9781503646841",
   "isbn": [
@@ -1072,23 +1059,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.1515/9783112222874": {
-  "doi": "10.1515/9783112222874",
-  "isbn": [
-   "9783112222966",
-   "9783112222874",
-   "9783112222942"
-  ],
-  "source": "De Gruyter",
-  "title": "Reclaiming Liberal Democracy in the Postfactual Age",
-  "author": "Maximilian Conrad, Saul Newman",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-06-22",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112222874/html",
-  "seen": "2026-12-16"
  },
  "10.1515/9783111436548": {
   "doi": "10.1515/9783111436548",
@@ -1757,21 +1727,6 @@
   "attempts": 1,
   "retry": "2027-01-01"
  },
- "10.1515/9780691248646": {
-  "doi": "10.1515/9780691248646",
-  "isbn": [
-   "9780691248646"
-  ],
-  "source": "Princeton University Press",
-  "title": "Haunted by the Civil War: Cultural Testimony in the Nineteenth-Century United States",
-  "author": "Shirley Samuels",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2025-10-28",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9780691278001": {
   "doi": "10.1515/9780691278001",
   "isbn": [
@@ -1838,7 +1793,9 @@
   ],
   "date": "2025-10-13",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03"
  },
  "10.1515/9781501784156": {
   "doi": "10.1515/9781501784156",
@@ -1853,7 +1810,9 @@
   ],
   "date": "2025-10-13",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03"
  },
  "10.1515/9783112206560": {
   "doi": "10.1515/9783112206560",
@@ -2073,21 +2032,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2027-01-02"
- },
- "10.1515/9780691264363": {
-  "doi": "10.1515/9780691264363",
-  "isbn": [
-   "9780691264363"
-  ],
-  "source": "Princeton University Press",
-  "title": "Rural Versus Urban: The Growing Divide That Threatens Democracy",
-  "author": "Suzanne Mettler, Trevor E. Brown",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-09-23",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.1515/9780691277998": {
   "doi": "10.1515/9780691277998",
@@ -2429,7 +2373,9 @@
   ],
   "date": "2025-06-20",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03"
  },
  "10.1515/9781503643093": {
   "doi": "10.1515/9781503643093",
@@ -2444,7 +2390,10 @@
   ],
   "date": "2025-06-20",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03",
+  "status": "excluded"
  },
  "10.1515/9781503641006": {
   "doi": "10.1515/9781503641006",
@@ -3071,24 +3020,9 @@
   ],
   "date": "2026-09-23",
   "url": "",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009871587": {
-  "doi": "10.1017/9781009871587",
-  "isbn": [
-   "9781009871587",
-   "9781009871594",
-   "9781009871570"
-  ],
-  "source": "Cambridge University Press",
-  "title": "The Development of Military History in Britain: Writing and Studying War, 1815–1914",
-  "author": "Adam Dighton",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-09-22",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009871587/type/book",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03"
  },
  "10.1017/9781009781732": {
   "doi": "10.1017/9781009781732",
@@ -7905,39 +7839,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780197848609.001.0001": {
-  "doi": "10.1093/9780197848609.001.0001",
-  "isbn": [
-   "9780197848579",
-   "9780197848609"
-  ],
-  "source": "Oxford University Press",
-  "title": "Forging Protestant Allies: How the Cold War Recast South Korea as a Landscape of Christian Vitality",
-  "author": "Paul S Cha",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-09-21",
-  "url": "https://academic.oup.com/book/63395",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197917138.001.0001": {
-  "doi": "10.1093/9780197917138.001.0001",
-  "isbn": [
-   "9780197917145",
-   "9780197917138"
-  ],
-  "source": "Oxford University Press",
-  "title": "Gatekeeping Global Health Partnerships: Civil Society in Multistakeholder Global Governance",
-  "author": "Mao Suzuki",
-  "subjects": [
-   "国际关系",
-   "政治学"
-  ],
-  "date": "2026-09-18",
-  "url": "https://academic.oup.com/book/63389",
-  "seen": "2026-12-16"
- },
  "10.1093/oso/9780197841167.001.0001": {
   "doi": "10.1093/oso/9780197841167.001.0001",
   "isbn": [
@@ -12090,21 +11991,6 @@
   "attempts": 1,
   "retry": "2026-12-31"
  },
- "10.7312/sing19200": {
-  "doi": "10.7312/sing19200",
-  "isbn": [
-   "9780231549608"
-  ],
-  "source": "Columbia University Press",
-  "title": "Tianjin Cosmopolis: An Alternative History of Globalization",
-  "author": "Pierre Singaravélou",
-  "subjects": [
-   "国际政治经济学"
-  ],
-  "date": "2025-07-08",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.7312/good22002": {
   "doi": "10.7312/good22002",
   "isbn": [
@@ -12118,7 +12004,9 @@
   ],
   "date": "2025-06-03",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-03"
  },
  "10.7312/lim-21689": {
   "doi": "10.7312/lim-21689",
@@ -12212,8 +12100,8 @@
   "date": "2026-06-16",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-23"
+  "attempts": 2,
+  "retry": "2027-01-03"
  },
  "10.4159/9780674305427": {
   "doi": "10.4159/9780674305427",
@@ -12420,21 +12308,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-26"
- },
- "10.12987/9780300281439": {
-  "doi": "10.12987/9780300281439",
-  "isbn": [
-   "9780300281439"
-  ],
-  "source": "Yale University Press",
-  "title": "The Business of Killing Indians: Scalp Warfare and the Violent Conquest of North America",
-  "author": "William S. Kiser",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2025-05-06",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.12987/yale/9780300273977.001.0001": {
   "doi": "10.12987/yale/9780300273977.001.0001",
