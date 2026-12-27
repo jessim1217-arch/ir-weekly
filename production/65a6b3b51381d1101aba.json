@@ -1,0 +1,234 @@
+{
+  "batch": "65a6b3b51381d1101aba",
+  "records": [
+    {
+      "id": "84045b7cdb032097ebe4",
+      "translation": "Fire at a nursing home in southern Brazil kills 14",
+      "topics": []
+    },
+    {
+      "id": "b0f4d71cfbdfcc342648",
+      "translation": "Kazakhstan advances the internationalization of higher education as the share of Chinese international students continues to rise",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b997f5ac7923ac519dc1",
+      "translation": "Iraq strengthens security in its capital after threats to the US embassy",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "da548bc77798f84325da",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b25ad794f3f3c6ffb02f",
+      "translation": "支持内塔尼亚胡的抗议者与以色列警方发生冲突，31名警员受伤",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "bdd8e42bbaa302747b4f",
+      "translation": "派对人群：尽管经济困顿，尼日利亚人仍想办法享受“狂欢十二月”",
+      "topics": []
+    },
+    {
+      "id": "b46236e9b50e2ef0ce21",
+      "translation": "韩国美食风靡全球，却在本土面临困境",
+      "topics": []
+    },
+    {
+      "id": "b527542db347ba5a6267",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e9e6ac1a457299c4e66e",
+      "translation": "多米尼加共和国扣押运往古巴的燃料货物",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3241c82b259d96e3b87b",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0bc81f2e72128b6ac6c1",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b5549fd98782d96292e0",
+      "translation": "内塔尼亚胡在特拉维夫号召数千人抗议以色列新政府",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "cc32f208ceca3cab48c2",
+      "translation": "欧洲的安全组织如何险些陷入瘫痪",
+      "topics": [
+        "国际安全",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "eaf1b4a6db9f132aaacf",
+      "translation": "波兰和芬兰报告俄罗斯军方再次侵犯领空",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "be7ef09451d47bdc61e7",
+      "translation": "墨西哥宣布在太平洋沿岸附近查获1.2吨可卡因",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "711bfb04db2940a9b3da",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5b02c2680c832e2adeb6",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "dc560676c9524bfbe308",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "8d773f4cf075a20bff47",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "3cc14d98d285a846c4bb",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "43b3d42ebc3729d1f768",
+      "translation": "报道称，养老院在圣诞节发生火灾，14人死亡",
+      "topics": []
+    },
+    {
+      "id": "a26cac13c90bfa7d6d1c",
+      "translation": "多米尼加共和国从驶往古巴的船只上扣押7万加仑柴油",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "91f79ab035099ca52a5d",
+      "translation": "Cuban President says Cuba is fully aware of the potential threat of aggression and will not surrender",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c5386e7089b6f927ce85",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "伊拉克加强首都安保",
+      "summary": "在美国使馆受到威胁后，伊拉克加强首都安保。相关报道指当地安全局势紧张。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "b997f5ac7923ac519dc1",
+        "0bc81f2e72128b6ac6c1"
+      ]
+    },
+    {
+      "name": "多米尼加共和国扣押赴古巴燃料",
+      "summary": "据报道，多米尼加共和国扣押一批原本计划运往古巴的燃料货物，涉及古巴对外能源运输。",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "e9e6ac1a457299c4e66e",
+        "a26cac13c90bfa7d6d1c"
+      ]
+    },
+    {
+      "name": "以色列国内反政府抗议",
+      "summary": "据报道，内塔尼亚胡号召支持者抗议以色列新政府，部分抗议者与警方发生冲突。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "b25ad794f3f3c6ffb02f",
+        "b5549fd98782d96292e0",
+        "dc560676c9524bfbe308"
+      ]
+    },
+    {
+      "name": "波兰和芬兰报告领空遭侵犯",
+      "summary": "波兰和芬兰报告俄罗斯军方再次侵犯两国领空，相关声明反映出两国对地区安全形势的担忧。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "eaf1b4a6db9f132aaacf"
+      ]
+    },
+    {
+      "name": "古巴总统表示不会投降",
+      "summary": "古巴国家主席表示，当局十分清楚潜在的侵略威胁，并公开强调古巴不会投降。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "91f79ab035099ca52a5d",
+        "c5386e7089b6f927ce85"
+      ]
+    }
+  ]
+}
