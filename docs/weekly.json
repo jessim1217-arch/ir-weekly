@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-28T03:02+08:00",
+ "generatedBeijing": "2026-12-28T05:01+08:00",
  "start": "2026-12-22",
  "end": "2026-12-28",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
   "think": 92,
-  "news": 1349
+  "news": 1445
  },
  "published": {
   "cn": 0,
   "en": 15,
   "think": 26,
-  "news": 1192
+  "news": 1288
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-27 22:13",
+ "newsCheck": "2026-12-28 03:26",
  "thinkCheck": "2026-12-27",
  "zeroOrFailedJournals": [
   "国际论坛",
@@ -38,9 +38,9 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 417,
- "missingTitlesAll": 417,
- "missingAcademicAnalysisAll": 6,
+ "pendingTitles": 352,
+ "missingTitlesAll": 352,
+ "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [
@@ -71,20 +71,16 @@
   ],
   "think": [
    [
-    "国际安全",
+    "国内政治与公共政策",
     8
    ],
    [
-    "国内政治与公共政策",
-    6
+    "国际安全",
+    7
    ],
    [
     "外交政策",
     4
-   ],
-   [
-    "冲突与和平",
-    3
    ],
    [
     "金融与投资",
@@ -93,32 +89,36 @@
    [
     "科技治理",
     3
+   ],
+   [
+    "国际秩序与战略",
+    2
    ]
   ],
   "news": [
    [
     "外交政策",
-    246
+    272
    ],
    [
     "国际安全",
-    237
+    261
    ],
    [
     "冲突与和平",
-    158
+    168
    ],
    [
     "军事议题",
-    101
+    110
    ],
    [
     "科技治理",
-    84
+    88
    ],
    [
     "经济安全",
-    71
+    76
    ]
   ]
  },
@@ -207,8 +207,9 @@
    "published": "2026-12-24",
    "indexed": "2026-12-26",
    "topics": [
-    "国际安全",
-    "冲突与和平"
+    "冲突与和平",
+    "国际秩序与战略",
+    "国内政治与公共政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw"
   },
@@ -280,82 +281,78 @@
   },
   {
    "group": "news",
-   "source": "The New York Times",
-   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-   "alternate": "芬兰称被击落物体“可能”是俄罗斯巡航导弹",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
-  },
-  {
-   "group": "news",
-   "source": "中国新闻网",
-   "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
-   "alternate": "Global media focus | US chip export control bill threatens global supply chain stability",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
-   "topics": [
-    "经济安全",
-    "国际贸易",
-    "科技治理"
-   ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml"
-  },
-  {
-   "group": "news",
-   "source": "新华网",
-   "title": "“为建设高效、普惠国际能源供给体系提供重要指引”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（二）",
-   "alternate": "'Providing important guidance for building an efficient and inclusive international energy supply system' — President Xi Jinping's important speech at the G20 Leaders' Summit continues to inspire enthusiastic international responses (II)",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
-   "topics": [
-    "经济安全",
-    "全球治理"
-   ],
-   "url": "https://www.news.cn/world/20261226/a1d81aef05e54be3985e0892e63de6fb/c.html"
-  },
-  {
-   "group": "news",
    "source": "BBC",
-   "title": "Al Jazeera network banned from operating in Pakistan",
-   "alternate": "半岛电视台被禁止在巴基斯坦运营",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
-   "topics": [
-    "外交政策"
-   ],
-   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-   "alternate": "苏丹称埃塞俄比亚通过快速支援部队实施的“侵略”相当于“宣战”",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "alternate": "巴勒斯坦官员告诉英国广播公司，土耳其因担忧以色列暗杀而保护哈马斯领导人",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
    "topics": [
     "国际安全",
     "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"
   },
   {
    "group": "news",
-   "source": "澎湃新闻",
-   "title": "韩国启动核动力潜艇建造程序，李在明称凭借自主技术可建",
-   "alternate": "South Korea launches nuclear-powered submarine construction process; Lee Jae-myung says it can build with its own technology",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
+   "source": "DW",
+   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+   "alternate": "俄罗斯人争购在乌克兰“墓地”上建成的新房",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
    "topics": [
     "国际安全",
-    "军事议题"
+    "冲突与和平"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34792507"
+   "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "alternate": "巴拉圭宣布预期厄尔尼诺洪灾前疏散一座城镇",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "气候与环境"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
+   "alternate": "真主党在贝鲁特机场外举行迄今持续最久的静坐抗议，影响旅客出入",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "冲突与和平"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
+   "alternate": "特朗普政府就据报道马尔代夫禁止庆祝圣诞节一事向美国游客发出警告",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "外交政策"
+   ],
+   "url": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+   "alternate": "Kazakhstan advances the internationalization of higher education as the share of Chinese international students continues to rise",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "外交政策"
+   ],
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml"
   }
  ],
  "books": {

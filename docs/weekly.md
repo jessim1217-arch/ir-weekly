@@ -6,7 +6,7 @@
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 27 | 15 |
 | 智库 | 92 | 26 |
-| 新闻 | 1349 | 1192 |
+| 新闻 | 1445 | 1288 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -28,7 +28,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 8 条、国内政治与公共政策 6 条、外交政策 4 条、冲突与和平 3 条、金融与投资 3 条、科技治理 3 条
+按发表日统计，议题可以重叠。国内政治与公共政策 8 条、国际安全 7 条、外交政策 4 条、金融与投资 3 条、科技治理 3 条、国际秩序与战略 2 条
 
 - [走向衰落，还是固守不退？五年战争后的俄罗斯走向](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw) · Carnegie · 2026-12-24
 - [《迈向安全驾驶》更新：需要多少英里的驾驶里程才能证明自动驾驶汽车的可靠性？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bnY1MnZ5eHR6V0VzMmRaVE95M3g1NXhlZ1RrMVc3aXNLTElHWUlFdWMwYVBCWGlTSUljbmVDVFZYb1Vyc3RvMzd0eUc2bGdsajdBZ202WG5iNDFieVVYNlV1U0ZRc1E) · RAND · 2026-12-23
@@ -39,14 +39,14 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 246 条、国际安全 237 条、冲突与和平 158 条、军事议题 101 条、科技治理 84 条、经济安全 71 条
+按发表日统计，议题可以重叠。外交政策 272 条、国际安全 261 条、冲突与和平 168 条、军事议题 110 条、科技治理 88 条、经济安全 76 条
 
-- [芬兰称被击落物体“可能”是俄罗斯巡航导弹](https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html) · The New York Times · 2026-12-26
-- [全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定](https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml) · 中国新闻网 · 2026-12-26
-- [“为建设高效、普惠国际能源供给体系提供重要指引”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（二）](https://www.news.cn/world/20261226/a1d81aef05e54be3985e0892e63de6fb/c.html) · 新华网 · 2026-12-26
-- [半岛电视台被禁止在巴基斯坦运营](https://www.bbc.co.uk/news/articles/cqz00rxr929lo) · BBC · 2026-12-26
-- [苏丹称埃塞俄比亚通过快速支援部队实施的“侵略”相当于“宣战”](https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of) · Al Jazeera · 2026-12-26
-- [韩国启动核动力潜艇建造程序，李在明称凭借自主技术可建](https://www.thepaper.cn/newsDetail_forward_34792507) · 澎湃新闻 · 2026-12-26
+- [巴勒斯坦官员告诉英国广播公司，土耳其因担忧以色列暗杀而保护哈马斯领导人](https://www.bbc.co.uk/news/articles/crz99gl7dpdzo) · BBC · 2026-12-27
+- [俄罗斯人争购在乌克兰“墓地”上建成的新房](https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176) · DW · 2026-12-27
+- [巴拉圭宣布预期厄尔尼诺洪灾前疏散一座城镇](https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding) · Al Jazeera · 2026-12-27
+- [真主党在贝鲁特机场外举行迄今持续最久的静坐抗议，影响旅客出入](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw) · Reuters · 2026-12-27
+- [特朗普政府就据报道马尔代夫禁止庆祝圣诞节一事向美国游客发出警告](https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives) · Fox News · 2026-12-27
+- [哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升](https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml) · 中国新闻网 · 2026-12-27
 
 ## 学术书籍
 
@@ -54,7 +54,7 @@
 
 ## 数据状态
 
-期刊核对日 2026-12-25，智库核对日 2026-12-27，新闻采集时间 2026-12-27 22:13。
-全库待补译题名 417 条，待分类学术和智库记录 6 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+期刊核对日 2026-12-25，智库核对日 2026-12-27，新闻采集时间 2026-12-28 03:26。
+全库待补译题名 352 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
 原摘要归档：中文 958 篇，外文 2700 篇。外文已译 2015 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
