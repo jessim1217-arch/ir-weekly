@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-27T17:17+08:00",
+ "generatedBeijing": "2026-12-27T19:27+08:00",
  "start": "2026-12-21",
  "end": "2026-12-27",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
   "think": 103,
-  "news": 1415
+  "news": 1512
  },
  "published": {
   "cn": 0,
   "en": 20,
   "think": 45,
-  "news": 1364
+  "news": 1461
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 459,
- "missingTitlesAll": 459,
+ "pendingTitles": 362,
+ "missingTitlesAll": 362,
  "missingAcademicAnalysisAll": 6,
  "topics": {
   "cn": [],
@@ -98,27 +98,27 @@
   "news": [
    [
     "外交政策",
-    291
+    302
    ],
    [
     "国际安全",
-    245
+    269
    ],
    [
     "冲突与和平",
-    180
+    192
    ],
    [
     "军事议题",
-    109
+    123
    ],
    [
     "科技治理",
-    97
+    103
    ],
    [
     "选举政治",
-    77
+    82
    ]
   ]
  },
@@ -280,35 +280,61 @@
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "普京签署总统令征召28.6万人入伍",
-   "alternate": "Putin signs presidential decree calling up 286,000 people for military service",
+   "source": "The New York Times",
+   "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+   "alternate": "芬兰称被击落物体“可能”是俄罗斯巡航导弹",
    "published": "2026-12-26",
    "indexed": "2026-12-26",
    "topics": [
     "国际安全",
     "军事议题"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml"
+   "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+   "alternate": "Global media focus | US chip export control bill threatens global supply chain stability",
+   "published": "2026-12-26",
+   "indexed": "2026-12-26",
+   "topics": [
+    "经济安全",
+    "国际贸易",
+    "科技治理"
+   ],
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "“为建设高效、普惠国际能源供给体系提供重要指引”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（二）",
+   "alternate": "'Providing important guidance for building an efficient and inclusive international energy supply system' — President Xi Jinping's important speech at the G20 Leaders' Summit continues to inspire enthusiastic international responses (II)",
+   "published": "2026-12-26",
+   "indexed": "2026-12-26",
+   "topics": [
+    "经济安全",
+    "全球治理"
+   ],
+   "url": "https://www.news.cn/world/20261226/a1d81aef05e54be3985e0892e63de6fb/c.html"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-   "alternate": "俄罗斯与乌克兰的圣诞节休战结束，未有重大袭击的报道",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "alternate": "半岛电视台被禁止在巴基斯坦运营",
    "published": "2026-12-26",
    "indexed": "2026-12-26",
    "topics": [
-    "国际安全",
-    "冲突与和平"
+    "外交政策"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "alternate": "特朗普再次威胁伊朗，2027年的战争前景如何？",
+   "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+   "alternate": "苏丹称埃塞俄比亚通过快速支援部队实施的“侵略”相当于“宣战”",
    "published": "2026-12-26",
    "indexed": "2026-12-26",
    "topics": [
@@ -316,60 +342,34 @@
     "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
   },
   {
    "group": "news",
    "source": "澎湃新闻",
-   "title": "芬兰称一俄罗斯军机涉嫌侵犯芬领空",
-   "alternate": "Finland says a Russian military aircraft is suspected of violating Finnish airspace",
+   "title": "韩国启动核动力潜艇建造程序，李在明称凭借自主技术可建",
+   "alternate": "South Korea launches nuclear-powered submarine construction process; Lee Jae-myung says it can build with its own technology",
    "published": "2026-12-26",
    "indexed": "2026-12-26",
    "topics": [
     "国际安全",
-    "大国关系"
+    "军事议题"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34790081"
-  },
-  {
-   "group": "news",
-   "source": "Reuters",
-   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-   "alternate": "独家：塞尔维亚总统选举领跑者称爆炸原因不明，现在归咎于俄罗斯为时过早",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
-   "topics": [
-    "外交政策",
-    "选举政治"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3"
-  },
-  {
-   "group": "news",
-   "source": "Associated Press",
-   "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention",
-   "alternate": "因担忧美国军事干预，特立尼达和多巴哥从古巴撤回外交官",
-   "published": "2026-12-26",
-   "indexed": "2026-12-26",
-   "topics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34792507"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 165,
-  "firstIndexed": 67,
+  "total": 174,
+  "firstIndexed": 76,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1762
+  "pending": 1752
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 2700,
-  "translated": 1991,
-  "updated": "2026-12-26T11:17:24Z"
+  "translated": 2015,
+  "updated": "2026-12-27T11:27:26Z"
  },
  "originalAbstracts": {
   "cn": 958,

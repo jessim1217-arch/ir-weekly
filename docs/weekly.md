@@ -6,7 +6,7 @@
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 27 | 20 |
 | 智库 | 103 | 45 |
-| 新闻 | 1415 | 1364 |
+| 新闻 | 1512 | 1461 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -39,22 +39,22 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 291 条、国际安全 245 条、冲突与和平 180 条、军事议题 109 条、科技治理 97 条、选举政治 77 条
+按发表日统计，议题可以重叠。外交政策 302 条、国际安全 269 条、冲突与和平 192 条、军事议题 123 条、科技治理 103 条、选举政治 82 条
 
-- [普京签署总统令征召28.6万人入伍](https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml) · 中国新闻网 · 2026-12-26
-- [俄罗斯与乌克兰的圣诞节休战结束，未有重大袭击的报道](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo) · BBC · 2026-12-26
-- [特朗普再次威胁伊朗，2027年的战争前景如何？](https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027) · Al Jazeera · 2026-12-26
-- [芬兰称一俄罗斯军机涉嫌侵犯芬领空](https://www.thepaper.cn/newsDetail_forward_34790081) · 澎湃新闻 · 2026-12-26
-- [独家：塞尔维亚总统选举领跑者称爆炸原因不明，现在归咎于俄罗斯为时过早](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3) · Reuters · 2026-12-26
-- [因担忧美国军事干预，特立尼达和多巴哥从古巴撤回外交官](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0) · Associated Press · 2026-12-26
+- [芬兰称被击落物体“可能”是俄罗斯巡航导弹](https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html) · The New York Times · 2026-12-26
+- [全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定](https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml) · 中国新闻网 · 2026-12-26
+- [“为建设高效、普惠国际能源供给体系提供重要指引”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（二）](https://www.news.cn/world/20261226/a1d81aef05e54be3985e0892e63de6fb/c.html) · 新华网 · 2026-12-26
+- [半岛电视台被禁止在巴基斯坦运营](https://www.bbc.co.uk/news/articles/cqz00rxr929lo) · BBC · 2026-12-26
+- [苏丹称埃塞俄比亚通过快速支援部队实施的“侵略”相当于“宣战”](https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of) · Al Jazeera · 2026-12-26
+- [韩国启动核动力潜艇建造程序，李在明称凭借自主技术可建](https://www.thepaper.cn/newsDetail_forward_34792507) · 澎湃新闻 · 2026-12-26
 
 ## 学术书籍
 
-已核实 165 本，本周入库 67 本，按出版日计算本周出版 0 本。另有 1762 条候选书目待核。
+已核实 174 本，本周入库 76 本，按出版日计算本周出版 0 本。另有 1752 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-25，智库核对日 2026-12-27，新闻采集时间 2026-12-27 14:51。
-全库待补译题名 459 条，待分类学术和智库记录 6 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 362 条，待分类学术和智库记录 6 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2700 篇。外文已译 1991 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2700 篇。外文已译 2015 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
