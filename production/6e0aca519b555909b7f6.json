@@ -1,0 +1,232 @@
+{
+  "batch": "6e0aca519b555909b7f6",
+  "records": [
+    {
+      "id": "f57c57699ae49dd50763",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "97b9fd23d84a6a390025",
+      "translation": "Court proceedings expose Indian military scandal: An air force major feigned illness to disobey orders during the India–Pakistan conflict",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4a26031648f7dcf0dea6",
+      "translation": "Dai Liting: Can the United States build an 'AI NATO' with a single export control law?",
+      "topics": [
+        "前沿科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "8e1f6951c0f59a7f5714",
+      "translation": "Rafael Che: The US wants Latin America to de-Sinicize but cannot offer any alternative itself",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "bbd2e3049a1a3b98f92f",
+      "translation": "US Federal Aviation Administration imposes restrictions on flights bound for Miami",
+      "topics": []
+    },
+    {
+      "id": "aa416a1ec8f9e0b75d88",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "27ad57d656f1780c5d24",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7fc131739cebe0a0209a",
+      "translation": "Winter storm causes over ten thousand US flights to be canceled or delayed, with snowfall continuing",
+      "topics": []
+    },
+    {
+      "id": "f38b51c07b107154ec90",
+      "translation": "Under the impact of a super El Niño event, more than ten thousand people in Argentina are forced to evacuate as river levels surge",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "d200a18537314f39a2e7",
+      "translation": "Putin signs presidential decree conscripting 286,000 people: What signal does this send?",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f8072a2128d17be7e8dd",
+      "translation": "马尔代夫在禁令引发批评后就圣诞庆祝活动向游客作出安抚",
+      "topics": []
+    },
+    {
+      "id": "86b0791d813057f9ac9c",
+      "translation": "尼日利亚北部圣诞人群踩踏事件造成至少20人死亡，州长称",
+      "topics": []
+    },
+    {
+      "id": "ccf2324686d5e2dc5a58",
+      "translation": "民兵组织发出威胁后，伊拉克全国安全部队进入最高警戒状态",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "6d3bdc9ac23b7fa12d33",
+      "translation": "被罢黜的孟加拉国总理哈西娜重申回国计划，政府不以为然",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "50511c1f2f1b75cf776f",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "913bd148e34cefbb8583",
+      "translation": "真主旅发出威胁后，伊拉克全国安全部队进入最高警戒状态",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8fabaa1d344b3b794598",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ca99b8ccf2445a93cd06",
+      "translation": "埃塞俄比亚称苏丹边境冲突令人担忧，否认支持快速支援部队",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "62c1f618dd40b8ae5d93",
+      "translation": "从沙漠天空到海湾买家：利比亚猎鹰为经济拮据的劳动者提供生计",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "aa715c9974d8fa3774e6",
+      "translation": "印度克什米尔大雪后发生雪崩和落石，造成7人死亡",
+      "topics": []
+    },
+    {
+      "id": "2e5b99be1999cdb2ca0a",
+      "translation": "预计数千人将响应内塔尼亚胡号召，在以色列参加新的反政府集会",
+      "topics": []
+    },
+    {
+      "id": "2d8dd6411b75226ba7b2",
+      "translation": "在俄罗斯，普京战争的人力代价由远离莫斯科的地区承担",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d89934a558b89512f543",
+      "translation": "基督徒已在加沙生活约2000年，他们不知道还能在那里生活多久",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0bebe1cb95153ee4d57f",
+      "translation": "巴基斯坦关闭半岛电视台伊斯兰堡办事处",
+      "topics": [
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美古关系紧张加剧",
+      "summary": "半岛电视台及澎湃新闻报道，美国与古巴之间的紧张局势在特朗普最新威胁之后进一步加剧。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "f57c57699ae49dd50763",
+        "27ad57d656f1780c5d24"
+      ]
+    },
+    {
+      "name": "伊拉克强化全国安全警戒",
+      "summary": "据路透社及澎湃新闻报道，伊拉克政府在受到武装组织威胁后强化国内安全措施。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "aa416a1ec8f9e0b75d88",
+        "ccf2324686d5e2dc5a58",
+        "913bd148e34cefbb8583"
+      ]
+    },
+    {
+      "name": "普京签署征兵总统令",
+      "summary": "澎湃新闻报道，俄罗斯总统普京签署总统令，要求征召二十八点六万人入伍。",
+      "topics": [
+        "军事议题"
+      ],
+      "ids": [
+        "d200a18537314f39a2e7"
+      ]
+    },
+    {
+      "name": "孟加拉国前总理重申回国计划",
+      "summary": "路透社报道，被罢黜的孟加拉国前总理哈西娜再次表明回国意愿，孟加拉国政府对此不以为然。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "6d3bdc9ac23b7fa12d33"
+      ]
+    },
+    {
+      "name": "埃塞俄比亚回应苏丹边境冲突",
+      "summary": "据路透社报道，埃塞俄比亚对苏丹边境冲突表示担忧，并否认支持苏丹快速支援部队。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "ca99b8ccf2445a93cd06"
+      ]
+    },
+    {
+      "name": "巴基斯坦关闭半岛电视台办事处",
+      "summary": "《纽约时报》报道，巴基斯坦政府关闭了半岛电视台在首都伊斯兰堡的办事处。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "0bebe1cb95153ee4d57f"
+      ]
+    }
+  ]
+}
