@@ -1,0 +1,98 @@
+{
+ "batch": "b77268f0307b2ce7d0ee",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+   "url": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
+   "id": "108d1f06014b1531aa2f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+   "url": "https://abcnews.com/International/wireStory/killed-stampede-ahead-french-rapper-tiakolas-concert-cameroon-139193605",
+   "id": "589417255c3950892a78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+   "url": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+   "id": "adba7ed8641288b740ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "id": "57f9132ce2ee255a2d8f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+   "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+   "id": "f03817a703f6c7314af6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Climate Change Is Coming for Your Cup of Coffee",
+   "url": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+   "id": "80c54b656950e8b61fed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "全球核聚变竞赛升温，“清华系”独角兽迈出IPO关键一步",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYXBVUS1EZ2FfcGdEVE5vcVNIVWl1YXZGbkc0ZVRVY2REVmRvcmJYUnlxQkFiSHo0TzFNM0RjZUlHZGcxamJVekJQUWhPZ1ZtR2Z2R2JOVFFDb3V4b2JDZks3WVM",
+   "id": "30f832ad11792f1022b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  }
+ ],
+ "created": "2026-12-28T03:02+08:00"
+}

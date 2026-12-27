@@ -1,0 +1,319 @@
+{
+ "batch": "e3883755ea0bbcde03ad",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+   "id": "47ba185665c008528d1f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml",
+   "id": "f1ed7035623679b89f8d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
+   "id": "aedcefdb041c1cec84e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "尼泊尔一直升机坠毁 机上4人全部遇难",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755620.shtml",
+   "id": "ddf8fc27777bc8a0cad2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "菲律宾西达沃省附近海域发生5.5级地震",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755568.shtml",
+   "id": "3e47f3f0f493b0bf0747",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "黎巴嫩真主党支持者封路示威致贝鲁特机场暂时停航",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755567.shtml",
+   "id": "df33e35c758f773aa03a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧安组织拟定轮值主席国安排 暂免“政治瘫痪”",
+   "url": "https://www.news.cn/world/20261227/723d0dc65cb44a5d81d2807c47ed4364/c.html",
+   "id": "9406f3afc61a7d1aac3a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴各界反对美国对古军事威胁",
+   "url": "https://www.news.cn/world/20261227/fafbdf1ec7334bc59326421c73f0cfa3/c.html",
+   "id": "823ea9ddcb485b67e435",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
+   "id": "0796e1f232c2b9935ef0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+   "id": "08dfe506eec5e9f3d785",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
+   "id": "f84334d106d1b4530178",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+   "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+   "id": "bfc3ca0c257a67c0d07e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+   "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
+   "id": "d864558e5e9ebaa37d7a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
+   "url": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
+   "id": "24fea7f9806f295fddb5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+   "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+   "id": "a83051276f3c087ba1f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+   "id": "2548cb277994ff3fc70e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Serbia votes for president in shadow of factory blasts",
+   "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723",
+   "id": "c9fde23962f03f2271bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682",
+   "id": "1fdd95f005aab0ca35ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Tracking the US warship spotted off Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+   "id": "e10001c8b4fd6f4cfd2a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli forces bombard several areas of southern Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria",
+   "id": "58c2a01e0a0a7e94ed8a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+   "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff",
+   "id": "4b5bd6a1931fe15416d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+   "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable",
+   "id": "e91d69c82742e4e3fdd0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba",
+   "id": "7dbff952cbc210269bda",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+   "id": "ffc0f373519bb28379dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  }
+ ],
+ "created": "2026-12-28T03:02+08:00"
+}

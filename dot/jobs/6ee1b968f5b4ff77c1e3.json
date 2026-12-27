@@ -1,0 +1,108 @@
+{
+ "batch": "6ee1b968f5b4ff77c1e3",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009782210",
+   "source": "Cambridge University Press",
+   "title": "Shaping a Peaceful World: The United States and Post-conflict Diplomacy since 1789",
+   "author": "Kelly M. McFarland, Andrew L. Johns, Brian C. Etheridge",
+   "isbn": [
+    "9781009782210",
+    "9781009782203",
+    "9781009782180"
+   ],
+   "registered": "2026-09-18",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009782210/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "41f72d7ac7cd94530494"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780197841167.001.0001",
+   "source": "Oxford University Press",
+   "title": "The Last Humans: UFOs, Global Security, and the Threat to State Sovereignty",
+   "author": "Alexander Wendt",
+   "isbn": [
+    "9780197841167",
+    "9780197841198"
+   ],
+   "registered": "2026-09-17",
+   "publisherPage": "https://academic.oup.com/book/63308",
+   "tasks": [
+    "book"
+   ],
+   "id": "81a7c303bbf87cee767c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111616445",
+   "source": "De Gruyter",
+   "title": "Education Realignment and Congressional Representation: Electoral Coalitions, Position Taking, and Polarization in American Party Politics",
+   "author": "Joel B. Kersting",
+   "isbn": [
+    "9783111616247",
+    "9783111616445",
+    "9783111616650"
+   ],
+   "registered": "2026-05-29",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111616445/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "0e403b4b5f561a995437"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691271644",
+   "source": "Princeton University Press",
+   "title": "The Backsliders: Why Leaders Undermine Their Own Democracies",
+   "author": "Susan C. Stokes",
+   "isbn": [
+    "9780691271644"
+   ],
+   "registered": "2025-07-04",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "c944b1810e57a3165ffd"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501783227",
+   "source": "Cornell University Press",
+   "title": "Age of Deception: Cybersecurity as Secret Statecraft",
+   "author": "Jon R. Lindsay",
+   "isbn": [
+    "9781501783227"
+   ],
+   "registered": "2025-09-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "e334cda1e5c57afe54f4"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643260",
+   "source": "Stanford University Press",
+   "title": "Enduring Empire: U.S. Statecraft and Race-Making in the Philippines",
+   "author": "katrina quisumbing king",
+   "isbn": [
+    "9781503643260"
+   ],
+   "registered": "2025-05-30",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "26db558235ea8e850f99"
+  }
+ ],
+ "created": "2026-12-28T03:02+08:00"
+}

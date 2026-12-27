@@ -1,12 +1,12 @@
 # IR Weekly · 最近七天
-2026-12-21 至 2026-12-27（北京时间）
+2026-12-22 至 2026-12-28（北京时间）
 
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
 | 中文期刊 | 0 | 0 |
-| 外文期刊 | 27 | 20 |
-| 智库 | 103 | 45 |
-| 新闻 | 1512 | 1461 |
+| 外文期刊 | 27 | 15 |
+| 智库 | 92 | 26 |
+| 新闻 | 1349 | 1192 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -17,7 +17,7 @@
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。国内政治与公共政策 5 条、国际安全 4 条、外交政策 4 条、冲突与和平 3 条、全球治理 3 条、传播与舆论 2 条
+按发表日统计，议题可以重叠。国内政治与公共政策 5 条、外交政策 4 条、冲突与和平 3 条、国际安全 3 条、传播与舆论 1 条、区域一体化 1 条
 
 - [拥抱脆弱性：迈向对维和行动中权力的更深刻理解](https://doi.org/10.1093/ia/iiag179) · International Affairs · 2026-12-24
 - [各国对国际野生动物贸易监管偏好的动态及其决定因素](https://doi.org/10.1007/s11558-026-09664-0) · Review of International Organizations · 2026-12-24
@@ -28,7 +28,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。国际安全 14 条、国内政治与公共政策 12 条、外交政策 9 条、金融与投资 5 条、冲突与和平 4 条、科技治理 4 条
+按发表日统计，议题可以重叠。国际安全 8 条、国内政治与公共政策 6 条、外交政策 4 条、冲突与和平 3 条、金融与投资 3 条、科技治理 3 条
 
 - [走向衰落，还是固守不退？五年战争后的俄罗斯走向](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw) · Carnegie · 2026-12-24
 - [《迈向安全驾驶》更新：需要多少英里的驾驶里程才能证明自动驾驶汽车的可靠性？](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3bnY1MnZ5eHR6V0VzMmRaVE95M3g1NXhlZ1RrMVc3aXNLTElHWUlFdWMwYVBCWGlTSUljbmVDVFZYb1Vyc3RvMzd0eUc2bGdsajdBZ202WG5iNDFieVVYNlV1U0ZRc1E) · RAND · 2026-12-23
@@ -39,7 +39,7 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 302 条、国际安全 269 条、冲突与和平 192 条、军事议题 123 条、科技治理 103 条、选举政治 82 条
+按发表日统计，议题可以重叠。外交政策 246 条、国际安全 237 条、冲突与和平 158 条、军事议题 101 条、科技治理 84 条、经济安全 71 条
 
 - [芬兰称被击落物体“可能”是俄罗斯巡航导弹](https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html) · The New York Times · 2026-12-26
 - [全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定](https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml) · 中国新闻网 · 2026-12-26
@@ -50,7 +50,7 @@
 
 ## 学术书籍
 
-已核实 174 本，本周入库 76 本，按出版日计算本周出版 0 本。另有 1752 条候选书目待核。
+已核实 174 本，本周入库 56 本，按出版日计算本周出版 0 本。另有 1752 条候选书目待核。
 
 ## 数据状态
 

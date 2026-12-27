@@ -1,0 +1,108 @@
+{
+ "batch": "89085f76d9525a75a4db",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781042000203",
+   "source": "Routledge",
+   "title": "Behind the Boardroom Door: A Practitioner's Guide to Corporate Governance",
+   "author": "Patrick O'Sullivan",
+   "isbn": [
+    "9781042000203"
+   ],
+   "registered": "2026-11-25",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781042000203",
+   "tasks": [
+    "book"
+   ],
+   "id": "6754a8ad6cea70556b05"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009877404",
+   "source": "Cambridge University Press",
+   "title": "Super PACs in the City: How Outside Money Is Reshaping Local Elections",
+   "author": "Henrik M. Schatzinger",
+   "isbn": [
+    "9781009877404",
+    "9781009877367",
+    "9781009877398"
+   ],
+   "registered": "2026-09-18",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009877404/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "7dc2070f13f0de3f03ba"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780198911074.001.0001",
+   "source": "Oxford University Press",
+   "title": "How to Think About Terrorism: Reflections on Philosophy, History, and Politics",
+   "author": "Quassim Cassam, Richard English",
+   "isbn": [
+    "9780198911074",
+    "9780198911128"
+   ],
+   "registered": "2026-09-17",
+   "publisherPage": "https://academic.oup.com/book/63312",
+   "tasks": [
+    "book"
+   ],
+   "id": "12d9672a5311c2fb0158"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111436548",
+   "source": "De Gruyter",
+   "title": "Cybersecurity: Cyber Defense, Privacy and Cyber Warfare",
+   "author": "George Dimitoglou, Leonidas Deligiannidis, Hamid R. Arabnia",
+   "isbn": [
+    "9783111436418",
+    "9783111436548",
+    "9783111436562"
+   ],
+   "registered": "2026-06-20",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111436548/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "5bcc57571a88af950966"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691277998",
+   "source": "Princeton University Press",
+   "title": "The Tech Coup: How to Save Democracy from Silicon Valley",
+   "author": "Marietje Schaake",
+   "isbn": [
+    "9780691277998"
+   ],
+   "registered": "2025-09-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "36672f3d672466f3b4bd"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501783739",
+   "source": "Cornell University Press",
+   "title": "Entangled Alliances: Racialized Freedom and Atlantic Diplomacy During the American Revolution",
+   "author": "Ronald Angelo Johnson",
+   "isbn": [
+    "9781501783739"
+   ],
+   "registered": "2025-09-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "f9df852904e490e8885a"
+  }
+ ],
+ "created": "2026-12-28T03:02+08:00"
+}

@@ -1,0 +1,104 @@
+{
+ "batch": "1af458ef35ebc2426b81",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503641006",
+   "source": "Stanford University Press",
+   "title": "Race, Racism, and International Law",
+   "author": "Justin Desautels-Stein, Kimberlé Williams Crenshaw, Devon W. Carbado, Chantal Thomas",
+   "isbn": [
+    "9781503641006"
+   ],
+   "registered": "2025-06-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "c31aef106c89a3081d22"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/lim-21689",
+   "source": "Columbia University Press",
+   "title": "Victimhood Nationalism: History and Memory in a Global Age",
+   "author": "Jie-Hyun Lim",
+   "isbn": [
+    "9780231561396"
+   ],
+   "registered": "2025-05-30",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "2f39a0bd369d1a321ce1"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/yale/9780300273977.001.0001",
+   "source": "Yale University Press",
+   "title": "Burying the Enemy: The Story of Those who Cared for the Dead in Two World Wars",
+   "author": "Tim Grady",
+   "isbn": [
+    "9780300273977",
+    "9780300281347"
+   ],
+   "registered": "2025-03-25",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "3b9020b75d36015f35a3"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674305427",
+   "source": "Harvard University Press",
+   "title": "The President's Echo System: How Foreign Policy Is Sold to Americans",
+   "author": "Chad Levinson",
+   "isbn": [
+    "9780674305427"
+   ],
+   "registered": "2026-06-02",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "fea767e16e0aef79de2a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7551/mitpress/15798.001.0001",
+   "source": "The MIT Press",
+   "title": "Digital Authoritarianism in the Making: Repression and Resistance on the Russian Internet",
+   "author": "Françoise Daucé, Benjamin Loveluck, Francesca Musiani",
+   "isbn": [
+    "9780262385312"
+   ],
+   "registered": "2025-10-21",
+   "publisherPage": "https://direct.mit.edu/books/book/6043/Digital-Authoritarianism-in-the-MakingRepression",
+   "tasks": [
+    "book"
+   ],
+   "id": "49782925f6c824c10055"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003767503",
+   "source": "Routledge",
+   "title": "Building AI Sovereignty in the BRICS Countries: Infrastructure, Governance, and Regulation",
+   "author": "Luca Belli, Larissa Galdino de Magalhães Santos",
+   "isbn": [
+    "9781003767503"
+   ],
+   "registered": "2026-11-25",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003767503",
+   "tasks": [
+    "book"
+   ],
+   "id": "00e913839da444951e59"
+  }
+ ],
+ "created": "2026-12-28T03:02+08:00"
+}
