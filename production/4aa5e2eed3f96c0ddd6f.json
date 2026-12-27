@@ -1,0 +1,57 @@
+{
+  "batch": "4aa5e2eed3f96c0ddd6f",
+  "records": [
+    {
+      "id": "05fc3636099c3bad237b",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63389",
+      "date": "2026-09-18",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际政治经济学"
+      ],
+      "translation": "全球卫生伙伴关系的把关机制：多利益相关方全球治理中的公民社会",
+      "summary": "本书研究不同卫生议题为何形成或未形成公私伙伴关系。作者利用124个伙伴关系的数据，结合网络可视化、定性文本分析和多种疾病领域的比较案例，指出公民社会组织能影响其他参与者对合作正当性的判断，其倡导提供具体物资或采取监管措施的差异也会影响伙伴关系形成。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "272d51d69e4005e3c446",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112222874/html",
+      "date": "2026-06-22",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "在后事实时代重建自由民主",
+      "summary": "本书汇集为期三年的研究成果，将后真相政治置于自由民主政治文化与信息环境的变化中考察。作者讨论数字媒体、人工智能、民粹主义和公众信任之间的联系，分解后真相政治的多项构成因素，并探讨新闻业、公民教育及其他民主制度应对这些挑战的可能途径。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "f993478ebcc3091553c8",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691264363/rural-versus-urban-pdf",
+      "date": "2025-09-23",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "乡村对城市：威胁民主的日益加深的分裂",
+      "summary": "本书追溯美国过去五十年城乡政治分化的演变，结合个人、社区与国会议员数据以及地方政党领导人和前民选官员访谈，分析城乡经济差距如何与政党认同交织。作者认为这种地理性极化会影响政治制度的代表性，并主张通过加强地方政党组织扩展民主竞争。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "feeedc7a26ae84e3cc56",
+      "status": "unavailable"
+    },
+    {
+      "id": "b4c8a1d393d90db68588",
+      "status": "unavailable"
+    },
+    {
+      "id": "12e315dc281d3a274308",
+      "status": "excluded"
+    }
+  ]
+}
