@@ -1,0 +1,20 @@
+{
+ "batch": "4481e40833c9c98fa686",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "两条与中国有关的运河，如何牵动东南亚？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaZXVxQW9VVHBqLUhiZmNYUTVUb05VYTdnN2NyazhzYVozc2o4TVd2UHVSTkpkNDNyc1lZY20tNGdObVppWXhJNzdpUDJWTFRlS3JVUE4ySEhIMU9ZVWZEbHdTeklqT3lMcmdscHhhcUFYVTg",
+   "id": "9929c924bc39780767c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-27T17:17+08:00"
+}

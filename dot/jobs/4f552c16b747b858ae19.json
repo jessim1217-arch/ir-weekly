@@ -1,0 +1,319 @@
+{
+ "batch": "4f552c16b747b858ae19",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "“为推动世界经济增长汇聚创新力量”——习近平主席在二十国集团领导人峰会上的重要讲话持续引发热烈国际反响（三）",
+   "url": "https://www.news.cn/world/20261227/fa85eccf38c948d68a694f453c069097/c.html",
+   "id": "f42c4a0fa2deb327b011",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华述评丨引领创新 为世界经济开辟更广阔发展空间——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之三",
+   "url": "https://www.news.cn/world/20261227/7e046476cd1b4dd7b1240a9199e3d86c/c.html",
+   "id": "0393d489f92fa7c88fd0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴国家主席：古巴不会投降，也不会措手不及",
+   "url": "https://www.news.cn/world/20261227/8c79c22b629044ccb1f011e752a4bfd9/c.html",
+   "id": "ccb5f88c478823d084a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国企业正在更广泛参与全球发展",
+   "url": "https://www.news.cn/world/20261227/3267c02f721047fbb72fd644dc4704b0/c.html",
+   "id": "4856e1ab74d2747a165b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以军打死哈马斯约旦河西岸总部负责人",
+   "url": "https://www.news.cn/world/20261227/69863d559f7d4c42a9e97751db3e4e8b/c.html",
+   "id": "93273365472201bc7627",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "丹麦国防部：将组建新巡逻部队加强格陵兰岛防务",
+   "url": "https://www.news.cn/world/20261227/33cb0ec9aaf24d8a939199241b685aad/c.html",
+   "id": "d7753eae77f9c36f49b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "波兰国防部长称疑似俄罗斯无人机在波兰境内坠毁",
+   "url": "https://www.news.cn/world/20261227/70fb5d59fd9643f1b32238de14afeac4/c.html",
+   "id": "82ea4019b6f728a4630a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
+   "id": "35a3656cf4f3a2625cd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Large protest against new government in Israel erupts into ‘severe violence’",
+   "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+   "id": "e83e5d388ff725690dc5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘The church abandoned us’: Kerala nun on her fight for justice against Catholic bishop",
+   "url": "https://www.theguardian.com/world/2026/dec/27/kerala-nun-fight-for-justice-catholic-bishop",
+   "id": "012fc5ac47d45260c1d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts",
+   "id": "3490dd07468de4c21a17",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+   "id": "86b97ea0624b024eb39a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict",
+   "id": "602f521fc0dc4b1f595f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
+   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet",
+   "id": "2f2db0d6901e135ed90c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "越来越多美议员警告：不要对古巴采取军事行动",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqX0RaX2JKRnpHdmxRRnFOU0RBM3JiR1B4TWRtREJqd3RZR2VSSHRMMXV6MTlSYTBxRG5pclplcnBMOFYwc0JNWkZPaU9hUVFDR1ZnU251RVNyaGFNZVgxOUx2UWFpRFRrRGcxS3VGNnFSb3c",
+   "id": "0a5456cbcb0bff900a82",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "洪农| 从南海到红海：我们究竟在谈论怎样的航行自由？",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MaEh6WXRlenIxc1I1SHg3SkZ2QVVKb3lRSHQzX1FNcUZGSUZROEk2NmV2Z2lHQU5hejRGVHhxMTJiUWVvcGd4MDhFQlZRcnVKd0ZKbTQxRWFXbUZPQTdQS0h6TEc0Zw",
+   "id": "b6fd78db5dbe4d7ce055",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴国家主席：不会投降，也不会措手不及",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CY1p1b1hBVEpsbjFibm9Ea1cwdU9yYkU3TUMxLVVSYjQxQlBJVlowQkFyUE9kaVJLMFdkU0NQaFZhSWhwZXVfb04wbTJPc3otMGpEV1lja0FmWlZ3cndyd3pCOXg1ZEFCajY2YnhYZGRfTHM",
+   "id": "b51ac4d2b724eb7563ff",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "张维为《这就是中国》第363集：红军——一支不可战胜的力量",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6TGpHLXNVZ0dWRWJaZ2Y3Rnd1aHRQOTBMdnF5a21FZnhiSWhURXgyRU00OVppWHVjT2I4WFoxM0Noa254T3hSRHZ6MEViNDQ3b3ltcVJ1M3RIVHhZRm56bjVaNU1XMExQT3c",
+   "id": "90c473648217bc71e7c7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "敦煌藏经洞百年谜题破解：最终封闭年代限定于归义军统治时期",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BdGlpU05jX0RKZ2E1VGlIWnNERWktWG9SS19zQVpFZE9neTlWajhSQm1NeXBicUtrTWJEWUVSbFdqWVVlb0VOa1lTU3VLRFFLQzR1Q0dGd3A5VEp4TUxOcXJhT0x3QQ",
+   "id": "e24abf2b43afd9615a5e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "塞尔维亚举行总统选举：投票于27日7时开始，将于20时结束",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34797032",
+   "id": "050b3e90db164c780cdd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "古巴国家主席：古巴不会投降，也不会措手不及",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34796103",
+   "id": "e7ac53e7b22856b84e37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw",
+   "id": "8f222d31f0d5017f2b43",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR",
+   "id": "ddc1a36603191f5fcf32",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "OSCE agrees four-year plan for future chairs, Switzerland says",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDlXLUFWdllud2hXUEhoXzFPRW8ybjZJNnFGWl8wWk5idnk1S2JmUFU2TV9YTEY5RVlnS013LTQ2WHBDSGVCaDEzU3Jyb2daTjFBMlhFWGhkazRpUFJyV0VOSnpiODZ0RnhHZElHT2RQUGpuRkNFSnpOVHlYc19OWTlTdGNvMmtFZ3lhTTIydHVPMjdOR3hIMS1HUnI3OVk2",
+   "id": "9b370f2c8a82b139f3a0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  }
+ ],
+ "created": "2026-12-27T17:17+08:00"
+}

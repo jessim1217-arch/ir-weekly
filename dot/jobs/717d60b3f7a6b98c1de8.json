@@ -1,0 +1,319 @@
+{
+ "batch": "717d60b3f7a6b98c1de8",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+   "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+   "id": "f5264d2ad0ffb2a7298e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Will Serbia’s New Government Take On Russia?",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+   "id": "f4a92f43a36a46845b19",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+   "id": "4748a2bd2bbb060bcf61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "id": "272d3cf11f47f13fb428",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "url": "https://abcnews.com/International/wireStory/serbia-votes-presidential-election-wake-deadly-factory-blasts-139192629",
+   "id": "171f9df19b29b79713c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Fire in a town in Japan's Hokkaido leaves at least two dead",
+   "url": "https://abcnews.com/International/wireStory/fire-town-japans-hokkaido-leaves-dead-missing-139192447",
+   "id": "145676a9b24e1fe01973",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+   "id": "efaf587fec0f1fff7479",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "莫迪激动回忆：特朗普当时一直盯着我看，我老自信了",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsWVlkZ3dDYVVHVGl4QjNSazQzSTU1Ym9tNldjdEhudDFHdThjcDhpTEhCbklXME5PMzFsT3gtNVJ3enRpcTBDUTBxRGJPRE9FMlJhWmdnZTFKVk41cGxVRUJVal9Bd0VhZXpnWHNGRGJVNkU",
+   "id": "706221407fff100d90de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以冰雪为媒，展现中国消费新活力",
+   "url": "https://world.people.com.cn/n1/2026/1226/c1002-40858216.html",
+   "id": "2f7f7192fc43689299f0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国新疆文化交流团访问乌兹别克斯坦",
+   "url": "https://world.people.com.cn/n1/2026/1226/c1002-40858218.html",
+   "id": "fe56de364e41b9c6877d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "韩国启动核潜艇建造程序",
+   "url": "https://world.people.com.cn/n1/2026/1226/c1002-40858385.html",
+   "id": "cb89d8533af485b961b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "记者手记丨一艘医院船牵起的中肯情谊",
+   "url": "https://www.news.cn/world/20261226/624d58af9d6d4e1491633c17b704ffd1/c.html",
+   "id": "61956acb618c503429e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "习近平主席促进中外人民友好事业谱新篇",
+   "url": "https://www.news.cn/world/20261226/355e52be0601482d9daa9892e87f3d51/c.html",
+   "id": "c2fe9d5c779bccd1ea21",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "防卫预算激增 日本扩军路线愈加清晰",
+   "url": "https://www.news.cn/world/20261226/1392695c53a14b5885dd692c1b8f5d30/c.html",
+   "id": "eaf3c24054c4cb56ad7b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄媒称约20架美国军机向佛罗里达州集结",
+   "url": "https://www.news.cn/world/20261226/601ae7042a2e46599bc7d54d5ce187bf/c.html",
+   "id": "95d807f46d44fe3d4a02",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美联邦航空局对飞往迈阿密航班实施管制措施",
+   "url": "https://www.news.cn/world/20261226/98622d8982974f0091394c386dad17fc/c.html",
+   "id": "5720769d31707a79915f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗称数艘油轮在霍尔木兹海峡触雷起火",
+   "url": "https://www.news.cn/world/20261226/32efa91bd8764d67bc6716b54c7d156e/c.html",
+   "id": "e3305c598dc1007e1b4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "胡塞武装打击沙特电站和雷达设施",
+   "url": "https://www.news.cn/world/20261226/ed0fe592a397422ab366a85fa7c61e54/c.html",
+   "id": "57dea3ebefd40cd58f6a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国大使馆受威胁 伊拉克加强首都安保",
+   "url": "https://www.news.cn/world/20261226/a3b63859b26146b0bfb591264f741242/c.html",
+   "id": "d4c5eb5a86b8817c57ed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本多地大雪致大量航班取消和列车停运",
+   "url": "https://www.news.cn/world/20261226/b6465739b329447aac487e88da36c039/c.html",
+   "id": "9970ad06b7dbe24ec0de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "让各家AI盘点年度大新闻，一言难尽……还有AI玩阴的",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XUUJaTlByZEVZUU1MWTR1Z3VlQjJsalptN1I5RmhiallUUjVEUXBaR1pObzF6XzdKWHA2U3hFVUs5M2UwNW91MGxQT3hJbGU3NUVuMW5VX2UzWXRSWkJPOVdha2VDUTdCUWdKZWY1cGY",
+   "id": "0deb1e9b78dc9986e7de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "贝森特嘲讽伊朗，伊方回怼：你该叫“债务部长”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NbUpVSUw2c1lNZi1Ha3hLajNSRWpPVlI1eERyVjVTMFJIMFJoTENkTmZ2cG13YlBuQnQ5eWE5WVZjbVhoR0ptR0F4ZHByUnZHYnR2Ul9ZVm10Qm9XN1cwY3VTUlM5akpTS1FfYjNrTUdybHM",
+   "id": "7f0c4e89206a3fcb4c4c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "财政部：明年更加注重投资于人，增进民生福祉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJU1pKVVphQWlNYXBVaFZjeExHMVBHSEhOUS1oYmplbWVmY3U4VE0tTWZHX1dxZzdOaGZMeEpEUlNYVE9UQ3ZzV3VMdG05Ull6UkxTQk1IY1QtcHdEeV9lbTRiZjRadw",
+   "id": "aaef01bc3990de0d1c61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄方称挫败乌方暗杀俄军高官图谋，5名俄公民被拘",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pT01SVVZJWDB2eG14cjhDbmxwWVpHc0UxTTRmNXRSN3RkbGU0UE10M1FHRVk5RDlGOG92emcxcGJkUEQ5VW55V21GT2hWNXdYeE44R2QxcTZjNU1KdWlFSEoxVktaaXdab0RsbEZDSm5VRGM",
+   "id": "8dbe7a9fa95906c4fbc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-25"
+  }
+ ],
+ "created": "2026-12-27T17:17+08:00"
+}

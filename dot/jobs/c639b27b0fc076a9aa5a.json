@@ -1,0 +1,205 @@
+{
+ "batch": "c639b27b0fc076a9aa5a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+   "id": "b2eed07891823b38922c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+   "id": "a6c27cc0ae7ee79a4aa7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+   "id": "4d45c29a8d75cdd189fc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report",
+   "url": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
+   "id": "8320caafb19738e59b29",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ",
+   "id": "17ef314cbb952f0de7f3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+   "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+   "id": "8deafb804f5883baa110",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "也门政府军与胡塞武装激战致数十人死亡",
+   "url": "https://www.news.cn/world/20261226/ad3d781d56dc49fa9eb301c013b1100c/c.html",
+   "id": "5fc0060296d026b7e8ea",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "id": "b986ad96d4339d5d50a3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+   "id": "a79450d9c6e29fc7d2b5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "id": "b7d9eba7a50a0e4fd6b3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ",
+   "id": "b894c76b4b2ae8564944",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ",
+   "id": "4345035cc60293a3ad28",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+   "id": "a68ddf4ecc7ce9720aaf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+   "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
+   "id": "2fa611b0bfcf011f4482",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB",
+   "id": "aa345f957a57b0eddfdb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "液化天然气运输船“沙马尔号”被击中后 卡塔尔“气炸”了",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754515.shtml",
+   "id": "5276c411c13427db2a0e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "id": "5db1e6ece53557140150",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+   "id": "833b94dd97a0a5d8d256",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-27T17:17+08:00"
+}

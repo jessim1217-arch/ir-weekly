@@ -1,0 +1,319 @@
+{
+ "batch": "5e5f48c2d9ca830c3739",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "普京签令，宣布征召28.6万俄公民参军服役",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml",
+   "id": "ab0e56262e355ae73c76",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
+   "id": "9d8f6c583b0788514b80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "大批日本民众集会批评自卫队乱象 反对扩军修宪",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755498.shtml",
+   "id": "edaaf66f9fd5be6d96df",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴国家主席：古巴不会投降 也不会措手不及",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml",
+   "id": "cd88f89d8b2d176b1fd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "第二站：在历史和现代发展中漫步",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858627.html",
+   "id": "4069e786af3fb277e34a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际观察：十载澜湄情 一江共此心",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858626.html",
+   "id": "1886296c1c505657d53a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际观察 | 澜湄合作十年：全球南方团结自强的实践典范",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858624.html",
+   "id": "ae965b0f1b82d2477eec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "昱见 | 中餐申遗成功，到底意味着什么",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858623.html",
+   "id": "b567089c9cdbc5767f70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "西藏和平解放75周年图片展在加德满都开幕",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858621.html",
+   "id": "f7249e2b96d95f135b1a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中企承建的苏里南萨拉玛卡运河船闸及水闸修复项目竣工",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858620.html",
+   "id": "91cdd7630d00aa2618fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴西东北特高压项目首台换流变压器顺利运抵现场",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858618.html",
+   "id": "26739227cb29678c022e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国企业正在更广泛参与全球发展",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858468.html",
+   "id": "800c3d5e22c308406de0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中俄青年对话会在莫斯科举办",
+   "url": "http://world.people.com.cn/n1/2026/1227/c1002-40858602.html",
+   "id": "977c604cdbf1812648f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "一个伊朗咖啡店主的新年心愿",
+   "url": "http://world.people.com.cn/n1/2026/1227/c1002-40858603.html",
+   "id": "2f157792314724bb95e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“最可靠的白衣卫士”",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858470.html",
+   "id": "f9e509009400835c84c7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "光影为桥，中国故事打动波兰观众",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858471.html",
+   "id": "d8f29865f926b03896c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“推动多边合作更好回应现实需求”",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858469.html",
+   "id": "872d1ee5ee15d64c3f1b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "也门一学校遭袭致7死60伤",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858593.html",
+   "id": "f510d60ec6ed80463aa1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "埃及北部发生火车追尾事故致1死1伤",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858586.html",
+   "id": "bdfed2a7ecae32263847",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "阿根廷超万人因河水水位暴涨被迫撤离",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858600.html",
+   "id": "b34d93797f0083109e0e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本多地大雪致大量航班取消和列车停运",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858456.html",
+   "id": "cc524286b62d514ec898",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "厄瓜多尔本轮厄尔尼诺相关灾害已致逾百人遇难",
+   "url": "https://www.news.cn/world/20261227/f6181f6cd4e04e91884ceb5a4e23854c/c.html",
+   "id": "dda822db0a71b3663c6c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中俄青年对话会在莫斯科举办",
+   "url": "https://www.news.cn/world/20261227/fde00618ba58402686f9f11eef2aa618/c.html",
+   "id": "d96ef3a54205d9a13406",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "一个伊朗咖啡店主的新年心愿",
+   "url": "https://www.news.cn/world/20261227/d7c0c85d57654d8ebfc08e4a5a1a44ac/c.html",
+   "id": "839a353fcf6891978499",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  }
+ ],
+ "created": "2026-12-27T17:17+08:00"
+}

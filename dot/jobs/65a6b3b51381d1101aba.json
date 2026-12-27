@@ -1,0 +1,319 @@
+{
+ "batch": "65a6b3b51381d1101aba",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴西南部一养老院火灾致14人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml",
+   "id": "84045b7cdb032097ebe4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml",
+   "id": "b0f4d71cfbdfcc342648",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "美国大使馆受威胁 伊拉克加强首都安保",
+   "url": "https://news.cctv.com/2026/12/27/ARTIMA3kO71WwUDW1YxBUjXq261226.shtml",
+   "id": "b997f5ac7923ac519dc1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "id": "da548bc77798f84325da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+   "id": "b25ad794f3f3c6ffb02f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+   "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
+   "id": "bdd8e42bbaa302747b4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Korean food is having a global moment - but is struggling at home",
+   "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
+   "id": "b46236e9b50e2ef0ce21",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "id": "b527542db347ba5a6267",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+   "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+   "id": "e9e6ac1a457299c4e66e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+   "id": "3241c82b259d96e3b87b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+   "id": "0bc81f2e72128b6ac6c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+   "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv",
+   "id": "b5549fd98782d96292e0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How Europe’s security organisation narrowly avoided a breakdown",
+   "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+   "id": "cc32f208ceca3cab48c2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Poland and Finland report new Russian military airspace violations",
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations",
+   "id": "eaf1b4a6db9f132aaacf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast",
+   "id": "be7ef09451d47bdc61e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国对飞往迈阿密航班管制延长，距古巴仅150公里",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XM25CMUVESWE1eVBJbWI3TnYtVkY2OHhJQ0hscHVUUVQ3WTBGTndwenlIVERvemZPbUZ0MzlFVnF1dWFIbUJaUGMzV1REWVFzSHNuXzhLUWdHSU1obTlZUC1NZjJjdktsVTl5eHhLdXVmZ0E",
+   "id": "711bfb04db2940a9b3da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军称打死黎真主党武装总参谋长",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34795119",
+   "id": "5b02c2680c832e2adeb6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY",
+   "id": "dc560676c9524bfbe308",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "id": "8d773f4cf075a20bff47",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "id": "3cc14d98d285a846c4bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
+   "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+   "id": "43b3d42ebc3729d1f768",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+   "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
+   "id": "a26cac13c90bfa7d6d1c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴国家主席称十分清楚潜在侵略威胁 古巴不会投降",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755534.shtml",
+   "id": "91f79ab035099ca52a5d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄媒称约20架美国军机向佛罗里达州集结 古巴国家主席称不会投降",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml",
+   "id": "c5386e7089b6f927ce85",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  }
+ ],
+ "created": "2026-12-27T17:17+08:00"
+}
