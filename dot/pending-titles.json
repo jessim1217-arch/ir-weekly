@@ -2,6 +2,303 @@
  "papers": [],
  "items": [
   {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
+   "title": "喀麦隆首都发生踩踏事件致21死31伤",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723",
+   "title": "Serbia: Voting wraps up as country awaits new president",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board",
+   "title": "Helicopter crash in Nepal kills all four on board",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34799161",
+   "title": "普京：希望乌克兰实现和平，俄方愿恢复与欧洲全面关系",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34799104",
+   "title": "加共体对美国军事威胁古巴表示关切",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB",
+   "title": "Haiti omits former president from candidate list for 2027 presidential election",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "选举政治"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4",
+   "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB",
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+   "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
+   "title": "A third stampede in Nigeria in 2 days kills 12 people",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
+   "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
@@ -2442,6 +2739,192 @@
     []
    ],
    "seen": "2026-12-27"
+  },
+  {
+   "source": "人民网",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858648.html",
+   "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "人民网",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858646.html",
+   "title": "黎巴嫩真主党证实其武装参谋长遭袭身亡",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "人民网",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858645.html",
+   "title": "经济热点问答丨中东战事如何影响全球航空业",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "人民网",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858644.html",
+   "title": "“塔斯社图片库成立100周年”图片展在莫斯科开幕",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon",
+   "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zSGpCMkw3bXNXV2NRNWVJUDltRDdEX3RWQjVFdVdZSHI1UTRxa1d4Slh4LXFPc3ZXTzV5Sk9uVi1qZUhoaTJLUHY2MDlDTzZNLXhRNUhMZFZhX2c1eUZ1ZUZyakw5WnBlQ1V5NXRSNzY5azg",
+   "title": "打古巴不会像委内瑞拉那样简单",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E",
+   "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA",
+   "title": "Iran says it will continue nuclear activities 'stronger than before'",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS",
+   "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ",
+   "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw",
+   "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "month": "2026-12",
+   "date": "2026-12-27",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-28"
   },
   {
    "source": "Al Jazeera",
