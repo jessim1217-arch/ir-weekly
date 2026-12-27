@@ -1,0 +1,260 @@
+{
+  "batch": "402ff627208e5a4901a5",
+  "records": [
+    {
+      "id": "bd77127d6e77bc3ea994",
+      "translation": "意大利葡萄酒大劫案：谁从高端酒庄偷走了3万瓶葡萄酒？",
+      "topics": []
+    },
+    {
+      "id": "98d793f073e75b87ea48",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a1cd80e5b91e6bf51333",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b52a63041ebfc4c503bb",
+      "translation": "苏丹称埃塞俄比亚通过快速支援部队实施的“侵略”相当于“宣战”",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8543f596c2e6cdca053e",
+      "translation": "巴西南部养老院火灾造成至少14人死亡",
+      "topics": []
+    },
+    {
+      "id": "38a225c827623febf33c",
+      "translation": "政府与真主党：黎巴嫩政治制度能否改变？",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0fc524ede505e7124361",
+      "translation": "朝鲜领导人携女儿出席滑雪度假村开幕仪式",
+      "topics": []
+    },
+    {
+      "id": "deb206725cd81783fd18",
+      "translation": "艾森科特将恢复向反对派领袖内塔尼亚胡定期通报情况",
+      "topics": []
+    },
+    {
+      "id": "078faf885056f6a3b1db",
+      "translation": "新西兰野火烧毁16座住宅，迫使数百人撤离",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "ce09b2e4c94d57562f7f",
+      "translation": "马哈马关爱计划：美国削减援助后，加纳转向国内寻求解决方案",
+      "topics": [
+        "发展与援助",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "21d6abf36e73e1c11bd1",
+      "translation": "厄尔尼诺相关洪灾与山体滑坡致厄瓜多尔至少17人死亡",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "981a05d38be3dd98519d",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4c3f2e58588d36ae0f90",
+      "translation": "South Korea launches nuclear-powered submarine construction process; Lee Jae-myung says it can build with its own technology",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "154e93b0d517810aed09",
+      "translation": "Lee Jae-myung: South Korea launches nuclear submarine construction process",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "0b077cddcd41c5ae2d2b",
+      "translation": "Torrential rain in the capital of the Democratic Republic of the Congo has killed 115 people; El Niño exacerbates flood risk",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "5cbbfb84b8ec9691f5db",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "c6f6e885aa7787d7f571",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fb104dc544d2511dcb34",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "450e6ef9a269e9b2a32e",
+      "translation": "缅甸军方支持的领导人将在和平会议前访问中国",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d44887434e52722756db",
+      "translation": "据法新社报道，巴西养老院火灾造成至少13人死亡、7人受伤",
+      "topics": []
+    },
+    {
+      "id": "8da51836e0782e209952",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c6ba15185f2a19f01f77",
+      "translation": "许多法国乡村酒吧正宣告“最后一次点单”，这家酒吧能否重新开业？",
+      "topics": []
+    },
+    {
+      "id": "cbcf0c910af1bb0338a7",
+      "translation": "金正恩在中朝边境附近的新滑雪度假村开幕式上宣传“文明生活”",
+      "topics": []
+    },
+    {
+      "id": "9c0604fa30afb28596eb",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "基辅遭到袭击",
+      "summary": "据《卫报》和《纽约时报》报道，基辅遭到俄罗斯方面袭击，相关消息与圣诞停火有关。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "98d793f073e75b87ea48",
+        "8da51836e0782e209952"
+      ]
+    },
+    {
+      "name": "乍得军方称博科圣地袭击",
+      "summary": "据半岛电视台及路透社报道，乍得方面称博科圣地发动袭击，相关信息来自乍得军方声明。",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ],
+      "ids": [
+        "a1cd80e5b91e6bf51333",
+        "fb104dc544d2511dcb34"
+      ]
+    },
+    {
+      "name": "苏丹指责埃塞俄比亚侵略",
+      "summary": "据半岛电视台报道，苏丹方面指责埃塞俄比亚通过快速支援部队实施所谓侵略，并称此举相当于宣战。",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "b52a63041ebfc4c503bb"
+      ]
+    },
+    {
+      "name": "美古关系紧张引发关注",
+      "summary": "据半岛电视台报道，围绕美国和古巴的安全局势，外界对冲突可能升级的担忧增加。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "981a05d38be3dd98519d"
+      ]
+    },
+    {
+      "name": "韩国启动核潜艇建造程序",
+      "summary": "据澎湃新闻报道，韩国总统李在明宣布启动核潜艇建造程序，并称韩国具备自主建造能力。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "4c3f2e58588d36ae0f90",
+        "154e93b0d517810aed09"
+      ]
+    },
+    {
+      "name": "芬兰称发现疑似俄罗斯军机侵犯领空",
+      "summary": "据澎湃新闻报道，芬兰方面称疑似俄罗斯军机侵犯其领空，涉及两国之间的安全局势。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "5cbbfb84b8ec9691f5db"
+      ]
+    },
+    {
+      "name": "印度尼西亚否认军备采购计划",
+      "summary": "据路透社报道，印度尼西亚否认计划从土耳其购买相关防空装备。",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ],
+      "ids": [
+        "c6f6e885aa7787d7f571"
+      ]
+    },
+    {
+      "name": "缅甸领导人拟访华",
+      "summary": "据路透社报道，缅甸受军方支持的领导人计划在和平会议举行前访问中国。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "450e6ef9a269e9b2a32e"
+      ]
+    }
+  ]
+}
