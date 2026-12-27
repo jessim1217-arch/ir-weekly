@@ -1362,5 +1362,63 @@
    ],
    "seen": "2026-12-26"
   }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "title": "- Chatham House",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fM0sxSEZoWG9IbWdVQU1tUVljbVg0X0lTSzdhWTlCZzQzVDhyNmhKdGtEc0NpaktaYmVKVllqeEQyU1NCLUozYTRBUFhyRkV6Z3pqN29zeVA4UWNWaXppT1NSaXZaOTdxakZFQQ",
+   "source": "Chatham House",
+   "month": "2026-12",
+   "date": "2026-12-26",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-27"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd0VCSW9VWnpvMHFGV3h1aF9kSnA0a29yUnZQU1V0aEpZUXQzbjlsX2dZUmprVkZTUXRJVmViSU1xR3pLZ1pDNkRrUDZONTFGeEF2T18yMEREMldKeHg4VmdkNzllUzdzUUYzaEhUX0JQV211cVN4bEkxODJQM19xeHhnWGNHQmpOaGhoYQ",
+  "row": {
+   "title": "How Can America Compete, Deter, and Lead in 2027? - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96WGlIcUxkbGhBUmZzaXVfa1EzRXViZGNQUFFoVEFaT3hjbEc2eExwbVFzMHFDbFZfamdIZkxVRlZBTnlfUjRSbVRIcGt6SEdtN2drcnM5Z2t3Y1lxRDJqTEp4N2pLalBhbHR6R1FuNGJJMlFNUEU0Y1ZScVdEZw",
+   "source": "CSIS",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-27"
+  }
+ },
+ {
+  "reason": "duplicate",
+  "canonical": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0xXWkxVS3RwYmtFbUR4Z0tlajJMRXF2dmpheGRiZW92djRvZzItT1lKb1Q3S09NR1VkeUJ0Z05ZdzlYQjFkWTRLRkxxOU1fVVd3MGZBZ3ltajB4d1g1amlQVWRrTmM1ZjZDSE45STROclRtWWpiNUU2VHAtckE0cGpQVFBRcmF4YnA2Q0U3bmxrZGFkSHVCZGRHVUJuOExhaUV4OGg2eWp4SUdFM3Z3Wlp0dGJPVUdX",
+  "row": {
+   "title": "Food Security in the United States: Findings and Implications of the 2026 CSIS-Gallup U.S. Food Security Survey - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTU5pWlhsUzlLYVhEM3BJMUkxSlJKV3h6N0JxekFPMndDZ2w5cXVPM2JvRHcxdEZoZ2lNQ185UWF4ZFczeHQ1OVZNRUMtQWZnM3FqX05YT0J2QWZVVWlqX0t5R1YyQk9WenNILWVnR2lUTzNIejZJUmhkYTMtQlZpd2Fab1dpR0hHMTE0b1V2Tmw5YnVMcUl5U1BpdzdhX1laTVM1cGhyQkx6SzJaZl81YWV5QWpZUQ",
+   "source": "CSIS",
+   "month": "2026-12",
+   "date": "2026-12-16",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-27"
+  }
  }
 ]
