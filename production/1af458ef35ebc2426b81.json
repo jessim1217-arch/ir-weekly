@@ -1,0 +1,59 @@
+{
+ "batch": "1af458ef35ebc2426b81",
+ "records": [
+  {
+   "id": "c31aef106c89a3081d22",
+   "status": "unavailable"
+  },
+  {
+   "id": "2f39a0bd369d1a321ce1",
+   "status": "verified",
+   "publisherPage": "https://cup.columbia.edu/book/victimhood-nationalism/9780231216890/",
+   "date": "2025-04-01",
+   "edition": "正式出版",
+   "subjects": [
+    "国际关系",
+    "政治学",
+    "国际关系史"
+   ],
+   "translation": "受害者民族主义：全球时代的历史与记忆",
+   "summary": "作者通过德国、波兰、以色列、朝鲜半岛与日本等地的历史记忆展开跨国比较，考察民族共同体如何借助过去的受难经历确立身份与政治正当性。书中分析受害者与加害者叙事之间的转换，提出超越受难竞争、促进跨国理解与和解的必要性。",
+   "basis": "出版社书介"
+  },
+  {
+   "id": "3b9020b75d36015f35a3",
+   "status": "verified",
+   "publisherPage": "https://yalebooks.co.uk/book/9780300281347/burying-the-enemy/",
+   "date": "2025-03-25",
+   "edition": "正式出版",
+   "subjects": [
+    "国际关系史"
+   ],
+   "translation": "埋葬敌人：两次世界大战中照料逝者的人们",
+   "summary": "作者考察两次世界大战期间德国和英国民众如何照料葬在本国的敌方逝者，以及战后国家接管墓地管理后发生的变化。通过地方社区、遗属与纪念制度的历史，作者解释跨国哀悼如何逐渐被各自国家的纪念叙事取代，并反思战争公共记忆的形成。",
+   "basis": "出版社书介"
+  },
+  {
+   "id": "fea767e16e0aef79de2a",
+   "status": "unavailable"
+  },
+  {
+   "id": "49782925f6c824c10055",
+   "status": "verified",
+   "publisherPage": "https://mitpress.mit.edu/9780262553674/digital-authoritarianism-in-the-making/",
+   "date": "2025-10-21",
+   "edition": "正式出版",
+   "subjects": [
+    "政治学",
+    "国家安全"
+   ],
+   "translation": "数字威权主义的形成：俄罗斯互联网中的压制与抵抗",
+   "summary": "这部论文集以五年田野调查为基础，从政治社会学视角追踪俄罗斯互联网自2010年代初至2022年的治理变迁，关注服务商、开发者、记者、公民和政府之间的关系。全书讨论监管制度如何改变公共表达空间，分析数字权利与国家治理之间的张力及其外部影响。",
+   "basis": "出版社书介"
+  },
+  {
+   "id": "00e913839da444951e59",
+   "status": "unavailable"
+  }
+ ]
+}
