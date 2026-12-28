@@ -1,0 +1,319 @@
+{
+ "batch": "ca58c71b4757cb9a56ae",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "喀麦隆首都发生踩踏事件致21死31伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
+   "id": "bef47e81d8a7e83ac6fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+   "id": "31df99e21aa9dc26eb82",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+   "id": "b5a37e264ddeefad9b68",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "id": "30341927a365a794e488",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "id": "4d490577597334b4ce3e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Serbia: Voting wraps up as country awaits new president",
+   "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723",
+   "id": "fdc4e643a2762be7bb1c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
+   "id": "3c6adab7ea90f1fc7385",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Helicopter crash in Nepal kills all four on board",
+   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board",
+   "id": "b56555bd9afea6d4bd3a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "id": "8f2181ed4e767429742a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "普京：希望乌克兰实现和平，俄方愿恢复与欧洲全面关系",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34799161",
+   "id": "a4d5f582f01af7f45bcf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "加共体对美国军事威胁古巴表示关切",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34799104",
+   "id": "bbea88ad07e25768d741",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Haiti omits former president from candidate list for 2027 presidential election",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB",
+   "id": "7b23ecd6c9576fb4eec6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4",
+   "id": "32a205841d705a96318b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB",
+   "id": "f30a6ae00c503c8e7134",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "id": "9e67a511e14ae72ce4ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+   "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+   "id": "55e6fada419d45fd2258",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+   "id": "03fd4cff7eacf3522ff2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A third stampede in Nigeria in 2 days kills 12 people",
+   "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
+   "id": "f9809a2cc35fb317f61d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
+   "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
+   "id": "9e6caa521d764eac23c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
+   "id": "1d84113e8c73bdc43340",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858759.html",
+   "id": "0362b4b425a7102e9988",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "加共体表示愿作为美国和古巴之间的沟通方",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858750.html",
+   "id": "d96526a7e80a02928648",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "古巴国家主席：不希望但也不惧怕发生战争",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858749.html",
+   "id": "8a6d3c7d9ebbc5ec6afe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "特朗普称古巴拥有并正在生产导弹和无人机",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858748.html",
+   "id": "3822715066c09b11808d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-28T18:13+08:00"
+}

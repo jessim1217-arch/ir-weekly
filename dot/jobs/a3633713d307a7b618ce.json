@@ -1,0 +1,319 @@
+{
+ "batch": "a3633713d307a7b618ce",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "韩国宣布建造核潜艇 背后有何深谋算？",
+   "url": "https://news.cctv.com/2026/12/28/ARTIuZswrfuBv4WyuI0nK9NY261227.shtml",
+   "id": "25993a9adc85de00be2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Serbia's student-led movement declares victory in presidential election",
+   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+   "id": "581a1dbeaea15fff23e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+   "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+   "id": "8e9dad3dbc85fa0cedf5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+   "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+   "id": "79b8ff0f2384e43dcef2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Serbia's student movement declares victory in presidential election",
+   "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
+   "id": "4ceca2e69e7d2a09f124",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Serbia’s student-backed Saicic projected to win presidential election",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
+   "id": "ef7e811c1eeea9f517c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+   "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
+   "id": "6f0f062f079763018a20",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
+   "id": "3c24874f86d6f4f9274e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+   "id": "0881343ef55dd5ee3b1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美军大批军机集结，古巴强硬回应：不惜一切代价",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QMi1lS1VoUVN1d1E5SnBZbmc0c3M0UExrQlI4SlFVNWw5M2luZm02Q3lTLUl0ZG5IUWlQYmIwT0EwX0RlZnh3eVkzelNzT0ZqWlgyWWp5NUxzN2drbzBsR3BMUWVsM2JDUHNpcFUtU1pEb1U",
+   "id": "23379d29bd81a71fe072",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普对古巴制造导弹和无人机不满，宣称美有机会“解放古巴”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34799403",
+   "id": "3b2f7afadc5abf1cac61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "古巴国家主席：古方不寻求战争，但也不惧怕战争",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34799308",
+   "id": "986f5f3a87d8c42f7368",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34799275",
+   "id": "e0097a773e6826b76d1b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump won't sign China AI chip bill but will let it become law",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag",
+   "id": "e817528f142717671aee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US asked Iran for direct talks, says senior Iranian official",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE",
+   "id": "7aa57f3501e145eefe43",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Serbia's Saicic set to win presidential vote-pollster",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c",
+   "id": "7b6907f5f6572270078e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY",
+   "id": "3f58a0f98d640937e9c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Houthis claim responsibility for attack on Saudi power station",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE",
+   "id": "ebb66f41a99c600a6874",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ",
+   "id": "8afbe33f70c9b1d112eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE",
+   "id": "d9d495d72ef56a885932",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw",
+   "id": "e44e5d4bf12ec15cad55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR",
+   "id": "ea06aee98f2542b511fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "What to know about rising tensions between the US and Cuba",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c",
+   "id": "e2f9443f666e9dbbf9cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "A Quest to Undo Extinction",
+   "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+   "id": "a6650e4c92c849a0ac52",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-28T18:13+08:00"
+}

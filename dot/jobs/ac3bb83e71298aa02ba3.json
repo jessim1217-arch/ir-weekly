@@ -1,0 +1,228 @@
+{
+ "batch": "ac3bb83e71298aa02ba3",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "打古巴不会像委内瑞拉那样简单",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zSGpCMkw3bXNXV2NRNWVJUDltRDdEX3RWQjVFdVdZSHI1UTRxa1d4Slh4LXFPc3ZXTzV5Sk9uVi1qZUhoaTJLUHY2MDlDTzZNLXhRNUhMZFZhX2c1eUZ1ZUZyakw5WnBlQ1V5NXRSNzY5azg",
+   "id": "473d7ef5ab26eb4547ed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E",
+   "id": "ee2778dd9cdd62a7bc3c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran says it will continue nuclear activities 'stronger than before'",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA",
+   "id": "4af8aae122f8294895c7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS",
+   "id": "82e260833f6ad17e0d7a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ",
+   "id": "11e986a8cf6f21f457f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw",
+   "id": "e32bf75f0955e52250d9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+   "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+   "id": "b805657431fa06086487",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨新华社驻外记者的2026",
+   "url": "https://www.news.cn/world/20261227/4bbe50c6d1aa4f0fa78fd369c6c31379/c.html",
+   "id": "00ce31dcd0c1f2213a97",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
+   "url": "https://www.news.cn/world/20261227/a60b3eeb6a484d21bce391fcc14504a9/c.html",
+   "id": "5b875dfd127fa65ba0e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "酝酿对古巴开战？ 美军向佛州调遣大批加油机",
+   "url": "https://www.news.cn/world/20261227/ec32c099b8f14ed9b7117e5a0aaaa046/c.html",
+   "id": "bdc3d84c76aedbb2e728",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "罔顾民意 日本自民党各地方分支重启筹款派对",
+   "url": "https://www.news.cn/world/20261227/cf2fe3fd014247528d41b730cb1614c1/c.html",
+   "id": "530e6e6317cb70bb0eec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗原子能组织主席：伊核工业活动“步伐未放缓”",
+   "url": "https://www.news.cn/world/20261227/dd628e34c4034c8ba48aef28c6d7f7e4/c.html",
+   "id": "166ca2d4ae9aa7d02260",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "沙特主导联军称吉达一输电站遭也门胡塞武装袭击",
+   "url": "https://www.news.cn/world/20261227/17379c5672634477a738f3b2d4612b87/c.html",
+   "id": "525ee280732ccf59e49c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "驻日美军恶行频发：酒驾、寻衅、强闯民宅",
+   "url": "https://www.news.cn/world/20261227/d1665c800faa4fca8a70a5da86e5b106/c.html",
+   "id": "f9601259c84b649a736d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "黎巴嫩总统：以色列袭击黎多地构成“危险升级”",
+   "url": "https://www.news.cn/world/20261227/14ff5ae1795146ab907af0514d9845f1/c.html",
+   "id": "d8a6e94f8127ba58bf9d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Session Details: EmTech AI 2027",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHB2elFWZHJfd0JOckR2TGdNUkxQSTlteEYyaURINHRDU25HUEtka3dndzZ0NGo3UmdmeVpRUGxtUmo5SjBUZHNTZ3F0NmR0enVjU1FMREtvbXlpZnVYbUlkUDZXUy1yRHBhT2hWTEs5YnlmLWtGM2lYZU9PcVZUaU9GamJsUmQ2QXVWdGJhQmhfWE93VTVkQ3R3",
+   "id": "a7b694ae9d167af43c52",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "圣诞停火结束，俄国防部称对乌实施集群打击",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYzVuTWFmOHBwd1FZMGhEYjhncDlNMm9uSXlWYWZwZVBicG9Nd0pMUE5DZGg2Rk81OEpaaEpWbEI1M21uNEh6WFNuVUFuWDdWWVdyZGRyUTFKMlBXTFJkOU1jNjZ5SGo5U3dWd3d5RFpGSUU",
+   "id": "74070f9b3b0885a4772e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-26"
+  }
+ ],
+ "created": "2026-12-28T18:13+08:00"
+}

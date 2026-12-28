@@ -1,0 +1,319 @@
+{
+ "batch": "ac75248b82ae43d94e80",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "罔顾民意 日本自民党各地方分支重启筹款派对",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859110.html",
+   "id": "3215018d12191f033f00",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
+   "url": "https://www.news.cn/world/20261228/8058510a39fc4b3aaa4254c0c74f7a0b/c.html",
+   "id": "e7988a1a14f1f2fcdfbc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "遭以军空袭的黎巴嫩多海特霍斯地区",
+   "url": "https://www.news.cn/world/20261228/fbe077ca88e945c2afa72d6ddf367e0f/c.html",
+   "id": "832fb4829eb081f7682e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "走进俄罗斯科米共和国首府瑟克特夫卡尔",
+   "url": "https://www.news.cn/world/20261228/485b359af383476ca3d193c4ef1f83fb/c.html",
+   "id": "ec76ece5eb8f553b1ad6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "喀麦隆发生踩踏事件",
+   "url": "https://www.news.cn/world/20261228/c10fb977f365474a8a55a0fda16063db/c.html",
+   "id": "7c507fb2d834a60481e3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "悉尼：木星合月现身天宇",
+   "url": "https://www.news.cn/world/20261228/6ab1b689c7f44b48a3d2820e66f83a9b/c.html",
+   "id": "9e957bc7b80de749a812",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴国家主席：不希望但也不惧怕发生战争",
+   "url": "https://www.news.cn/world/20261228/c21fa8df0f354bbe9492f529f2f0682f/c.html",
+   "id": "d395980da754f1f2f7ba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴外长：找借口是美国政府肮脏政治的一部分",
+   "url": "https://www.news.cn/world/20261228/4386d190ccc74911866061cafb446709/c.html",
+   "id": "c073ed2c66cbc33bea00",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本文部科学大臣关芳弘递交辞呈",
+   "url": "https://www.news.cn/world/20261228/1b08a7d9f9814f8592a2f64a8044627e/c.html",
+   "id": "47e54f20771a8eddcf0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "格陵兰岛自治政府总理称曾四次拒绝与特朗普通话",
+   "url": "https://www.news.cn/world/20261228/d679d15966c34ae584f76d57f840e1e6/c.html",
+   "id": "e02f6d01e081e315e165",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
+   "url": "https://www.news.cn/world/20261228/0ea3fdb6a8ec4895a66f4cc9703ae663/c.html",
+   "id": "b384a02f4b12b1c327bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "黎巴嫩首都现抗议活动 8名安全部队人员受伤",
+   "url": "https://www.news.cn/world/20261228/011b5fc754d54bdea8e90324e1808c45/c.html",
+   "id": "23eb864e9a852abb9af8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "苏丹宣布埃塞俄比亚为“侵略国” 并召回驻埃塞大使",
+   "url": "https://www.news.cn/world/20261228/38848b76d60a47cc84d9726ff7328d88/c.html",
+   "id": "d0bd375a868a5357038c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "id": "3b76ee101235c6ae3c37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+   "id": "34ee4a71bd5e5491a1a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+   "id": "18caf99efa33c2f1f156",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+   "id": "3150a49089f20f06aa1b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Japan executes two death-row inmates, local media report",
+   "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
+   "id": "2e0e4680a1d86d4a3c01",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
+   "id": "05ad8e91ae70342a15bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Three blasts rock Lebanon’s Beirut suburbs",
+   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+   "id": "1f1be6f6fcef120cd32f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Third Christmas stampede in Nigeria kills 12",
+   "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
+   "id": "8abbdbf929ddd9dcbe7e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+   "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government",
+   "id": "ec06bb122042bd131c56",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "After France, who will shape the Sahel?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel",
+   "id": "f0667633c0ccead50e81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+   "id": "a2d3a66a8e6b54e8aa9f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-28T18:13+08:00"
+}

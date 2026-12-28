@@ -1,0 +1,319 @@
+{
+ "batch": "cc97ae7af94fd8513b35",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+   "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+   "id": "07eeec80298ce564f44b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755817.shtml",
+   "id": "8275a6734d70af377062",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755755.shtml",
+   "id": "6fd2bf135899ab4f7020",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755800.shtml",
+   "id": "4f6b1793e68312f5302e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755784.shtml",
+   "id": "f1dcd785beb598f103e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本“海外拜鬼”露出认知战獠牙",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755769.shtml",
+   "id": "66c1cad184784b7d1f7e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
+   "id": "b2ced4e54734c459bf51",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
+   "id": "29dde018a9877789ea74",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+   "id": "20626532ccbb26a873b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "普京：“希望乌克兰实现和平，俄方愿恢复与欧洲全面关系”，并称“信任特朗普”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml",
+   "id": "06fd1fdb859b0c82c71d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
+   "id": "e9eade1b749e40b80eac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国巴黎巴诗威百货公司经营170年后关门歇业",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755720.shtml",
+   "id": "c81c067ae5bb22b65e3f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国援桑医疗队奔巴分队开展中非人文交流年系列活动",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859011.html",
+   "id": "48d1367473e32072ff58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "在“椰林跑酷”的文昌鸡，为什么这么火？",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858992.html",
+   "id": "c2c8facb662f319e29a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "世界朝着多极化方向加速演进",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858732.html",
+   "id": "5a29369799bf4a905f91",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "遭以军空袭的黎巴嫩多海特霍斯地区",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858995.html",
+   "id": "dd2bd70d260879fb7cb3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "相向而行，读懂世界眼中的中国",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858974.html",
+   "id": "ea6e02bb0164b569e8c0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "2026，世界这样好评中国",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858973.html",
+   "id": "595a25a76f23a311430a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "这一年，外媒眼中的中国",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858746.html",
+   "id": "d3307d2afa3d9a26fceb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "接住“China Haul”入境消费流量",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858993.html",
+   "id": "483a096f3625e70d38ff",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国“人形机器人”走进欧洲汽车工厂",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858736.html",
+   "id": "3a79c5d355057b1ccaa7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "新研究揭示“放空时刻”的大脑机制",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858737.html",
+   "id": "e97f4e89bfeef826cada",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本文部科学大臣关芳弘递交辞呈",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858962.html",
+   "id": "55ea3f862d36c9677a9c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "悉尼：木星合月现身天宇",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859113.html",
+   "id": "a0335c3c75c1381139af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-28T18:13+08:00"
+}
