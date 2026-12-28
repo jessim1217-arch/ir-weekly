@@ -1,0 +1,257 @@
+{
+  "batch": "ead99f8b8da9c30c8dd8",
+  "records": [
+    {
+      "id": "f72e7b31e36485208c51",
+      "translation": "特朗普拒绝签署美国国会限制对华芯片销售的法案",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "529cfc99f1e1238901df",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "d671c961df677c4d3a4d",
+      "translation": "孟加拉国在谢赫·哈西娜预计回国前发生致命骚乱",
+      "topics": [
+        "冲突与和平",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "be7029dce6806b3ddef4",
+      "translation": "厄尔尼诺引发风暴期间，厄瓜多尔船只事故造成至少6人死亡",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "85dc77732348309a90b5",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e8f0cb97f9706c1b86af",
+      "translation": "With delicate US ties, how much can India gain from aligning with multiple sides?",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "60cbbde2e9cd047c6c7a",
+      "translation": "Heatwaves hit parts of Brazil, with thousands in Rio potentially seeking medical treatment due to high temperatures",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "c891487809c1ce6383f3",
+      "translation": "Trump says he will not sign the chip control bill, calling it harmful to the US and severely damaging to US-China relations",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "9ac81248b1f792f6f4e5",
+      "translation": "被罢黜的孟加拉国前总理哈西娜接近边境，准备冒险回国",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "fc36daa0bc5b12564b59",
+      "translation": "美国限制中国获取芯片的法案令股市表现谨慎",
+      "topics": [
+        "经济安全",
+        "科技治理",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "bb3c65c45296b61a3658",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "6ccfce21d0737fa357f7",
+      "translation": "日本文部科学大臣因筹款丑闻辞职，为第二位离任的内阁成员",
+      "topics": []
+    },
+    {
+      "id": "ae2874faf82d11cff27b",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "4c1940a34062952a78d1",
+      "translation": "阿克西斯银行称发现网络安全事件，但业务未受影响",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "6471ca2715eb58aec78d",
+      "translation": "经历动荡的一年后，卢比和债券有望平静收官，油价受到关注",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "48634a8366b46731bc30",
+      "translation": "印度股市低开，受金融机构拖累",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "ea6b8e7a3ffdf1fdfb28",
+      "translation": "苏丹称在发生边境冲突后召回驻埃塞俄比亚首都亚的斯亚贝巴的大使",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "40af544dacb73c214afe",
+      "translation": "机场宵禁导致航班受影响，圣诞节旅客被困在距目的地数百英里的地方",
+      "topics": []
+    },
+    {
+      "id": "7e0c704fbcc0d47c35e4",
+      "topics": []
+    },
+    {
+      "id": "301cabd5e9ab921a6ef1",
+      "translation": "US media: Several lawmakers warn the Trump administration against launching an attack on Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c5da40cc4c3bbd6451f4",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "4868cbb23e2201ac5f0c",
+      "translation": "Economic Q&A: How is the conflict in the Middle East affecting the global aviation industry?",
+      "topics": [
+        "经济安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "741a9f4e91d72e902e7a",
+      "translation": "Photo exhibition marking the centenary of the TASS photo archive opens in Moscow",
+      "topics": []
+    },
+    {
+      "id": "ba56569c4ea14ea2e6d6",
+      "translation": "喀麦隆说唱歌手蒂亚科拉演唱会前发生踩踏事故，造成至少21人死亡",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "特朗普拒签对华芯片限制法案",
+      "summary": "特朗普表示不会签署限制对华芯片销售的国会法案，称其损害美国利益和美中关系；相关法案也使市场趋于谨慎。",
+      "topics": [
+        "科技治理",
+        "经济安全",
+        "大国关系"
+      ],
+      "ids": [
+        "f72e7b31e36485208c51",
+        "c891487809c1ce6383f3",
+        "fc36daa0bc5b12564b59"
+      ]
+    },
+    {
+      "name": "伊朗拟增加国防开支",
+      "summary": "据媒体报道，伊朗计划增加国防开支；相关动向发生在中东冲突延续的背景下。",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ],
+      "ids": [
+        "529cfc99f1e1238901df"
+      ]
+    },
+    {
+      "name": "孟加拉国政治局势趋紧",
+      "summary": "孟加拉国前总理谢赫·哈西娜的回国计划引发关注，当地政治局势紧张并出现骚乱。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "d671c961df677c4d3a4d",
+        "9ac81248b1f792f6f4e5"
+      ]
+    },
+    {
+      "name": "黎巴嫩真主党通报领导层人员身亡",
+      "summary": "黎巴嫩真主党发布声明，确认其武装组织高级人员身亡，中东冲突局势持续受到关注。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "85dc77732348309a90b5",
+        "c5da40cc4c3bbd6451f4"
+      ]
+    },
+    {
+      "name": "以色列军方否认相关袭击责任",
+      "summary": "以色列军方否认与黎巴嫩发生的相关袭击有关，相关事件的责任归属仍存在争议。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "bb3c65c45296b61a3658"
+      ]
+    },
+    {
+      "name": "苏丹召回驻埃塞俄比亚大使",
+      "summary": "苏丹方面称，在两国发生边境冲突后，已召回派驻埃塞俄比亚的外交代表。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "ea6b8e7a3ffdf1fdfb28"
+      ]
+    },
+    {
+      "name": "美国议员警告勿对古巴动武",
+      "summary": "据美国媒体报道，多名美国国会议员警告特朗普政府不要采取针对古巴的军事行动。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "301cabd5e9ab921a6ef1"
+      ]
+    }
+  ]
+}
