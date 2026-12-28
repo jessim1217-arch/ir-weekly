@@ -1,0 +1,59 @@
+{
+  "batch": "89085f76d9525a75a4db",
+  "records": [
+    {
+      "id": "6754a8ad6cea70556b05",
+      "status": "excluded"
+    },
+    {
+      "id": "7dc2070f13f0de3f03ba",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/super-pacs-in-the-city/13002F9F4325DF694D7874916682A4D7",
+      "date": "2026-09-18",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "城市中的超级政治行动委员会：外部资金如何重塑地方选举",
+      "summary": "本书关注美国地方选举中的外部竞选资金。作者利用候选人层面的原创数据和跨城市证据，结合纽约与洛杉矶案例，分析资金影响不同地方选举的条件。研究认为，在选民缺乏信息线索的环境中，独立支出更容易改变选举竞争并削弱问责，并据此讨论地方选举制度改革。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "12d9672a5311c2fb0158",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63312",
+      "date": "2026-09-17",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国家安全",
+        "国际关系"
+      ],
+      "translation": "如何思考恐怖主义：哲学、历史与政治反思",
+      "summary": "两位作者将哲学论证与历史及政治分析相结合，探讨如何界定恐怖主义、理解国家与非国家行为体的区别，以及如何评价相关行为与反恐政策的道德正当性。全书主张采用能够容纳历史差异的概念框架，结合现实案例考察政治暴力和反恐的伦理与实践问题。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "5bcc57571a88af950966",
+      "status": "excluded"
+    },
+    {
+      "id": "36672f3d672466f3b4bd",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691277998/the-tech-coup-0",
+      "date": "2025-09-16",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "科技政变：如何从硅谷手中拯救民主",
+      "summary": "作者追问技术企业的扩张如何改变公共权力的分配。她借助欧洲议会任职经历和与技术行业、维权人士及政策制定者的交流，考察社交媒体、人工智能等技术对民主制度的影响。作者认为企业影响力扩张削弱了公共问责，提出以民主监管和公民权利保护重新约束技术权力。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "f9df852904e490e8885a",
+      "status": "unavailable"
+    }
+  ]
+}
