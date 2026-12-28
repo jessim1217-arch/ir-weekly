@@ -1,0 +1,215 @@
+{
+  "batch": "ac3bb83e71298aa02ba3",
+  "records": [
+    {
+      "id": "473d7ef5ab26eb4547ed",
+      "translation": "Attacking Cuba Will Not Be as Simple as Attacking Venezuela",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ee2778dd9cdd62a7bc3c",
+      "translation": "反对党领导人称，斯洛伐克总理菲佐将前往莫斯科与普京会谈",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "4af8aae122f8294895c7",
+      "translation": "伊朗称将以“比以往更强的力度”继续核活动",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "82e260833f6ad17e0d7a",
+      "translation": "喀麦隆说唱歌手演唱会发生踩踏事故，至少21人死亡",
+      "topics": []
+    },
+    {
+      "id": "11e986a8cf6f21f457f5",
+      "translation": "消息人士称日本三井住友金融集团计划收购印度Yes银行",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "e32bf75f0955e52250d9",
+      "translation": "油轮遇袭、沙特与胡塞武装敌对行动及伊朗风险拖累多数海湾市场下跌",
+      "topics": [
+        "金融与投资",
+        "冲突与和平",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "b805657431fa06086487",
+      "translation": "内塔尼亚胡主导的动荡给以色列新政府带来早期考验",
+      "topics": []
+    },
+    {
+      "id": "00ce31dcd0c1f2213a97",
+      "translation": "Year-end report: 2026 through the eyes of Xinhua's overseas correspondents",
+      "topics": []
+    },
+    {
+      "id": "5b875dfd127fa65ba0e1",
+      "translation": "Ministry of Commerce: Two trade barrier investigations concerning the US have been completed, and the conclusions will be announced in due course",
+      "topics": [
+        "国际贸易",
+        "经济安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "bdc3d84c76aedbb2e728",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "530e6e6317cb70bb0eec",
+      "translation": "Disregarding Public Opinion, Local Branches of Japan’s Liberal Democratic Party Resume Fundraising Parties",
+      "topics": []
+    },
+    {
+      "id": "166ca2d4ae9aa7d02260",
+      "translation": "The head of Iran's Atomic Energy Organization says the pace of Iran's nuclear industry activities has not slowed",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "525ee280732ccf59e49c",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f9601259c84b649a736d",
+      "translation": "Repeated Misconduct by US Forces in Japan: Drunk Driving, Disorderly Conduct and Forced Entry into Homes",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d8a6e94f8127ba58bf9d",
+      "translation": "Lebanese President: Israeli Attacks on Several Parts of Lebanon Constitute a 'Dangerous Escalation'",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a7b694ae9d167af43c52",
+      "topics": []
+    },
+    {
+      "id": "74070f9b3b0885a4772e",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "斯洛伐克总理据报拟与普京会谈",
+      "summary": "斯洛伐克反对党领导人称，总理菲佐将前往莫斯科，与俄罗斯总统普京举行会谈。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "ee2778dd9cdd62a7bc3c"
+      ]
+    },
+    {
+      "name": "伊朗表示将继续核活动",
+      "summary": "伊朗方面表示将继续核活动，其原子能组织主席称伊朗核工业活动并未放缓。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "4af8aae122f8294895c7",
+        "166ca2d4ae9aa7d02260"
+      ]
+    },
+    {
+      "name": "日本金融集团据报拟收购印度银行",
+      "summary": "据消息人士透露，日本三井住友金融集团正计划收购印度的Yes银行，此消息涉及跨境金融投资。",
+      "topics": [
+        "金融与投资"
+      ],
+      "ids": [
+        "11e986a8cf6f21f457f5"
+      ]
+    },
+    {
+      "name": "地区安全风险拖累海湾市场",
+      "summary": "中东地区持续的冲突和安全风险给金融市场带来压力，多数海湾市场出现下跌。",
+      "topics": [
+        "金融与投资",
+        "经济安全"
+      ],
+      "ids": [
+        "e32bf75f0955e52250d9"
+      ]
+    },
+    {
+      "name": "中国完成两起涉美贸易壁垒调查",
+      "summary": "中国商务部表示，两起针对美国的贸易壁垒调查已经完成，后续将适时公布调查结论。",
+      "topics": [
+        "国际贸易",
+        "大国关系"
+      ],
+      "ids": [
+        "5b875dfd127fa65ba0e1"
+      ]
+    },
+    {
+      "name": "沙特主导联军指责胡塞武装发动袭击",
+      "summary": "沙特主导的联军称也门胡塞武装实施袭击，相关说法来自联军方面的通报。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "525ee280732ccf59e49c"
+      ]
+    },
+    {
+      "name": "黎巴嫩总统批评以色列军事行动",
+      "summary": "黎巴嫩总统认为，以色列近期在黎巴嫩的行动构成危险升级，显示黎以关系继续紧张。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "d8a6e94f8127ba58bf9d"
+      ]
+    },
+    {
+      "name": "俄乌冲突在圣诞停火后延续",
+      "summary": "俄罗斯国防部通报对乌克兰采取军事行动，相关通报涉及俄乌圣诞停火后的冲突局势。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "74070f9b3b0885a4772e"
+      ]
+    }
+  ]
+}
