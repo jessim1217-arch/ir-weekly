@@ -6,7 +6,7 @@
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 27 | 15 |
 | 智库 | 92 | 26 |
-| 新闻 | 1445 | 1288 |
+| 新闻 | 1493 | 1336 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -20,11 +20,11 @@
 按发表日统计，议题可以重叠。国内政治与公共政策 5 条、外交政策 4 条、冲突与和平 3 条、国际安全 3 条、传播与舆论 1 条、区域一体化 1 条
 
 - [拥抱脆弱性：迈向对维和行动中权力的更深刻理解](https://doi.org/10.1093/ia/iiag179) · International Affairs · 2026-12-24
-- [各国对国际野生动物贸易监管偏好的动态及其决定因素](https://doi.org/10.1007/s11558-026-09664-0) · Review of International Organizations · 2026-12-24
-- [亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记](https://doi.org/10.1080/14747731.2026.2778238) · Globalizations · 2026-12-24
 - [衡量宗教治国术：宗教软实力指数的引入](https://doi.org/10.1017/s0260210526102587) · Review of International Studies · 2026-12-23
 - [原子与虚空：迈向国际关系的量子现象学](https://doi.org/10.1017/s1752971926100475) · International Theory · 2026-12-23
 - [地理上的接近是否等于情感上的亲近？区域情感极化概念的引入](https://doi.org/10.1177/02633957261516428) · Politics · 2026-12-23
+- [应对欧洲发展政策中的战略模糊性：非正式治理能否指明方向？](https://doi.org/10.1111/jcms.70217) · JCMS-Journal of Common Market Studies · 2026-12-22
+- [打击与分化？威权政体中（不）均衡的镇压与反对派的（失）协调](https://doi.org/10.1093/jopres/xjag074) · Journal of Peace Research · 2026-12-22
 
 ## 智库
 
@@ -39,22 +39,22 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 272 条、国际安全 261 条、冲突与和平 168 条、军事议题 110 条、科技治理 88 条、经济安全 76 条
+按发表日统计，议题可以重叠。外交政策 282 条、国际安全 275 条、冲突与和平 174 条、军事议题 118 条、科技治理 91 条、经济安全 80 条
 
-- [巴勒斯坦官员告诉英国广播公司，土耳其因担忧以色列暗杀而保护哈马斯领导人](https://www.bbc.co.uk/news/articles/crz99gl7dpdzo) · BBC · 2026-12-27
-- [俄罗斯人争购在乌克兰“墓地”上建成的新房](https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176) · DW · 2026-12-27
-- [巴拉圭宣布预期厄尔尼诺洪灾前疏散一座城镇](https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding) · Al Jazeera · 2026-12-27
-- [真主党在贝鲁特机场外举行迄今持续最久的静坐抗议，影响旅客出入](https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw) · Reuters · 2026-12-27
-- [特朗普政府就据报道马尔代夫禁止庆祝圣诞节一事向美国游客发出警告](https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives) · Fox News · 2026-12-27
-- [哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升](https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml) · 中国新闻网 · 2026-12-27
+- [澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言](https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml) · 中国新闻网 · 2026-12-27
+- [欧安组织拟定轮值主席国安排 暂免“政治瘫痪”](https://www.news.cn/world/20261227/723d0dc65cb44a5d81d2807c47ed4364/c.html) · 新华网 · 2026-12-27
+- [美国大使称古巴政权“摇摇欲坠”，军事活动引起关注](https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo) · BBC · 2026-12-27
+- [伯纳姆承诺加快推动将被冻结的俄罗斯资产移交基辅](https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv) · The Guardian · 2026-12-27
+- [塞尔维亚在工厂爆炸的阴影下举行总统选举](https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723) · DW · 2026-12-27
+- [在真主党旅对峙升级之际，伊拉克总理如履薄冰](https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff) · Al Jazeera · 2026-12-27
 
 ## 学术书籍
 
-已核实 174 本，本周入库 56 本，按出版日计算本周出版 0 本。另有 1752 条候选书目待核。
+已核实 183 本，本周入库 65 本，按出版日计算本周出版 0 本。另有 1741 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-25，智库核对日 2026-12-28，新闻采集时间 2026-12-28 12:49。
-全库待补译题名 462 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 414 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2700 篇。外文已译 2015 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2700 篇。外文已译 2037 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。

@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-28T18:13+08:00",
+ "generatedBeijing": "2026-12-28T21:42+08:00",
  "start": "2026-12-22",
  "end": "2026-12-28",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
   "think": 92,
-  "news": 1445
+  "news": 1493
  },
  "published": {
   "cn": 0,
   "en": 15,
   "think": 26,
-  "news": 1288
+  "news": 1336
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 462,
- "missingTitlesAll": 462,
+ "pendingTitles": 414,
+ "missingTitlesAll": 414,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
@@ -98,27 +98,27 @@
   "news": [
    [
     "外交政策",
-    272
+    282
    ],
    [
     "国际安全",
-    261
+    275
    ],
    [
     "冲突与和平",
-    168
+    174
    ],
    [
     "军事议题",
-    110
+    118
    ],
    [
     "科技治理",
-    88
+    91
    ],
    [
     "经济安全",
-    76
+    80
    ]
   ]
  },
@@ -135,32 +135,6 @@
     "国际安全"
    ],
    "url": "https://doi.org/10.1093/ia/iiag179"
-  },
-  {
-   "group": "en",
-   "source": "Review of International Organizations",
-   "title": "The dynamics and determinants of country preferences over international wildlife-trade regulation",
-   "alternate": "各国对国际野生动物贸易监管偏好的动态及其决定因素",
-   "published": "2026-12-24",
-   "indexed": "2026-12-25",
-   "topics": [
-    "气候与环境",
-    "国际贸易",
-    "全球治理"
-   ],
-   "url": "https://doi.org/10.1007/s11558-026-09664-0"
-  },
-  {
-   "group": "en",
-   "source": "Globalizations",
-   "title": "Democratic decline and democratic futures in Asia and Africa: notes towards a transregional conjunctural analysis",
-   "alternate": "亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记",
-   "published": "2026-12-24",
-   "indexed": "2026-12-25",
-   "topics": [
-    "国内政治与公共政策"
-   ],
-   "url": "https://doi.org/10.1080/14747731.2026.2778238"
   },
   {
    "group": "en",
@@ -198,6 +172,32 @@
     "国内政治与公共政策"
    ],
    "url": "https://doi.org/10.1177/02633957261516428"
+  },
+  {
+   "group": "en",
+   "source": "JCMS-Journal of Common Market Studies",
+   "title": "Navigating Strategic Ambiguity in European Development Policy: Can Informal Governance Provide Direction?",
+   "alternate": "应对欧洲发展政策中的战略模糊性：非正式治理能否指明方向？",
+   "published": "2026-12-22",
+   "indexed": "2026-12-25",
+   "topics": [
+    "发展与援助",
+    "外交政策"
+   ],
+   "url": "https://doi.org/10.1111/jcms.70217"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Peace Research",
+   "title": "Target and divide? (Un)even repression and opposition (dis)coordination in authoritarian regimes",
+   "alternate": "打击与分化？威权政体中（不）均衡的镇压与反对派的（失）协调",
+   "published": "2026-12-22",
+   "indexed": "2026-12-25",
+   "topics": [
+    "国内政治与公共政策",
+    "人权与人道事务"
+   ],
+   "url": "https://doi.org/10.1093/jopres/xjag074"
   },
   {
    "group": "think",
@@ -281,92 +281,95 @@
   },
   {
    "group": "news",
+   "source": "中国新闻网",
+   "title": "澳大利亚学者：美众议院禁止进口中国汽车戳破了“自由贸易”谎言",
+   "alternate": "Australian scholar: US House ban on Chinese car imports exposes the lie of ‘free trade’",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "经济安全",
+    "国际贸易"
+   ],
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755687.shtml"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧安组织拟定轮值主席国安排 暂免“政治瘫痪”",
+   "alternate": "OSCE draws up arrangements for rotating chairmanships, temporarily averting ‘political paralysis’",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "全球治理",
+    "国际组织"
+   ],
+   "url": "https://www.news.cn/world/20261227/723d0dc65cb44a5d81d2807c47ed4364/c.html"
+  },
+  {
+   "group": "news",
    "source": "BBC",
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "alternate": "巴勒斯坦官员告诉英国广播公司，土耳其因担忧以色列暗杀而保护哈马斯领导人",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "alternate": "美国大使称古巴政权“摇摇欲坠”，军事活动引起关注",
    "published": "2026-12-27",
    "indexed": "2026-12-27",
    "topics": [
     "国际安全",
-    "外交政策",
-    "冲突与和平"
+    "外交政策"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo"
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+   "alternate": "伯纳姆承诺加快推动将被冻结的俄罗斯资产移交基辅",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "经济安全",
+    "外交政策",
+    "金融与投资"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-   "alternate": "俄罗斯人争购在乌克兰“墓地”上建成的新房",
+   "title": "Serbia votes for president in shadow of factory blasts",
+   "alternate": "塞尔维亚在工厂爆炸的阴影下举行总统选举",
+   "published": "2026-12-27",
+   "indexed": "2026-12-27",
+   "topics": [
+    "选举政治"
+   ],
+   "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+   "alternate": "在真主党旅对峙升级之际，伊拉克总理如履薄冰",
    "published": "2026-12-27",
    "indexed": "2026-12-27",
    "topics": [
     "国际安全",
     "冲突与和平"
    ],
-   "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "alternate": "巴拉圭宣布预期厄尔尼诺洪灾前疏散一座城镇",
-   "published": "2026-12-27",
-   "indexed": "2026-12-27",
-   "topics": [
-    "气候与环境"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
-  },
-  {
-   "group": "news",
-   "source": "Reuters",
-   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
-   "alternate": "真主党在贝鲁特机场外举行迄今持续最久的静坐抗议，影响旅客出入",
-   "published": "2026-12-27",
-   "indexed": "2026-12-27",
-   "topics": [
-    "冲突与和平"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw"
-  },
-  {
-   "group": "news",
-   "source": "Fox News",
-   "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
-   "alternate": "特朗普政府就据报道马尔代夫禁止庆祝圣诞节一事向美国游客发出警告",
-   "published": "2026-12-27",
-   "indexed": "2026-12-27",
-   "topics": [
-    "外交政策"
-   ],
-   "url": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives"
-  },
-  {
-   "group": "news",
-   "source": "中国新闻网",
-   "title": "哈萨克斯坦推进高等教育国际化 中国留学生占比持续上升",
-   "alternate": "Kazakhstan advances the internationalization of higher education as the share of Chinese international students continues to rise",
-   "published": "2026-12-27",
-   "indexed": "2026-12-27",
-   "topics": [
-    "外交政策"
-   ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755428.shtml"
+   "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 174,
-  "firstIndexed": 56,
+  "total": 183,
+  "firstIndexed": 65,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1752
+  "pending": 1741
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 2700,
-  "translated": 2015,
-  "updated": "2026-12-27T11:27:26Z"
+  "translated": 2037,
+  "updated": "2026-12-28T13:42:42Z"
  },
  "originalAbstracts": {
   "cn": 958,
