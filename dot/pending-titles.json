@@ -2,66 +2,6 @@
  "papers": [],
  "items": [
   {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755712.shtml",
-   "title": "喀麦隆首都发生踩踏事件致21死31伤",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
-   "title": "Historic Paris BHV department store closes after 170 years",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-   "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
@@ -72,57 +12,24 @@
    "tags": [
     [
      "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723",
-   "title": "Serbia: Voting wraps up as country awaits new president",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo",
-   "title": "Ebola cases soar to 14,000 in DR Congo",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board",
-   "title": "Helicopter crash in Nepal kills all four on board",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -133,78 +40,24 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34799161",
-   "title": "普京：希望乌克兰实现和平，俄方愿恢复与欧洲全面关系",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
     [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34799104",
-   "title": "加共体对美国军事威胁古巴表示关切",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB",
-   "title": "Haiti omits former president from candidate list for 2027 presidential election",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4",
-   "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -215,11 +68,24 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "The New York Times",
@@ -231,72 +97,19 @@
    "kind": "news",
    "tags": [
     [
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-   "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "军事议题",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
-   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/stampede-nigeria-2-days-kills-12-people-139197059",
-   "title": "A third stampede in Nigeria in 2 days kills 12 people",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/6-killed-boat-capsizes-off-ecuadors-coast-heavy-139197961",
-   "title": "At least 6 killed as boat capsizes off Ecuador's coast as heavy rains linked to El Niño lash region",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -309,192 +122,26 @@
    "tags": [
     [
      "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858759.html",
-   "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858750.html",
-   "title": "加共体表示愿作为美国和古巴之间的沟通方",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858749.html",
-   "title": "古巴国家主席：不希望但也不惧怕发生战争",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858748.html",
-   "title": "特朗普称古巴拥有并正在生产导弹和无人机",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
+     "国际组织",
+     "外交政策",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "央视网",
-   "url": "https://news.cctv.com/2026/12/28/ARTIuZswrfuBv4WyuI0nK9NY261227.shtml",
-   "title": "韩国宣布建造核潜艇 背后有何深谋算？",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "军事议题",
+    "外交政策"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "外交政策",
+    "国际组织"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-   "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
-   "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723",
-   "title": "Serbia's student movement declares victory in presidential election",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election",
-   "title": "Serbia’s student-backed Saicic projected to win presidential election",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers",
-   "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -506,27 +153,21 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
-   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-28"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "观察者网",
@@ -537,126 +178,27 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34799403",
-   "title": "特朗普对古巴制造导弹和无人机不满，宣称美有机会“解放古巴”",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
     [
+     "国际安全",
+     "国际组织",
+     "外交政策",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34799308",
-   "title": "古巴国家主席：古方不寻求战争，但也不惧怕战争",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34799275",
-   "title": "塞尔维亚“学生再次获胜”公民团体：萨伊契奇在总统选举中获胜",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "外交政策",
+    "国际组织"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag",
-   "title": "Trump won't sign China AI chip bill but will let it become law",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE",
-   "title": "US asked Iran for direct talks, says senior Iranian official",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c",
-   "title": "Serbia's Saicic set to win presidential vote-pollster",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY",
-   "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -667,11 +209,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Associated Press",
@@ -683,213 +234,23 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE",
-   "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlpFXzd3aGZRam91TVpNbmpwVGhJXzhneHZPbVc3OXlFMFpsWE0zWHFMbWh1QXdLbVVvWHM5OC1ONGs0MmlReFBQci1ZS3hfOXFJUHJYSTFUck91UWl6QnpycDM0eGtoX3JNVGZPY0ZwR3Q0ZTJoM2FHMnFoTmJxSFRPZEFrZDF0X2dNc2RIelVZalI1VENqM0hHV3lEbUF5WFZiU05WVjNTTW1NY2p1S3VLNVBMZw",
-   "title": "A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS0tGejBuNmVVT3JSMlJJVXpHcnBYemFlYXhBY2FfMThIWjFfcUhBMi1kYjJhUVpCT0k4N2UycDdXbnNCSG5kcjRjbEMweFFmMng0VkNmelZuX25EZGUtd195bWtRVzcxSE9HS3ZzOVBDMU1oNFIxN3hBTXFBUlZzWkpaM0tOX0k5WDBpRzdrRUhzQVRjOHdfbmJfdnNDb3F6Q0k1NzlR",
-   "title": "Serbia votes in presidential election as students remove parts of Vucic’s power structure",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c",
-   "title": "What to know about rising tensions between the US and Cuba",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-   "title": "A Quest to Undo Extinction",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-   "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755817.shtml",
-   "title": "厄瓜多尔发生沉船事故 已致6人死亡3人失踪",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755755.shtml",
-   "title": "苏丹指控埃塞俄比亚实施“侵略” 召回驻埃塞大使",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755800.shtml",
-   "title": "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755784.shtml",
-   "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755769.shtml",
-   "title": "日本“海外拜鬼”露出认知战獠牙",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755750.shtml",
-   "title": "化学教授萨伊契奇宣布赢得塞尔维亚总统选举，武契奇祝贺",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755747.shtml",
-   "title": "格陵兰岛自治政府总理：曾四次拒绝与特朗普通话，欧洲同僚惊讶得“差点从椅子上掉下来”",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -901,107 +262,26 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
+     "外交政策",
+     "大国关系",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml",
-   "title": "普京：“希望乌克兰实现和平，俄方愿恢复与欧洲全面关系”，并称“信任特朗普”",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "大国关系",
+    "军事议题"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755722.shtml",
-   "title": "古巴国家主席：古巴不寻求战争，也不惧怕战争",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "外交政策"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755720.shtml",
-   "title": "法国巴黎巴诗威百货公司经营170年后关门歇业",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859011.html",
-   "title": "中国援桑医疗队奔巴分队开展中非人文交流年系列活动",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858992.html",
-   "title": "在“椰林跑酷”的文昌鸡，为什么这么火？",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858732.html",
-   "title": "世界朝着多极化方向加速演进",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "人民网",
@@ -1013,231 +293,28 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858974.html",
-   "title": "相向而行，读懂世界眼中的中国",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858973.html",
-   "title": "2026，世界这样好评中国",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858746.html",
-   "title": "这一年，外媒眼中的中国",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858993.html",
-   "title": "接住“China Haul”入境消费流量",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858736.html",
-   "title": "中国“人形机器人”走进欧洲汽车工厂",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858737.html",
-   "title": "新研究揭示“放空时刻”的大脑机制",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858962.html",
-   "title": "日本文部科学大臣关芳弘递交辞呈",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859113.html",
-   "title": "悉尼：木星合月现身天宇",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859110.html",
-   "title": "罔顾民意 日本自民党各地方分支重启筹款派对",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/8058510a39fc4b3aaa4254c0c74f7a0b/c.html",
-   "title": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "新华网",
    "url": "https://www.news.cn/world/20261228/fbe077ca88e945c2afa72d6ddf367e0f/c.html",
    "title": "遭以军空袭的黎巴嫩多海特霍斯地区",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/485b359af383476ca3d193c4ef1f83fb/c.html",
-   "title": "走进俄罗斯科米共和国首府瑟克特夫卡尔",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/c10fb977f365474a8a55a0fda16063db/c.html",
-   "title": "喀麦隆发生踩踏事件",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/6ab1b689c7f44b48a3d2820e66f83a9b/c.html",
-   "title": "悉尼：木星合月现身天宇",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/c21fa8df0f354bbe9492f529f2f0682f/c.html",
-   "title": "古巴国家主席：不希望但也不惧怕发生战争",
    "month": "2026-12",
    "date": "2026-12-28",
    "basis": "栏目目录",
@@ -1250,52 +327,17 @@
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/4386d190ccc74911866061cafb446709/c.html",
-   "title": "古巴外长：找借口是美国政府肮脏政治的一部分",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/1b08a7d9f9814f8592a2f64a8044627e/c.html",
-   "title": "日本文部科学大臣关芳弘递交辞呈",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/d679d15966c34ae584f76d57f840e1e6/c.html",
-   "title": "格陵兰岛自治政府总理称曾四次拒绝与特朗普通话",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -1307,12 +349,25 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -1323,59 +378,18 @@
    "basis": "栏目目录",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261228/38848b76d60a47cc84d9726ff7328d88/c.html",
-   "title": "苏丹宣布埃塞俄比亚为“侵略国” 并召回驻埃塞大使",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
-     "科技治理",
-     "前沿科技治理"
+     "国际安全"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全"
    ],
-   "seen": "2026-12-28"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "BBC",
@@ -1387,57 +401,25 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report",
-   "title": "Japan executes two death-row inmates, local media report",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina",
-   "title": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -1448,86 +430,24 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12",
-   "title": "Third Christmas stampede in Nigeria kills 12",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government",
-   "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel",
-   "title": "After France, who will shape the Sahel?",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
-   "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-   "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -1546,37 +466,18 @@
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return",
-   "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms",
-   "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "军事议题",
+    "国际安全"
    ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "观察者网",
@@ -1588,90 +489,23 @@
    "kind": "news",
    "tags": [
     [
-     "冲突与和平",
-     "军事议题"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16Y1NVa3RwVUIyRHpSVk5tbXB1cE4yUlROMVpGejlYcktFMmxxdERWalppNFlRTTZqY05QTGlXby0zZ0t3b0lwY1BfdWZIS1VtdGZlazhjeHdfNGlGRUtMVktoTWxpVzA1QzBqVGsyVQ",
-   "title": "与美国关系微妙，印度“多方结盟”？能有多大收获？",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34800720",
-   "title": "巴西多地遇热浪，里约数千人或因高温就医",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34799835",
-   "title": "特朗普称不会签署芯片管制法案：对美国有害，会严重损害美中关系",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn",
-   "title": "Ousted former Bangladesh PM Hasina nears border for risky return",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA",
-   "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1684,27 +518,21 @@
    "tags": [
     [
      "国际安全",
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcVZ3SlAyT0RmY25jRndDMlhibUxkV1ZFdUp2aUdwa09KcW1uQzJLVHFWbmVSOWFiNVJtOW1EdVNCZnpPUlhicmtwR1Y1NlJ0WmZST2xuNW9FRTQ0RDFiRW1ZSkdUSW1naEVVdkFmNGVJaTJ3Sk5CUnl2VTNVRVRodDJpbllpdEJaUUZ6d2pwMFJMUkRXU1hGZkxn",
-   "title": "Japanese education minister resigns over fundraising scandal, second cabinet exit",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-28"
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1716,95 +544,21 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E",
-   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "金融与投资",
-     "前沿科技治理"
-    ],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRGFmN01YUDU5SHNFWnk4NW5fUTNpdE8xRm9BY19qaFVENlBkN19mcUVlTDdmNVE3T0NTT3k2NkJTb1V5RlhpVHhUbVh6TVdBeFJVU19oSzRWazU1R1M4QnRyREF5N216S1BQZ1ItMWEzMUNtU1pzbVozRXppcmlVTmtZMUtjWERnay1EMm9BeUZ6QUh2eDV2QVV3Q21xdjZW",
-   "title": "Rupee, bonds eye quiet end to tumultuous year; oil in focus",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "金融与投资"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E",
-   "title": "Indian shares open lower dragged by lenders",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw",
-   "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight",
-   "title": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "ABC News",
@@ -1819,7 +573,10 @@
     [],
     []
    ],
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "newsTopics": [],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -4957,30 +3714,6 @@
   },
   {
    "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34795001",
-   "title": "哈马斯证实一名领导层成员在以军袭击中死亡",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-27",
-   "newsTopics": [
-    "国际安全",
-    "冲突与和平"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "澎湃新闻",
    "url": "https://www.thepaper.cn/newsDetail_forward_34794759",
    "title": "沙特称拦截胡塞武装导弹，碎片坠落致2死24伤",
    "month": "2026-12",
@@ -5065,30 +3798,6 @@
    "newsTopics": [
     "国际安全",
     "冲突与和平"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-27",
-   "newsTopics": [
-    "国际安全",
-    "外交政策"
    ],
    "newsProvider": "Dot",
    "eventChecked": true
@@ -5191,30 +3900,6 @@
   },
   {
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
-   "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-27",
-   "newsTopics": [
-    "国际安全",
-    "冲突与和平"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
    "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
    "month": "2026-12",
@@ -5242,30 +3927,6 @@
    "eventChecked": true
   },
   {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XM25CMUVESWE1eVBJbWI3TnYtVkY2OHhJQ0hscHVUUVQ3WTBGTndwenlIVERvemZPbUZ0MzlFVnF1dWFIbUJaUGMzV1REWVFzSHNuXzhLUWdHSU1obTlZUC1NZjJjdktsVTl5eHhLdXVmZ0E",
-   "title": "美国对飞往迈阿密航班管制延长，距古巴仅150公里",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-27",
-   "newsTopics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
    "source": "澎湃新闻",
    "url": "https://www.thepaper.cn/newsDetail_forward_34795119",
    "title": "以军称打死黎真主党武装总参谋长",
@@ -5287,31 +3948,6 @@
     "冲突与和平"
    ],
    "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY",
-   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-27",
-   "newsTopics": [
-    "选举政治"
-   ],
-   "newsProvider": "Dot",
-   "editorTopics": [
-    "选举政治"
-   ],
    "eventChecked": true
   },
   {
@@ -5909,21 +4545,6 @@
   },
   {
    "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858648.html",
-   "title": "美媒：多名议员警告特朗普政府勿对古巴发动打击",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
    "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858646.html",
    "title": "黎巴嫩真主党证实其武装参谋长遭袭身亡",
    "month": "2026-12",
@@ -5932,198 +4553,23 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858645.html",
-   "title": "经济热点问答丨中东战事如何影响全球航空业",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858644.html",
-   "title": "“塔斯社图片库成立100周年”图片展在莫斯科开幕",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon",
-   "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zSGpCMkw3bXNXV2NRNWVJUDltRDdEX3RWQjVFdVdZSHI1UTRxa1d4Slh4LXFPc3ZXTzV5Sk9uVi1qZUhoaTJLUHY2MDlDTzZNLXhRNUhMZFZhX2c1eUZ1ZUZyakw5WnBlQ1V5NXRSNzY5azg",
-   "title": "打古巴不会像委内瑞拉那样简单",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E",
-   "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA",
-   "title": "Iran says it will continue nuclear activities 'stronger than before'",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS",
-   "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ",
-   "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "金融与投资"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw",
-   "title": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-   "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261227/4bbe50c6d1aa4f0fa78fd369c6c31379/c.html",
-   "title": "年终报道丨新华社驻外记者的2026",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261227/a60b3eeb6a484d21bce391fcc14504a9/c.html",
-   "title": "商务部：对美两起贸易壁垒调查已完成 将适时公布结论",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -6134,41 +4580,22 @@
    "basis": "栏目目录",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261227/cf2fe3fd014247528d41b730cb1614c1/c.html",
-   "title": "罔顾民意 日本自民党各地方分支重启筹款派对",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "国际安全",
+     "外交政策",
+     "军事议题"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261227/dd628e34c4034c8ba48aef28c6d7f7e4/c.html",
-   "title": "伊朗原子能组织主席：伊核工业活动“步伐未放缓”",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "军事议题",
+    "外交政策"
    ],
-   "seen": "2026-12-28"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -6180,42 +4607,23 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261227/d1665c800faa4fca8a70a5da86e5b106/c.html",
-   "title": "驻日美军恶行频发：酒驾、寻衅、强闯民宅",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261227/14ff5ae1795146ab907af0514d9845f1/c.html",
-   "title": "黎巴嫩总统：以色列袭击黎多地构成“危险升级”",
-   "month": "2026-12",
-   "date": "2026-12-27",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-28"
+   "eventChecked": true
   },
   {
    "source": "MIT Technology Review",
@@ -6226,14 +4634,14 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
+    [],
     [],
     []
    ],
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "newsTopics": [],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "title": "CSIS analysis on Greenland and Arctic security - CSIS | Center for Strategic and International Studies",
@@ -6296,32 +4704,6 @@
     []
    ],
    "seen": "2026-12-28"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
-   "title": "How is Iran exporting oil despite the US naval blockade?",
-   "month": "2026-12",
-   "date": "2026-12-26",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "经济安全",
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-26",
-   "newsTopics": [
-    "经济安全",
-    "国际贸易",
-    "国际安全"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -7160,13 +5542,25 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-28"
+   "seen": "2026-12-28",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
