@@ -1,0 +1,62 @@
+{
+  "batch": "b77268f0307b2ce7d0ee",
+  "records": [
+    {
+      "id": "108d1f06014b1531aa2f",
+      "translation": "降雪使印控克什米尔的生活陷入停顿",
+      "topics": []
+    },
+    {
+      "id": "589417255c3950892a78",
+      "translation": "喀麦隆法国说唱歌手蒂亚科拉演唱会前发生踩踏事故，多人死亡",
+      "topics": []
+    },
+    {
+      "id": "adba7ed8641288b740ca",
+      "translation": "特朗普政府的联邦机构一直过度使用专门传票。现在轮到国会了",
+      "topics": []
+    },
+    {
+      "id": "57f9132ce2ee255a2d8f",
+      "translation": "氛围式打印是制造业的未来",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "f03817a703f6c7314af6",
+      "translation": "冷聚变的梦想正试图死而复生",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "80c54b656950e8b61fed",
+      "translation": "气候变化正威胁你杯中的咖啡",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "30f832ad11792f1022b9",
+      "translation": "The Global Nuclear Fusion Race Heats Up as a Tsinghua-Linked Unicorn Takes a Key Step Toward an IPO",
+      "topics": [
+        "前沿科技治理",
+        "金融与投资"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "全球核聚变产业竞争升温，清华系企业推进上市",
+      "summary": "观察者网报道称，全球核聚变竞赛持续升温，一家与清华大学有关联的独角兽企业在首次公开募股进程中迈出关键一步。",
+      "topics": [
+        "前沿科技治理",
+        "金融与投资"
+      ],
+      "ids": [
+        "30f832ad11792f1022b9"
+      ]
+    }
+  ]
+}
