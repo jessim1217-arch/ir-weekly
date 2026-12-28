@@ -1,0 +1,263 @@
+{
+  "batch": "cc97ae7af94fd8513b35",
+  "records": [
+    {
+      "id": "07eeec80298ce564f44b",
+      "translation": "苏丹称准军事组织从埃塞俄比亚发动跨境袭击",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8275a6734d70af377062",
+      "translation": "Boat capsizes in Ecuador, leaving six dead and three missing",
+      "topics": []
+    },
+    {
+      "id": "6fd2bf135899ab4f7020",
+      "translation": "Sudan accuses Ethiopia of ‘aggression’ and recalls its ambassador to Ethiopia",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "4f6b1793e68312f5302e",
+      "translation": "Japan’s education minister announces he has submitted his resignation after a 20-minute meeting with Sanae Takaichi",
+      "topics": []
+    },
+    {
+      "id": "f1dcd785beb598f103e8",
+      "translation": "Serbia’s ‘Students Win Again’ civic group declares Saicic the presidential election winner; Vucic offers congratulations",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "66c1cad184784b7d1f7e",
+      "translation": "Japan’s ‘overseas worship of war ghosts’ bares the fangs of cognitive warfare",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b2ced4e54734c459bf51",
+      "translation": "Chemistry professor Saicic declares victory in Serbia’s presidential election; Vucic offers congratulations",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "29dde018a9877789ea74",
+      "translation": "Greenland’s prime minister: I turned down Trump’s calls four times, leaving European colleagues so surprised they ‘nearly fell off their chairs’",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "20626532ccbb26a873b0",
+      "topics": [
+        "国际安全",
+        "大国关系",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "06fd1fdb859b0c82c71d",
+      "translation": "Putin: ‘I hope Ukraine achieves peace, and Russia is willing to restore full relations with Europe’; says he ‘trusts Trump’",
+      "topics": [
+        "冲突与和平",
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "e9eade1b749e40b80eac",
+      "translation": "Cuban president: Cuba neither seeks nor fears war",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c81c067ae5bb22b65e3f",
+      "translation": "Paris’s BHV department store in France closes after 170 years in business",
+      "topics": []
+    },
+    {
+      "id": "48d1367473e32072ff58",
+      "translation": "Pemba branch of China’s medical aid team to Zanzibar holds a series of China-Africa Year of People-to-People Exchanges activities",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c2c8facb662f319e29a3",
+      "translation": "Why has Wenchang chicken doing ‘parkour in coconut groves’ become so popular?",
+      "topics": []
+    },
+    {
+      "id": "5a29369799bf4a905f91",
+      "translation": "The world is moving increasingly rapidly toward multipolarity",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "dd2bd70d260879fb7cb3",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ea6e02bb0164b569e8c0",
+      "translation": "Moving toward each other: understanding China through the eyes of the world",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "595a25a76f23a311430a",
+      "translation": "2026: How the world has praised China",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d3307d2afa3d9a26fceb",
+      "translation": "China through the eyes of foreign media this year",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "483a096f3625e70d38ff",
+      "translation": "Capitalizing on the ‘China Haul’ inbound spending boom",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "3a79c5d355057b1ccaa7",
+      "translation": "Chinese ‘humanoid robots’ enter European automobile factories",
+      "topics": [
+        "国际贸易",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "e97f4e89bfeef826cada",
+      "translation": "New research reveals the brain mechanisms of ‘zoning out’",
+      "topics": []
+    },
+    {
+      "id": "55ea3f862d36c9677a9c",
+      "translation": "Japan’s education minister Yoshihiro Seki submits resignation",
+      "topics": []
+    },
+    {
+      "id": "a0335c3c75c1381139af",
+      "translation": "Sydney: Jupiter and the Moon appear in conjunction in the sky",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "苏丹与埃塞俄比亚外交关系紧张",
+      "summary": "苏丹指控埃塞俄比亚实施侵略，并称有准军事组织跨境发动袭击，同时宣布召回驻埃塞大使。",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "07eeec80298ce564f44b",
+        "6fd2bf135899ab4f7020"
+      ]
+    },
+    {
+      "name": "塞尔维亚总统选举候选人宣布胜选",
+      "summary": "塞尔维亚公民团体与化学教授萨伊契奇均宣布其赢得总统选举，武契奇向其表示祝贺。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "f1dcd785beb598f103e8",
+        "b2ced4e54734c459bf51"
+      ]
+    },
+    {
+      "name": "格陵兰自治政府总理谈特朗普通话请求",
+      "summary": "格陵兰岛自治政府总理称曾四次拒绝与特朗普通话，并表示欧洲同僚对此感到惊讶。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "29dde018a9877789ea74"
+      ]
+    },
+    {
+      "name": "美古双方就安全问题表态",
+      "summary": "特朗普对古巴的军事能力作出指控，古巴国家主席则表示古巴既不寻求战争也不惧怕战争。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "20626532ccbb26a873b0",
+        "e9eade1b749e40b80eac"
+      ]
+    },
+    {
+      "name": "普京表示愿恢复对欧关系",
+      "summary": "普京表示希望乌克兰实现和平，俄方愿与欧洲恢复全面关系，并称其信任美国总统特朗普。",
+      "topics": [
+        "冲突与和平",
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "06fd1fdb859b0c82c71d"
+      ]
+    },
+    {
+      "name": "中国援桑医疗队开展交流活动",
+      "summary": "中国援桑医疗队奔巴分队开展中非人文交流年系列活动，涉及中国与非洲的民间交往。",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ],
+      "ids": [
+        "48d1367473e32072ff58"
+      ]
+    },
+    {
+      "name": "黎巴嫩安全局势",
+      "summary": "报道关注遭到以军袭击的黎巴嫩地区，反映持续受到关注的当地冲突与安全局势。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "dd2bd70d260879fb7cb3"
+      ]
+    },
+    {
+      "name": "中国人形机器人进入欧洲汽车工厂",
+      "summary": "报道显示中国人形机器人进入欧洲汽车工厂，涉及智能制造领域的跨境产业合作。",
+      "topics": [
+        "国际贸易",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "3a79c5d355057b1ccaa7"
+      ]
+    }
+  ]
+}
