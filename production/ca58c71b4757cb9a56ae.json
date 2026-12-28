@@ -1,0 +1,265 @@
+{
+  "batch": "ca58c71b4757cb9a56ae",
+  "records": [
+    {
+      "id": "bef47e81d8a7e83ac6fd",
+      "translation": "Stampede in Cameroon's capital leaves 21 dead and 31 injured",
+      "topics": []
+    },
+    {
+      "id": "31df99e21aa9dc26eb82",
+      "translation": "喜马拉雅地区创纪录的降雪和降雨加剧雪崩与山体滑坡风险",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "b5a37e264ddeefad9b68",
+      "translation": "巴黎历史悠久的BHV百货商店在经营170年后关闭",
+      "topics": []
+    },
+    {
+      "id": "30341927a365a794e488",
+      "translation": "法国说唱歌手蒂亚科拉演出前喀麦隆体育场发生踩踏，至少21人死亡",
+      "topics": []
+    },
+    {
+      "id": "4d490577597334b4ce3e",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "fdc4e643a2762be7bb1c",
+      "translation": "塞尔维亚投票结束，全国等待新总统揭晓",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "3c6adab7ea90f1fc7385",
+      "translation": "刚果民主共和国埃博拉病例激增至1.4万例",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b56555bd9afea6d4bd3a",
+      "translation": "尼泊尔直升机坠毁，机上4人全部遇难",
+      "topics": []
+    },
+    {
+      "id": "8f2181ed4e767429742a",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a4d5f582f01af7f45bcf",
+      "translation": "Putin: Russia hopes for peace in Ukraine and is willing to restore comprehensive relations with Europe",
+      "topics": [
+        "冲突与和平",
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "bbea88ad07e25768d741",
+      "translation": "CARICOM expresses concern over US military threats against Cuba",
+      "topics": [
+        "国际安全",
+        "国际组织",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7b23ecd6c9576fb4eec6",
+      "translation": "海地将前总统排除在2027年总统选举候选人名单之外",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "32a205841d705a96318b",
+      "translation": "喀麦隆体育场音乐会前发生踩踏，至少21人死亡",
+      "topics": []
+    },
+    {
+      "id": "f30a6ae00c503c8e7134",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9e67a511e14ae72ce4ad",
+      "topics": [
+        "军事议题",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "55e6fada419d45fd2258",
+      "translation": "法国说唱歌手在喀麦隆举行音乐会前发生踩踏，至少21人死亡",
+      "topics": []
+    },
+    {
+      "id": "03fd4cff7eacf3522ff2",
+      "translation": "刚果政府称该国确诊埃博拉病例超过1.4万例",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f9809a2cc35fb317f61d",
+      "translation": "尼日利亚两天内发生第三起踩踏事件，造成12人死亡",
+      "topics": []
+    },
+    {
+      "id": "9e6caa521d764eac23c1",
+      "translation": "与厄尔尼诺现象相关的强降雨席卷该地区之际，厄瓜多尔近海一艘船倾覆，至少6人死亡",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "1d84113e8c73bdc43340",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0362b4b425a7102e9988",
+      "translation": "Serbia's 'Students Win Again' civic group declares Saičić the winner of the presidential election",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "d96526a7e80a02928648",
+      "translation": "CARICOM says it is willing to facilitate communication between the United States and Cuba",
+      "topics": [
+        "国际组织",
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8a6d3c7d9ebbc5ec6afe",
+      "translation": "Cuban president: Cuba does not want war but is not afraid of it",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3822715066c09b11808d",
+      "translation": "Trump claims Cuba possesses and is producing missiles and drones",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "塞尔维亚总统选举",
+      "summary": "塞尔维亚总统选举投票结束，公民团体“学生再次获胜”宣称萨伊契奇胜选，正式结果仍需以选举机构公布为准。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "fdc4e643a2762be7bb1c",
+        "0362b4b425a7102e9988"
+      ]
+    },
+    {
+      "name": "刚果民主共和国埃博拉疫情",
+      "summary": "刚果政府称该国确诊埃博拉病例已超过一万四千例，疫情仍在扩大，公共卫生风险受到关注。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "3c6adab7ea90f1fc7385",
+        "03fd4cff7eacf3522ff2"
+      ]
+    },
+    {
+      "name": "俄乌和平与俄欧关系",
+      "summary": "俄罗斯总统普京表示希望乌克兰实现和平，并称俄方愿与欧洲恢复全面关系。",
+      "topics": [
+        "冲突与和平",
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "a4d5f582f01af7f45bcf"
+      ]
+    },
+    {
+      "name": "美古紧张局势与加共体斡旋",
+      "summary": "加勒比共同体对美国针对古巴的军事威胁表示关切，并表示愿意沟通斡旋；古巴总统称不寻求战争，特朗普则指责古巴军备建设。",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "国际组织"
+      ],
+      "ids": [
+        "bbea88ad07e25768d741",
+        "1d84113e8c73bdc43340",
+        "d96526a7e80a02928648",
+        "8a6d3c7d9ebbc5ec6afe",
+        "3822715066c09b11808d"
+      ]
+    },
+    {
+      "name": "海地总统选举",
+      "summary": "海地公布的2027年总统选举候选人名单未包括该国前总统，引发对选举进程的关注。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "7b23ecd6c9576fb4eec6"
+      ]
+    },
+    {
+      "name": "黎巴嫩局势",
+      "summary": "以色列升级在黎巴嫩的军事行动，地区局势进一步紧张，冲突与和平进程仍受关注。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "4d490577597334b4ce3e"
+      ]
+    },
+    {
+      "name": "也门冲突",
+      "summary": "胡塞武装控制的电视媒体报道称，沙特在也门的军事行动造成当地人员死亡。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "f30a6ae00c503c8e7134"
+      ]
+    },
+    {
+      "name": "俄乌战事",
+      "summary": "媒体报道称俄乌冲突持续，俄罗斯在乌克兰境内的军事行动造成人员伤亡。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "8f2181ed4e767429742a"
+      ]
+    }
+  ]
+}
