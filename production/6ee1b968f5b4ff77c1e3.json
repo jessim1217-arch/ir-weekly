@@ -1,0 +1,67 @@
+{
+ "batch": "6ee1b968f5b4ff77c1e3",
+ "records": [
+  {
+   "id": "41f72d7ac7cd94530494",
+   "status": "verified",
+   "publisherPage": "https://www.cambridge.org/core/books/shaping-a-peaceful-world/4575D9C8CC7716C8B9FCBFE0F170BF89",
+   "date": "2026-09-18",
+   "edition": "在线出版",
+   "subjects": [
+    "国际关系",
+    "国际关系史"
+   ],
+   "translation": "塑造和平世界：1789年以来的美国冲突后外交",
+   "summary": "这部论文集考察美国建国初期至当代的冲突后外交，比较不同历史阶段的关系修复与和平建设过程。各篇研究关注权力结构、种族观念、个人选择及非政府行为体对外交的影响，指出重建关系并非单靠政府意愿即可实现，政策结果也可能偏离初始预期。",
+   "basis": "出版社书介"
+  },
+  {
+   "id": "81a7c303bbf87cee767c",
+   "status": "verified",
+   "publisherPage": "https://academic.oup.com/book/63308",
+   "date": "2026-09-17",
+   "edition": "在线出版",
+   "subjects": [
+    "国际关系",
+    "国家安全"
+   ],
+   "translation": "最后的人类：不明飞行物、全球安全与国家主权面临的威胁",
+   "summary": "作者构建一个假设性的政治情景：若有关机构证实不明异常现象源于地外智能，人类社会及现行国家体系将如何回应。温特从本体安全、主权与集体身份入手，论证深层的认知冲击及政治秩序变化可能构成风险，而不将假设情景表述为既定事实。",
+   "basis": "出版社书介"
+  },
+  {
+   "id": "0e403b4b5f561a995437",
+   "status": "verified",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111616445/html",
+   "date": "2026-06-01",
+   "edition": "正式出版",
+   "subjects": [
+    "政治学"
+   ],
+   "translation": "教育重组与国会代表：美国政党政治中的选举联盟、立场选择与极化",
+   "summary": "作者研究美国选民教育程度分化如何改变政党支持者构成，以及国会议员如何回应变化中的选民偏好。书中将社会议题与经济议题进行区分，发现前者的政党联盟和立场发生明显变化，而后者相对稳定，并讨论温和派议员退出与政党极化的关系。",
+   "basis": "出版社书介"
+  },
+  {
+   "id": "c944b1810e57a3165ffd",
+   "status": "verified",
+   "publisherPage": "https://press.princeton.edu/books/ebook/9780691271644/the-backsliders",
+   "date": "2025-09-09",
+   "edition": "正式出版",
+   "subjects": [
+    "政治学"
+   ],
+   "translation": "民主倒退者：领导人为何削弱本国民主制度",
+   "summary": "作者比较不同国家的民主倒退过程，考察收入不平等、政治极化与行政权扩张之间的关系。研究认为全球化背景下的分配失衡增加了部分社会对民粹领导人的支持，执政者又借助制度批判维持其合法性。书中亦讨论司法、媒体、公民社会与选举如何制约民主倒退。",
+   "basis": "出版社书介"
+  },
+  {
+   "id": "e334cda1e5c57afe54f4",
+   "status": "unavailable"
+  },
+  {
+   "id": "26db558235ea8e850f99",
+   "status": "unavailable"
+  }
+ ]
+}
