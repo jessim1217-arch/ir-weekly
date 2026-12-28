@@ -1,0 +1,310 @@
+{
+ "batch": "e3883755ea0bbcde03ad",
+ "records": [
+  {
+   "id": "47ba185665c008528d1f",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "f1ed7035623679b89f8d",
+   "translation": "Australian scholar: US House ban on Chinese car imports exposes the lie of ‘free trade’",
+   "topics": [
+    "国际贸易",
+    "经济安全"
+   ]
+  },
+  {
+   "id": "aedcefdb041c1cec84e9",
+   "translation": "US AI companies accused of ‘sucking the blood’ of physical books: mass purchases, scanning for model training, and disposal spark controversy",
+   "topics": [
+    "科技治理",
+    "前沿科技治理"
+   ]
+  },
+  {
+   "id": "ddf8fc27777bc8a0cad2",
+   "translation": "A helicopter crashes in Nepal, killing all four people aboard",
+   "topics": []
+  },
+  {
+   "id": "3e47f3f0f493b0bf0747",
+   "translation": "Magnitude 5.5 earthquake strikes waters near Davao Occidental, Philippines",
+   "topics": []
+  },
+  {
+   "id": "df33e35c758f773aa03a",
+   "translation": "Hezbollah supporters block roads in protest, temporarily suspending flights at Beirut airport",
+   "topics": [
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "9406f3afc61a7d1aac3a",
+   "translation": "OSCE draws up arrangements for rotating chairmanships, temporarily averting ‘political paralysis’",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ]
+  },
+  {
+   "id": "823ea9ddcb485b67e435",
+   "translation": "Cuban society voices opposition to US military threats against Cuba",
+   "topics": [
+    "外交政策",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "0796e1f232c2b9935ef0",
+   "translation": "美国大使称古巴政权“摇摇欲坠”，军事活动引起关注",
+   "topics": [
+    "外交政策",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "08dfe506eec5e9f3d785",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "f84334d106d1b4530178",
+   "translation": "玻利维亚总统称，与厄尔尼诺现象有关的热浪已造成13人死亡",
+   "topics": [
+    "气候与环境"
+   ]
+  },
+  {
+   "id": "bfc3ca0c257a67c0d07e",
+   "translation": "伯纳姆承诺加快推动将被冻结的俄罗斯资产移交基辅",
+   "topics": [
+    "金融与投资",
+    "外交政策",
+    "经济安全"
+   ]
+  },
+  {
+   "id": "d864558e5e9ebaa37d7a",
+   "translation": "在公众抗议笼养动物后，欧盟将逐步淘汰母猪分娩限位栏",
+   "topics": [
+    "全球治理"
+   ]
+  },
+  {
+   "id": "24fea7f9806f295fddb5",
+   "translation": "英国空中交通管制负责人：“99.9%的情况下不会出错”",
+   "topics": []
+  },
+  {
+   "id": "a83051276f3c087ba1f4",
+   "translation": "孟加拉国检察官警告：被罢黜的总理谢赫·哈西娜若周一回国，将面临“立即”逮捕",
+   "topics": [
+    "国际法"
+   ]
+  },
+  {
+   "id": "2548cb277994ff3fc70e",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "c9fde23962f03f2271bf",
+   "translation": "塞尔维亚在工厂爆炸的阴影下举行总统选举",
+   "topics": [
+    "选举政治"
+   ]
+  },
+  {
+   "id": "1fdd95f005aab0ca35ac",
+   "translation": "以色列：支持内塔尼亚胡的示威者在特拉维夫与警方发生冲突",
+   "topics": []
+  },
+  {
+   "id": "e10001c8b4fd6f4cfd2a",
+   "topics": [
+    "军事议题",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "58c2a01e0a0a7e94ed8a",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "4b5bd6a1931fe15416d4",
+   "translation": "在真主党旅对峙升级之际，伊拉克总理如履薄冰",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ]
+  },
+  {
+   "id": "e91d69c82742e4e3fdd0",
+   "translation": "阿富汗外长称巴基斯坦的要求“不可接受”",
+   "topics": [
+    "外交政策"
+   ]
+  },
+  {
+   "id": "7dbff952cbc210269bda",
+   "translation": "美国议员为何警告特朗普不要攻击古巴？",
+   "topics": [
+    "外交政策",
+    "国际安全"
+   ]
+  },
+  {
+   "id": "ffc0f373519bb28379dc",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "name": "黎以冲突持续",
+   "summary": "以军宣称黎巴嫩真主党高层死亡，相关报道同时显示黎巴嫩境内冲突及抗议仍在持续。",
+   "topics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "ids": [
+    "47ba185665c008528d1f",
+    "df33e35c758f773aa03a",
+    "2548cb277994ff3fc70e",
+    "ffc0f373519bb28379dc"
+   ]
+  },
+  {
+   "name": "美众议院限制中国汽车进口",
+   "summary": "中国新闻网引述澳大利亚学者观点，认为美国众议院向中国汽车进口施加限制与自由贸易主张不符。",
+   "topics": [
+    "国际贸易",
+    "经济安全"
+   ],
+   "ids": [
+    "f1ed7035623679b89f8d"
+   ]
+  },
+  {
+   "name": "美国人工智能训练与图书使用争议",
+   "summary": "美国人工智能企业大量购入实体书用于模型训练的做法引起争议，涉及技术治理与图书使用问题。",
+   "topics": [
+    "科技治理",
+    "前沿科技治理"
+   ],
+   "ids": [
+    "aedcefdb041c1cec84e9"
+   ]
+  },
+  {
+   "name": "欧安组织轮值主席安排",
+   "summary": "欧洲安全与合作组织拟定轮值主席安排，相关报道认为这一安排暂时避免了组织的政治瘫痪。",
+   "topics": [
+    "国际组织",
+    "全球治理"
+   ],
+   "ids": [
+    "9406f3afc61a7d1aac3a"
+   ]
+  },
+  {
+   "name": "美古关系紧张",
+   "summary": "古巴各界反对美国军事威胁，美国大使质疑古巴政权稳定性，美国国会议员亦就对古政策提出警告。",
+   "topics": [
+    "外交政策",
+    "国际安全"
+   ],
+   "ids": [
+    "823ea9ddcb485b67e435",
+    "0796e1f232c2b9935ef0",
+    "e10001c8b4fd6f4cfd2a",
+    "7dbff952cbc210269bda"
+   ]
+  },
+  {
+   "name": "英国推动移交俄被冻结资产",
+   "summary": "英国政治人物伯纳姆承诺加快推进向基辅移交被冻结的俄罗斯资产，相关资产处置仍是争论焦点。",
+   "topics": [
+    "金融与投资",
+    "外交政策"
+   ],
+   "ids": [
+    "bfc3ca0c257a67c0d07e"
+   ]
+  },
+  {
+   "name": "欧盟拟逐步淘汰母猪分娩限位栏",
+   "summary": "在公众对笼养动物提出抗议后，欧盟计划逐步淘汰母猪分娩限位栏。",
+   "topics": [
+    "全球治理"
+   ],
+   "ids": [
+    "d864558e5e9ebaa37d7a"
+   ]
+  },
+  {
+   "name": "孟加拉国前总理回国争议",
+   "summary": "孟加拉国检察官警告前总理谢赫·哈西娜若回国将面临逮捕，相关司法问题仍受关注。",
+   "topics": [
+    "国际法"
+   ],
+   "ids": [
+    "a83051276f3c087ba1f4"
+   ]
+  },
+  {
+   "name": "塞尔维亚总统选举",
+   "summary": "塞尔维亚举行总统选举，德国之声报道此次选举面临工厂爆炸事件引发的背景压力。",
+   "topics": [
+    "选举政治"
+   ],
+   "ids": [
+    "c9fde23962f03f2271bf"
+   ]
+  },
+  {
+   "name": "叙利亚南部安全局势",
+   "summary": "半岛电视台报道称以色列军队与叙利亚南部的冲突持续，引发对地区安全局势的关注。",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "ids": [
+    "58c2a01e0a0a7e94ed8a"
+   ]
+  },
+  {
+   "name": "伊拉克政府与真主党旅对峙",
+   "summary": "半岛电视台报道伊拉克政府与真主党旅对峙升级，总理面临艰难的政治及安全处境。",
+   "topics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "ids": [
+    "4b5bd6a1931fe15416d4"
+   ]
+  },
+  {
+   "name": "阿富汗拒绝巴基斯坦要求",
+   "summary": "阿富汗外长公开表示巴基斯坦提出的要求不可接受，显示两国在相关问题上仍有分歧。",
+   "topics": [
+    "外交政策"
+   ],
+   "ids": [
+    "e91d69c82742e4e3fdd0"
+   ]
+  }
+ ]
+}
