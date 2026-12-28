@@ -1,0 +1,286 @@
+{
+  "batch": "ac75248b82ae43d94e80",
+  "records": [
+    {
+      "id": "3215018d12191f033f00",
+      "translation": "Ignoring public opinion, local branches of Japan’s Liberal Democratic Party resume fundraising parties",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "e7988a1a14f1f2fcdfbc",
+      "translation": "Serbia’s ‘Students Win Again’ civic group declares Saicic the presidential election winner",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "832fb4829eb081f7682e",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ec76ece5eb8f553b1ad6",
+      "translation": "Visiting Syktyvkar, capital of Russia’s Komi Republic",
+      "topics": []
+    },
+    {
+      "id": "7c507fb2d834a60481e3",
+      "translation": "Stampede occurs in Cameroon",
+      "topics": []
+    },
+    {
+      "id": "9e957bc7b80de749a812",
+      "translation": "Sydney: Jupiter and the Moon appear in conjunction in the sky",
+      "topics": []
+    },
+    {
+      "id": "d395980da754f1f2f7ba",
+      "translation": "Cuban president: We neither want nor fear war",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "c073ed2c66cbc33bea00",
+      "translation": "Cuban foreign minister: Making excuses is part of the US government’s dirty politics",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "47e54f20771a8eddcf0c",
+      "translation": "Japan’s education minister Yoshihiro Seki submits resignation",
+      "topics": []
+    },
+    {
+      "id": "e02f6d01e081e315e165",
+      "translation": "Greenland’s prime minister says he declined calls with Trump four times",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "b384a02f4b12b1c327bb",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "23eb864e9a852abb9af8",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "d0bd375a868a5357038c",
+      "translation": "Sudan declares Ethiopia an ‘aggressor state’ and recalls its ambassador to Ethiopia",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "3b76ee101235c6ae3c37",
+      "translation": "特朗普称不会签署严格限制人工智能芯片出口的法案",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "34ee4a71bd5e5491a1a8",
+      "translation": "新加坡成为英伟达芯片丑闻中首个起诉 Megaspeed 的国家",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "18caf99efa33c2f1f156",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "3150a49089f20f06aa1b",
+      "translation": "喀麦隆蒂亚科拉演唱会踩踏事故致21人死亡，组织者被拘留",
+      "topics": []
+    },
+    {
+      "id": "2e0e4680a1d86d4a3c01",
+      "translation": "当地媒体报道，日本处决两名死刑犯",
+      "topics": []
+    },
+    {
+      "id": "05ad8e91ae70342a15bf",
+      "translation": "直播：谢赫·哈西娜可能从印度回国，孟加拉国局势紧张",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1f1be6f6fcef120cd32f",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8abbdbf929ddd9dcbe7e",
+      "translation": "尼日利亚第三起圣诞节踩踏事故造成12人死亡",
+      "topics": []
+    },
+    {
+      "id": "ec06bb122042bd131c56",
+      "translation": "马来西亚主要政治联盟听从国王劝告，同意继续留在政府",
+      "topics": []
+    },
+    {
+      "id": "f0667633c0ccead50e81",
+      "translation": "法国之后，谁将塑造萨赫勒地区？",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a2d3a66a8e6b54e8aa9f",
+      "translation": "特朗普的燃料禁运如何重创古巴医疗保健",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "塞尔维亚公民团体宣布总统选举胜选",
+      "summary": "塞尔维亚学生运动相关公民团体宣布萨伊契奇赢得总统选举，报道将胜选归于该团体声明。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "e7988a1a14f1f2fcdfbc"
+      ]
+    },
+    {
+      "name": "黎巴嫩安全局势",
+      "summary": "多条报道关注黎巴嫩遭到袭击及当地发生爆炸的情况，反映该国面临的持续安全压力。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "832fb4829eb081f7682e",
+        "1f1be6f6fcef120cd32f"
+      ]
+    },
+    {
+      "name": "古巴政府就美国政策表态",
+      "summary": "古巴国家主席表示不希望发生战争，但也不惧怕战争，古巴外长同时批评美国政府的政治做法。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "d395980da754f1f2f7ba",
+        "c073ed2c66cbc33bea00"
+      ]
+    },
+    {
+      "name": "格陵兰自治政府回应特朗普通话请求",
+      "summary": "格陵兰自治政府总理表示自己曾四次拒绝与特朗普通话，该说法来自总理本人。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "e02f6d01e081e315e165"
+      ]
+    },
+    {
+      "name": "乌克兰总统谈对俄军事行动",
+      "summary": "乌克兰总统泽连斯基就对俄军事行动作出表态，报道反映俄乌冲突仍然持续。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "b384a02f4b12b1c327bb",
+        "18caf99efa33c2f1f156"
+      ]
+    },
+    {
+      "name": "苏丹宣布召回驻埃塞俄比亚大使",
+      "summary": "苏丹将埃塞俄比亚称为侵略国，并宣布召回驻埃塞俄比亚大使，相关指控由苏丹提出。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "d0bd375a868a5357038c"
+      ]
+    },
+    {
+      "name": "特朗普表态反对芯片出口限制法案",
+      "summary": "特朗普表示不会签署严格限制人工智能芯片出口的法案，涉及美国出口管制政策。",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ],
+      "ids": [
+        "3b76ee101235c6ae3c37"
+      ]
+    },
+    {
+      "name": "新加坡起诉芯片案件涉事企业",
+      "summary": "报道称新加坡就英伟达芯片丑闻起诉Megaspeed，涉及跨境芯片贸易相关执法。",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "科技治理"
+      ],
+      "ids": [
+        "34ee4a71bd5e5491a1a8"
+      ]
+    },
+    {
+      "name": "孟加拉国关注哈西娜可能回国",
+      "summary": "报道关注谢赫·哈西娜可能从印度返回孟加拉国引起的紧张局势，是否回国尚未确定。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "05ad8e91ae70342a15bf"
+      ]
+    },
+    {
+      "name": "美国燃料禁运对古巴医疗保健的影响",
+      "summary": "报道讨论特朗普实施的燃料禁运对古巴医疗保健造成的影响，涉及制裁的民生后果。",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ],
+      "ids": [
+        "a2d3a66a8e6b54e8aa9f"
+      ]
+    }
+  ]
+}
