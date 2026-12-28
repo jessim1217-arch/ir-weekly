@@ -1,0 +1,205 @@
+{
+ "batch": "57f745551ed88f50eff6",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israel military denies strikes that caused large fire near Beirut",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDVBU2FmeGFhTzlGUjBhMmxkU0lzM1JZZ2d1YlNrRkJ2cEdmM0V3dE9oTnBpTmdJUnNueUZzYk9tam1XUTlMd2tsSlJfNDdsd2U3WTFhdGVzOEJ1WmpUdzYyU0FhQldnTWlxYUxuVlFYMGZPOUJEWC1BampQNVVGT3gwVVpyQURFWkI4Q2JzNWh5b1lIQ1VTakM0R2R2NkFBRVMyVmIzd1lhcDBBYzBtWVpZd1dVMUp2UHBpbVV2MjdjVFdjbzA5Sg",
+   "id": "71d4f61e02fc6c6dd040",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0",
+   "id": "a01eec708d69e8827e25",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Japan executes 2 death row inmates including 2016 care home killer",
+   "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+   "id": "4028e56d71bc65c59bb8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+   "id": "af9b63af16bc47a07a02",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+   "id": "4b2209ece56aa4255abd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+   "id": "cb14bb7a0ff2c70bdecc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "沙特称拦截胡塞武装导弹，碎片坠落致2死24伤",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34794759",
+   "id": "9294cfa607b109c15ed9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Three children, one adult killed in Florida mass stabbing",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8",
+   "id": "fa46a835a74078affa97",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli military says it struck senior Hezbollah member",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc",
+   "id": "607dabbe4c7989d41873",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA",
+   "id": "6e9e8c26eb5a6e824b99",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+   "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+   "id": "1cd6283a5d00ca1460cd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军称打死黎真主党武装总参谋长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+   "id": "bc98738e82209d585b0a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "id": "c44a28c8cc66514f935d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "id": "12327e92ce73ef89cb5c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know",
+   "id": "83effa1a3130b80c3315",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军称打死黎真主党武装总参谋长",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34795119",
+   "id": "f028659772a2aeeef1d5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+   "id": "8c545b1000c9635a0f61",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "id": "5526924b2288b2ad67e7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "efff0060c2071ca45053",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "李强出席澜沧江－湄公河合作第五次领导人会议",
+   "url": "https://www.news.cn/world/20261228/0b5a549e8a3840559a1ed3a11d99428c/c.html",
+   "id": "57182f55992b70dc29c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "澜沧江－湄公河合作第五次领导人会议桂林宣言——“共启金色新十年，共绘合作新图景”",
+   "url": "https://www.news.cn/world/20261228/2b6aaff3decf461b9c5b445a37761cdd/c.html",
+   "id": "c1d4122bce7057593c0a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：敦促美方认真倾听各方合理诉求",
+   "url": "https://www.news.cn/world/20261228/bcf870cfa514429890fa46d3d71b2e32/c.html",
+   "id": "7ab3a26754c7932963e2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称对古巴军事设施发动精确打击",
+   "url": "https://www.news.cn/world/20261228/1afe8646e7904d9eaf122179fdcb8fa9/c.html",
+   "id": "55219dd70e5672522cf2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普发布多张疑似哈瓦那港照片",
+   "url": "https://www.news.cn/world/20261228/66fb400a1ae04ea4b2ab3d42d151cc9f/c.html",
+   "id": "21f6b6d9153cf6cb70d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美防长称F-35战机对古巴实施打击",
+   "url": "https://www.news.cn/world/20261228/97c8d4428eb24f5b860e2d01d2e943f2/c.html",
+   "id": "573a4855e68df77566d0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华社记者在哈瓦那听到爆炸声",
+   "url": "https://www.news.cn/world/20261228/abe70b57999f4641868b00732514828a/c.html",
+   "id": "032c9ea3f3edd2c5d8e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "媒体称美国军方已对古巴发动军事打击",
+   "url": "https://www.news.cn/world/20261228/17a9d47852b8463ea9ba7facf29d4437/c.html",
+   "id": "40c13cfb069308e84c93",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒称美军打击古巴“规模有限” 无进一步行动计划",
+   "url": "https://www.news.cn/world/20261228/c793ee8fbc9744b6b870237f65662364/c.html",
+   "id": "1921d6f68a64989259c2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：美官员称“正在与古巴官员对话”",
+   "url": "https://www.news.cn/world/20261228/5326d749756c42b6939cc28708edd216/c.html",
+   "id": "686e06d0f6e1752e5a61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴副外长：为了祖国，不惜牺牲",
+   "url": "https://www.news.cn/world/20261228/a866f729d7bf479188f09d708f81a1f3/c.html",
+   "id": "fb2d1cb6552e8702e69b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗强烈谴责美国军事打击古巴",
+   "url": "https://www.news.cn/world/20261228/6056ed105afa4cf2b6e3b3b6b7612da2/c.html",
+   "id": "622989bf2c58eae253e5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称预计不会进一步打击古巴",
+   "url": "https://www.news.cn/world/20261228/f5cdaf22d5544a2182cced1228f3d518/c.html",
+   "id": "4f0d5689d15c06d2ab78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本文部科学大臣关芳弘因丑闻递交辞呈",
+   "url": "https://www.news.cn/world/20261228/a8459cb986fe416cba01b94c2485a70b/c.html",
+   "id": "12dea4fc69b1d33c362e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国加州枪击已造成6人受伤",
+   "url": "https://www.news.cn/world/20261228/8102bec95e8047668f05f7bd17558b9c/c.html",
+   "id": "9f6f8c335c083bc99e75",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+   "id": "6a4c07784b906e3f92fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+   "id": "dd7b977285e8c3cb4af1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "id": "f8b4b626a8e43f35c8b5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+   "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+   "id": "4c5a006c812196f65268",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Why has the US attacked Cuba, and what might happen next?",
+   "url": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+   "id": "3d23257f28ee22746d35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+   "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+   "id": "852ca36c8dfae3484c34",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US launches ‘precision strike’ against Cuba, Trump says",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "id": "cb4634a6a3ced94a3738",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+   "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+   "id": "fda10b82574caf17d10b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Extreme snowfall kills at least nine in Kashmir region",
+   "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+   "id": "dee21f84adb2a9d5fa1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

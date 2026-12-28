@@ -1,0 +1,91 @@
+{
+ "batch": "1dc631e94a980ac28e8c",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Strategic industrial policy in the European Union: the uneven geography of Important Projects of Common European Interest (IPCEIs) participation",
+   "url": "https://doi.org/10.1080/13563467.2026.2676621",
+   "original": "This article examines whether Important Projects of Common European Interest (IPCEIs) mitigate or intensify inequalities in the geography of state aid across European Union (EU) Member States. It provides the first systematic empirical assessment of IPCEI distribution across all initiatives approved up to 2025. Integrating core-periphery dynamics with state capacity, strategic coupling in European value chains and path dependence, it argues that IPCEIs create upgrading opportunities only where sectoral alignment and administrative capabilities jointly meet demanding project requirements. The analysis shows that absolute IPCEI support is heavily concentrated in core economies, while several peripheral and semi-peripheral countries display disproportionate commitment intensity relative to their overall state aid. Participation does not map onto a simple core-periphery rift; instead, a multi-tier structure is emerging as a subset of lower-capacity states remains consistently excluded. Overall, IPCEIs operate as selective levelling mechanisms: they can enable peripheral upgrading under specific conditions while simultaneously reinforcing stratification in EU industrial policy governance, such that core dominance is not incidental but structurally embedded in how the instrument operates.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Luís Manica, Bruno Damásio, Sandro Mendonça",
+   "id": "b20c20faa5c211c2ff7f",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-25"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "International finance institutions and the public-private partnership dilemma",
+   "url": "https://doi.org/10.1080/13563467.2026.2672495",
+   "original": "Over the last decade, leading international finance institutions (IFIs) have devoted considerable resources seeking to revive public–private partnerships (PPPs) for infrastructure. This renewed PPP agenda has sought to learn from the model’s checkered track record and the ‘evidence-based critique’ that emerged in its wake. Indeed, rather than dampening enthusiasm for PPPs, this critique has inspired IFIs to elaborate a growing array of best practices and institutional reforms intended to help governments avoid past mistakes and thereby undertake PPP programmes that achieve value for money at scale. Despite these efforts, the pipeline of PPPs has stagnated. Taking stock of the agenda’s results and conducting a close reading of the new PPP guidance, this article suggests that this outcome is neither surprising nor necessarily a failure. By developing rigorous mechanisms for achieving value for money and thus adding complexity and transaction costs, the new PPP agenda helps governments avoid predation but at the cost of appealing to the private sector. Rather than ushering in a new dawn of PPPs, the agenda simply moves the dial on what the article terms the PPP Dilemma: whereby governments must choose between a high-volume but low-quality PPP world and a low-volume but high-quality PPP world.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Paul Beaumont",
+   "id": "ba580e43bcb327bd9850",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-27"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Beyond banking? an institutional logics perspective on the European Investment Bank’s approach to fragile states",
+   "url": "https://doi.org/10.1080/13563467.2026.2676609",
+   "original": "The European Investment Bank (EIB), the world’s largest multilateral financial institution, has supported projects in over 160 countries, including fragile and conflict-affected states (FCSs). Following Russia’s full-scale invasion of Ukraine, the EIB adopted its first Strategic Approach to Fragility and Conflict in 2022. While the bank has a history of operating in FCSs, this strategy signals its ambition to strengthen the bank’s focus on state fragility. What is driving this shift and how does it align with the EIB’s traditional emphasis on financial sustainability and risk aversion? This paper examines the drivers of the EIB’s engagement with fragile states through an institutional logics lens, identifying three core logics embedded in the bank’s identity: development, investment and bureaucratic logics. The analysis shows that although development and bureaucratic logics strongly shape the new strategy, the investment logic – anchored in financial prudence – continues to influence lending practices. This finding suggests that the progressive rhetoric on fragility is constrained by institutional caution.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Julian Bergmann, Benedikt Erforth",
+   "id": "50776524a322ef40f631",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-22"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Geopolitics of failure and standardisation: the Budapest-Belgrade railway",
+   "url": "https://doi.org/10.1080/13563467.2026.2669555",
+   "original": "This article investigates how standards materialise value judgments of infrastructural failure and success, shaping the legitimacy and political meaning of infrastructure projects. Focusing on the Budapest-Belgrade railway, a Chinese-financed project in Central Eastern and Southern Europe overlapping with EU infrastructure frameworks, the article examines the geopolitics of standard-setting, arguing that standards are instruments of power that define what counts as progress, success, or failure. Drawing on infrastructure studies and the political economy of failure, this study examines how competing technical, financial and ESG standards produce hybrid regulatory environments with fragmented authority and diffused responsibility, where standards shape the conditions under which failure takes form. Failure is not a causal outcome of standardisation, but competing standards organise infrastructures according to different logics and thresholds, making failure possible and intelligible. The analysis outlines how overlapping standards regimes became sites of geopolitical contestation, mobilised by EU, Chinese, Hungarian and Serbian actors to advance competing agendas, with Hungary and Serbia selectively aligning with different frameworks to pursue national priorities. In this way, infrastructural failure is not simply a technical outcome but a political one, revealing how geopolitical competition, regulatory fragmentation and uneven development are stabilised through evaluative practices that appear technical yet govern political futures.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Cristina Pinna, Senka Neuman Stanivukovic",
+   "id": "5de7c31f6dbc3dcb44c8",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-11"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Infrastructure failure in times of development as derisking: Is failing early the best we can hope for?",
+   "url": "https://doi.org/10.1080/13563467.2026.2669574",
+   "original": "Renewable energy infrastructure is depicted as both essential to human life and a solution to the ecological crisis. Derisking – the removal of risks and the guarantee of returns to encourage private investment in green infrastructure – has been placed at the centre of environmental transition. In this article, we ask: what does failure mean for a derisked infrastructure project and, conversely, what does derisking mean for infrastructure failure? Drawing on the analysis of a failed hydropower project in Georgia, we argue that derisking prefigures and simultaneously exploits infrastructure failure. The deeply imbalanced distribution of risks and returns between the state and investors reduces the latter's motivation to ensure project viability. The extractivist character of derisked renewable infrastructure projects leads local social movements to conclude that the sooner a project fails, the less devastation and extraction it will cause. This makes cancelling such projects into an important political goal for these movements. Importantly, derisking enables investors to extract value even from cancelled infrastructure projects. We contribute to existing knowledge on derisking and renewable infrastructures by showing that not only accomplished infrastructure projects, but even the cancelled ones can engender extractivist dynamics by enabling investors to exploit project failure.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Lela Rekhviashvili, Evelina Gambino",
+   "id": "99dfa8caeeae3ab86d02",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-18"
+  },
+  {
+   "group": "en",
+   "source": "New Political Economy",
+   "title": "Country platforms and constrained states: the Indonesian JET-P and the twilight of de-risking",
+   "url": "https://doi.org/10.1080/13563467.2026.2666810",
+   "original": "The Wall Street Consensus has failed to spur an increase from ‘billions to trillions’ in private investment to support decarbonisation and essential infrastructure in the Global South. Drawing on the green state, international financial subordination and de-risking literatures, we examine the Indonesian Just Transition Energy Partnership (JET-P), whose country-led objectives of phasing out coal-fired power plants and scaling up renewable energy generation by combining public and private finance have shown mixed results and face ongoing (geo)political challenges. Contrary to the belief that public finance will ‘unlock’ greater private investment in decarbonisation, we argue that the Indonesian JET-P exemplifies a counterproductive strategy for phasing out fossil fuels. In fact, JET-Ps limit energy transitions and industrial development by explicitly prescribing reduced state capacity. The shortcomings of the JET-Ps raise questions about the future of ‘country platforms’, which represent one of the most significant multilateral efforts to increase international climate finance and end coal-powered electricity generation. The article highlights the limited ability of international climate finance and the multilateral climate governance regime to decarbonise the global economy while phasing out fossil fuels at the pace required.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Freddie Daley, Charles Lawrie",
+   "id": "0915f55c5d8ce26207c8",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-13"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

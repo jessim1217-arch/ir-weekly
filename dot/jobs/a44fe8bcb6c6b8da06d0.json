@@ -1,0 +1,91 @@
+{
+ "batch": "a44fe8bcb6c6b8da06d0",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Exploration, exploitation, and expansion: A three-wave framework for unpacking the shift in U.S. space politics from directing a national space program to orchestrating an ecosystem",
+   "url": "https://doi.org/10.1016/j.spacepol.2025.101730",
+   "original": "This article examines why and how U.S. space policy has evolved from directing centralized national space programs to orchestrating a decentralized space ecosystem. Rather than framing this shift as the outcome of a technological or economic development, it conceptualizes it as a strategic and institutional reconfiguration in how the United States defines space as a domain of power and governs its national capacity. Drawing on a historical-institutional analysis, the article identifies three cumulative waves: exploration, exploitation, and expansion, that together trace the evolution of American space politics from state-led control to ecosystemic orchestration. Across these waves, American agencies shifted from accumulating assets to advancing, enabling, and directing a distributed ecosystem, positioning the ecosystem vitality as a source of national power, competitiveness, and influence in world politics. In this framework, U.S. government agencies have not stepped back but redefined their role as orchestrators of their national ecosystem, responsible for aligning public and private actors to support long-term national objectives. The article thus offers a conceptual framework for understanding ecosystems orchestration as important statecraft in contemporary space politics, shaping power distribution.",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Deganit Paikowsky",
+   "id": "fc38ecd97f8f4872e370",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Gender and other forms of intersecting inequality in space: The case of the Australian space sector",
+   "url": "https://doi.org/10.1016/j.spacepol.2025.101732",
+   "original": "Although access to the benefits of space-based technologies and services is opening up globally, barriers to access careers in space demonstrate many of the same challenges related to gendered (and intersectional) inequality that appear in other STEM-related fields. This paper outlines the lived experiences of intersectional inequality in the space sector, and explores how the space sector could remediate harm. It also makes a conceptual contribution to the literature on gender and other forms of equity, diversity and inclusion in emerging institutions, using Australia's space sector as a case study. The paper draws on a mixed methodological analysis of survey results collected from the inaugural Diversity at the Frontiers: Gender Equality in Space Conference in Australia in 2023, which comprised a public conference, signature event, and two expert workshops. The survey sought to understand key barriers to the space sector, including sexism, racism, ableism, socioeconomic status and other forms of intersectional inequality. The paper also summarises crowd-sourced responses on desired changes and perspectives on why diversity matters to this unique area of human endeavour. We argue that the establishment of many new institutions, policies, and practices of emerging space actors may be a critical juncture to 'get things right' from the start. However, narratives shared by participants on their experiences in the sector reinforce that space demonstrates the same kinds of gendered and intersectional dynamics seen more widely in STEM. We attribute this to the reliance on pre-existing ‘ways of doing’ that have carried through even to new institutions in the sector, alongside the influence of long-standing inequalities in more developed space contexts. Findings show that the strong support for diversity, inclusion, equity and belonging amongst participants is contradicted by evidence of pervasive formal and informal institutional barriers experienced by historically excluded groups in space careers. We conclude that there are both moral and practical reasons for ensuring greater diversity – reasons that have only become more important as of 2025 and new waves of anti-diversity, equity and inclusion backlash stemming from space superpower, the US. Space industry actors face heightened needs to embed well founded practices to ensure more diversity and inclusivity. Policy-makers too face important imperatives, including navigating pushback and responsibly mandating and supporting practices and initiatives for diversity and inclusion, including with funding, so that space fulfills the promise of being for all humankind. We argue that this is to the national benefit of all nations.",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Elise Stephenson, Cassandra Steer, Meredith Nash",
+   "id": "edbeb103645f398778a5",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Forecasting space sustainability: Technological development and stakeholder roles",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101769",
+   "original": "This research forecasts the main trends in the sustainable development of space activities by 2040, focusing on critical areas and the influential roles of various stakeholders, including universities, space agencies, SMEs and startups, large private companies, and international organizations. The study employs a three-round Delphi methodology, engaging 63 international experts from academia, industry, and government agencies to reach consensus on the future trajectory of space sustainability. The process combined quantitative Likert-scale questions and qualitative open-ended responses, which were analyzed to assess convergence and stability across rounds. The third round, conducted one year later, captured how expert opinions evolved under changing geopolitical and economic conditions from 2024 to 2025. Key areas of focus include policies, laws, remote sensing, debris management, access to space, and planetary and deep space exploration. One key finding is the growing role that space agencies and large private companies are expected to play in the sustainable development of space activities by 2040. However, expert consensus on the role of universities, public research centers, and international organizations declined between the second and third round, reflecting a structural shift in funding priorities driven by the geopolitical changes of 2024–2025. Experts also anticipate a broad increase in both general and defense-related investment across most technological areas. Finally, the need to strengthen international cooperation through the creation of new international bodies or the reinforcement of existing ones, has emerged as a critical priority, especially in the domain of law and regulation.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Federico Caviggioli, Giuseppe Scellato, Marianna Valente",
+   "id": "b85615cd0a46163efa48",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "The EU's dual policy dilemma: Orbital sustainability and digital autonomy policies intertwined",
+   "url": "https://doi.org/10.1016/j.spacepol.2025.101731",
+   "original": "The race to deploy large satellite constellations is justified primarily by citing their societal benefits; however, the interests of the deploying states' are largely driven by geopolitical imperatives, including national security, economic competitiveness, and strategic influence. In the non-geostationary orbit (NGSO), these strategic priorities have overshadowed concerns over orbital sustainability, despite the finite nature of NGSO capacity and radio frequency spectrum. The absence of effective global regulatory frameworks for space traffic management and debris mitigation exacerbates the sustainability risks for the orbital environment, intensifying competition and marginalising late entrants. Within this evolving strategic and regulatory landscape, the European Union (EU) provides a compelling case study of the tensions between defining outer space as a global commons and developing a sovereign large satellite constellation as part of its critical infrastructure. Focusing on the EU's Infrastructure for Resilience, Interconnectivity, and Security by Satellite (IRIS 2 ), the analysis explores how ambitions for digital autonomy intersect with, and at times contradict, sustainability commitments. The paper highlights the governance gaps that enable such contradictions to persist and reflects on their implications for the evolving architecture of global space governance.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Berna Akcali Gur, Joanna Kulesza",
+   "id": "a736319fce518660a3a7",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Review of International Political Economy",
+   "title": "Unequal mobilities as an investment strategy: esprit entrepreneurial , containment, and the spatial reconfigurations of racial capitalism",
+   "url": "https://doi.org/10.1080/09692290.2026.2661898",
+   "original": "Echoing recent calls to problematize the centrality of race in the operations of finance, this article examines the role of migration control in expanding the frontiers of racial capitalism. While migration has long been a priority of European interventions in Africa, only recently has research unpacked the significance of these interventions in serving the material interests of actors in the Global North. Drawing on a Fanonian understanding of the interplay between (im)mobilities, race and capital, and theorizations of racial capitalism, this article further contributes to these debates by zooming into a key aspect of European responses to Tunisian ‘irregular’ migration, namely entrepreneurship projects that promote self-reliance. The analysis of interviews with actors involved in the funding and implementation of such projects and of various documents reveals the centrality of racialized structures of unequal mobilities in the operations of ‘raced finance’. More specifically, this article illustrates the significance of entrepreneurship projects in creating racialized images of the adequate economic subject, and the critical role of spatial reconfigurations and unequal mobilities therein. This article thereby offers critical insights into how the production of racialized differences benefits finance, yet also how financial practices are beneficial for operationalizing racialized demands for less migration.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Alexander Jung",
+   "id": "c3d8cff5ff88a2be8e28",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-11"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Political Economy",
+   "title": "The limits of the new state capitalism: pension fund activism in Rwanda",
+   "url": "https://doi.org/10.1080/09692290.2026.2672438",
+   "original": "The growing use of domestic pension funds in shaping investments in national economies is a visible feature of the contemporary global economy. In North America, Europe, and East Asia, pension funds played a vital role in funding nationally strategic investments and structural transformation strategies. There are reasons to doubt whether pension funds can play a similar role in African countries because of the relatively small size of formal sectors in those countries. Yet, some African countries have employed pension funds in innovative ways. Synthesizing literatures on state capitalism, the Wall Street Consensus, and pension fund capitalism, this paper examines the Rwanda Social Security Board (RSSB) to reveal the potential, as well as the limits, of state financial activism in the twenty first century. Rwanda has been among Africa’s fastest growing countries over the last two decades, and the RSSB has been the central institution funding the pursuit of its services-first strategy. Employing pension funds under contemporary globalization is accompanied by challenges associated with future demographic changes, the youth under-employment of contemporary low-wage services-based growth, and precarious domestic elite politics and state-business relations. The paper is based on fieldwork in Rwanda since 2011, analysis of RSSB annual reports, and investment data.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Pritish Behuria",
+   "id": "ebb588bc4b585bc16e9f",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-05-28"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

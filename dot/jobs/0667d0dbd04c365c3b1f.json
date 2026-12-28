@@ -1,0 +1,205 @@
+{
+ "batch": "0667d0dbd04c365c3b1f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄媒称约20架美国军机向佛罗里达州集结 古巴国家主席称不会投降",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml",
+   "id": "592709b633d1bd82fd46",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
+   "id": "c30d8db2cc7acb4ff488",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "也门一学校遭袭致7死60伤",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858593.html",
+   "id": "d73f2b9b2fcff5960abb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以军打死哈马斯约旦河西岸总部负责人",
+   "url": "https://www.news.cn/world/20261227/69863d559f7d4c42a9e97751db3e4e8b/c.html",
+   "id": "3da5eb44a1bdc7177ad5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+   "id": "2f6db0fa031b9422c3fd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "id": "c4f661004819fc6e8d88",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军宣布：打死黎巴嫩真主党武装总参谋长阿布·伊萨",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755705.shtml",
+   "id": "d43400ccf41bd9e1534a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+   "id": "fb9250e7958a28831e16",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556",
+   "id": "9a8cd93dd7f136774c96",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Tracking the US warship spotted off Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba",
+   "id": "4f7ce8922d82eeb7441d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli forces bombard several areas of southern Syria",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria",
+   "id": "798cc121f3b8507b92b1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+   "id": "270217ebc9c3db8e48e2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces",
+   "id": "315232152503b866861d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know",
+   "id": "dc5d388fba51359fb785",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+   "id": "6a337a9029b8562fc189",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c",
+   "id": "c09b8d55e33f81f6644a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia says it struck cargo vessel near Ukraine's Odesa",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0",
+   "id": "c4d9987d1bd6b7f1ff14",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli shelling damages water pumping station in southern Syria",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw",
+   "id": "67a72913615c781f8c2e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

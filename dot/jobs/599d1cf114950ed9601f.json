@@ -1,0 +1,319 @@
+{
+ "batch": "599d1cf114950ed9601f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称已准备好与古巴谈判",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756102.shtml",
+   "id": "873b9b97c0cd338fcf6e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴谴责美国发动侵略",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756099.shtml",
+   "id": "8037e668aa6e5a22c767",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "新财年预算再创新高 日本财政可持续性遭质疑",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756084.shtml",
+   "id": "6107b8ab0c1f9392bd2f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“时机耐人寻味” 美国为何对古巴发动打击？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756083.shtml",
+   "id": "d8f811a7b199dc8cfdd8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称美国战机向古巴投下32枚导弹",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756078.shtml",
+   "id": "b8498ebe0cd9982c5f58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称预计不会进一步打击古巴",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756074.shtml",
+   "id": "37127836c29b6ba2a7b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称美对古巴发动打击后，鲁比奥正与古巴对话",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756065.shtml",
+   "id": "11515f0847f27110e972",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "第四届阿联酋华侨华人中华美食烹饪大赛在迪拜举行",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859249.html",
+   "id": "55490c72453ed35a5ade",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "吉林，冬季运动的天堂",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859225.html",
+   "id": "2a4e1f85c8e2b0deb20c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "索马里驻华大使馆在京举行索中建交66周年招待会",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859224.html",
+   "id": "c8328dae1b9258e6c466",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "在长白山，和越南姑娘一起体验“冰火两重天”",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859220.html",
+   "id": "e1474c111e1ec9a8bb10",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "酷玩推荐官：当希腊姑娘走进吉林雾凇的水墨世界",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859218.html",
+   "id": "d46808c51b3c58c5f4e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "在2027长春大冬会来临之际邂逅白色的吉林",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859216.html",
+   "id": "41afcab26dae0755623b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "相约2027大冬会 在长白山遇见不一样的冰雪世界",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859211.html",
+   "id": "9b6d4c144e7d01fa9811",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“海岛福蛋”出海啦！印度青年探访海南现代化鸡蛋生产线",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859207.html",
+   "id": "8fef96420caebd2a7ac0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "一枚鸡蛋的“出海闯关记”",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859204.html",
+   "id": "0cc40d9f88b0967e2a90",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“影像为桥：讲好企业出海的全球故事”论坛在京举办",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859108.html",
+   "id": "ee11ad9db348b8c6b9ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "外交部：敦促美方停止将经贸和科技问题政治化、武器化",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859426.html",
+   "id": "f90a52048e33d234e6ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "欧洲“去俄气”，美国全面“接棒”？",
+   "url": "https://www.news.cn/world/20261228/9410f0f8e4124260b6c6796cc5259344/c.html",
+   "id": "3f631416107ab3615b13",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒称特朗普在海湖庄园指挥对古巴军事打击",
+   "url": "https://www.news.cn/world/20261228/0a178ffc30df4b55a5a10e8aa2ed458f/c.html",
+   "id": "e73a6d19c3610c2ff5fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "万斯、贝森特密函邀请伊朗直接对话 伊方置之不理",
+   "url": "https://www.news.cn/world/20261228/f06feef0674640dba5cec7eb31a5c2c9/c.html",
+   "id": "c52120f2ad017eb03349",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华图讯丨媒体称美国军方已对古巴发动军事打击",
+   "url": "https://www.news.cn/world/20261228/b6c4e16c8dc04ca0873993e2bd351f77/c.html",
+   "id": "41dc3f141c90f836f15b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华图讯丨直击古巴哈瓦那现况",
+   "url": "https://www.news.cn/world/20261228/e8b0e11e2f604fb29d36af86e91d408b/c.html",
+   "id": "6277f924f60b2eedc973",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "帧藏2026丨盘点2026海外爆火的中国热词",
+   "url": "https://www.news.cn/world/20261228/f0e5e29e557c4e6483f337a84b775a87/c.html",
+   "id": "d417c4ec82d085d11128",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

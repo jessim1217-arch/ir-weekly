@@ -1,0 +1,103 @@
+{
+ "batch": "f87a0d98afc81549de10",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643154",
+   "source": "Stanford University Press",
+   "title": "Brazilian Belonging: Jewish Politics in Cold War Latin America",
+   "author": "Michael Rom",
+   "isbn": [
+    "9781503643154"
+   ],
+   "registered": "2025-05-26",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "9ae42cc5d05c40706d2c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/kust21810",
+   "source": "Columbia University Press",
+   "title": "In Our Interest: How Democracies Can Make Immigration Popular",
+   "author": "Alexander Kustov",
+   "isbn": [
+    "9780231562072"
+   ],
+   "registered": "2025-04-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "607208e2fc36fe1a8e25"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300281644",
+   "source": "Yale University Press",
+   "title": "Personhood: The New Civil War over Reproduction",
+   "author": "Mary Ziegler",
+   "isbn": [
+    "9780300281644"
+   ],
+   "registered": "2025-03-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "0afca682f96c753ce004"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674304109",
+   "source": "Harvard University Press",
+   "title": "The First Social Democracy: The Democratic Republic of Georgia, 1918–1921",
+   "author": "Stephen F. Jones",
+   "isbn": [
+    "9780674304109"
+   ],
+   "registered": "2026-04-21",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "fb326785986d5ce81073"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7551/mitpress/15251.001.0001",
+   "source": "The MIT Press",
+   "title": "Why School Boards Matter: Reclaiming the Heart of American Education and Democracy",
+   "author": "Scott R. Levy",
+   "isbn": [
+    "9780262383592"
+   ],
+   "registered": "2025-09-09",
+   "publisherPage": "https://direct.mit.edu/books/book/6023/Why-School-Boards-MatterReclaiming-the-Heart-of",
+   "tasks": [
+    "book"
+   ],
+   "id": "faeafdf68625289741f6"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003734956",
+   "source": "Routledge",
+   "title": "The Challenge of American Democracy: A History Through Sources",
+   "author": "Kyle G. Volk, Claire Rydell Arcenas",
+   "isbn": [
+    "9781003734956"
+   ],
+   "registered": "2026-11-25",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003734956",
+   "tasks": [
+    "book"
+   ],
+   "id": "a5c089e5f231fabae2f0"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

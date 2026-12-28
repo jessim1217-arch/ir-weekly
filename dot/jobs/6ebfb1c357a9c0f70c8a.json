@@ -1,0 +1,319 @@
+{
+ "batch": "6ebfb1c357a9c0f70c8a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "id": "e82c51656781e9b159c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Carbon Removal’s New Hero? Big Oil",
+   "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+   "id": "09bf85d245b2aa6b000d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "This invisible light could make indoor air safer",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlQzWWZBdmo4WXJlUW9OX2JNMzAyS05yWG53ZXNwdENHM0lpandmeWxKRkljbnhtOFFVb2tXZ0V5RXNRX0p2ZVRYdmkxYVVWN3lIaGRIdG52U0FHVFBXVlZOYUJURWVONHRyOE9yRHhxYS03b1VyN3JaVGt2TU9Jc1RQTVZ3YjBDNEdsT2dLYW85cUpSS3hZTmd1OGY4N1Ay0gGmAUFVX3lxTE9YTUVVSm1CeUV0VkJ1LVJYSUVTVkdMOTN1OUNSVW5EZzVOMGxWQ0ZBeXhLd3lwQTFhcTJETmxONWZBQlRFejhPV0JfLUNsWnYzNzZnOWRrMkpKRlhBN1plU3c3RDFMdFpDakRkWTBpZkpKLW4wN0FZUTh3c3RBSHlRQkx3TmhkNWxuZWx0LUxnMXhVak96VWl3TXUzR25NcmhvUGVwY0E",
+   "id": "af63600cd3caf4e9b0b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "What’s next in space for 2027",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdEtiU1VsaG9XQVVjM0xiX0IzVzhVOExQZ2V6WVRWWERqZmdZaGZzdUNSdkljSXdiSFVXSnI0R3lPdS1rdFAxczJpNzAtM1psSk5vVVJKd0R0MXY4OV9IMWxDZGZCY0NvY3NGcUJpbHRwY0dEWm12cDRlczZRYzlodDNua2prMTYz0gGOAUFVX3lxTE9pYi1PeWlBQ3VINFdZU2JqaVNLYVN3V1o1aFZVOV9UMVd4T2RNNVdscEJtVzVzakUzbV9ENHUwMjUtVG5JQmx1aHNkbTNzY29nalIwSzV1UDhtYy1mcnFxVWIzOERNZmxHT2RYZkJHTlE5eXNRd0MxVHhGcDNDLVJBaDE4bFhNM1V1VWw3T2c",
+   "id": "9d0379ea57add2be8007",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴可能对美做出哪些军事回应？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756328.shtml",
+   "id": "605f987ba11321f7f344",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴国家主席否认美国指控 多国发声谴责美方军事行动",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756281.shtml",
+   "id": "80752d3ea95845b149ff",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚最高元首介入政局 总理安瓦尔将小幅改组内阁",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756275.shtml",
+   "id": "606265de7804f7fefc59",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚柔佛州水灾灾情加剧 临时安置灾民增至407人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756267.shtml",
+   "id": "24874b94264f2bdf755f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国袭击古巴波及国际航班 多家航司调整古巴航线",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756261.shtml",
+   "id": "82fe61b7a6c41e5b44da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴外长：美国袭击古巴是卑鄙的军事侵略，之前、期间、之后，古巴从未与美国谈判",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756324.shtml",
+   "id": "247a12138c6c111fb1cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴外长：古巴革命领袖和国家主席将为保卫国家而战，必要时不惜牺牲生命",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756322.shtml",
+   "id": "7fb5199a963d2d6e4400",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称不认为有必要对古巴采取更多行动",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756320.shtml",
+   "id": "d9eb833b0b218925cc80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来亚银行新加坡网上银行平台遭网络攻击 约1160名客户受影响",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756258.shtml",
+   "id": "683332e7ab7240308fee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普宣称对古巴的打击“完全成功”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756317.shtml",
+   "id": "6a1a6c03738624ba9979",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普就美国对古巴发动打击举行记者会",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756316.shtml",
+   "id": "94d547316cd5c35e3210",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴：已请求召开联合国大会和安全理事会紧急会议",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756315.shtml",
+   "id": "ac3f20c97fae0aca13e0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：可能还会对古巴进行更多打击，我们拭目以待",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756314.shtml",
+   "id": "9eb2aff31b53bd68bc2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "秘鲁宣布国家电力系统将进入紧急状态",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756311.shtml",
+   "id": "8e767275024fd6d499f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称“可能还会对古巴进行更多”军事打击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756310.shtml",
+   "id": "54b5a7ee98f55344ae78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴宣布与美国断交 将设定美国外交人员撤离古巴的期限",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756307.shtml",
+   "id": "47c50e656eb404b7635c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴外长说美国外交人员必须立即撤离古巴",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756303.shtml",
+   "id": "9887c20b923653986667",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴宣布与美国断交",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756300.shtml",
+   "id": "3277e1d18a23880620d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Egypt: Mada Masr case highlights press freedom crackdown",
+   "url": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705",
+   "id": "9a09cc6ed0fb9ba6238e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“无条件禁止入境”！马尔代夫永久“拉黑”以色列护照持有者",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CdDVDNUZnUHF4WXd1ak81ZHJzRTJqUmVmbW9WenVad29xY1RCM0RaeDNjT3owRnJMLXlyaFBuNFU0T2NUQXlmY0VKSWo3cW4wMHJCMzBoNkdHVVhjMWtqbGdn",
+   "id": "5a70a5de0ce98b5b92c0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

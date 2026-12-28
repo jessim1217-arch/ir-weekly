@@ -1,0 +1,117 @@
+{
+ "batch": "5388880411a1894fee0f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Rail traffic resumes on Crimea's Kerch Bridge day after Ukrainian attack, Russia says",
+   "url": "https://abcnews.com/International/wireStory/rail-traffic-resumes-crimeas-kerch-bridge-day-after-139087421",
+   "id": "10d60d14b3a192433667",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "French prosecutor says 2 arrested over foiled plot; targets included politicians",
+   "url": "https://abcnews.com/International/wireStory/french-prosecutor-2-arrested-foiled-attack-plot-targets-139086476",
+   "id": "3e0e1f1d37df8e7768e4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "超3700吨弹药及军备运抵以色列，包括“海鹰”直升机",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bmF5STZPLWd4TUtueVRJampGTktQU2NoQmRpQzB1WWV0SWlEWVhrbU84aUhfbktKYkZmV1hONDc2Ynp2d2lZVnhLNllocDBHT0l6aTlXNjZydlVEbF9IWVV4b3VKeVpOMHUtSTBEbW0wRm8",
+   "id": "09e0f4f7e2f8922f2154",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+   "id": "2b8b0e880d46c71488c6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+   "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+   "id": "72ef53a5ff9f72e08161",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again",
+   "id": "cbae129690101ce950cd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says",
+   "id": "4962f367e3ba854dda59",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng",
+   "id": "cc95879e1e09a0f58a03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw",
+   "id": "af8a2c14731b2feb7a03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "乌国防部长证实乌军袭击克里米亚大桥",
+   "url": "https://www.news.cn/world/20261220/58912426369a4f53b351fc820f9e99dc/c.html",
+   "id": "751a62a7b2343ec356ca",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

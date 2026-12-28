@@ -1,0 +1,108 @@
+{
+ "batch": "112994cc0c519b6d3be5",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003757955",
+   "source": "Routledge",
+   "title": "NATO Allies in an Age of Transactionalism: The United States, Europe, and Transatlantic Stress",
+   "author": "Tormod Heier",
+   "isbn": [
+    "9781003757955"
+   ],
+   "registered": "2026-11-25",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003757955",
+   "tasks": [
+    "book"
+   ],
+   "id": "0fa3f57e794e4395b486"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009781732",
+   "source": "Cambridge University Press",
+   "title": "A Feminine Federation: The Interwar Campaign for Peace and European Integration",
+   "author": "Rebecca Shriver",
+   "isbn": [
+    "9781009781732",
+    "9781009781701",
+    "9781009781725"
+   ],
+   "registered": "2026-09-18",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009781732/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "12f13a0aa78fbc698696"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197915417.001.0001",
+   "source": "Oxford University Press",
+   "title": "The Reformation in Tudor Ireland: Political Theology and Princely Governance under Henry VIII",
+   "author": "James Leduc",
+   "isbn": [
+    "9780197915424",
+    "9780197915417"
+   ],
+   "registered": "2026-09-14",
+   "publisherPage": "https://academic.oup.com/book/63372",
+   "tasks": [
+    "book"
+   ],
+   "id": "fcd2b4b8578803322136"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111405087",
+   "source": "De Gruyter",
+   "title": "De Gruyter Handbook of Cities, Infrastructure and International Relations",
+   "author": "Michele Acuto, Simon Curtis, Ian Klaus, Gaea Morales",
+   "isbn": [
+    "9783111404585",
+    "9783111405087",
+    "9783111405223"
+   ],
+   "registered": "2026-05-08",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111405087/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "df5abc458d6418887588"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691274652",
+   "source": "Princeton University Press",
+   "title": "Polarization and International Politics: How Extreme Partisanship Threatens Global Stability",
+   "author": "Rachel Myrick",
+   "isbn": [
+    "9780691274652"
+   ],
+   "registered": "2025-06-30",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "ba29ef00946b4c73707e"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501782329",
+   "source": "Cornell University Press",
+   "title": "Persistent Illusions: Visual Culture and Historical Memory in Interwar Hungary",
+   "author": "Nóra Veszprémi",
+   "isbn": [
+    "9781501782329"
+   ],
+   "registered": "2025-06-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b9180f2e4b1e184db154"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

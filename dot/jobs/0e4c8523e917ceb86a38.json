@@ -1,0 +1,319 @@
+{
+ "batch": "0e4c8523e917ceb86a38",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+   "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+   "id": "d148087b76c4228c616a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+   "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+   "id": "895ba5db3d928565c94e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+   "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+   "id": "7f90ccb5d8b2dcd2a584",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+   "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+   "id": "5afb566ef9824ef32588",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+   "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+   "id": "84aa03b066af11018dd3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Why South Korea's students have lost faith in another leader",
+   "url": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447",
+   "id": "3e4099cc13fcc3573557",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Are Kurdish gains unraveling across the Middle East?",
+   "url": "https://www.dw.com/en/are-kurdish-gains-unraveling-across-the-middle-east/a-80073867",
+   "id": "f83d239f8e4fdd0a12ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Mukbang: The psychology of watching strangers eat",
+   "url": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141",
+   "id": "a7316127c22e7b4ef61e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba warns it will respond forcefully to any further US attacks",
+   "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+   "id": "7bcda22746a9dad061ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+   "id": "98b603a542fdf0d5d870",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "World reacts to US military attack on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+   "id": "2cee80eb52accde590c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Who is Radomir Saicic, Serbia’s new president?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president",
+   "id": "eba21b13d8ffdb682a20",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions",
+   "id": "a02fe39a4afee8657d55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba: The Caribbean island explained in maps and charts",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts",
+   "id": "208def461da6181e3dc7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+   "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+   "id": "f02df4f42d202f5ed1e2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Political earthquake: Serbia elects student-backed professor as president",
+   "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president",
+   "id": "ae6922eecffbb4339619",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
+   "id": "38a5e576c86b9f63b935",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US launches strike against Cuba, Trump says",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "id": "e98c2d7994c6ee8ca57a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国为何此时对古巴动手？“精准打击”背后的政治算计",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNTkRQSkpsQXk5V3hORk83NUd1OXFWQXpQZGIzVlJJVXFGMnQ4cXQzZDJGTXk0a1FpZWpWZGZRVlBFX1BGelc4YnhlNDFma1BERHhaNHY0dV9ORm9vZEtxWlFuNzlYeHg4NHp3emphbVFnWWc",
+   "id": "9e093f32410e23be6e76",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "伊朗为古巴发声：美国的侵略行为违背《联合国宪章》",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EclI0d1dIU0ltRWM3aDVNdWpjM0FYS2FjZWkzaEw2WkhxTE5aemlTcEE2cDFxOUVBREhWa0wxaW9MdVJNNXBudF9SQ3Y3ekJtdDBTdmhDdjJ6TzhRVGI1Nlc3SEU0eGZJVVBVa29kWExlRmM",
+   "id": "5a995bc84bbc986755d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴外交部：美方行为是无理的侵略行径",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBydFI1bGtuamhremF0T2lEWi1YTkdCYUZ2NFhyWDE3dmhEMzJxcHZMTWNWRzBwU3p2bXFFMjlsVW9NTlBQckpKeU1xRDhGVnZ3YzZCRWdfcllLOVd5dURKcExYMGgwZjAzcDViTlBtY1JzM3c",
+   "id": "011ccc0878a412bb2b58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴国家主席：袭击造成一人受伤，古巴进入全面战备状态",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XbjBNbG1sS1JPMHJPRmpqRW5TUUVOdVlEU3JfS3d6eFZrUTZENWlCNnl4cUpBQ3p2T282a2I5bllhcm9BUnRnb2dhUlV2MnNQTEpxTlRHSFVqdFNsQUFkQnZNZEhkM2M3Z192bFlDci1hNDg",
+   "id": "f475666c76d5c7e6dbd5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普：不打算再次打击古巴，除非古巴报复",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHFPdE9jbVY0RHkxSWtkMmJyd19scWN4aGU0bVJJQklFUlA2QXlibEFoYzc0SURSTmp3S0ctOXFERVpZdXpiV1Y3S3VWVG5scVhneGxIenZ5TGlDOHZLaHVmRl9wMEhfMG1MZjV6Nm9iS3lmS2RyUlhqdlhaUlFpN0w1WQ",
+   "id": "46db09b0a4c6031951e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "外交部发言人就美国对古巴发动打击答记者问",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwSkttNlE3S3BzTDRfcWFSSE0yNXhRVXRYeE5YVFNjcWQtWW1sMlB4REhJYWJKeS1IN1lqc21MbE5UMnZJT011b3daU1hFUnQ3bnM1R2RDNjlGOEJDRTQxaENmTmVJd0tEUVFLc25PaW9KcXc",
+   "id": "8294b38718d0fe6fec74",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

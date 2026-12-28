@@ -1,0 +1,108 @@
+{
+ "batch": "501e7afeb9e033a9b683",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009731904",
+   "source": "Cambridge University Press",
+   "title": "The Geopolitics of Artificial Intelligence",
+   "author": "Boris Babic, Brian Wong Yue Shun",
+   "isbn": [
+    "9781009731904",
+    "9781009731898",
+    "9781009731911"
+   ],
+   "registered": "2026-09-18",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009731904/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "dce5b090821b7254fd78"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780191953347.001.0001",
+   "source": "Oxford University Press",
+   "title": "The Return from the Soviet Union to Franco’s Spain during the Cold War",
+   "author": "Glennys Young",
+   "isbn": [
+    "9780191953347",
+    "9780192862280"
+   ],
+   "registered": "2026-09-11",
+   "publisherPage": "https://academic.oup.com/book/63366",
+   "tasks": [
+    "book"
+   ],
+   "id": "229d5ff5a459354f0d9f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111599779",
+   "source": "De Gruyter",
+   "title": "The Science of the State: Race, Class, and National Identity in US Political Science, 1835 to 1945",
+   "author": "Clyde W. Barrow",
+   "isbn": [
+    "9783111599298",
+    "9783111599779",
+    "9783111600994"
+   ],
+   "registered": "2026-04-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111599779/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "6f14e47fc14b26fdfb1d"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691265155",
+   "source": "Princeton University Press",
+   "title": "AI, Automation, and War: The Rise of a Military-Tech Complex",
+   "author": "Anthony King",
+   "isbn": [
+    "9780691265155"
+   ],
+   "registered": "2025-06-12",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "49b2d0d414766fa5ed8c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780935995374",
+   "source": "Cornell University Press",
+   "title": "Constant Crisis: Deconstructing the Civil Wars in Norway, ca. 1180–1220",
+   "author": "Hans Jacob Orning",
+   "isbn": [
+    "9780935995374"
+   ],
+   "registered": "2025-04-11",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "e671413563a464feeece"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503643017",
+   "source": "Stanford University Press",
+   "title": "Forgotten Experts: Astrologers, Science, and Authority in the Ottoman Empire, 1450–1600",
+   "author": "A. Tunç Şen",
+   "isbn": [
+    "9781503643017"
+   ],
+   "registered": "2025-04-02",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "8a2be6cb03fb3ce044ba"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

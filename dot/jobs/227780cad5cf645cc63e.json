@@ -1,0 +1,319 @@
+{
+ "batch": "227780cad5cf645cc63e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Why Trump has Struggled to Find a Compliant New Leader in Cuba",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-leader.html",
+   "id": "1713d172bc10d047ea73",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
+   "id": "d160c3adcaa260bfdfa8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What to Know About the U.S. Military Strike on Cuba",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
+   "id": "c08e0bc04e70ae52600b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+   "id": "cc9a50d79d6cba8a9e0a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Animals That Took the Spotlight in 2026",
+   "url": "https://www.nytimes.com/2026/12/28/us/animal-deaths-fiona-hippo-punch-monkey.html",
+   "id": "4502d781d3a56ff979f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Key Moments Leading to the U.S. Strike on Cuba",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+   "id": "3f51f363dcf31d47a5cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+   "id": "592fde7f2cca3b3c5b07",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
+   "id": "255c2757cb3428d7fac8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Here’s the latest.",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+   "id": "599ecd9c99f764a1d901",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+   "id": "4525b3054b0eafbfc93e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+   "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+   "id": "85a082b6a15c0f1f2b1a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+   "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
+   "id": "3ebbdbf84cd040ff67a9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Japan’s education minister resigns over fundraising scandal",
+   "url": "https://abcnews.com/International/wireStory/japans-education-minister-resigns-fundraising-scandal-blow-takaichi-139207294",
+   "id": "b0aa13de958814f3be8d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "What to know about how new US chip export curbs would impact China and the world",
+   "url": "https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989",
+   "id": "c6ae2bdba509deba86c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
+   "url": "https://abcnews.com/International/wireStory/putin-hosts-slovakian-prime-minister-fico-rare-visit-139205887",
+   "id": "c6e85815a11d9755d0f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in the capital, Kyiv",
+   "url": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
+   "id": "6e7c7f4e8d3408e8db15",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
+   "url": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685",
+   "id": "92ecd5caabfacf76f108",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
+   "url": "https://abcnews.com/International/wireStory/history-us-cuba-tensions-revolution-trumps-energy-blockade-139205216",
+   "id": "aad0873b15b46f342cf8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "US launches airstrikes on Cuba in a major escalation after threatening the island for months",
+   "url": "https://abcnews.com/International/wireStory/trump-us-launched-strikes-cubas-drone-missile-program-139204917",
+   "id": "c92b82f9ce5301ff6838",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "url": "https://abcnews.com/International/wireStory/singapore-charges-megaspeed-alleged-illegal-transfers-nvidia-ai-139204791",
+   "id": "3f028b81dbe72fe3ae34",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
+   "url": "https://abcnews.com/International/wireStory/ousted-bangladesh-prime-minister-sheikh-hasina-turned-back-139204143",
+   "id": "f517742eca602f99b5a0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Marzipan pigs are a New Year's tradition in Germany, bringing good luck for 2027",
+   "url": "https://abcnews.com/International/wireStory/marzipan-pigs-new-years-tradition-germany-bringing-good-139204460",
+   "id": "2305870d5dc50a7e7978",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "url": "https://abcnews.com/International/wireStory/israeli-protest-new-government-turns-violent-eisenkot-warns-139188953",
+   "id": "bb4ab4a76a65df1ecb7d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The Most Dangerous People on the Internet in 2026",
+   "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "id": "bc175580e4db42339888",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

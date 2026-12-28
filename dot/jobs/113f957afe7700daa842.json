@@ -1,0 +1,205 @@
+{
+ "batch": "113f957afe7700daa842",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "胡塞武装打击沙特电站和雷达设施",
+   "url": "https://www.news.cn/world/20261226/ed0fe592a397422ab366a85fa7c61e54/c.html",
+   "id": "212987b01c46e2e632dd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "圣诞停火结束，俄国防部称对乌实施集群打击",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYzVuTWFmOHBwd1FZMGhEYjhncDlNMm9uSXlWYWZwZVBicG9Nd0pMUE5DZGg2Rk81OEpaaEpWbEI1M21uNEh6WFNuVUFuWDdWWVdyZGRyUTFKMlBXTFJkOU1jNjZ5SGo5U3dWd3d5RFpGSUU",
+   "id": "febc15ee64cf2784fff0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+   "id": "a68ddf4ecc7ce9720aaf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+   "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
+   "id": "2fa611b0bfcf011f4482",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB",
+   "id": "aa345f957a57b0eddfdb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "液化天然气运输船“沙马尔号”被击中后 卡塔尔“气炸”了",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754515.shtml",
+   "id": "5276c411c13427db2a0e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+   "id": "5db1e6ece53557140150",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "叙利亚首都一出租车发生爆炸致3死7伤",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857790.html",
+   "id": "b5914b1298511ccfe689",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴基斯坦自杀式爆炸已致27人死亡",
+   "url": "https://world.people.com.cn/n1/2026/1225/c1002-40857769.html",
+   "id": "6ffa9b46c7139ad4f89c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊拉克领海内油轮连遭无人机袭击 损失数亿美元",
+   "url": "https://www.news.cn/world/20261225/d73c38c11ada4571ac4c67525ab9ca2e/c.html",
+   "id": "97244450c00e790793e5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases",
+   "id": "30b8519f77ae1ec6b8a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "白宫新宴会厅施工意外暴露地下掩体，9·11袭击后小布什曾在该处避险",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34784036",
+   "id": "2df63e0ee6c0ce64a853",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN",
+   "id": "e1896e1d9d96f5fe22b2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "id": "e0f77da78de0bb4ab30f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "俄方称挫败乌方暗杀俄军高官图谋，5名俄公民被拘",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pT01SVVZJWDB2eG14cjhDbmxwWVpHc0UxTTRmNXRSN3RkbGU0UE10M1FHRVk5RDlGOG92emcxcGJkUEQ5VW55V21GT2hWNXdYeE44R2QxcTZjNU1KdWlFSEoxVktaaXdab0RsbEZDSm5VRGM",
+   "id": "d6ed031fbceb32ab051b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire",
+   "id": "833b94dd97a0a5d8d256",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+   "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+   "id": "457505607660d8292eed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons",
+   "url": "https://www.twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons",
+   "id": "3ac95960ff5fad4c267a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

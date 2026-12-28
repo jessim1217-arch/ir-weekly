@@ -1,0 +1,319 @@
+{
+ "batch": "89fdb653b3a1e7e9a04e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "普京：俄导弹因技术故障侵入芬兰领空",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
+   "id": "e6215f79dba21fae64c7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
+   "id": "e0face41b7165e1bb8e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国对古巴发动军事行动 特朗普称“完全成功”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756339.shtml",
+   "id": "450e872f45c85d8ba85b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "联合国秘书长谴责美国袭击古巴",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
+   "id": "473a275cfa31f85a916c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "泰国新年假期旅游收入预计超200亿泰铢",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756336.shtml",
+   "id": "d10676812359c591703d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "闪评 | 日本在全国范围增建弹药库 暗藏怎样的军事野心？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756334.shtml",
+   "id": "a90ef2b9f18283a92615",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml",
+   "id": "9481a5085cc697485071",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "多极秩序在各方互动中加快塑造（权威论坛·年终报道）",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859501.html",
+   "id": "7ffc4f16109ad7eff572",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "《南海安全形势报告（2025—2026）》系列报告发布会在京举行",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859484.html",
+   "id": "b77dc1c13c27c7dc2096",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际社会谴责美国对古巴的军事行动（国际视点）",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859483.html",
+   "id": "87e677574a66055bf63b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "澜沧江—湄公河合作第五次领导人会议桂林宣言",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859467.html",
+   "id": "b3e3970067e1415bf245",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+   "id": "67ed824e4a662f49e146",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+   "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+   "id": "3efdb18df58eca50e321",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Why Cuba's economy is collapsing",
+   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624",
+   "id": "65352207a4a50df65de0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+   "id": "9b85d8e4109b9fd3668f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why did Trump strike Cuba now?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
+   "id": "6a5c0f24a5580ee5eee0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
+   "id": "35ba2b2bfbc39f1bf807",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california",
+   "id": "a18a2c88ef21c401a0b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+   "id": "5fec32b5a5bb919e54dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Experts say US strike on Cuba violates domestic and international law",
+   "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+   "id": "97a9beb48c1bc0ac6f99",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+   "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case",
+   "id": "bb2287210e039dc07c26",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+   "id": "b1ddb806d2acfbcced20",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza",
+   "id": "497c7c471e685bc6c55d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US Congress reacts to Trump’s military attack on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+   "id": "5e72ece54bfcd33c9397",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "49a2563a951ed4d4a8c0",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Everything We Know About the US Attack on Cuba",
+   "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+   "id": "9e04b7e614680c777ddf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马克龙发声：美国对古巴的军事行动违反国际法，希望美国保持克制",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756274.shtml",
+   "id": "c4d4e9fd982a380c2eb3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "蒙古国11个省遭遇“白灾” 近八成国土被积雪覆盖",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756273.shtml",
+   "id": "d1e1b9b41fbb5e37fba9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "梅德韦杰夫评论美国袭击古巴：不会取得任何成果、行动将仅限于一次或几次象征性的打击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756271.shtml",
+   "id": "2ea3f2fcb440c0f81c9c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "五问美国突袭古巴 专家：不排除两国紧张关系“阶梯式升级”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756223.shtml",
+   "id": "1f384352a13d4f4f7c88",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄罗斯谴责美国对古巴非法使用武力",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756189.shtml",
+   "id": "e6cdcff49ca56f6e6522",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国发动军事打击，古巴会变成第二个委内瑞拉吗？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756207.shtml",
+   "id": "d4348d5dce48f7a1932e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴国家主席说没有采购或研发用于攻击美国领土的进攻性武器",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756203.shtml",
+   "id": "ba40bd346d380990a091",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国对古巴发动军事打击，意欲何为？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756199.shtml",
+   "id": "8771ae96a46bcb5450d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴国家主席说将尽一切努力避免军事冲突升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756186.shtml",
+   "id": "bbc4295fc2d4b45d74cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756185.shtml",
+   "id": "29193514dc9b556f65dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴外交部将举行新闻发布会",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756180.shtml",
+   "id": "b7d072b1904a5c261884",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普将在海湖庄园举行新闻发布会",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756175.shtml",
+   "id": "9fb64ccf9a12242a6be5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国军事打击古巴，两国紧张关系时间线一览",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756174.shtml",
+   "id": "d140ba167b51b0e2fd59",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "高阶惠美子接替关芳弘出任日本文部科学大臣",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756163.shtml",
+   "id": "9578323922eb5582c27e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古共中央机关报确认哈瓦那港遭美军袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756143.shtml",
+   "id": "c45cb4d0af549fe53604",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "胡塞武装对沙特实施四轮“重大军事行动” 也门塔伊兹及周边地区局势升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756098.shtml",
+   "id": "a6aa81ad7c54209a2f53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄总统助理就美国对古巴发动打击发声：“无端侵略”行为",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756137.shtml",
+   "id": "1c79274d2ab08b11590f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴谴责美国军事打击：这种侵略行径违反国际法",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756136.shtml",
+   "id": "8fa8ae57d107baf3a438",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称袭击前“接触”古巴领导人",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756135.shtml",
+   "id": "07c75e0293e02ec0a97b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴外长：美国寻找借口对古巴发动攻击 背后或是佛罗里达州少数政客的野心",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756132.shtml",
+   "id": "43c0555079ac955be036",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴副外长：“为了祖国，不惜牺牲；我们终将胜利！”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756130.shtml",
+   "id": "e6b6a8aa8a6bf6cff03b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军袭击古巴四处军用仓库 美官员称“并未进入古巴领空”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756119.shtml",
+   "id": "b06bfc54d1bcb4d1f64b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：鲁比奥正与古巴官员对话 行动不涉地面部队",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756106.shtml",
+   "id": "88b7f32e4cf48f367fff",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-29T07:55+08:00"
+}
