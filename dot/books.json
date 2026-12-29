@@ -681,7 +681,9 @@
   ],
   "date": "2026-11-25",
   "url": "https://www.taylorfrancis.com/books/9781003757955",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-05"
  },
  "10.4324/9781003734956": {
   "doi": "10.4324/9781003734956",
@@ -696,7 +698,9 @@
   ],
   "date": "2026-11-25",
   "url": "https://www.taylorfrancis.com/books/9781003734956",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-05"
  },
  "10.1515/9781501794384": {
   "doi": "10.1515/9781501794384",
@@ -1172,23 +1176,6 @@
   "retry": "2026-12-28",
   "status": "excluded"
  },
- "10.1515/9783111405087": {
-  "doi": "10.1515/9783111405087",
-  "isbn": [
-   "9783111404585",
-   "9783111405087",
-   "9783111405223"
-  ],
-  "source": "De Gruyter",
-  "title": "De Gruyter Handbook of Cities, Infrastructure and International Relations",
-  "author": "Michele Acuto, Simon Curtis, Ian Klaus, Gaea Morales",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-05-08",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111405087/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9781503646469": {
   "doi": "10.1515/9781503646469",
   "isbn": [
@@ -1206,23 +1193,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2026-12-27"
- },
- "10.1515/9783111599779": {
-  "doi": "10.1515/9783111599779",
-  "isbn": [
-   "9783111599298",
-   "9783111599779",
-   "9783111600994"
-  ],
-  "source": "De Gruyter",
-  "title": "The Science of the State: Race, Class, and National Identity in US Political Science, 1835 to 1945",
-  "author": "Clyde W. Barrow",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-04-15",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111599779/html",
-  "seen": "2026-12-16"
  },
  "10.1515/9780691257891": {
   "doi": "10.1515/9780691257891",
@@ -2277,21 +2247,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111588155/html",
   "seen": "2026-12-16"
  },
- "10.1515/9780691274652": {
-  "doi": "10.1515/9780691274652",
-  "isbn": [
-   "9780691274652"
-  ],
-  "source": "Princeton University Press",
-  "title": "Polarization and International Politics: How Extreme Partisanship Threatens Global Stability",
-  "author": "Rachel Myrick",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2025-06-30",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9783111384047": {
   "doi": "10.1515/9783111384047",
   "isbn": [
@@ -2442,21 +2397,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111636726/html",
   "seen": "2026-12-16"
  },
- "10.1515/9780691265155": {
-  "doi": "10.1515/9780691265155",
-  "isbn": [
-   "9780691265155"
-  ],
-  "source": "Princeton University Press",
-  "title": "AI, Automation, and War: The Rise of a Military-Tech Complex",
-  "author": "Anthony King",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2025-06-12",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9781501782329": {
   "doi": "10.1515/9781501782329",
   "isbn": [
@@ -2470,7 +2410,9 @@
   ],
   "date": "2025-06-12",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-05"
  },
  "10.1515/9783111432106": {
   "doi": "10.1515/9783111432106",
@@ -2534,7 +2476,9 @@
   ],
   "date": "2025-05-26",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-05"
  },
  "10.1515/9783111137162": {
   "doi": "10.1515/9783111137162",
@@ -2646,7 +2590,9 @@
   ],
   "date": "2025-04-11",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-05"
  },
  "10.1515/9780691274331": {
   "doi": "10.1515/9780691274331",
@@ -2692,7 +2638,9 @@
   ],
   "date": "2025-04-02",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-05"
  },
  "10.1515/9781503642089": {
   "doi": "10.1515/9781503642089",
@@ -2992,40 +2940,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2027-01-03"
- },
- "10.1017/9781009781732": {
-  "doi": "10.1017/9781009781732",
-  "isbn": [
-   "9781009781732",
-   "9781009781701",
-   "9781009781725"
-  ],
-  "source": "Cambridge University Press",
-  "title": "A Feminine Federation: The Interwar Campaign for Peace and European Integration",
-  "author": "Rebecca Shriver",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-09-18",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009781732/type/book",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009731904": {
-  "doi": "10.1017/9781009731904",
-  "isbn": [
-   "9781009731904",
-   "9781009731898",
-   "9781009731911"
-  ],
-  "source": "Cambridge University Press",
-  "title": "The Geopolitics of Artificial Intelligence",
-  "author": "Boris Babic, Brian Wong Yue Shun",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-09-18",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009731904/type/element",
-  "seen": "2026-12-16"
  },
  "10.1017/9781009627771": {
   "doi": "10.1017/9781009627771",
@@ -7774,38 +7688,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780197915417.001.0001": {
-  "doi": "10.1093/9780197915417.001.0001",
-  "isbn": [
-   "9780197915424",
-   "9780197915417"
-  ],
-  "source": "Oxford University Press",
-  "title": "The Reformation in Tudor Ireland: Political Theology and Princely Governance under Henry VIII",
-  "author": "James Leduc",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-14",
-  "url": "https://academic.oup.com/book/63372",
-  "seen": "2026-12-16"
- },
- "10.1093/9780191953347.001.0001": {
-  "doi": "10.1093/9780191953347.001.0001",
-  "isbn": [
-   "9780191953347",
-   "9780192862280"
-  ],
-  "source": "Oxford University Press",
-  "title": "The Return from the Soviet Union to Franco’s Spain during the Cold War",
-  "author": "Glennys Young",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-09-11",
-  "url": "https://academic.oup.com/book/63366",
-  "seen": "2026-12-16"
- },
  "10.1093/9780198981602.001.0001": {
   "doi": "10.1093/9780198981602.001.0001",
   "isbn": [
@@ -11911,21 +11793,6 @@
   "attempts": 1,
   "retry": "2027-01-03"
  },
- "10.7312/kust21810": {
-  "doi": "10.7312/kust21810",
-  "isbn": [
-   "9780231562072"
-  ],
-  "source": "Columbia University Press",
-  "title": "In Our Interest: How Democracies Can Make Immigration Popular",
-  "author": "Alexander Kustov",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-04-23",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.7312/kuci20814": {
   "doi": "10.7312/kuci20814",
   "isbn": [
@@ -12022,8 +11889,8 @@
   "date": "2026-04-21",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-25"
+  "attempts": 2,
+  "retry": "2027-01-05"
  },
  "10.4159/9780674303850": {
   "doi": "10.4159/9780674303850",
@@ -12215,21 +12082,6 @@
   "attempts": 1,
   "retry": "2027-01-04"
  },
- "10.12987/9780300281644": {
-  "doi": "10.12987/9780300281644",
-  "isbn": [
-   "9780300281644"
-  ],
-  "source": "Yale University Press",
-  "title": "Personhood: The New Civil War over Reproduction",
-  "author": "Mary Ziegler",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2025-03-12",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.12987/9780300281545": {
   "doi": "10.12987/9780300281545",
   "isbn": [
@@ -12274,8 +12126,8 @@
   "date": "2025-09-09",
   "url": "https://direct.mit.edu/books/book/6023/Why-School-Boards-MatterReclaiming-the-Heart-of",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-29"
+  "attempts": 2,
+  "retry": "2027-01-05"
  },
  "10.7551/mitpress/14877.001.0001": {
   "doi": "10.7551/mitpress/14877.001.0001",
