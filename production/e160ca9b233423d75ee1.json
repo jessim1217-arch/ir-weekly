@@ -1,0 +1,214 @@
+{
+  "batch": "e160ca9b233423d75ee1",
+  "records": [
+    {
+      "id": "2cca40defe0fcbbe3cd0",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0176343d397fca10db02",
+      "topics": [
+        "国际安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "dfb9d0d46bf0fac860ec",
+      "translation": "美国发动打击后，古巴人担忧接下来会发生什么",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "079d9ea96770cff416b2",
+      "translation": "2026年是黄金引发混乱的一年",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "7ed833640be5c9da581c",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "aff1d05fb90054e12ad6",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "e17bcae0eb32e040b6c1",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "7203d494b91372030f3d",
+      "translation": "古巴关塔那摩湾基地是什么？",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "63a1b0a1ec99de044945",
+      "translation": "面对美国的打击，古巴没有好的选择",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6577be4ede84e151df2f",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ef549ad823aa953a16a8",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ce4cfd6cdb1b2ee9a46c",
+      "translation": "韩国的跨国收养人数数十年来首次降至零",
+      "topics": []
+    },
+    {
+      "id": "d7a987346f0f01801130",
+      "translation": "尼日利亚一架飞机坠毁，造成4人死亡",
+      "topics": []
+    },
+    {
+      "id": "bcd47362b417ca05df12",
+      "translation": "From Hainan to Singapore: The Nostalgia and Savory Flavors of Wenchang Chicken",
+      "topics": []
+    },
+    {
+      "id": "58e02ff63c5ebdfb8519",
+      "translation": "Taking the China-Russia Years of Education as an Opportunity to Cultivate Talent for the Future",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b8597f2742cd9e092e81",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8ad75c61f946845b43b6",
+      "translation": "Gigafactories Help China’s Green Energy Equipment Expand Global Supply",
+      "topics": [
+        "国际贸易",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "694b9b8fa65aac09370a",
+      "translation": "Foreign Ministry Spokesperson Answers Reporters’ Questions on U.S. Strikes Against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "42f67f5bf129f10fdb38",
+      "translation": "Foreign Ministry Advises Chinese Citizens to Refrain from Traveling to Cuba for the Time Being",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "2c98f75acecbd25c0d79",
+      "translation": "Japan's Liberal Democratic Party 'Tribute' Scandal Escalates as Lawmaker Involved Is Urged to Resign",
+      "topics": []
+    },
+    {
+      "id": "dbef5d75c4c8d6dcda6b",
+      "translation": "Why Did Trump Suddenly Use Military Force Against Cuba?",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "沙特对也门采取军事行动引发关注",
+      "summary": "路透社援引胡塞武装运营的萨巴通讯社消息，报道沙特对也门的军事行动及其引发的安全关切。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "2cca40defe0fcbbe3cd0"
+      ]
+    },
+    {
+      "name": "霍尔木兹海峡航运安全受到关注",
+      "summary": "路透社援引英国海上贸易行动办公室消息，报道霍尔木兹海峡航运所面临的安全事件。",
+      "topics": [
+        "国际安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "0176343d397fca10db02"
+      ]
+    },
+    {
+      "name": "美国对古巴采取军事行动及其影响",
+      "summary": "多家媒体报道美国对古巴采取军事行动后的相关影响，中国外交部就此回应并发布赴古巴旅行提醒。",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "dfb9d0d46bf0fac860ec",
+        "e17bcae0eb32e040b6c1",
+        "63a1b0a1ec99de044945",
+        "6577be4ede84e151df2f",
+        "b8597f2742cd9e092e81",
+        "694b9b8fa65aac09370a",
+        "42f67f5bf129f10fdb38",
+        "dbef5d75c4c8d6dcda6b"
+      ]
+    },
+    {
+      "name": "美伊海上安全局势引发关注",
+      "summary": "福克斯新闻报道美国与伊朗之间的海上军事摩擦，相关消息涉及国际水域的航行安全问题。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "ef549ad823aa953a16a8"
+      ]
+    },
+    {
+      "name": "中俄教育合作受到关注",
+      "summary": "人民网报道以中俄教育年为契机开展面向未来的人才培养，反映两国在教育领域的合作议题。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "58e02ff63c5ebdfb8519"
+      ]
+    }
+  ]
+}
