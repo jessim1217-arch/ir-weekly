@@ -1,0 +1,223 @@
+{
+  "batch": "599d1cf114950ed9601f",
+  "records": [
+    {
+      "id": "873b9b97c0cd338fcf6e",
+      "translation": "Trump says he is ready to negotiate with Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8037e668aa6e5a22c767",
+      "translation": "Cuba condemns US aggression",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "6107b8ab0c1f9392bd2f",
+      "translation": "Japan's new fiscal year budget hits another record as fiscal sustainability is questioned",
+      "topics": [
+        "经济安全",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "d8f811a7b199dc8cfdd8",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b8498ebe0cd9982c5f58",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "37127836c29b6ba2a7b8",
+      "translation": "Trump says he does not expect further strikes on Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "11515f0847f27110e972",
+      "translation": "Trump says Rubio is talking with Cuba after US strikes on the country",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "55490c72453ed35a5ade",
+      "translation": "The fourth Chinese cuisine cooking competition for overseas Chinese in the UAE is held in Dubai",
+      "topics": []
+    },
+    {
+      "id": "2a4e1f85c8e2b0deb20c",
+      "translation": "Jilin, a paradise for winter sports",
+      "topics": []
+    },
+    {
+      "id": "c8328dae1b9258e6c466",
+      "translation": "Somali embassy in China holds reception in Beijing marking 66 years of Somalia-China diplomatic relations",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e1474c111e1ec9a8bb10",
+      "translation": "Experiencing the extremes of ice and fire with a Vietnamese girl on Changbai Mountain",
+      "topics": []
+    },
+    {
+      "id": "d46808c51b3c58c5f4e7",
+      "translation": "Cool travel ambassador: a Greek girl enters Jilin's ink-painting world of rime",
+      "topics": []
+    },
+    {
+      "id": "41afcab26dae0755623b",
+      "translation": "Encountering snowy Jilin as the 2027 Changchun Winter Universiade approaches",
+      "topics": []
+    },
+    {
+      "id": "9b6d4c144e7d01fa9811",
+      "translation": "See you at the 2027 Winter Universiade: encounter a different world of ice and snow on Changbai Mountain",
+      "topics": []
+    },
+    {
+      "id": "8fef96420caebd2a7ac0",
+      "translation": "Island fortune eggs go global! An Indian young person visits Hainan's modern egg production line",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "0cc40d9f88b0967e2a90",
+      "translation": "An egg's journey through the challenges of going global",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "ee11ad9db348b8c6b9ca",
+      "translation": "Forum on images as bridges: telling global stories of companies going overseas held in Beijing",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "f90a52048e33d234e6ad",
+      "translation": "Foreign Ministry urges the US to stop politicizing and weaponizing economic, trade, and technology issues",
+      "topics": [
+        "国际贸易",
+        "科技治理",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3f631416107ab3615b13",
+      "translation": "Europe moves away from Russian gas: will the US take over entirely?",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "e73a6d19c3610c2ff5fb",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "c52120f2ad017eb03349",
+      "translation": "Vance and Bessent send secret letter inviting Iran to direct talks; Iran ignores it",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "41dc3f141c90f836f15b",
+      "translation": "Xinhua photo news: Media say US military has launched a strike against Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6277f924f60b2eedc973",
+      "translation": "Xinhua photo news: A look at the current situation in Havana, Cuba",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "d417c4ec82d085d11128",
+      "translation": "Frames of 2026: A review of Chinese buzzwords that went viral overseas in 2026",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "美古关系紧张",
+      "summary": "特朗普称愿与古巴谈判并预计不再打击，古巴谴责美国的行动；美方对话情况仍待发展。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "873b9b97c0cd338fcf6e",
+        "8037e668aa6e5a22c767",
+        "d8f811a7b199dc8cfdd8",
+        "b8498ebe0cd9982c5f58",
+        "37127836c29b6ba2a7b8",
+        "11515f0847f27110e972",
+        "e73a6d19c3610c2ff5fb",
+        "41dc3f141c90f836f15b",
+        "6277f924f60b2eedc973"
+      ]
+    },
+    {
+      "name": "索中建交纪念",
+      "summary": "索马里驻华使馆在北京举行建交六十六周年招待会，纪念两国建立外交关系。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "c8328dae1b9258e6c466"
+      ]
+    },
+    {
+      "name": "中方就美经贸科技政策表态",
+      "summary": "中国外交部敦促美国停止将经贸和科技问题政治化及武器化，涉及双边经贸关系。",
+      "topics": [
+        "外交政策",
+        "国际贸易",
+        "科技治理"
+      ],
+      "ids": [
+        "f90a52048e33d234e6ad"
+      ]
+    },
+    {
+      "name": "美伊接触",
+      "summary": "据新华社报道，美方官员向伊朗提出直接对话邀请，伊方未予回应。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "c52120f2ad017eb03349"
+      ]
+    }
+  ]
+}
