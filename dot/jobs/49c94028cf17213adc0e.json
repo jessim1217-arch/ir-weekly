@@ -1,0 +1,205 @@
+{
+ "batch": "49c94028cf17213adc0e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "叙利亚首都一出租车发生爆炸2人死亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34780464",
+   "id": "e14d6f2b0a17552202f6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+   "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+   "id": "e710aaec3f18ba64ff17",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Speaker Details: EmTech AI 2027",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdHBzdHVVeThoRGFCWFJkRGdjeXZEN0k5NDRBbXVWaFNmZk1ramtVRFFTVEg3OUxzUS02SHFjaFlNbHVtRDl2c2I3TllIWkxqNkhlQXFyc1ctNTd0YkVCdEQ2ZUNqVGJnS0JhSXlNTmVhZmRuUk0wRzVzTU93RE9mOFdWZW1qdw",
+   "id": "3d8a4cf62ed13cebddff",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "李茜",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fVHlObHhfTDNLN2d2dWhRdUdRRF9wOUhQbi14cXdDdDlPaG0tbV9vQnpCOG5USE14ekZRY1NhMHNSLUhSU2Q0VjRxcVEzVWNWY3cw",
+   "id": "f34aea1953e7764a25fc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“想看外星人”？印度籍司机开车连撞45车致21伤，被新加坡警方击毙",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMjVERnpTRmhOaUhCVWh3NzlGNk5fd0V2ZzN4RWNHOVIzZl9jS19UMW5sb1kwOGFIY0hGMW83UVI4cDF1Rm5QWUdrMUV3SFZ0RWRMRzNjZVdNb2RmakZhSUxPQk5KLWJfbjdCME1pa0h3NkU",
+   "id": "021a6e6c9fbad397f99b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+   "id": "61b6e21b9b362b0d5ad8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know",
+   "id": "7054e448bda895413d7e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+   "url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+   "id": "27753cd6f392c0de1e03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Attack in Sanaa kills 17, Houthis and Saudi-backed Yemeni government trade blame",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdVFmelZ2Z25RMUd3U2wtTFhfZTB6TFI5YlAzQnh4MDZiRk1XNjNqclkzNlhhY1Exb0JLMXB0azJvSndLMFRZc0ZabkkzQVY1V21lTTRCZXNyZlFNaEFGSXBLMElfYkZnWlo2Y1dMVEFsdVpFdThGUXNpdDhleFR2ZklfWmpPbjh6S2M4RHJ4Q0VDV1gwX1lRdTJ6LW1FaUJuQzZQWkhNMzlGRk82RW9lMm9CLUl4aElQNHVrMW9JLTNIZVFt",
+   "id": "b71d630137275a38b521",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+   "id": "3054738ccf0ddd9ad01a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+   "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-neo-fascist-behind-1969-milan-bank-bombing-dies-at-85.html",
+   "id": "a788ad0b96e85d652888",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军宣布：在阿曼湾打击一艘试图突破封锁的商船",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753236.shtml",
+   "id": "201e9fb15625c1f775fb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+   "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+   "id": "1210a8a1d5dc3509466d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+   "id": "b41a4cbff23764d9b49e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+   "id": "e67194d6d4beff15d393",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
+   "url": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
+   "id": "a9a780278ce668c6b181",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQTFMd0ZNcUFPMXcwVDExeEx3VVdBV3l4amVBU09ndFFsZEhNZVhFdUF4SmxLeEhxbWx2NTVvWW5pNTBENVI0NEJJTTBzbEZwNWFCLVp4WFlZV2g1dnRFT25lUzk2ZVA1cE1tcEV4NFlSMnByVXNaM3VIaEpYVGxaNHBIZUFCbHhCbF9kWmNIMFlJWnNIRXJRTWZUbVR3QQ",
+   "id": "94e3e4f80c21c7f62b2a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "id": "3759998bcff7eca744e6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

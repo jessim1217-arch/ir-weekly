@@ -1,0 +1,105 @@
+{
+ "batch": "48ad6caa0577619e5568",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503642690",
+   "source": "Stanford University Press",
+   "title": "Merchants of Knowledge: Intellectual Exchange in the Ottoman Empire and Renaissance Europe",
+   "author": "Robert G. Morrison",
+   "isbn": [
+    "9781503642690"
+   ],
+   "registered": "2025-03-17",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b53a400e9ce083377ee5"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300281545",
+   "source": "Yale University Press",
+   "title": "Cross Purposes: Christianity&amp;#39;s Broken Bargain with Democracy",
+   "author": "Jonathan Rauch",
+   "isbn": [
+    "9780300281545"
+   ],
+   "registered": "2025-01-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "40b474c8c24781073f8f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501779213",
+   "source": "Cornell University Press",
+   "title": "Reimagining Citizenship in Postwar Europe",
+   "author": "Rachel Chin, Samuel Clowes Huneke",
+   "isbn": [
+    "9781501779213"
+   ],
+   "registered": "2025-01-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "cce05495cfad87fa24c7"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674303850",
+   "source": "Harvard University Press",
+   "title": "Tojo: The Rise and Fall of Japan's Most Controversial World War II General",
+   "author": "Peter Mauch",
+   "isbn": [
+    "9780674303850"
+   ],
+   "registered": "2026-03-03",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "97aa1805f153abf8cd75"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003570509",
+   "source": "Routledge",
+   "title": "The Routledge Handbook of the Spanish Civil War",
+   "author": "David Alegre, Miguel Alonso, Javier Rodrigo",
+   "isbn": [
+    "9781003570509"
+   ],
+   "registered": "2026-11-25",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003570509",
+   "tasks": [
+    "book"
+   ],
+   "id": "e9fdb95cb35ee91994aa"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781047759281",
+   "source": "Cambridge University Press",
+   "title": "Transformative Governance for Complex Socio-Ecological Systems: Innovation, AI, and Indigenous Knowledge in Africa",
+   "author": "Pitshou Moleka",
+   "isbn": [
+    "9781047759281",
+    "9781047759267",
+    "9781047759250"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781047759281/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "ca2c65bd5becdfaa9889"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

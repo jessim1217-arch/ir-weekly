@@ -1,12 +1,12 @@
 # IR Weekly · 最近七天
-2026-12-23 至 2026-12-29（北京时间）
+2026-12-24 至 2026-12-30（北京时间）
 
 | 类别 | 新收录（含补录） | 可确认在本期发表 |
 |---|---:|---:|
 | 中文期刊 | 0 | 0 |
-| 外文期刊 | 27 | 9 |
-| 智库 | 58 | 14 |
-| 新闻 | 1604 | 1549 |
+| 外文期刊 | 27 | 4 |
+| 智库 | 38 | 4 |
+| 新闻 | 1363 | 1240 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -17,18 +17,18 @@
 
 ## 外文期刊
 
-按发表日统计，议题可以重叠。冲突与和平 3 条、外交政策 2 条、国内政治与公共政策 2 条、国际安全 1 条、传播与舆论 1 条、气候与环境 1 条
+按发表日统计，议题可以重叠。冲突与和平 2 条、国际安全 1 条、传播与舆论 1 条、气候与环境 1 条、国际贸易 1 条、全球治理 1 条
 
 - [拥抱脆弱性：迈向对维和行动中权力的更深刻理解](https://doi.org/10.1093/ia/iiag179) · International Affairs · 2026-12-24
+- [各国对国际野生动物贸易监管偏好的动态及其决定因素](https://doi.org/10.1007/s11558-026-09664-0) · Review of International Organizations · 2026-12-24
+- [亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记](https://doi.org/10.1080/14747731.2026.2778238) · Globalizations · 2026-12-24
 - [衡量宗教治国术：宗教软实力指数的引入](https://doi.org/10.1017/s0260210526102587) · Review of International Studies · 2026-12-23
 - [原子与虚空：迈向国际关系的量子现象学](https://doi.org/10.1017/s1752971926100475) · International Theory · 2026-12-23
 - [地理上的接近是否等于情感上的亲近？区域情感极化概念的引入](https://doi.org/10.1177/02633957261516428) · Politics · 2026-12-23
-- [各国对国际野生动物贸易监管偏好的动态及其决定因素](https://doi.org/10.1007/s11558-026-09664-0) · Review of International Organizations · 2026-12-24
-- [亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记](https://doi.org/10.1080/14747731.2026.2778238) · Globalizations · 2026-12-24
 
 ## 智库
 
-按发表日统计，议题可以重叠。国内政治与公共政策 5 条、国际安全 3 条、科技治理 2 条、前沿科技治理 1 条、冲突与和平 1 条、国际秩序与战略 1 条
+按发表日统计，议题可以重叠。国内政治与公共政策 2 条、科技治理 1 条、前沿科技治理 1 条、冲突与和平 1 条、国际秩序与战略 1 条、金融与投资 1 条
 
 - [全球人工智能竞赛如何重塑中间走廊](https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzN0aWp5a2ltWmNiVUt5U2hCSlM2YW9tSmtpZTRETHRHdGNJbkV0SFQydlhrMzZQUE4xQmVXYUJ4NmZfODhUQ2w2VHR0TzZVd2doaFpfM1lLMWFwTDZ4SjZQd2J3cDExUDNaMFV0NzhpZjZUM2NPRUlJS2pERlU) · CSIS · 2026-12-28
 - [走向衰落，还是固守不退？五年战争后的俄罗斯走向](https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw) · Carnegie · 2026-12-24
@@ -39,7 +39,7 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 521 条、国际安全 444 条、冲突与和平 324 条、军事议题 102 条、选举政治 91 条、科技治理 88 条
+按发表日统计，议题可以重叠。外交政策 443 条、国际安全 387 条、冲突与和平 279 条、军事议题 84 条、选举政治 75 条、科技治理 69 条
 
 - [【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛](https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml) · 中国新闻网 · 2026-12-29
 - [老挝“听松村乡村振兴示范项目”正式揭牌](https://world.people.com.cn/n1/2026/1229/c1002-40859875.html) · 人民网 · 2026-12-29
@@ -50,7 +50,7 @@
 
 ## 学术书籍
 
-已核实 193 本，本周入库 66 本，按出版日计算本周出版 0 本。另有 1731 条候选书目待核。
+已核实 193 本，本周入库 57 本，按出版日计算本周出版 0 本。另有 1731 条候选书目待核。
 
 ## 数据状态
 

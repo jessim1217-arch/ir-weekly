@@ -1,0 +1,205 @@
+{
+ "batch": "f219ad3aff1a2bbd6cb0",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "梅德韦杰夫评论美国袭击古巴：不会取得任何成果、行动将仅限于一次或几次象征性的打击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756271.shtml",
+   "id": "92f5a2358dd6655a2eb0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756185.shtml",
+   "id": "22286abc59eb608af947",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古共中央机关报确认哈瓦那港遭美军袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756143.shtml",
+   "id": "9b42aaf1175098110dd6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "胡塞武装对沙特实施四轮“重大军事行动” 也门塔伊兹及周边地区局势升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756098.shtml",
+   "id": "e0b940e3f43687e00e4c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军袭击古巴四处军用仓库 美官员称“并未进入古巴领空”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756119.shtml",
+   "id": "5f0fb7fba176e6affc03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：鲁比奥正与古巴官员对话 行动不涉地面部队",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756106.shtml",
+   "id": "5f60198946df7db083d3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“时机耐人寻味” 美国为何对古巴发动打击？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756083.shtml",
+   "id": "82580a211498e05b80a0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称美国战机向古巴投下32枚导弹",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756078.shtml",
+   "id": "b77d242c6b7cc18f2273",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒称特朗普在海湖庄园指挥对古巴军事打击",
+   "url": "https://www.news.cn/world/20261228/0a178ffc30df4b55a5a10e8aa2ed458f/c.html",
+   "id": "dcbc4b1427c7789040b1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称对古巴军事设施发动精确打击",
+   "url": "https://www.news.cn/world/20261228/1afe8646e7904d9eaf122179fdcb8fa9/c.html",
+   "id": "60cca2e298d42871376b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普发布多张疑似哈瓦那港照片",
+   "url": "https://www.news.cn/world/20261228/66fb400a1ae04ea4b2ab3d42d151cc9f/c.html",
+   "id": "ce275d70da9c87773abc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美防长称F-35战机对古巴实施打击",
+   "url": "https://www.news.cn/world/20261228/97c8d4428eb24f5b860e2d01d2e943f2/c.html",
+   "id": "a4bd953fd519fffe5462",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华社记者在哈瓦那听到爆炸声",
+   "url": "https://www.news.cn/world/20261228/abe70b57999f4641868b00732514828a/c.html",
+   "id": "bfce05436e40f4e69e62",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒称美军打击古巴“规模有限” 无进一步行动计划",
+   "url": "https://www.news.cn/world/20261228/c793ee8fbc9744b6b870237f65662364/c.html",
+   "id": "7d14e467cee860c198fb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国加州枪击已造成6人受伤",
+   "url": "https://www.news.cn/world/20261228/8102bec95e8047668f05f7bd17558b9c/c.html",
+   "id": "56d5d9b2c636d302f246",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+   "id": "15b33127deed295da839",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US launches ‘precision strike’ against Cuba, Trump says",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "id": "016cdb8fc170781f3fe6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+   "id": "bfe314b27bf48cd42b21",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

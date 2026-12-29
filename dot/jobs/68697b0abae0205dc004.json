@@ -1,0 +1,106 @@
+{
+ "batch": "68697b0abae0205dc004",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780191946592.001.0001",
+   "source": "Oxford University Press",
+   "title": "The Governance of Migration in the European Union: Law, Politics, and the Emergence of ‘Formal Informality’",
+   "author": "Paul James Cardwell",
+   "isbn": [
+    "9780191946592",
+    "9780192856227"
+   ],
+   "registered": "2026-09-07",
+   "publisherPage": "https://academic.oup.com/book/63354",
+   "tasks": [
+    "book"
+   ],
+   "id": "f8cdd14483d810e159c8"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112245958",
+   "source": "De Gruyter",
+   "title": "AI Ethics and Governance: Historical, Cultural, and Regulatory Perspectives",
+   "author": "Manuel Wörsdörfer",
+   "isbn": [
+    "9783112245941",
+    "9783112245958",
+    "9783112245965"
+   ],
+   "registered": "2026-02-24",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112245958/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "03aafe5652fabd39cc61"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691274331",
+   "source": "Princeton University Press",
+   "title": "Cold War Civil Rights: Race and the Image of American Democracy, 25th anniversary edition",
+   "author": "Mary L. Dudziak",
+   "isbn": [
+    "9780691274331"
+   ],
+   "registered": "2025-04-11",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "82328bda1faa3e0f848b"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/cros21977",
+   "source": "Columbia University Press",
+   "title": "The Political Army: How the U.S. Military Learned to Manage the Media and Public Opinion",
+   "author": "Thomas Crosbie",
+   "isbn": [
+    "9780231562898"
+   ],
+   "registered": "2025-03-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b486f90071d11e682154"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503642454",
+   "source": "Stanford University Press",
+   "title": "Uncertain Empire: Jews, Nationalism, and the Fate of British Imperialism",
+   "author": "Elizabeth E. Imber",
+   "isbn": [
+    "9781503642454"
+   ],
+   "registered": "2025-03-17",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "80e27d06100f52e55ec1"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300281163",
+   "source": "Yale University Press",
+   "title": "The Rivalry Peril: How Great-Power Competition Threatens Peace and Weakens Democracy",
+   "author": "Van Jackson, Michael Brenes",
+   "isbn": [
+    "9780300281163"
+   ],
+   "registered": "2025-01-16",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "17cfa68f373324f85842"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

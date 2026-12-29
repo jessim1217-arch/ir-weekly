@@ -1,0 +1,319 @@
+{
+ "batch": "7b98348133255c6b17f1",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨非洲：在动荡中承压 在变局中寻路",
+   "url": "https://www.news.cn/world/20261229/522f024d3781455a871f7eb60b298409/c.html",
+   "id": "75009140279d1b4e0380",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "白宫称特朗普将会见多个拉美国家领导人",
+   "url": "https://www.news.cn/world/20261229/e8bf1e1413ea4904b9632e3ff22feb87/c.html",
+   "id": "55836385cb8060336a52",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美消息人士：古巴无人机项目威胁美国是“胡说八道”",
+   "url": "https://www.news.cn/world/20261229/7688602e520e4884ab51fd65c550a9ba/c.html",
+   "id": "26e686081fe947d41fa6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "实时数据显示多架美军机在古巴附近海域上空飞行",
+   "url": "https://www.news.cn/world/20261229/688d69e7907e4ab3b828365ebd9f5854/c.html",
+   "id": "4f67ce9b7dd4a011faaf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+   "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+   "id": "7dcfbb18f31e1b7b6f0b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+   "id": "5ce44caa10942d8db339",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "One dead and five injured after California Sikh temple shooting",
+   "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+   "id": "9f7e3ab4a9664f14bfcc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+   "id": "701b9397605dc3c908d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+   "id": "54d257d1b0ca6d591ac3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+   "id": "bb70d8322846532a2b8c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+   "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+   "id": "69c07d7c2082d408977e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US attack on Cuba draws global condemnation as Trump threatens further strikes – live",
+   "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+   "id": "883db342d0dc7fd99cb9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Hasina's failed return poses a dilemma for India",
+   "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937",
+   "id": "d94f69b212f00a14204d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+   "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775",
+   "id": "c6b296e80b42aacd168b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "5 global economic risks in 2027",
+   "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692",
+   "id": "429472e5e6b1abb467a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
+   "id": "861d966b409091a2a688",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+   "id": "63d6cd417fd2154314f0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+   "url": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state",
+   "id": "358615ff252251221cdc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+   "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir",
+   "id": "03f32f38728d37e08275",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What ties does Cuba have to Russia and China, and could they act?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act",
+   "id": "981256b468a3388f32cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh",
+   "id": "eedab010b646cea04ba3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+   "id": "b9ec2302d7682d47018c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "In Miami, US strikes on Cuba draw mixed emotions",
+   "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions",
+   "id": "e206d04a002d0bbdc850",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
+   "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger",
+   "id": "61859dbd2f1bb32616ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

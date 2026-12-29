@@ -1,0 +1,205 @@
+{
+ "batch": "2ab80f75dfc4ab3ac591",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：卫星图像显示美军空袭致古巴至少8栋建筑损毁",
+   "url": "https://www.news.cn/world/20261229/d4d9878b611d411ba76eba08de51d476/c.html",
+   "id": "5c421f17f6a8bf7e1444",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美军参联会主席：美军战机仍在空中待命",
+   "url": "https://www.news.cn/world/20261229/5d51c6e9d3d34ba8ad9c4646aee5b31c/c.html",
+   "id": "35f6235c8b11f81365c8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "普京：俄导弹因技术故障误入芬兰 将彻查此事",
+   "url": "https://www.news.cn/world/20261229/d07ac654ec62456aba9911d605af5932/c.html",
+   "id": "cfd8185e7e537a4b76b1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+   "id": "9c64e4d49779329f97e5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+   "id": "875bde966556fb8355ca",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴无人机威胁美国本土？白宫这番话，惹得自己人直接爆粗",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZTRwUHllY0ZsVFQxSms1LW4wY3drVGdSV2xKNmtuVmVqbkJ1S01xenk2SFJ4dGQ3YWRhSTlxSmhaamNnTFRUNnRFX29uUDZrelh6Wnpia0VGcFpMYWo5YzUyTXp3NmtYRmE1cE1NMURnY0tJc29zV2FmM25BVWljOEF1UQ",
+   "id": "3f24f694749233ff6c06",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩笑鹏：赶在1月3日前袭击古巴，特朗普想打出一场怎样的政治豪赌？",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtSW9jNjFBRVRqQmlvUk43NGM0YmVUQkNITmNZMjl6Y2Jzc0F6V05TQzN5T2pZWVloWDBaa1ZRckVSbEtBQ3dmMHhVLUVFMlhRLXJQRGM4OFpjTHdyOFJubXZTN09qeE1oeWc",
+   "id": "c98436868a57267a24cf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美多名消息人士：古巴无人机项目威胁美国是“胡说八道”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34807954",
+   "id": "cd64f30af4be3fd9bedc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "卫星图像显示美军空袭致古巴至少8栋建筑损毁",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34806285",
+   "id": "0a31b4e2664ee5054387",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg",
+   "id": "cef23331d3c1f04453d3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY",
+   "id": "ae45e603436372921a07",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "id": "ae101c97f0782a203168",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+   "id": "a2b2734a4e1653598dee",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+   "id": "bab2f1aa12efeda6a8a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
+   "url": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
+   "id": "778fc13a0d42715b1b58",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+   "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+   "id": "7e0b422207c495913b79",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "id": "b6b429d6df94aaf00413",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "id": "5d594d60df49157ca607",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

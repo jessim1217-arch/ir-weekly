@@ -1,0 +1,319 @@
+{
+ "batch": "3e6843b86d95f31e2e13",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Airlines suspend flights to Cuba following US military strikes",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr",
+   "id": "311838f053695278aa86",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Slovakia says EU statement on Cuba not strong enough",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU9SdnFDSXhLUThydlAxeGZFekxJTHd6ckcyTlZQVDU1a0dsY3g3dTJDRjg2aGVOckxqUjNEUC14dkZWWXcyLXkyeTI1U25vX1c4MWZvckFyMm44LVNBRGt4QU9UY211dXlMRXd3ekJVU19ZMm9tRkhtby1Ob3lrZ2Vfa3hTbmpXU21VZzZqUFBOaVJqZHphQlczc3YxVVVoRnc",
+   "id": "d8e3378477cbc0f5ad35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ivory Coast sends 750 troops to Haiti for anti-gang force",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVExLZzcwTklycFpMaTlqLWFQT21fZzdEb3gtUUwyMGJwTzdvblF5ejlyRkU5dC15WE40ZGd4UDE4V0tHZWxZa0FROG1lVUxOSFpmY3lISzlEaHkxc2FaVnhCOVU1VHFSQmw5YVAxSV9DbU1ZYjVGeS03VUpfclhBOUVuanJrMjU0djkzcEdtbmw0TlB6bHctTlVuOVF6dk95Ql9v",
+   "id": "f9682906533585c9438d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Burnham says UK has not seen the evidence to back US strike on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjluTHFFMFBpRTV5NWEwcmRIc3d6cTFPYmw3X054OTg1WEVmLTBZVE0yUHZjUWo3SENoY3d2LUNfN1dxdGpVSXZiMWlvSHRZYThfd0xDTXhCQjJFaTBEbk1BaFpkVENtWWZWbERqYmdfZHpZZEc1UkxIT3phQ1I0TFlJSHFJdjFtUC1ucHpkY2xtbTBaQl93d2VVMmpiSXp3cXVZY19wOWRXY2lfNE5ZMQ",
+   "id": "fdccb262e96e7a93c819",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "South Korea says 398,000 foreigners' personal information leaked in website hacks",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWWFyeGQ0aHZYUWlOSDJfQWc5XzktNE9tZVJFN1p1eHhKNDl1M09DU0VCejlwWlhkS1BoT3N6YTBWY1Y2UmNaZVJiZW4wUEJaNFdiQzlIUWRuX3dSeU1EdlQ3NFRnWUJtODVSQ2FoNU5felF5THM5dm9wXzJhZ25kQWdUcHJRS3M0cU12cmZDN0ZnN1RWYkUzcnZoZUFHSlZQRzlJcDZIV0FuZ0hrOWJHSVMxUGZEWU8ya0Jkcm1ma0JzRE9mVWFMR2Iwbw",
+   "id": "f80aca1d7ba5b35a539f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China urges Mongolia to heed its views on Dalai Lama",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1lGOWRNeDNkbldaOHpqV25OQzRjR2hnQlFLenlpcDVpT3N1SFhlT0FCampJSVBPcURRYzJxOTZnUmF3SEdWRlMwUUoza01LeVlvYXFzRXlqS09NcWRLWGNzTTJNXzcwV1MzalBUSW5VanhEcnJfelNTanR5Z2pTbWVtTm5Gb1FvbTdicE5mY2d3OVkwVzBicWVn",
+   "id": "43dc42f101fbdbecec59",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF",
+   "id": "dae2154f70e986b8f451",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Truck crash kills at least 41 in Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow",
+   "id": "b642988acf53ec80e1ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "South Korean parliament approves expanded naval mission near Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA",
+   "id": "6e348cbb6cbf7fcb1a89",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw",
+   "id": "0384555fb21b0920cb03",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Miami airport flags Caribbean travel disruption following US attacks on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc",
+   "id": "e400b0dd4f97b4a6b4dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Shanghai's weekend getaway appeal drives record tourism",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTW9FQVpfNDdpeGVaeGh6S2VXTkR4UXdoN2pGdWFqbThwSk14b2JpdGdoN2ZYeXdhUTVEdXNZS2xyUzFUS2tXZDA2QmwwSUJmMHZMazkyaUxrbXlOUk5xcEhra2plQ1lCMkY5UDdFeGl3dHpBNUlNb2pyOUJ2OEtqTnpBYmdtZWNDQlBFcURvZThpUE5LeHlLMV9xUFhnT1V4dHVyNkh2M0MyeUx0SWc",
+   "id": "e32c7b9ffcdd48c960eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China extends loan interest subsidy plans through 2027 to boost demand, investment",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0RSVFBvM1JiTjJpa3FIMUd4MUdtRmNqVmNocExKQ2RWSkFlczhkY2I0MXM4WEgwTHl4U1hHNEpVTnRDZ0pCV0o2QjhhOEZmYXRPdExOYU94dldPQkJsTnFENDZFZHdxRmxqdEZkaEI1NnpoMEVodkl1YTJEOTVmeEJSNjZER2RUSU9uYkdFM2JMUlI0VUJCYmtfdmptdkNyUnVnU3pES0pNdHZsY3FRNUNPdzk1ZUVUWHBZdg",
+   "id": "a4127f58bd7fcd6fcd83",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Serbia's incoming PM open to Russian help in blast probe, he tells Times of London",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWxFbU9ocTRoTXMtQklSTHAtLTRyRnRuSlRubGJXc2NWVmI5SHo1RmZNVkxJVlcxR00wWGFCM3VkVk42MzN0RWxOY19ObjVsdmNuTE9iTlJGU2lPUGF0UzJiRXVtWEx6VGVIdEtrNElMUFRUTTcybFNidU5xandhLWFvTFQtVXpzU3RqMV9NbGhfQi1ubFVmd0NQYjFKSWY2YnY0MGxPMExXVm5VbzJVUzFSSQ",
+   "id": "5e4bd3ac8ee520540eb1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Drone attack kills Indian seafarer in Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE",
+   "id": "3eac818903626e3a1579",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc",
+   "id": "8c5224a630f25d458ed3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Rupee hits over one-month low, recovers to end little changed",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPckRQaHNFSXU1dFptVXpWTDcxV3VYcGNKOHpGNmVJeDBRRVNBbm5oZ016N1VjdW5FcnNPbkxZZGx5elZ1R3M4R1hGUExTQzNIMXZDTHM0TWVuY3JSM19DcVk0d0RWVzduMXlBUXk5c19wNG1OUTZ4RlUxQjR5OXcxcHZUc2doVGdza0RFZTNhUEx0a29OVkxnRG5PcDNwZThjQ2kxTmE5SV9DRzQzMEZGdU9Xcw",
+   "id": "6a8d2ba4afed5f380dc6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "South Korea plans income tax relief to address cost-of-living pressure",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeDV3X1I1ejZLWm43dVI4RWl3NWxsR012cl9EdjlpbkJDeVdIX2d1dDZaODVtak0zd2RlSEpLS0M2d1cwT1Zpb1dCOE1HaDBrWThZVm9lZ1dfZXBPNDQ4VU85U0lkTWdMeUt5ODZIelpBZzF4dWNJRy10c0FadDcwMGM5LURxaWlOOWdBTHZwYWdLc1A4MWx0dmpsYjg4SE00MGxXLUdjbDJUT3NEYjF6dUc1MGNMTzJ1ckc2cjBOcw",
+   "id": "4369e88787378ba4754c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFNvWEZYLU02b09POVhPOFgxLTgyeEd0U2ZIQXpVWkhIeVpLSDFIaDZtYmIwZVlFeU12UG4yZ19GcDZvU201ZUVVYWlEVGFKU05nU0phWC1rcWVhSlFQUHprUVZIWjgzUDdhVm1felVaTkNqYVhNaWRkWmVkNGNRYWg2MXNsbUdORjhUNW1rRm14cDFHR1MtRjViQWV6WEZ6MXN2eHI1MGY",
+   "id": "a53bf71e426876581cc5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "id": "d1f839bcb0a39e4bcbb8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+   "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+   "id": "76550e417dbe5e9ba979",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html",
+   "id": "278ffd068d7d9b11eeb5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+   "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+   "id": "edb5b0cf59021b09bdbb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+   "id": "8cfc899d2bf6146004e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

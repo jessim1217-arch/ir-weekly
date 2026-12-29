@@ -1,0 +1,319 @@
+{
+ "batch": "4e3a72f1f9e15660a255",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Law Experts Condemn Strike on Cuba",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
+   "id": "34b6f124ac96c32270f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Europe’s Far-right Parties Split on Trump’s Cuba Strike",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/europes-far-right-parties-not-quite-unified-on-us-strike-in-cuba",
+   "id": "acd45ab43a57a84a5596",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Some nations, including U.S. allies, take pains to soften criticism of the Cuba strikes.",
+   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn",
+   "id": "d4cc1a3124e721d73eaa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+   "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+   "id": "7f0e44a5fe90287f636c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
+   "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire",
+   "id": "d0d63f436831e4cfb5a5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Inside the financial empire behind Cuba’s communist regime",
+   "url": "https://www.foxnews.com/world/inside-financial-empire-behind-cubas-communist-regime",
+   "id": "eb9f85b135106ee4f2f3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+   "url": "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
+   "id": "ecc7750b8057a37103b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
+   "url": "https://abcnews.com/International/wireStory/mongolia-enthrones-11-year-boy-new-spiritual-leader-139228708",
+   "id": "2c773639d23d2427c3b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Trump’s proposed remittance ban threatens lifeline for Somali families facing hunger",
+   "url": "https://abcnews.com/International/wireStory/trumps-proposed-remittance-ban-threatens-lifeline-somali-families-139228898",
+   "id": "02460511a59e46b2cbf0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Crash in northern Nigeria leaves at least 41 people dead and 71 injured",
+   "url": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002",
+   "id": "e6d6619cdd8dea207a3e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+   "url": "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
+   "id": "6cd7e3d510d2517a15c2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+   "url": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+   "id": "55ec103f7f3fdd014352",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+   "id": "abd763739e13b1eb88a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+   "url": "https://abcnews.com/International/wireStory/taiwan-pushes-back-trumps-repeated-suggestions-island-part-139228994",
+   "id": "25abf2f40897c4d79043",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Romania’s dancing bears pound the streets as ancient ritual returns for New Year",
+   "url": "https://abcnews.com/International/wireStory/romanias-dancing-bears-pound-streets-ancient-ritual-returns-139228599",
+   "id": "723385a96d0d17a53e6e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The Worst Hacks of 2026",
+   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+   "id": "1e13941b3b20bb55fc2f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Getting Government Contracts Is the New Government Efficiency",
+   "url": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/",
+   "id": "773203437e13ed6785da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Get Ready for AI in Your Brain",
+   "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+   "id": "a151c3a0662d0eb5a637",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Four predictions for cybersecurity in 2027",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaV9uUUpwTHlLRUtZZEREUThwb1U0NmpFWVd4RW9ZMGlDSi1ubWtXMHIyaXVYQVBtTmYzdXBFcGlTckxwb2twOVV5cnVLbU5FMnFaVVNYdzZHaVdyQ0JyQzFPampaZG14SjBLNDJsQ3NYWFRhQTY0c1E1ME9hcWJ0ZnVUXzFsdHN0RTVTWWhXTE1HTmxEZnhpNnRFWdIBoAFBVV95cUxPc0F3LUJ5Wjgzdmk3UEgxUjhzOUVraE1JYkpwOWw2NHhjdDJGd0FwZWM5VzJ0NzBRS1JPYmRER1B0SlVBajFSbjRLMGd4M3pxOVhwMEFiZGxDQzdiYl9wd0Z2c1ZMU1Y3by1fWnI4Y1NYb3B2ZEIxdFZuaTUtdDJwZ25wSVAtSms0TEJNbGduQ090dFlyV2M0S3l5dkVHOGR2",
+   "id": "f6b42dfd81ddbb411fb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "How will we know when we’ve found life beyond Earth?",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEt4VHg5aHU0akhEVWM2cXdrRHFyRVZQcjVxVEVyVW5lejBpdVZ6UURsbFpldHVwbDlGa1dvNmVIQllDRHNvSDYwWDZoTW9ETGhOTDNvdVlyOVdadEJ1Y3hDVFN6SV9jMVplM1d5ellhbUxpbUVzTER5dDFDR1VBNWpBNVZYbEgyYzdFVUFRa2tFRENFV2o4QV9SaXozSHQ0bTZn0gGoAUFVX3lxTE9tWlQ2LUdXNmh3MUlaZkc2RGEzRk1HeGVMMVE3UVVveHVsU1o3SDBKTVZ4ci05c2YzeXVpUDBQUFhXMF9XaDViU2lKeVBZRE9GYzBoRVlhSXpSQ0o4b3BZNWE5VDJyaUpXbEc0YkRWS1ZPeU9oWjNRS3NMbnk0cTk2ZDg3aTdRNWpieDBIUFJDV3J4MHRjQXRvX203SXVoTEdidGFqakNiWg",
+   "id": "87a5637724ac26717f9d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Can Africa build its own humanoid robots?",
+   "url": "https://www.dw.com/en/can-africa-build-its-own-humanoid-robots/a-80288161",
+   "id": "49112dfe68d86db267ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴副外长：为了祖国，不惜牺牲",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TT3g3NWZXRDA2Z29fTjZrR0VzbkRSdEdaUUgwR21QRFR5WDhXanBjcnByamItV19ndW1kcXFMYmdIUWxseHdFc0diaGRPdG5pblZ5eGVzSmhEdDc3aktmcHhXSDZkTUpuaURDWDVQWlhjdEE",
+   "id": "fd68eeab7c60942597d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴将对关塔那摩附近空域实施临时限飞",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40d3kxeUhQa0VJOVJEckUwUnpRSjhQRUkwQkFDRUhYTExhRnRXNlRVUU5JSU1sNDRtNU1JOG52UDk4aG1fTWItQThjQ3R4ZWtTQUhTOW80cmduMmI1NjVBa0RjM0lsVElDOVZIQW1vZjl1Zm8",
+   "id": "a132b07e208b37364536",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "苏丹宣布埃塞俄比亚为“侵略国”，召回驻埃塞大使",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50UW10aXhJdkhyRFVWVVI3dlN4VGVfdzVQcGN3S0hsMlpLcXoyOWYtbXJ4bWlCUGd2NEc5SUtkSTdXRndUX21wY1p2WUhCMThZWnJkZ2JiSkdRSTdMcWxxbGdIWk8wNThGcVRFU0hNcGJMM0U",
+   "id": "12e6ee1cf0f6d93c52a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "ae307226a488d413d28c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
+   "id": "3b36e425d9e7cb8ab43a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace",
+   "id": "0113e708b1edf29c6330",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Seven killed as ethnic violence flares in India’s Manipur",
+   "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+   "id": "fe5565affd7810e721ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+   "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role",
+   "id": "6cebbfab28783fccb38a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“有个很独特现象：美国越打压，古巴越团结”",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WZE9FdVdGbnpLQjFXQkJjZm93dFpmb3hOTG9oUDg4MEc3dnZLdmJwY185bU9ORmZNZzVhV2J6YzJiMW5vY0JaUGliVjhhaEdvR0xSVFlacGtGT3E4N0lhYWxiMnplcG83blE",
+   "id": "869d634e64430206a9c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "外交部：美方应当立即停止对古巴的军事行动",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnSUEwXzJkMEE2NHJEQm5zalVCZ0w1WUdobnBMbXIxYU5yQ3FiN1RRaE1tZnZzX2FnRlhLYjVIejM5V25DcU5TaUwyWUFqVjlDc3J2YXNKaTBsWlB5YUg3M3AtekpqbkNrdkpMNHZVdEM2bzg",
+   "id": "85da1c1ee2922108c832",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴驻华大使白诗德：美国不能孤立古巴，也不能在经济上把古巴扼杀",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OWnNzM3hUSUczVnNQM0VOUk1Ec1pSQTNoLW1iVzlRSU93YmM3NktVU01abnBNQlhoSmhJcHBDNUZUTnBZbmNXMTVWX3AyNXc1bFNZV3JQam1wejJBNndsLWJxb2haMHUyTFg4dW8tNHBDN0k",
+   "id": "82c1bf0c3cf78ab53630",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "加拿大撇清关系：与我无关",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PaVBKajJfX0llREdyYWY0dzVNWUtLWU1Ta192bzZrdDk5TmJWUW9RaEZ1YzFhcmh1cnFjVzhEbTRaM2hhX0dTcXYySmRHRk5YcmlKY0JJMHNoVWVudnhhdzMzTkp2a1BpTEI2a3Zwa3ctd0k",
+   "id": "17c516e36403b2e734ef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "高市早苗“回避”谴责美国，鸠山由纪夫：卑躬屈膝到了极点",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9maFFyRGNYWkZSOFdOeWNJLTNnb3lUd0ZuVXBCbm9HNk9aUFRUY3diLTl4Zm9lLVlKVUY0YVBUMW5VeDVOMmpTOFJpNVlhV3FVNjlCSWh3cl9YQjVMWjhmUnh4a2Z0eXVoVmliS1haUGdnVzQ",
+   "id": "634bab23fa17d86d7543",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国对古巴的政策从来都是非法且不人道的",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04eks1Mk45MXpJb21PdXVrVkREV18tN0lSaUxuT19aeWZaQ1lvZ05hcmxmeVI3QkFiZmtVNFFkQzZ1eTlkQ0dHVXVqWFBHQVJfd2swTHliQ3RzQjhmUlFkWkRmVkI4ZnJoaGMtcHlpR1BzUFk",
+   "id": "ad0fbe2797cf772fcd4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "魔术师刘谦，已参加羊年春晚筹备工作",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51cHQxRkozQ2RGNzVFcGp3cWFwOWRGTldCTHM5Y3p3cWpQZzBsMWZTSkFiNDhZclFYX0F3UUZoeGMtaG5TMTN0d05HZnlFMnJ1bERacmVXVU5BbS01NUpIZzNya3NCQQ",
+   "id": "7f5562e21e302f7f920d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴驻华大使：由衷感谢中国的支持和理解",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VdkN6WEExOXNfRDlOcFliTEtMMG1VZjB1ZkVIRlpqbGl0emZkb2MxZlFsb3BnZmNacnBRZnFoTzQtUWVDQkpQa25maEZjUUprMjFvcjRvbEk1T3ZXc09vczZreHVYQ0xwOFpidG1aNkZFRk0",
+   "id": "49bee4bdd5015027e85d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国打击古巴消息或提前泄露",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34811245",
+   "id": "687c2f7d1b5574c53bd0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "西班牙国王提名费霍为首相候选人",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34810860",
+   "id": "1db2794f48f4ba3ac3d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美参议院就对古巴军事行动传唤鲁比奥",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34810683",
+   "id": "e3b9e2cfce20b2f75e3d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "剧版《哈利·波特》上线即陷争议：看或不看，成了一道“道德消费”题",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34808997",
+   "id": "239c7c8f7850203ecdd7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "更多细节披露！美国对古巴军事打击32分钟结束",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34809415",
+   "id": "89811d967668794f8416",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "回避评价美国对古巴军事打击，高市早苗遭舆论批评",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34809235",
+   "id": "e734b84c0976b6d44649",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国对古巴动武引发多地航班取消或延误",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34809224",
+   "id": "6247756ce6e55f3f8c8f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "白宫称特朗普将会见多个拉美国家领导人",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34807956",
+   "id": "865cc86c13c37cdbd614",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "实时数据显示多架美军机在古巴附近海域上空飞行",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34808615",
+   "id": "36584b8600cc74ba7f2d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMWlYb1FZVVRQTWlVRGRhRDJQQnRCSE51S2xDQ0lfSExJeXN1emVwUU9MSW1WNUNQNUQ2RXh5eDVZNUhfaXNmTG9yNG5QMFltTGtyMjgzOXVfRXZpRTE2STZhajVrM1JQUWhXbzJncWgxUHRBaGRpejhURm5aNGFVTmFRNDg3akFQRWFEaHM4VUd2TVpBOGxkbHdLaS1HWjJwVk00THVYOFVrbnB6",
+   "id": "95d8846c95a963c6c0d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Italy to hold off on military aid to Ukraine until after 2027 elections",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw",
+   "id": "e9cc35370fe2f8725ec9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1dKNEJtSjAzNDQ5SDAyUkotZEMwdWlYeV9DdGdnRlJYTUFQYi1hMTlyV280dVQ5Qm5rNFBSY1F4RmZYTkx3dUtlUVVKTkdyaFdwbmFvdkxlT0MwcjB0VDVkZWhqSDFuRHdHZWJDR1gxRjYxSVEzQlZxSF8tMDctNFhnN3FraWxWcVA4b2hKOUUxcEJyTHBZYVh5SDFMb09IN1NoaEREYVVPbTg0eWpoNUl5cFZ3NGhybEhVQjBCeWs",
+   "id": "1a794410ee120e07821d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

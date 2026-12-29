@@ -1,0 +1,319 @@
+{
+ "batch": "1ac23cb2cd3e0e05df2b",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "巴基斯坦航天员齐尚·阿里：从太空归来，向孩子们讲述梦想",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756909.shtml",
+   "id": "c5decad74e60f905e7eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "涉对古巴动武，鲁比奥被美参议院传唤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756881.shtml",
+   "id": "1549b4555e5a2f9229da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：古巴革命领袖已指示家人“若美军入侵古巴，就杀死他”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756875.shtml",
+   "id": "1711ea402ce2637c7c12",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "高市早苗遭日本政界批评：对美国依附到是非不分的地步",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756870.shtml",
+   "id": "1714af576d5d85e55511",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "中哈合建哈萨克斯坦最大光储项目举行并网仪式",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756861.shtml",
+   "id": "3331b9a8938ce7871e50",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚《2026年网络犯罪法》将于明年1月1日生效",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756837.shtml",
+   "id": "cc265964de234a6bd453",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "铁靴所踏之处，只有废墟，何来人权？｜新漫评",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756841.shtml",
+   "id": "a33a8d5b0239e744824d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国袭击古巴，就凭几张“航模”照片？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756802.shtml",
+   "id": "4869151a6e39e238e5c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "吉乌两国落实边界协议 逾千人获新国籍",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756785.shtml",
+   "id": "336e9752a4d43a784861",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "一组照片、一管粉末、一份假情报……美国对外动武的借口，有多离谱？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756769.shtml",
+   "id": "f830e3e20dbb0909ae81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "阁僚年末辞职，日本在野党痛批高市责任重大：大错特错",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756665.shtml",
+   "id": "d1e6af23809829c30187",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“武力胁迫”打不垮古巴，国际谴责、民众抗议、国会制衡在即，特朗普政府又尴尬了？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756754.shtml",
+   "id": "b010ec52847c5eb60108",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马来西亚小幅改组内阁 扎希德不再担任副总理",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756737.shtml",
+   "id": "05af37ce65669d28b66b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "国际法专家：应警惕日本扩军备武动向",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756571.shtml",
+   "id": "873cf8bbbb5eab5048cd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“Hakuna Matata！”跨越山海的祝福，续写中肯情谊",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756564.shtml",
+   "id": "8017018530b3f48a6834",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球瞭望｜俄媒：中国创新发展经验值得借鉴",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756565.shtml",
+   "id": "65b49daa6c10bc38883a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国古巴紧张关系升级：一年来，特朗普政府如何一步步走向动武？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756594.shtml",
+   "id": "b33963a23655fbbea662",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "文心话年·2026｜大卫·弗格森：身在异乡为老乡",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40860076.html",
+   "id": "92e46728874c37f36157",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | 中国端稳能源饭碗，给世界的是贡献，不是威胁",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40860027.html",
+   "id": "a5c7fe4f836838ec484a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "长春的冬天：在寒冷里，发现温暖的日常",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859956.html",
+   "id": "96a258f6aaba72d4ca9a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "阿斯塔纳中国文化中心新址正式启用",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859952.html",
+   "id": "01cbaa5166bcae467832",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国斡旋柬泰冲突：为地区和平注入稳定力量",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859907.html",
+   "id": "192c867a5376b6b434da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "古巴宣布与美国断交",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859604.html",
+   "id": "e65e446a35219ae099f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨亚太在风浪中凝聚确定性力量",
+   "url": "https://www.news.cn/world/20261229/48003b9e23504227b6fdd436040e5463/c.html",
+   "id": "74a1ac7711e411708f2f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}

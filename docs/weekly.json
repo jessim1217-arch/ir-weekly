@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-29T23:57+08:00",
- "start": "2026-12-23",
- "end": "2026-12-29",
+ "generatedBeijing": "2026-12-30T05:28+08:00",
+ "start": "2026-12-24",
+ "end": "2026-12-30",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
-  "think": 58,
-  "news": 1604
+  "think": 38,
+  "news": 1363
  },
  "published": {
   "cn": 0,
-  "en": 9,
-  "think": 14,
-  "news": 1549
+  "en": 4,
+  "think": 4,
+  "news": 1240
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -46,14 +46,6 @@
   "en": [
    [
     "冲突与和平",
-    3
-   ],
-   [
-    "外交政策",
-    2
-   ],
-   [
-    "国内政治与公共政策",
     2
    ],
    [
@@ -67,20 +59,24 @@
    [
     "气候与环境",
     1
+   ],
+   [
+    "国际贸易",
+    1
+   ],
+   [
+    "全球治理",
+    1
    ]
   ],
   "think": [
    [
     "国内政治与公共政策",
-    5
-   ],
-   [
-    "国际安全",
-    3
+    2
    ],
    [
     "科技治理",
-    2
+    1
    ],
    [
     "前沿科技治理",
@@ -93,32 +89,36 @@
    [
     "国际秩序与战略",
     1
+   ],
+   [
+    "金融与投资",
+    1
    ]
   ],
   "news": [
    [
     "外交政策",
-    521
+    443
    ],
    [
     "国际安全",
-    444
+    387
    ],
    [
     "冲突与和平",
-    324
+    279
    ],
    [
     "军事议题",
-    102
+    84
    ],
    [
     "选举政治",
-    91
+    75
    ],
    [
     "科技治理",
-    88
+    69
    ]
   ]
  },
@@ -135,6 +135,32 @@
     "国际安全"
    ],
    "url": "https://doi.org/10.1093/ia/iiag179"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Organizations",
+   "title": "The dynamics and determinants of country preferences over international wildlife-trade regulation",
+   "alternate": "各国对国际野生动物贸易监管偏好的动态及其决定因素",
+   "published": "2026-12-24",
+   "indexed": "2026-12-25",
+   "topics": [
+    "气候与环境",
+    "国际贸易",
+    "全球治理"
+   ],
+   "url": "https://doi.org/10.1007/s11558-026-09664-0"
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Democratic decline and democratic futures in Asia and Africa: notes towards a transregional conjunctural analysis",
+   "alternate": "亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记",
+   "published": "2026-12-24",
+   "indexed": "2026-12-25",
+   "topics": [
+    "国内政治与公共政策"
+   ],
+   "url": "https://doi.org/10.1080/14747731.2026.2778238"
   },
   {
    "group": "en",
@@ -172,32 +198,6 @@
     "国内政治与公共政策"
    ],
    "url": "https://doi.org/10.1177/02633957261516428"
-  },
-  {
-   "group": "en",
-   "source": "Review of International Organizations",
-   "title": "The dynamics and determinants of country preferences over international wildlife-trade regulation",
-   "alternate": "各国对国际野生动物贸易监管偏好的动态及其决定因素",
-   "published": "2026-12-24",
-   "indexed": "2026-12-25",
-   "topics": [
-    "气候与环境",
-    "国际贸易",
-    "全球治理"
-   ],
-   "url": "https://doi.org/10.1007/s11558-026-09664-0"
-  },
-  {
-   "group": "en",
-   "source": "Globalizations",
-   "title": "Democratic decline and democratic futures in Asia and Africa: notes towards a transregional conjunctural analysis",
-   "alternate": "亚洲与非洲的民主衰退与民主未来：迈向跨区域形势分析的札记",
-   "published": "2026-12-24",
-   "indexed": "2026-12-25",
-   "topics": [
-    "国内政治与公共政策"
-   ],
-   "url": "https://doi.org/10.1080/14747731.2026.2778238"
   },
   {
    "group": "think",
@@ -361,7 +361,7 @@
  "books": {
   "checked": "2026-12-16",
   "total": 193,
-  "firstIndexed": 66,
+  "firstIndexed": 57,
   "published": 0,
   "failedPrefixes": [],
   "pending": 1731

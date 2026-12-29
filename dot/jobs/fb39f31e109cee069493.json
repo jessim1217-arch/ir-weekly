@@ -1,0 +1,108 @@
+{
+ "batch": "fb39f31e109cee069493",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003603931",
+   "source": "Routledge",
+   "title": "India's Role in the Geopolitics of the Global South",
+   "author": "Shantesh Kumar Singh, Radha",
+   "isbn": [
+    "9781003603931"
+   ],
+   "registered": "2026-11-25",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003603931",
+   "tasks": [
+    "book"
+   ],
+   "id": "f162b3b6a501659b1170"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009627771",
+   "source": "Cambridge University Press",
+   "title": "Camp Ford's Civil War: Captivity, Community, and Nature in the Dark Corner of the Confederacy",
+   "author": "Matthew M. Stith",
+   "isbn": [
+    "9781009627771",
+    "9781009627825",
+    "9781009627795"
+   ],
+   "registered": "2026-09-17",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009627771/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "0290874206670abe1d8e"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780198981602.001.0001",
+   "source": "Oxford University Press",
+   "title": "Civil Servants and Peacebuilding in Northern Ireland: ‘Keep People Talking’",
+   "author": "Giada Lagana",
+   "isbn": [
+    "9780198981572",
+    "9780198981602"
+   ],
+   "registered": "2026-09-10",
+   "publisherPage": "https://academic.oup.com/book/63358",
+   "tasks": [
+    "book"
+   ],
+   "id": "0b7f41aad072e1f2bfe0"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111170015",
+   "source": "De Gruyter",
+   "title": "De Gruyter Handbook of Political Parties of the Global South",
+   "author": "Lise Storm",
+   "isbn": [
+    "9783111169415",
+    "9783111170015",
+    "9783111170152"
+   ],
+   "registered": "2026-03-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111170015/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "90f86a0aa5aa43f21b62"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691269467",
+   "source": "Princeton University Press",
+   "title": "The Regime Question: Foundations of Democratic Governance in Europe and the United States",
+   "author": "Amel Ahmed",
+   "isbn": [
+    "9780691269467"
+   ],
+   "registered": "2025-05-19",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "9697a209999cf62cbbc6"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/kuci20814",
+   "source": "Columbia University Press",
+   "title": "The Loyalty Trap: Conflicting Loyalties of Civil Servants Under Increasing Autocracy",
+   "author": "Jaime Lee Kucinskas",
+   "isbn": [
+    "9780231557283"
+   ],
+   "registered": "2025-04-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "d4e475e40b6bf6e1b7ef"
+  }
+ ],
+ "created": "2026-12-30T05:28+08:00"
+}
