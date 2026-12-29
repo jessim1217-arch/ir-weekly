@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-29T10:36+08:00",
+ "generatedBeijing": "2026-12-29T17:55+08:00",
  "start": "2026-12-23",
  "end": "2026-12-29",
  "firstIndexed": {
@@ -22,8 +22,8 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-29 07:38",
- "thinkCheck": "2026-12-28",
+ "newsCheck": "2026-12-29 13:56",
+ "thinkCheck": "2026-12-29",
  "zeroOrFailedJournals": [
   "国际论坛",
   "International Studies Review",
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 605,
- "missingTitlesAll": 605,
+ "pendingTitles": 739,
+ "missingTitlesAll": 739,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],

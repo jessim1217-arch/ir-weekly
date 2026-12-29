@@ -1,0 +1,280 @@
+{
+ "batch": "e160ca9b233423d75ee1",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg",
+   "id": "2cca40defe0fcbbe3cd0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY",
+   "id": "0176343d397fca10db02",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "After U.S. Strikes, Cubans Worry What Comes Next",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+   "id": "dfb9d0d46bf0fac860ec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "2026 Was a Year of Gold-Fueled Chaos",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
+   "id": "079d9ea96770cff416b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "id": "7ed833640be5c9da581c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+   "id": "aff1d05fb90054e12ad6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+   "id": "e17bcae0eb32e040b6c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What Is the Guantánamo Bay Base in Cuba?",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-guantanamo-bay.html",
+   "id": "7203d494b91372030f3d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Amid U.S. Strikes, Cuba Has No Good Choices",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
+   "id": "63a1b0a1ec99de044945",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
+   "url": "https://www.foxnews.com/world/after-u-s-strikes-havana-florida-official-warns-drone-danger-far-from-over",
+   "id": "6577be4ede84e151df2f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+   "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+   "id": "ef549ad823aa953a16a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "For first time in decades, South Korea’s foreign adoptions are at zero",
+   "url": "https://abcnews.com/International/wireStory/time-decades-south-koreas-foreign-adoptions-zero-139228043",
+   "id": "ce4cfd6cdb1b2ee9a46c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Plane crashes in Nigeria, killing 4",
+   "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
+   "id": "d7a987346f0f01801130",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "从海南到新加坡：一只文昌鸡的乡愁与鲜味",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859324.html",
+   "id": "bcd47362b417ca05df12",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以“中俄教育年”为契机 培养面向未来的人才",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40859322.html",
+   "id": "58e02ff63c5ebdfb8519",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "镜头直击丨清晨 哈瓦那受损建筑",
+   "url": "https://www.news.cn/world/20261228/ff8f668507714b86bc1d476e5197259a/c.html",
+   "id": "b8597f2742cd9e092e81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "超级工厂助力中国绿色能源装备丰富全球供给",
+   "url": "https://www.news.cn/world/20261228/7f4383bd6c4a48bc80ffb52d1f9fd0a3/c.html",
+   "id": "8ad75c61f946845b43b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部发言人就美国对古巴发动打击答记者问",
+   "url": "https://www.news.cn/world/20261228/f5adbfbcf6d347ebb8e919dc8b868ee9/c.html",
+   "id": "694b9b8fa65aac09370a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部提醒中国公民近期暂勿前往古巴",
+   "url": "https://www.news.cn/world/20261228/77f42a2104cb401e8459172e27a17a0b/c.html",
+   "id": "42f67f5bf129f10fdb38",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本自民党“进贡”丑闻发酵 涉事议员被要求辞职",
+   "url": "https://www.news.cn/world/20261228/aa26cb37b7034b9a96beaf8df0592d23/c.html",
+   "id": "2c98f75acecbd25c0d79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普为什么突然对古巴动武？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xYXpMTE4wRkVIbzM2SHNDMnNxekJpNm5ZWkxXem1ncE9xQzY0bExWUEhQel9TTjE1MWI1OVl5bWFJeExGd1ZJdndTczFGUy1adHNoQld5cnRJNE4xZjNQWWl6Y1p5MDJhdWJyYk95c2wwQ28",
+   "id": "dbef5d75c4c8d6dcda6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2026-12-29T17:55+08:00"
+}

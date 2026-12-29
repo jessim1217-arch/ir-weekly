@@ -1,0 +1,319 @@
+{
+ "batch": "bd8a61f905e906596742",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "外交部就美国对古巴发动打击答记者问",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859688.html",
+   "id": "4c7709491af2f72262d5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "联合国秘书长谴责美国军事打击古巴",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859443.html",
+   "id": "a97d3c4b88df48449203",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "超级工厂助力中国绿色能源装备丰富全球供给",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859810.html",
+   "id": "fc2f19796d68add1081b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "新闻背景｜美古关系紧张加剧时间线",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859741.html",
+   "id": "a706a4efeb316bd47785",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "哈瓦那民众举行游行谴责美国军事打击",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859768.html",
+   "id": "0c36e681d28c78d46647",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "德国2026年获批出口武器装备总额创新高",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859814.html",
+   "id": "e72d3625c1be89cd139a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "普京:俄导弹因技术故障误入芬兰 将彻查此事",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859770.html",
+   "id": "78c25df1cb703675444d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "日本防卫大臣对自卫队员死亡事件深刻反省",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859750.html",
+   "id": "17884b9953f189b0883e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "全球瞭望丨俄媒：中国创新发展经验值得借鉴",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859874.html",
+   "id": "03888e3371040de65ce6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴西、加拿大、墨西哥就古巴局势发表联合声明",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859855.html",
+   "id": "95a765310ae44d5b1ee5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "镜头直击丨清晨 哈瓦那受损建筑",
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859831.html",
+   "id": "97070e0d2d43dace650b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普威胁“并未结束”，古巴大规模示威：不惧胁迫、恫吓！",
+   "url": "https://www.news.cn/world/20261229/d699cba537a147c88a43eba042c71779/c.html",
+   "id": "865b57111afae722ff1a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：卫星图像显示美军空袭致古巴至少8栋建筑损毁",
+   "url": "https://www.news.cn/world/20261229/d4d9878b611d411ba76eba08de51d476/c.html",
+   "id": "ee7f0034f1e802b059ef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄媒：中国创新发展经验值得借鉴",
+   "url": "https://www.news.cn/world/20261229/25a1fcaa00ff416db4126c71bca869e9/c.html",
+   "id": "5c0df647fa40896de9c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "聚焦丨20张照片速览古巴局势动态",
+   "url": "https://www.news.cn/world/20261229/956e23ab054743508b24f218e3d3b271/c.html",
+   "id": "a672b9d85ab319382046",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴领导人参加游行抗议美国军事袭击",
+   "url": "https://www.news.cn/world/20261229/cac88d59ffc54acaa9efa9918d8b157e/c.html",
+   "id": "9a17a63c9395a4c3a015",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "哈瓦那民众举行游行谴责美国军事打击",
+   "url": "https://www.news.cn/world/20261229/7a09f77aac4d46d58e9e4792aace105f/c.html",
+   "id": "fc76e2b689babc4a8da6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "英国伦敦民众抗议美国对古巴军事行动",
+   "url": "https://www.news.cn/world/20261229/c9d5b87906fd43fa800afabff61f2ebd/c.html",
+   "id": "a50172f754bf0ca563f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "现场直击｜哈瓦那民众举行游行谴责美国军事打击",
+   "url": "https://www.news.cn/world/20261229/366523c2be974339a751f5907f4c905f/c.html",
+   "id": "e740e4b37579ef1e39db",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称他可能会与古巴领导层沟通",
+   "url": "https://www.news.cn/world/20261229/f71449be8fc7433c8221ac9148f5cd62/c.html",
+   "id": "37c9aaee26f5cfab220c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美军参联会主席：美军战机仍在空中待命",
+   "url": "https://www.news.cn/world/20261229/5d51c6e9d3d34ba8ad9c4646aee5b31c/c.html",
+   "id": "7b117d4fb39e3bc3f1ca",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "国际社会强烈谴责美国军事打击古巴",
+   "url": "https://www.news.cn/world/20261229/c683eeb9c832481fb0044a7c16c72f27/c.html",
+   "id": "1ac139be10719131be1f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美古关系紧张加剧时间线",
+   "url": "https://www.news.cn/world/20261229/538ade4b4a9140cda8356afd2db3f4a8/c.html",
+   "id": "4ea78f467ac293f42457",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "联合国安理会将就古巴局势举行紧急会议",
+   "url": "https://www.news.cn/world/20261229/4bc72ea9d20d489cbab0c0b57d7a76a4/c.html",
+   "id": "880f55a3a82384965dec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-29T17:55+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "09cd37a844e3a52c4381",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美众议院民主党领袖：将推进决议结束“一切军事敌对行动”",
+   "url": "https://www.news.cn/world/20261229/b4cfd4d37fdd48de921c1e37c717d7e7/c.html",
+   "id": "bfac99224e645a4fc0f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "热点问答丨美国对古巴下一步是什么",
+   "url": "https://www.news.cn/world/20261229/b5f2582327b8443ab1961bc171f6144d/c.html",
+   "id": "c3f88d14a8937eefb6a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "日本防卫大臣对自卫队员死亡事件“深刻反省”",
+   "url": "https://www.news.cn/world/20261229/a6cb765a5ec14efc9f1c068bca11f9e2/c.html",
+   "id": "9f94bae3ab561c3b2b93",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "普京：俄导弹因技术故障误入芬兰 将彻查此事",
+   "url": "https://www.news.cn/world/20261229/d07ac654ec62456aba9911d605af5932/c.html",
+   "id": "e9c3e059a919575493c5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "叙利亚过渡政府外长：以色列两年来侵犯叙超5000次",
+   "url": "https://www.news.cn/world/20261229/e987fd14ff424a25965484b8448347eb/c.html",
+   "id": "c28980822a0a8e77ab5b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "塞尔维亚选举委员会初步计票：萨伊契奇赢得总统选举",
+   "url": "https://www.news.cn/world/20261229/ab87e49e28d34216a81dc9fcc3433b69/c.html",
+   "id": "4fcef064f8d93e666ed8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "以军宣布设立“机器人”军种",
+   "url": "https://news.cctv.com/2026/12/29/ARTIUMepN7b7hBWO6iQoWacp261229.shtml",
+   "id": "f417b4004a9f39095892",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+   "id": "aec00aa8839c50996365",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+   "id": "2908cc0a594839f12f04",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+   "id": "d12ec930a0433966f9a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+   "id": "11b65cf0406930adbe97",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
+   "id": "17e017453de8c6eef7f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
+   "id": "7e50357ac887f9c5a9de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "How Canada is turning its cultural hits into a soft power play",
+   "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
+   "id": "987793c184c690dbcd2c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+   "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
+   "id": "1568171a1e70fd38cf9b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+   "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow",
+   "id": "9688d72afe7284b67310",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+   "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+   "id": "fa295c7d681a5b6e5440",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least two dead, several missing in western Germany building collapse",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse",
+   "id": "1610237c4a207aafde45",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise",
+   "id": "c7d7a1f28c6daea76f27",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What does the US stand to gain from attacking Cuba?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba",
+   "id": "afe7a25cdfcf20db6441",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+   "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk",
+   "id": "8b14d3545d395460fc29",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Morocco’s Israel ties face public opposition over Gaza war",
+   "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war",
+   "id": "a6da1637d2e158eb8f16",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail",
+   "id": "9445dd64ec0266f5f313",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "British couple imprisoned in Iran plead for international help",
+   "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help",
+   "id": "658cde3fde02464f6c13",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-29T17:55+08:00"
+}
