@@ -6,7 +6,7 @@
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 27 | 9 |
 | 智库 | 46 | 11 |
-| 新闻 | 1244 | 1189 |
+| 新闻 | 1507 | 1452 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -39,22 +39,22 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 281 条、国际安全 254 条、冲突与和平 157 条、军事议题 87 条、科技治理 76 条、选举政治 73 条
+按发表日统计，议题可以重叠。外交政策 464 条、国际安全 412 条、冲突与和平 284 条、军事议题 93 条、选举政治 90 条、科技治理 84 条
 
-- [喜马拉雅地区创纪录的降雪和降雨加剧雪崩与山体滑坡风险](https://www.bbc.co.uk/news/articles/cq788x74yjz2o) · BBC · 2026-12-28
-- [塞尔维亚投票结束，全国等待新总统揭晓](https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723) · DW · 2026-12-28
-- [刚果民主共和国埃博拉病例激增至1.4万例](https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo) · Al Jazeera · 2026-12-28
-- [普京：希望乌克兰实现和平，俄方愿恢复与欧洲全面关系](https://www.thepaper.cn/newsDetail_forward_34799161) · 澎湃新闻 · 2026-12-28
-- [海地将前总统排除在2027年总统选举候选人名单之外](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB) · Reuters · 2026-12-28
-- [刚果政府称该国确诊埃博拉病例超过1.4万例](https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713) · ABC News · 2026-12-28
+- [欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级](https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml) · 中国新闻网 · 2026-12-29
+- [多极秩序在各方互动中加快塑造（权威论坛·年终报道）](https://world.people.com.cn/n1/2026/1229/c1002-40859501.html) · 人民网 · 2026-12-29
+- [特朗普称美国“可能会做到底”，各国领导人谴责对古巴的打击](https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike) · The Guardian · 2026-12-29
+- [古巴经济为何正在崩溃](https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624) · DW · 2026-12-29
+- [特朗普为何此时打击古巴？](https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now) · Al Jazeera · 2026-12-29
+- [古巴国家主席警告：今天是古巴，明天可能是任何国家](https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1c3M3FNaVJOdTdJMVcxZlJtN04xZ0RpVjlNdnRHcmxvTGNwanZWRXVNdVhqTW54akctSFFFVDBUTzl0NDVKRGFFYkVvMXlZamJ6VC1Eekh0Q0VRMlZLWUdNdGtURVIyMDkzdjdMczNXSjhtQV9tZzlMR0E3NGp6eFVBdw) · 观察者网 · 2026-12-29
 
 ## 学术书籍
 
-已核实 183 本，本周入库 56 本，按出版日计算本周出版 0 本。另有 1741 条候选书目待核。
+已核实 193 本，本周入库 66 本，按出版日计算本周出版 0 本。另有 1731 条候选书目待核。
 
 ## 数据状态
 
 期刊核对日 2026-12-25，智库核对日 2026-12-29，新闻采集时间 2026-12-29 13:56。
-全库待补译题名 739 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+全库待补译题名 474 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2700 篇。外文已译 2037 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2700 篇。外文已译 2060 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。

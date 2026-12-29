@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-29T17:55+08:00",
+ "generatedBeijing": "2026-12-29T21:06+08:00",
  "start": "2026-12-23",
  "end": "2026-12-29",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
   "think": 46,
-  "news": 1244
+  "news": 1507
  },
  "published": {
   "cn": 0,
   "en": 9,
   "think": 11,
-  "news": 1189
+  "news": 1452
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 739,
- "missingTitlesAll": 739,
+ "pendingTitles": 474,
+ "missingTitlesAll": 474,
  "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
@@ -98,27 +98,27 @@
   "news": [
    [
     "外交政策",
-    281
+    464
    ],
    [
     "国际安全",
-    254
+    412
    ],
    [
     "冲突与和平",
-    157
+    284
    ],
    [
     "军事议题",
-    87
-   ],
-   [
-    "科技治理",
-    76
+    93
    ],
    [
     "选举政治",
-    73
+    90
+   ],
+   [
+    "科技治理",
+    84
    ]
   ]
  },
@@ -280,91 +280,98 @@
   },
   {
    "group": "news",
-   "source": "BBC",
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "alternate": "喜马拉雅地区创纪录的降雪和降雨加剧雪崩与山体滑坡风险",
-   "published": "2026-12-28",
-   "indexed": "2026-12-28",
+   "source": "中国新闻网",
+   "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+   "alternate": "EU calls for rapid de-escalation of the situation in Cuba to prevent further military escalation",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
    "topics": [
-    "气候与环境"
+    "国际安全",
+    "外交政策",
+    "冲突与和平"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "多极秩序在各方互动中加快塑造（权威论坛·年终报道）",
+   "alternate": "A multipolar order is taking shape faster through interaction among various parties (Authoritative Forum: Year-end report)",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
+   "topics": [
+    "全球治理",
+    "大国关系"
+   ],
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859501.html"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+   "alternate": "特朗普称美国“可能会做到底”，各国领导人谴责对古巴的打击",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
+   "topics": [
+    "国际安全",
+    "外交政策",
+    "冲突与和平"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Serbia: Voting wraps up as country awaits new president",
-   "alternate": "塞尔维亚投票结束，全国等待新总统揭晓",
-   "published": "2026-12-28",
-   "indexed": "2026-12-28",
+   "title": "Why Cuba's economy is collapsing",
+   "alternate": "古巴经济为何正在崩溃",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
    "topics": [
-    "选举政治"
+    "经济安全"
    ],
-   "url": "https://www.dw.com/en/serbia-voting-wraps-up-as-country-awaits-new-president/a-80299723"
+   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Ebola cases soar to 14,000 in DR Congo",
-   "alternate": "刚果民主共和国埃博拉病例激增至1.4万例",
-   "published": "2026-12-28",
-   "indexed": "2026-12-28",
+   "title": "Why did Trump strike Cuba now?",
+   "alternate": "特朗普为何此时打击古巴？",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
    "topics": [
-    "国际安全"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
-  },
-  {
-   "group": "news",
-   "source": "澎湃新闻",
-   "title": "普京：希望乌克兰实现和平，俄方愿恢复与欧洲全面关系",
-   "alternate": "Putin: Russia hopes for peace in Ukraine and is willing to restore comprehensive relations with Europe",
-   "published": "2026-12-28",
-   "indexed": "2026-12-28",
-   "topics": [
+    "国际安全",
     "外交政策",
-    "大国关系",
     "冲突与和平"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34799161"
+   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now"
   },
   {
    "group": "news",
-   "source": "Reuters",
-   "title": "Haiti omits former president from candidate list for 2027 presidential election",
-   "alternate": "海地将前总统排除在2027年总统选举候选人名单之外",
-   "published": "2026-12-28",
-   "indexed": "2026-12-28",
+   "source": "观察者网",
+   "title": "古巴国家主席警告：今天是古巴，明天可能是任何国家",
+   "alternate": "Cuban president warns: Today it is Cuba; tomorrow it could be any country",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
    "topics": [
-    "选举政治"
+    "国际安全",
+    "外交政策",
+    "冲突与和平"
    ],
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB"
-  },
-  {
-   "group": "news",
-   "source": "ABC News",
-   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "alternate": "刚果政府称该国确诊埃博拉病例超过1.4万例",
-   "published": "2026-12-28",
-   "indexed": "2026-12-28",
-   "topics": [
-    "国际安全"
-   ],
-   "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713"
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1c3M3FNaVJOdTdJMVcxZlJtN04xZ0RpVjlNdnRHcmxvTGNwanZWRXVNdVhqTW54akctSFFFVDBUTzl0NDVKRGFFYkVvMXlZamJ6VC1Eekh0Q0VRMlZLWUdNdGtURVIyMDkzdjdMczNXSjhtQV9tZzlMR0E3NGp6eFVBdw"
   }
  ],
  "books": {
   "checked": "2026-12-16",
-  "total": 183,
-  "firstIndexed": 56,
+  "total": 193,
+  "firstIndexed": 66,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1741
+  "pending": 1731
  },
  "abstractQueueAtLastCheckpoint": {
   "total": 2700,
-  "translated": 2037,
-  "updated": "2026-12-28T13:42:42Z"
+  "translated": 2060,
+  "updated": "2026-12-29T13:06:04Z"
  },
  "originalAbstracts": {
   "cn": 958,
