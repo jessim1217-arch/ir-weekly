@@ -1,0 +1,221 @@
+{
+  "batch": "efff0060c2071ca45053",
+  "records": [
+    {
+      "id": "57182f55992b70dc29c9",
+      "translation": "Li Qiang attends the fifth Lancang-Mekong Cooperation Leaders' Meeting",
+      "topics": [
+        "外交政策",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "c1d4122bce7057593c0a",
+      "translation": "Guilin Declaration of the fifth Lancang-Mekong Cooperation Leaders' Meeting: 'Opening a new golden decade together and drawing a new blueprint for cooperation'",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7ab3a26754c7932963e2",
+      "translation": "Foreign Ministry urges the US to listen carefully to the reasonable concerns of all parties",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "55219dd70e5672522cf2",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "21f6b6d9153cf6cb70d1",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "573a4855e68df77566d0",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "032c9ea3f3edd2c5d8e6",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "40c13cfb069308e84c93",
+      "translation": "Media say US military has launched a strike against Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1921d6f68a64989259c2",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "686e06d0f6e1752e5a61",
+      "translation": "US media: US officials say they are 'talking with Cuban officials'",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fb2d1cb6552e8702e69b",
+      "translation": "Cuban deputy foreign minister: We will not hesitate to sacrifice for our homeland",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "622989bf2c58eae253e5",
+      "translation": "Iran strongly condemns US military strike against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "4f0d5689d15c06d2ab78",
+      "translation": "Trump says he does not expect further strikes on Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "12dea4fc69b1d33c362e",
+      "translation": "Japan's Minister of Education, Culture, Sports, Science and Technology Yoshihiro Seki submits resignation over scandal",
+      "topics": []
+    },
+    {
+      "id": "9f6f8c335c083bc99e75",
+      "topics": []
+    },
+    {
+      "id": "6a4c07784b906e3f92fd",
+      "translation": "被罢黜的总理谢赫·哈西娜在尝试返回孟加拉国未果后誓言再次尝试",
+      "topics": [
+        "选举政治",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "dd7b977285e8c3cb4af1",
+      "topics": []
+    },
+    {
+      "id": "f8b4b626a8e43f35c8b5",
+      "translation": "美国为何打击古巴，目前我们知道些什么？",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4c5a006c812196f65268",
+      "translation": "“有序的混乱”：南非漂移赛车手力求将赛车运动推向新高度",
+      "topics": []
+    },
+    {
+      "id": "3d23257f28ee22746d35",
+      "translation": "美国为何袭击古巴，接下来可能发生什么？",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "852ca36c8dfae3484c34",
+      "translation": "特朗普以挑战古巴作出回应的打击行动进一步强化其强硬外交政策",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cb4634a6a3ced94a3738",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "fda10b82574caf17d10b",
+      "translation": "令人窒息的火灾、致命高温与严重洪灾：2026年的极端天气",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "dee21f84adb2a9d5fa1d",
+      "translation": "克什米尔地区极端降雪造成至少九人死亡",
+      "topics": [
+        "气候与环境"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "澜湄合作领导人会议",
+      "summary": "李强出席第五次澜湄合作领导人会议，会议发表桂林宣言，提出开启新的合作十年。",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ],
+      "ids": [
+        "57182f55992b70dc29c9",
+        "c1d4122bce7057593c0a"
+      ]
+    },
+    {
+      "name": "美国与古巴紧张局势",
+      "summary": "媒体报道美国军事行动，特朗普称不预计进一步打击。伊朗表示谴责，美方官员称正在对话。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "55219dd70e5672522cf2",
+        "21f6b6d9153cf6cb70d1",
+        "573a4855e68df77566d0",
+        "032c9ea3f3edd2c5d8e6",
+        "40c13cfb069308e84c93",
+        "1921d6f68a64989259c2",
+        "686e06d0f6e1752e5a61",
+        "fb2d1cb6552e8702e69b",
+        "622989bf2c58eae253e5",
+        "4f0d5689d15c06d2ab78",
+        "f8b4b626a8e43f35c8b5",
+        "3d23257f28ee22746d35",
+        "852ca36c8dfae3484c34",
+        "cb4634a6a3ced94a3738"
+      ]
+    },
+    {
+      "name": "哈西娜返回孟加拉国受阻",
+      "summary": "据英国广播公司报道，孟加拉国前总理哈西娜尝试返回本国未果，她表示仍将再次尝试。",
+      "topics": [
+        "选举政治",
+        "外交政策"
+      ],
+      "ids": [
+        "6a4c07784b906e3f92fd"
+      ]
+    }
+  ]
+}
