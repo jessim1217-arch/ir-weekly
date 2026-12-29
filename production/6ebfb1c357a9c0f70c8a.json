@@ -1,0 +1,270 @@
+{
+  "batch": "6ebfb1c357a9c0f70c8a",
+  "records": [
+    {
+      "id": "e82c51656781e9b159c5",
+      "translation": "数学剧已正式成为最性感的戏剧类型",
+      "topics": []
+    },
+    {
+      "id": "09bf85d245b2aa6b000d",
+      "translation": "碳移除的新英雄？大型石油公司",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "af63600cd3caf4e9b0b3",
+      "translation": "这种不可见光或能让室内空气更安全",
+      "topics": []
+    },
+    {
+      "id": "9d0379ea57add2be8007",
+      "translation": "2027年太空领域将迎来什么",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "605f987ba11321f7f344",
+      "translation": "What military responses might Cuba take against the US?",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "80752d3ea95845b149ff",
+      "translation": "Cuban president denies US allegations as multiple countries condemn US military action",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "606265de7804f7fefc59",
+      "translation": "Malaysia's king intervenes in political affairs; Prime Minister Anwar to make a minor cabinet reshuffle",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "24874b94264f2bdf755f",
+      "translation": "Flooding worsens in Malaysia's Johor state, with the number of people in temporary shelters rising to 407",
+      "topics": []
+    },
+    {
+      "id": "82fe61b7a6c41e5b44da",
+      "translation": "US attack on Cuba affects international flights; several airlines adjust Cuba routes",
+      "topics": [
+        "国际安全",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "247a12138c6c111fb1cc",
+      "translation": "Cuban foreign minister: The US attack on Cuba is a despicable act of military aggression; Cuba has never negotiated with the US before, during or after it",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7fb5199a963d2d6e4400",
+      "translation": "Cuban foreign minister: Cuba's revolutionary leader and president will fight to defend the country, sacrificing their lives if necessary",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d9eb833b0b218925cc80",
+      "translation": "Trump says he does not think further action against Cuba is necessary",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "683332e7ab7240308fee",
+      "translation": "Maybank Singapore's online banking platform hit by cyberattack, affecting approximately 1,160 customers",
+      "topics": [
+        "科技治理",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "6a1a6c03738624ba9979",
+      "translation": "Trump claims strikes on Cuba were a 'complete success'",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "94d547316cd5c35e3210",
+      "translation": "Trump holds press conference on the US strikes on Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ac3f20c97fae0aca13e0",
+      "translation": "Cuba: Emergency meetings of the UN General Assembly and Security Council have been requested",
+      "topics": [
+        "国际组织",
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9eb2aff31b53bd68bc2e",
+      "translation": "Trump: There may be more strikes on Cuba; we will see",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8e767275024fd6d499f4",
+      "translation": "Peru announces national electricity system will enter a state of emergency",
+      "topics": [
+        "经济安全"
+      ]
+    },
+    {
+      "id": "54b5a7ee98f55344ae78",
+      "translation": "Trump says there 'may be more' military strikes on Cuba",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "47c50e656eb404b7635c",
+      "translation": "Cuba announces severance of diplomatic relations with the US and will set a deadline for US diplomats to leave Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "9887c20b923653986667",
+      "translation": "Cuban foreign minister says US diplomats must leave Cuba immediately",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3277e1d18a23880620d3",
+      "translation": "Cuba announces severance of diplomatic relations with the US",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9a09cc6ed0fb9ba6238e",
+      "translation": "埃及：Mada Masr案凸显对新闻自由的打压",
+      "topics": []
+    },
+    {
+      "id": "5a70a5de0ce98b5b92c0",
+      "translation": "'Unconditional entry ban': Maldives permanently bars Israeli passport holders",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美国对古巴军事行动引发外交交涉",
+      "summary": "古巴总统否认美方指控，古巴外长谴责美方军事行动，并表示双方未就该行动开展谈判。",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "605f987ba11321f7f344",
+        "80752d3ea95845b149ff",
+        "82fe61b7a6c41e5b44da",
+        "247a12138c6c111fb1cc",
+        "7fb5199a963d2d6e4400",
+        "d9eb833b0b218925cc80",
+        "6a1a6c03738624ba9979",
+        "94d547316cd5c35e3210",
+        "9eb2aff31b53bd68bc2e",
+        "54b5a7ee98f55344ae78"
+      ]
+    },
+    {
+      "name": "古巴请求联合国紧急会议",
+      "summary": "古巴表示已请求召开联合国大会和安理会紧急会议，以应对美国军事行动。",
+      "topics": [
+        "国际安全",
+        "国际组织",
+        "外交政策"
+      ],
+      "ids": [
+        "ac3f20c97fae0aca13e0"
+      ]
+    },
+    {
+      "name": "古巴宣布与美国断交",
+      "summary": "古巴宣布与美国断绝外交关系，并表示将设定美国外交人员离境的期限。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "47c50e656eb404b7635c",
+        "9887c20b923653986667",
+        "3277e1d18a23880620d3"
+      ]
+    },
+    {
+      "name": "马来西亚内阁调整",
+      "summary": "马来西亚最高元首介入政局，报道称总理安瓦尔将进行小幅内阁改组。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "606265de7804f7fefc59"
+      ]
+    },
+    {
+      "name": "新加坡银行网络攻击",
+      "summary": "马来亚银行新加坡线上银行平台遭遇网络攻击，部分客户受到影响。",
+      "topics": [
+        "科技治理",
+        "金融与投资"
+      ],
+      "ids": [
+        "683332e7ab7240308fee"
+      ]
+    },
+    {
+      "name": "秘鲁电力系统紧急状态",
+      "summary": "秘鲁宣布全国电力系统将进入紧急状态，电力供应问题成为公共政策议题。",
+      "topics": [
+        "经济安全"
+      ],
+      "ids": [
+        "8e767275024fd6d499f4"
+      ]
+    },
+    {
+      "name": "马尔代夫禁止以色列护照持有人入境",
+      "summary": "报道称马尔代夫将对持有以色列护照的人实施永久且无条件的入境禁令。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "5a70a5de0ce98b5b92c0"
+      ]
+    }
+  ]
+}
