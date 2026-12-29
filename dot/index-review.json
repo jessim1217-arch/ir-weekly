@@ -1576,5 +1576,23 @@
    ],
    "_awaitTitle": true
   }
+ },
+ {
+  "reason": "navigation",
+  "row": {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPdmVPcTI1U0ZGamRSOWFtejM2NFg2N0I3Y2ZRZThMRXF3S21meUZaTEtGQllfOGVCREc0emczNnd0SC13bzJ4dkgtdU1TMERZRks2QnVqVjNaVjFrS0VqbG4wVk9IS3pnZUluN1BiTTZVbGZKVWkwaGdlX3FHdGhMYms2dU1WNThzNGNiMzcxMjhqenZvT2RMT1J4bVZjUUtGMjhBb0U1TFl6TmVjMkxEWnNaNnlfTzZtOTlKSWJYU0hkWldjaU1IVnZTSE5JeUpKSHM3cjI0M2xQQnBVNUVqWXdjZUkwV1VSbm1qVG83WVZLdU9HeVE4X3lNWjBKUTRGc3F3ZFlzaUtSMmZnUTRxOHh6NTZ5MU5VT21TbG5wY3lieTdMQVJvUEpBYktQSUhEcGRTX25qbFV3OV8ybzMxdVlydkhLQ3llNV85ejF0VDMxNm9EY1c3LVJ2NzFjZGJuOFczMmsyXzRFRXNrTFExc08weW1uUkZ6eWdlMVM5OFVlWV96MTNsYnBMQzY1NlZicGE4d3J0UWJuZHJwMXZucGZSNnlYejZnbmtTTWxRZnc5cTlnb3pPMWZfZFlya1ZEVE9GQUc2OEdNcUJDZXJqNVdBSHlpbVRQbFB5bUlMMlhVNEw1VVk0",
+   "title": "- MIT Technology Review",
+   "month": "2026-12",
+   "date": "2026-12-28",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-29"
+  }
  }
 ]
