@@ -1,0 +1,48 @@
+{
+  "batch": "f87a0d98afc81549de10",
+  "records": [
+    {
+      "id": "9ae42cc5d05c40706d2c",
+      "status": "unavailable"
+    },
+    {
+      "id": "607208e2fc36fe1a8e25",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/in-our-interest/9780231218115/",
+      "date": "2025-04-29",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学",
+        "国际关系"
+      ],
+      "translation": "符合我们的利益：民主国家如何让移民受到欢迎",
+      "summary": "作者考察富裕民主国家的选民何时愿意支持扩大移民规模，通过跨国调查、实验及加拿大与瑞典的比较，分析选民对本国同胞福祉的关切如何塑造移民态度。研究主张，能让公众看到移民对本国社会实际益处的政策，比单纯诉诸人道义务更有助于赢得支持。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "0afca682f96c753ce004",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300281644/personhood/",
+      "date": "2025-04-22",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "人格地位：围绕生育的新内战",
+      "summary": "本书追溯美国过去半个世纪围绕胎儿法律人格展开的政治与法律争论，分析反堕胎运动内部的理念分歧及种族、宗教与性别观念的演变。作者指出，承认胎儿人格地位的政治诉求还涉及辅助生殖、避孕、生育自主权以及宪法保护下的平等与基本权利。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "fb326785986d5ce81073",
+      "status": "unavailable"
+    },
+    {
+      "id": "faeafdf68625289741f6",
+      "status": "unavailable"
+    },
+    {
+      "id": "a5c089e5f231fabae2f0",
+      "status": "unavailable"
+    }
+  ]
+}
