@@ -1,0 +1,207 @@
+{
+  "batch": "6230c028e65d6f53ed74",
+  "records": [
+    {
+      "id": "17e0c3ba5902d7f17027",
+      "translation": "Russia, Brazil and South Africa publicly condemn the United States",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "7a51ceb8130237effbbb",
+      "translation": "Liu Dian | The cost of US military action against Cuba: data analysis, risk assessment and scenario projections",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ed185d294dbdb45731b0",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "9baa502e67dc6ae6ea17",
+      "translation": "Prominent independent media account 'Shouye' muted on Weibo",
+      "topics": []
+    },
+    {
+      "id": "8118ae5c1c2581ac527b",
+      "topics": []
+    },
+    {
+      "id": "fdfd17cf53105aba071d",
+      "translation": "Jeffrey Sachs: America, please stop and respect the Cuban people's choices!",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "43456ef1e9ef0308c3a5",
+      "translation": "What is Trump still hesitating about on Cuba?",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "5d14da8c4fca65ea2763",
+      "translation": "'An explosion in Ningbo metro'? Officials refute rumor: a pile of miscellaneous items caught fire",
+      "topics": []
+    },
+    {
+      "id": "7d93e569d1e877d57ccc",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b6315892a7bea4bec2b0",
+      "translation": "Gaobiao Technology withdraws ChiNext IPO application; Shenzhen Stock Exchange terminates review",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "87e577dcebeba094b66f",
+      "translation": "Lu Xi: Following a Chinese medical team to Uganda, I saw in the eyes of local people...",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "146c339853a81388dc53",
+      "translation": "Twenty major news stories mark our shared 2026: you choose!",
+      "topics": []
+    },
+    {
+      "id": "2845c93469b713be9bbe",
+      "translation": "Are limited-edition Pop Mart theme park annual passes scarcity marketing? 'It doesn't yet have that kind of influence'",
+      "topics": []
+    },
+    {
+      "id": "b3c8ba5b7abe8dcbcfab",
+      "translation": "An Jiyi: Korean menus, Japanese cars, enthusiasm for Chinese; in Vietnam I saw a different kind of competition and cooperation among three East Asian countries",
+      "topics": [
+        "国际贸易",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "d1c87d0af6035199d0c7",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "44a583662a6a8c5a2528",
+      "translation": "US Embassy in Cuba tells US citizens in Cuba to shelter in place",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6f667ad8f8d76f832e63",
+      "translation": "Cuban foreign minister: US attack damaged facilities and caused fires",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "447e39bdc7731ace1879",
+      "translation": "Multiple countries publicly condemn US attack on Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f221b0c49abecc73318a",
+      "translation": "Cuban president: Cuba is on full military alert",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "d315553e6319c4628eac",
+      "translation": "Cuban president: Cuba has not procured or developed offensive weapons intended to attack US territory",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a05c9f7a02472f00752a",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "529a37b21cdcfa89e9cb",
+      "translation": "Cuban Foreign Ministry will hold a press conference",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0020733fa133a31862a5",
+      "translation": "Italy urges the US to stop attacks on Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "d42a3a5293a30de6ad41",
+      "translation": "Trump will hold a press conference at Mar-a-Lago",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "国际社会回应美国对古巴行动",
+      "summary": "多国谴责美国对古巴的行动，意大利敦促停止攻击；古巴政府声明其立场，美国使馆发出安全提示。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "17e0c3ba5902d7f17027",
+        "7a51ceb8130237effbbb",
+        "ed185d294dbdb45731b0",
+        "fdfd17cf53105aba071d",
+        "43456ef1e9ef0308c3a5",
+        "d1c87d0af6035199d0c7",
+        "44a583662a6a8c5a2528",
+        "6f667ad8f8d76f832e63",
+        "447e39bdc7731ace1879",
+        "f221b0c49abecc73318a",
+        "d315553e6319c4628eac",
+        "a05c9f7a02472f00752a",
+        "529a37b21cdcfa89e9cb",
+        "0020733fa133a31862a5"
+      ]
+    },
+    {
+      "name": "中国医疗援助乌干达",
+      "summary": "观察者网刊发跟随中国医疗队赴乌干达的观察文章，反映当地医疗援助与人员交流。",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ],
+      "ids": [
+        "87e577dcebeba094b66f"
+      ]
+    }
+  ]
+}
