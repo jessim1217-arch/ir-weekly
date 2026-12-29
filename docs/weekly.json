@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-29T21:06+08:00",
+ "generatedBeijing": "2026-12-29T23:57+08:00",
  "start": "2026-12-23",
  "end": "2026-12-29",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
-  "think": 46,
-  "news": 1507
+  "think": 58,
+  "news": 1604
  },
  "published": {
   "cn": 0,
   "en": 9,
-  "think": 11,
-  "news": 1452
+  "think": 14,
+  "news": 1549
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-29 13:56",
+ "newsCheck": "2026-12-29 22:40",
  "thinkCheck": "2026-12-29",
  "zeroOrFailedJournals": [
   "国际论坛",
@@ -38,9 +38,9 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 474,
- "missingTitlesAll": 474,
- "missingAcademicAnalysisAll": 0,
+ "pendingTitles": 485,
+ "missingTitlesAll": 485,
+ "missingAcademicAnalysisAll": 12,
  "topics": {
   "cn": [],
   "en": [
@@ -79,46 +79,46 @@
     3
    ],
    [
+    "科技治理",
+    2
+   ],
+   [
+    "前沿科技治理",
+    1
+   ],
+   [
     "冲突与和平",
     1
    ],
    [
     "国际秩序与战略",
     1
-   ],
-   [
-    "金融与投资",
-    1
-   ],
-   [
-    "区域一体化",
-    1
    ]
   ],
   "news": [
    [
     "外交政策",
-    464
+    521
    ],
    [
     "国际安全",
-    412
+    444
    ],
    [
     "冲突与和平",
-    284
+    324
    ],
    [
     "军事议题",
-    93
+    102
    ],
    [
     "选举政治",
-    90
+    91
    ],
    [
     "科技治理",
-    84
+    88
    ]
   ]
  },
@@ -201,6 +201,19 @@
   },
   {
    "group": "think",
+   "source": "CSIS",
+   "title": "How the Global AI Race Is Reshaping the Middle Corridor - CSIS | Center for Strategic and International Studies",
+   "alternate": "全球人工智能竞赛如何重塑中间走廊",
+   "published": "2026-12-28",
+   "indexed": "2026-12-29",
+   "topics": [
+    "科技治理",
+    "前沿科技治理"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQzN0aWp5a2ltWmNiVUt5U2hCSlM2YW9tSmtpZTRETHRHdGNJbkV0SFQydlhrMzZQUE4xQmVXYUJ4NmZfODhUQ2w2VHR0TzZVd2doaFpfM1lLMWFwTDZ4SjZQd2J3cDExUDNaMFV0NzhpZjZUM2NPRUlJS2pERlU"
+  },
+  {
+   "group": "think",
    "source": "Carnegie",
    "title": "Sinking or Digging In? Russia’s Trajectory After Five Years of War - Carnegie Endowment for International Peace",
    "alternate": "走向衰落，还是固守不退？五年战争后的俄罗斯走向",
@@ -254,19 +267,6 @@
   },
   {
    "group": "think",
-   "source": "CSIS",
-   "title": "After the Prva Iskra Explosion, the West Should Confront Russia - CSIS | Center for Strategic and International Studies",
-   "alternate": "普尔瓦·伊斯克拉爆炸事件后，西方应直面俄罗斯",
-   "published": "2026-12-22",
-   "indexed": "2026-12-23",
-   "topics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXdhUnZOQ1ROWTdMdFVHVUZ6VWc0anJoU3dkWXNGVjU4WHJ6bXVadFFvUkl6cWRuaWVfQ0wwRXBwOTJHc2NuazkxTmMwR3dSY3d1NzJ4czlJTmU2WWZMb2R0dzYybzZOS0c3eWU3ay1WaVNIR3NoQnFONFUzUjg5eTNXVzJHOTZJY2RiQg"
-  },
-  {
-   "group": "think",
    "source": "CFR",
    "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
    "alternate": "七张图解读乌克兰战争在2026年发生了怎样的变化",
@@ -281,83 +281,81 @@
   {
    "group": "news",
    "source": "中国新闻网",
-   "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
-   "alternate": "EU calls for rapid de-escalation of the situation in Cuba to prevent further military escalation",
+   "title": "【世界说】日本创纪录防卫预算背后的裂痕：广岛不安与冲绳之痛",
+   "alternate": "[World Lens] Cracks Behind Japan's Record Defense Budget: Unease in Hiroshima and Pain in Okinawa",
    "published": "2026-12-29",
    "indexed": "2026-12-29",
    "topics": [
     "国际安全",
     "外交政策",
-    "冲突与和平"
+    "军事议题"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756402.shtml"
   },
   {
    "group": "news",
    "source": "人民网",
-   "title": "多极秩序在各方互动中加快塑造（权威论坛·年终报道）",
-   "alternate": "A multipolar order is taking shape faster through interaction among various parties (Authoritative Forum: Year-end report)",
+   "title": "老挝“听松村乡村振兴示范项目”正式揭牌",
+   "alternate": "Laos' 'Tingsong Village Rural Revitalization Demonstration Project' Officially Unveiled",
    "published": "2026-12-29",
    "indexed": "2026-12-29",
    "topics": [
-    "全球治理",
-    "大国关系"
+    "发展与援助"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859501.html"
+   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40859875.html"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普威胁“并未结束”，古巴大规模示威：不惧胁迫、恫吓！",
+   "alternate": "Trump Threatens That It Is ‘Not Over’; Mass Demonstrations in Cuba Declare No Fear of Coercion or Intimidation!",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
+   "topics": [
+    "外交政策",
+    "冲突与和平"
+   ],
+   "url": "https://www.news.cn/world/20261229/d699cba537a147c88a43eba042c71779/c.html"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "以军宣布设立“机器人”军种",
+   "alternate": "Israeli military announces establishment of a “robot” service branch",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
+   "topics": [
+    "科技治理",
+    "军事议题"
+   ],
+   "url": "https://news.cctv.com/2026/12/29/ARTIUMepN7b7hBWO6iQoWacp261229.shtml"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "alternate": "特朗普对古巴发动打击后，民主党人推动战争权力措施",
+   "published": "2026-12-29",
+   "indexed": "2026-12-29",
+   "topics": [
+    "外交政策",
+    "冲突与和平",
+    "军事议题"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
   },
   {
    "group": "news",
    "source": "The Guardian",
-   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-   "alternate": "特朗普称美国“可能会做到底”，各国领导人谴责对古巴的打击",
+   "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
+   "alternate": "美国发动打击后特朗普发出威胁，古巴领导人称国家不会屈服",
    "published": "2026-12-29",
    "indexed": "2026-12-29",
    "topics": [
-    "国际安全",
     "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-  },
-  {
-   "group": "news",
-   "source": "DW",
-   "title": "Why Cuba's economy is collapsing",
-   "alternate": "古巴经济为何正在崩溃",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
-   "topics": [
-    "经济安全"
-   ],
-   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Why did Trump strike Cuba now?",
-   "alternate": "特朗普为何此时打击古巴？",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
-   "topics": [
-    "国际安全",
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now"
-  },
-  {
-   "group": "news",
-   "source": "观察者网",
-   "title": "古巴国家主席警告：今天是古巴，明天可能是任何国家",
-   "alternate": "Cuban president warns: Today it is Cuba; tomorrow it could be any country",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
-   "topics": [
-    "国际安全",
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOT1c3M3FNaVJOdTdJMVcxZlJtN04xZ0RpVjlNdnRHcmxvTGNwanZWRXVNdVhqTW54akctSFFFVDBUTzl0NDVKRGFFYkVvMXlZamJ6VC1Eekh0Q0VRMlZLWUdNdGtURVIyMDkzdjdMczNXSjhtQV9tZzlMR0E3NGp6eFVBdw"
+   "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
   }
  ],
  "books": {
