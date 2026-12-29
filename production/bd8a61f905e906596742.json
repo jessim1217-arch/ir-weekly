@@ -1,0 +1,274 @@
+{
+  "batch": "bd8a61f905e906596742",
+  "records": [
+    {
+      "id": "4c7709491af2f72262d5",
+      "translation": "Foreign Ministry Responds to Questions from Reporters on the U.S. Strike Against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a97d3c4b88df48449203",
+      "translation": "UN Secretary-General Condemns U.S. Military Strike Against Cuba",
+      "topics": [
+        "国际组织",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fc2f19796d68add1081b",
+      "translation": "Gigafactories Help China Expand Global Supplies of Green Energy Equipment",
+      "topics": [
+        "国际贸易",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "a706a4efeb316bd47785",
+      "translation": "News Background | Timeline of Escalating Tensions in U.S.-Cuba Relations",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0c36e681d28c78d46647",
+      "translation": "Havana Residents March to Condemn U.S. Military Strikes",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e72d3625c1be89cd139a",
+      "translation": "Germany’s Approved Arms Exports Reach a Record Total in 2026",
+      "topics": [
+        "军事议题",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "78c25df1cb703675444d",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "17884b9953f189b0883e",
+      "translation": "Japanese Defense Minister Expresses Deep Remorse over the Death of a Self-Defense Forces Member",
+      "topics": [
+        "军事议题"
+      ]
+    },
+    {
+      "id": "03888e3371040de65ce6",
+      "translation": "Global Outlook | Russian Media: China's Experience in Innovation and Development Is Worth Learning From",
+      "topics": [
+        "科技治理",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "95a765310ae44d5b1ee5",
+      "translation": "Brazil, Canada and Mexico Issue Joint Statement on the Situation in Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "97070e0d2d43dace650b",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "865b57111afae722ff1a",
+      "translation": "Trump Threatens That It Is ‘Not Over’; Mass Demonstrations in Cuba Declare No Fear of Coercion or Intimidation!",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ee7f0034f1e802b059ef",
+      "topics": [
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "5c0df647fa40896de9c5",
+      "translation": "Russian Media: China's Experience in Innovation and Development Is Worth Learning From",
+      "topics": [
+        "科技治理",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "a672b9d85ab319382046",
+      "translation": "Focus | A Quick Look at Developments in Cuba Through 20 Photos",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "9a17a63c9395a4c3a015",
+      "translation": "Cuban Leader Joins March Protesting U.S. Military Attacks",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "fc76e2b689babc4a8da6",
+      "translation": "Havana Residents March to Condemn U.S. Military Strikes",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a50172f754bf0ca563f8",
+      "translation": "Residents of London, UK, Protest U.S. Military Action Against Cuba",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e740e4b37579ef1e39db",
+      "translation": "On the Scene | Havana Residents March to Condemn U.S. Military Strikes",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "37c9aaee26f5cfab220c",
+      "translation": "Trump Says He May Communicate with Cuba's Leadership",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7b117d4fb39e3bc3f1ca",
+      "topics": [
+        "军事议题",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1ac139be10719131be1f",
+      "translation": "International Community Strongly Condemns U.S. Military Strikes Against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "4ea78f467ac293f42457",
+      "translation": "Timeline of Escalating Tensions in U.S.-Cuba Relations",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "880f55a3a82384965dec",
+      "translation": "UN Security Council to Hold Emergency Meeting on the Situation in Cuba",
+      "topics": [
+        "国际组织",
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美国对古巴军事行动引发外交回应",
+      "summary": "中国外交部回应记者提问，联合国秘书长及国际社会谴责美国对古巴的军事行动，巴西、加拿大和墨西哥发表联合声明。",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "国际组织"
+      ],
+      "ids": [
+        "4c7709491af2f72262d5",
+        "a97d3c4b88df48449203",
+        "95a765310ae44d5b1ee5",
+        "1ac139be10719131be1f"
+      ]
+    },
+    {
+      "name": "哈瓦那举行抗议游行",
+      "summary": "哈瓦那民众举行游行谴责美国军事行动，古巴领导人参加抗议。报道还称特朗普发出威胁，古巴示威者表示反对胁迫。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "0c36e681d28c78d46647",
+        "865b57111afae722ff1a",
+        "9a17a63c9395a4c3a015",
+        "fc76e2b689babc4a8da6",
+        "e740e4b37579ef1e39db"
+      ]
+    },
+    {
+      "name": "伦敦民众抗议美国对古巴行动",
+      "summary": "据报道，英国伦敦民众举行抗议活动，表达对美国针对古巴的军事行动的反对。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "a50172f754bf0ca563f8"
+      ]
+    },
+    {
+      "name": "特朗普表示可能与古巴领导层沟通",
+      "summary": "美国总统特朗普表示，他可能会与古巴领导层沟通；消息未说明是否已有具体接触安排。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "37c9aaee26f5cfab220c"
+      ]
+    },
+    {
+      "name": "联合国安理会拟召开古巴局势紧急会议",
+      "summary": "联合国安全理事会将就古巴局势举行紧急会议，以处理当前事态引发的国际关切。",
+      "topics": [
+        "国际组织",
+        "国际安全"
+      ],
+      "ids": [
+        "880f55a3a82384965dec"
+      ]
+    },
+    {
+      "name": "德国批准武器装备出口创纪录",
+      "summary": "据报道，德国二〇二六年批准出口武器装备总额创下新高，涉及该国的军贸政策。",
+      "topics": [
+        "军事议题",
+        "国际贸易"
+      ],
+      "ids": [
+        "e72d3625c1be89cd139a"
+      ]
+    },
+    {
+      "name": "芬兰安全事件引发俄罗斯回应",
+      "summary": "据普京表示，俄方将对涉及芬兰的安全事件展开全面调查，并称事件源于技术故障。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "78c25df1cb703675444d"
+      ]
+    }
+  ]
+}
