@@ -1,0 +1,244 @@
+{
+  "batch": "49a2563a951ed4d4a8c0",
+  "records": [
+    {
+      "id": "9e04b7e614680c777ddf",
+      "translation": "关于美国袭击古巴，我们所知道的一切",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c4d4e9fd982a380c2eb3",
+      "translation": "Macron speaks out: US military action against Cuba violates international law; urges US restraint",
+      "topics": [
+        "外交政策",
+        "国际法",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d1e1b9b41fbb5e37fba9",
+      "translation": "Eleven Mongolian provinces suffer “white dzud”; snow covers nearly 80 percent of the country's territory",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "2ea3f2fcb440c0f81c9c",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "1f384352a13d4f4f7c88",
+      "translation": "Five questions about the US surprise attack on Cuba; expert says a “stepwise escalation” in bilateral tensions cannot be ruled out",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e6cdcff49ca56f6e6522",
+      "translation": "Russia condemns the US’s unlawful use of force against Cuba",
+      "topics": [
+        "外交政策",
+        "国际法",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d4348d5dce48f7a1932e",
+      "translation": "The US launches military strikes: Will Cuba become another Venezuela?",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ba40bd346d380990a091",
+      "translation": "Cuban president says Cuba has neither purchased nor developed offensive weapons intended to attack US territory",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8771ae96a46bcb5450d2",
+      "translation": "What is the US seeking by launching military strikes on Cuba?",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "bbc4295fc2d4b45d74cb",
+      "translation": "Cuban president says he will make every effort to avoid escalation of the military conflict",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "29193514dc9b556f65dc",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b7d072b1904a5c261884",
+      "translation": "Cuban Foreign Ministry to hold press conference",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9fb64ccf9a12242a6be5",
+      "translation": "Trump to hold press conference at Mar-a-Lago",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d140ba167b51b0e2fd59",
+      "translation": "US military strikes Cuba: A timeline of rising tensions between the two countries",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9578323922eb5582c27e",
+      "translation": "Emiko Takaichi replaces Yoshihiro Seki as Japan’s minister of education, culture, sports, science and technology",
+      "topics": []
+    },
+    {
+      "id": "c45cb4d0af549fe53604",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a6aa81ad7c54209a2f53",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "1c79274d2ab08b11590f",
+      "translation": "Russian presidential aide speaks out on US strikes against Cuba, calling them an act of “unprovoked aggression”",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8fa8ae57d107baf3a438",
+      "translation": "Cuba condemns US military strikes: This act of aggression violates international law",
+      "topics": [
+        "国际法",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "07c75e0293e02ec0a97b",
+      "translation": "Trump says he “contacted” Cuban leaders before the attack",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "43c0555079ac955be036",
+      "translation": "Cuban foreign minister: The US sought a pretext to attack Cuba; the ambitions of a handful of Florida politicians may be behind it",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e6b6a8aa8a6bf6cff03b",
+      "translation": "Cuban deputy foreign minister: “For our homeland, we will spare no sacrifice; we will ultimately prevail!”",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b06bfc54d1bcb4d1f64b",
+      "topics": [
+        "军事议题",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "88b7f32e4cf48f367fff",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美古紧张局势与各方反应",
+      "summary": "古巴谴责美国军事行动并表示将努力避免局势升级；法国总统马克龙及俄罗斯方面谴责美国行动。",
+      "topics": [
+        "外交政策",
+        "国际法",
+        "冲突与和平"
+      ],
+      "ids": [
+        "9e04b7e614680c777ddf",
+        "c4d4e9fd982a380c2eb3",
+        "2ea3f2fcb440c0f81c9c",
+        "1f384352a13d4f4f7c88",
+        "e6cdcff49ca56f6e6522",
+        "d4348d5dce48f7a1932e",
+        "ba40bd346d380990a091",
+        "8771ae96a46bcb5450d2",
+        "bbc4295fc2d4b45d74cb",
+        "29193514dc9b556f65dc",
+        "b7d072b1904a5c261884",
+        "9fb64ccf9a12242a6be5",
+        "d140ba167b51b0e2fd59",
+        "c45cb4d0af549fe53604",
+        "1c79274d2ab08b11590f",
+        "8fa8ae57d107baf3a438",
+        "07c75e0293e02ec0a97b",
+        "43c0555079ac955be036",
+        "e6b6a8aa8a6bf6cff03b",
+        "b06bfc54d1bcb4d1f64b",
+        "88b7f32e4cf48f367fff"
+      ]
+    },
+    {
+      "name": "蒙古国遭遇白灾",
+      "summary": "蒙古国十一个省遭遇白灾，报道指出积雪覆盖该国近八成的国土面积。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "d1e1b9b41fbb5e37fba9"
+      ]
+    },
+    {
+      "name": "也门与沙特安全局势",
+      "summary": "据报道，胡塞武装声称对沙特采取军事行动，也门有关地区局势有所升级。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "a6aa81ad7c54209a2f53"
+      ]
+    }
+  ]
+}
