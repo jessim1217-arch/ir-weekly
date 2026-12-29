@@ -1,0 +1,213 @@
+{
+  "batch": "cf2264ed1ca49259c147",
+  "records": [
+    {
+      "id": "c9a9f02c6a638f3504f2",
+      "translation": "Correspondent in Cuba: From Venezuela to Cuba, the US has defined Latin America's 2026 through force",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3d84dcd24749403e02ec",
+      "translation": "The International Space Station's 'air conditioning' has broken down; two spacewalks failed to fix it and a third is planned",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "2153e2770151045b28d0",
+      "translation": "'Garbage, low IQ, scammers…': After repeated insults, Trump takes harsh action against Somalia",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f49526b420a49af9767e",
+      "translation": "US military releases details of its military operation against Cuba, says it remains in close contact with Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a5c4d0f13f0259e3c574",
+      "translation": "EU calls for de-escalation in Cuba and urges all sides to exercise maximum restraint",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0fd4ec17045647c95c5e",
+      "translation": "US Democrats demand the Trump administration explain its reasons for using force against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "90fc1b49dd4e1b1554ba",
+      "translation": "UN Secretary-General condemns US military strikes on Cuba",
+      "topics": [
+        "国际组织",
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4835a1637557c24ded68",
+      "translation": "Trump says he does not think further action against Cuba is necessary",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "714fec7d744debaf9cd1",
+      "translation": "Trump claims strikes on Cuba were a 'complete success'",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "aad89132c465ca2c3a04",
+      "translation": "Cuban foreign minister: Cuba's revolutionary leader and president are both in Cuba and will sacrifice their lives if necessary",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a474c80c59a84ec71762",
+      "translation": "Trump says there 'may be more' military strikes on Cuba",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a040ffd8e6b7bba2c727",
+      "translation": "联合国秘书长古特雷斯谴责美国打击古巴，呼吁缓和局势",
+      "topics": [
+        "国际组织",
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "730e164841a4b391e94a",
+      "translation": "美国袭击古巴后，投资者避险情绪升温",
+      "topics": [
+        "金融与投资",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "850b59eaf9d350811d91",
+      "translation": "西班牙欧罗巴航空取消周一和周二飞往古巴的航班",
+      "topics": [
+        "经济安全"
+      ]
+    },
+    {
+      "id": "235cf90a166a4168320b",
+      "translation": "渣打银行在亚洲和非洲遭遇本月第二次网上银行服务中断",
+      "topics": [
+        "金融与投资",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "bcb5b94756257e834ac8",
+      "translation": "特朗普打击古巴的目标和理由尚不明确",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "538b46c216c2f25bcc1f",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "08e8eba9199ed80bd936",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "06ac5e5ab52c61249340",
+      "translation": "As wild boars repeatedly enter human spaces, should we view them differently?",
+      "topics": []
+    },
+    {
+      "id": "c8dbeba417fcd6e41a24",
+      "translation": "欧洲极右翼政党与德国强硬派选择党有何异同",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "各方回应美国对古巴军事行动",
+      "summary": "欧盟呼吁缓和局势，联合国秘书长谴责军事打击并呼吁降温，美国民主党要求政府解释动武理由。",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "c9a9f02c6a638f3504f2",
+        "f49526b420a49af9767e",
+        "a5c4d0f13f0259e3c574",
+        "0fd4ec17045647c95c5e",
+        "90fc1b49dd4e1b1554ba",
+        "4835a1637557c24ded68",
+        "714fec7d744debaf9cd1",
+        "aad89132c465ca2c3a04",
+        "a474c80c59a84ec71762",
+        "a040ffd8e6b7bba2c727",
+        "730e164841a4b391e94a",
+        "850b59eaf9d350811d91",
+        "bcb5b94756257e834ac8"
+      ]
+    },
+    {
+      "name": "国际空间站设备维修",
+      "summary": "国际空间站一项设备发生故障，报道指出先前的维修未能解决问题，后续工作仍有待开展。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "3d84dcd24749403e02ec"
+      ]
+    },
+    {
+      "name": "渣打银行网上银行中断",
+      "summary": "渣打银行在亚洲及非洲发生本月第二次网上银行服务中断，影响数字金融服务的正常提供。",
+      "topics": [
+        "金融与投资",
+        "科技治理"
+      ],
+      "ids": [
+        "235cf90a166a4168320b"
+      ]
+    },
+    {
+      "name": "黎巴嫩航班受阻",
+      "summary": "报道指出真主党相关行动导致贝鲁特航班受到影响，部分航班被取消。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "538b46c216c2f25bcc1f"
+      ]
+    }
+  ]
+}
