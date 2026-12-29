@@ -1,0 +1,295 @@
+{
+  "batch": "8a7f8856c88304f0e1a9",
+  "records": [
+    {
+      "id": "864f6ec0fa44f0fdd287",
+      "translation": "[World Lens] Cracks Behind Japan's Record Defense Budget: Unease in Hiroshima and Pain in Okinawa",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "410d0eed09719ce82a07",
+      "translation": "U.S. State Department Updates Cuba Travel Advisory",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "eadc97c89676a1ef911e",
+      "translation": "American Airlines Suspends Flights to and from Cuba Until January 1, 2027",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a1e36a6aba37b955cf83",
+      "translation": "Cuban President: The United States' Real Goal Is to Control Cuba; the Cuban People Will Not Be Intimidated",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "bf24cea57f5ac9130a78",
+      "translation": "U.S. Media: Trump Says, 'Whether You Like It or Not, Taiwan Is Considered Part of China'",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "18c607537265c4645313",
+      "translation": "Yukio Hatoyama Slams Sanae Takaichi: She Follows the U.S. Blindly!",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "2ae04e78db63d84fb0b6",
+      "translation": "Russia to Build a Museum of the Khabarovsk Trials; Japanese Military's Biological Warfare Crimes Cannot Be Denied",
+      "topics": [
+        "国际法"
+      ]
+    },
+    {
+      "id": "8c86c3b96e0ff80c4904",
+      "translation": "Trump Renews Pressure on Cuba: If It Cannot Provide a Satisfactory Response, the 'Next Step' Will Proceed in an Orderly Manner",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "7e660f17f8dabb40997f",
+      "translation": "More Than Half of Americans Oppose Military Strikes on Cuba; Protesters Rally Outside the White House",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "486f635c54559c3ca921",
+      "translation": "France Lists General de Gaulle's Country Residence as a Historic Monument",
+      "topics": []
+    },
+    {
+      "id": "1b02029f5f505e2857b8",
+      "translation": "Chinese Cultural Center Opens New Premises in Astana; Chinese and Kazakh People Welcome the New Year Together",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3dc5392065813af6edfb",
+      "translation": "Putin Announces: Russian Missile Entered Finland by Mistake Due to Technical Failure; Incident Will Be Thoroughly Investigated",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "048d6cba9a23a6b2c627",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6fd0747fefe34dc5cbbe",
+      "translation": "U.S. Warns: Demonstrations May Occur Near Embassies and Consulates in France, Spain, Switzerland, Iceland, Mexico and Chile, Could Escalate into Violence; U.S. Citizens Should Avoid Affected Areas",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "20d2423042ded83ff823",
+      "translation": "After Bombing Cuba, Trump Confronts France: France Has Nothing to Do with Cuba, so Why Interfere?",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "329bbb5265284c18dae7",
+      "translation": "U.S. Use of Force Against Cuba Sparks Domestic Backlash! Congressional Democrats Say Impeaching the President Will Be Their First Order of Business Next Year",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "794c0f1e364ae0b6e08f",
+      "translation": "Trump Hits Back at Macron: Mind France's Own Affairs Before Meddling in Cuba!",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "4ee5a527a621184eea2a",
+      "translation": "Laos' 'Tingsong Village Rural Revitalization Demonstration Project' Officially Unveiled",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "c77e5976fe9e6090c5d2",
+      "translation": "Hainan Is Much More Than Sunshine and Beaches",
+      "topics": []
+    },
+    {
+      "id": "aa96b5d0ce6811f48075",
+      "translation": "Changbai Mountain: Winter Scenery That Makes You Want to Travel Together Again",
+      "topics": []
+    },
+    {
+      "id": "67b55725a4729a013dec",
+      "translation": "Chinese Ambassador to Afghanistan Xu Wei Presents a Copy of His Credentials",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "424b5ca2596ead1b3741",
+      "translation": "In Hainan, Discover the Many Possibilities of Coconuts Together",
+      "topics": []
+    },
+    {
+      "id": "1d7d9dfd33837325c5f2",
+      "translation": "You Can Have Fun in Hainan Like This Too? Let's Head to Xinglong!",
+      "topics": []
+    },
+    {
+      "id": "9b53867f171f28632b58",
+      "translation": "Chinese Foreign Ministry Advises Chinese Citizens to Refrain From Traveling to Cuba for the Time Being",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "日本防卫预算与日美关系引发争议",
+      "summary": "中新社报道日本创纪录防卫预算引发广岛与冲绳的不安，并报道日本前首相鸠山由纪夫批评高市早苗对美态度。",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "外交政策"
+      ],
+      "ids": [
+        "864f6ec0fa44f0fdd287",
+        "18c607537265c4645313"
+      ]
+    },
+    {
+      "name": "美国和中国发布古巴旅行提示",
+      "summary": "美国国务院更新古巴旅行警告，美国航空暂停往返古巴航班至二〇二七年一月一日；中国外交部提醒公民暂勿前往古巴。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "410d0eed09719ce82a07",
+        "eadc97c89676a1ef911e",
+        "9b53867f171f28632b58"
+      ]
+    },
+    {
+      "name": "美国对古巴政策引发多方反应",
+      "summary": "古巴国家主席指责美国意在控制古巴，特朗普继续施压并回应法国总统马克龙；美国民众抗议，国会民主党人提出弹劾主张。",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "a1e36a6aba37b955cf83",
+        "8c86c3b96e0ff80c4904",
+        "7e660f17f8dabb40997f",
+        "048d6cba9a23a6b2c627",
+        "20d2423042ded83ff823",
+        "329bbb5265284c18dae7",
+        "794c0f1e364ae0b6e08f"
+      ]
+    },
+    {
+      "name": "特朗普涉台表态受到关注",
+      "summary": "据美国媒体报道，特朗普称台湾被视为中国的一部分，不论是否接受这一看法。",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ],
+      "ids": [
+        "bf24cea57f5ac9130a78"
+      ]
+    },
+    {
+      "name": "俄罗斯拟建伯力审判博物馆",
+      "summary": "中国新闻网报道俄罗斯拟建设伯力审判博物馆，相关报道涉及日本军队历史战争罪行及其责任认定。",
+      "topics": [
+        "国际法"
+      ],
+      "ids": [
+        "2ae04e78db63d84fb0b6"
+      ]
+    },
+    {
+      "name": "阿斯塔纳中国文化中心启用新址",
+      "summary": "阿斯塔纳中国文化中心启用新址，当地中国和哈萨克斯坦民众共同开展迎接新年的活动。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "1b02029f5f505e2857b8"
+      ]
+    },
+    {
+      "name": "俄方宣布调查涉及芬兰的安全事件",
+      "summary": "俄罗斯总统普京称相关事件系技术故障所致，并宣布俄方将彻查此事。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "3dc5392065813af6edfb"
+      ]
+    },
+    {
+      "name": "美国发布多国使领馆安全警示",
+      "summary": "美国警告多个国家使领馆周边可能出现示威并演变为暴力事件，提醒美国公民避开受影响区域。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "6fd0747fefe34dc5cbbe"
+      ]
+    },
+    {
+      "name": "老挝听松村乡村振兴示范项目揭牌",
+      "summary": "据人民网报道，老挝听松村乡村振兴示范项目正式揭牌，具体实施成果尚未在题名中披露。",
+      "topics": [
+        "发展与援助"
+      ],
+      "ids": [
+        "4ee5a527a621184eea2a"
+      ]
+    },
+    {
+      "name": "中国驻阿富汗大使递交国书副本",
+      "summary": "中国驻阿富汗大使徐炜递交国书副本，人民网对这一外交礼仪程序作出报道。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "67b55725a4729a013dec"
+      ]
+    }
+  ]
+}
