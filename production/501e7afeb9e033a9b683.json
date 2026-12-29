@@ -1,0 +1,68 @@
+{
+  "batch": "501e7afeb9e033a9b683",
+  "records": [
+    {
+      "id": "dce5b090821b7254fd78",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/geopolitics-of-artificial-intelligence/8EDF6C3F560AB0ACF301E6A5FC37A368",
+      "date": "2026-09-18",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "人工智能的地缘政治",
+      "summary": "本书运用政治哲学与理性选择理论研究人工智能在国际竞争与合作中引发的风险和机会。作者借助社会联结责任模型讨论风险责任，并以关系平等主义解释获取与治理技术的机会，进而通过博弈理论分析平等获取人工智能与国家利益之间的可能联系。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "229d5ff5a459354f0d9f",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63366",
+      "date": "2026-09-11",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "冷战时期从苏联返回佛朗哥治下的西班牙",
+      "summary": "作者研究西班牙内战和第二次世界大战期间前往苏联的不同人群为何及如何在冷战时期返乡。在两国尚未建立外交关系的背景下，书中考察遣返谈判并与其他欧洲及亚洲国家的遣返过程比较，揭示个人联系和非正式渠道对于跨国政治协商的作用。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "6f14e47fc14b26fdfb1d",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111599779/html",
+      "date": "2026-06-22",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "国家的科学：1835年至1945年美国政治学中的种族、阶级与国族认同",
+      "summary": "本书梳理美国政治学在学科形成时期的理论演变，讨论种族、阶级及国族认同在国家理论中的位置。作者沿形而上学国家理论、经济国家理论和多元主义范式的变化分析学科内部的张力，指出为既有不平等辩护的论述与质疑其制度基础的批判性研究之间长期存在冲突。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "49b2d0d414766fa5ed8c",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691265155/ai-automation-and-war-pdf-0",
+      "date": "2025-08-19",
+      "edition": "正式出版",
+      "subjects": [
+        "国家安全",
+        "政治学"
+      ],
+      "translation": "人工智能、自动化与战争：军事技术复合体的兴起",
+      "summary": "安东尼·金考察近十年人工智能与国防机构的关系，以组织社会学视角反思技术将完全取代人的判断这一预期。作者着重讨论国防机构与民间技术产业合作所引发的组织变革，认为这种合作关系正形成新的军事技术复合体，并影响当代军民关系。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "e671413563a464feeece",
+      "status": "unavailable"
+    },
+    {
+      "id": "8a2be6cb03fb3ce044ba",
+      "status": "unavailable"
+    }
+  ]
+}
