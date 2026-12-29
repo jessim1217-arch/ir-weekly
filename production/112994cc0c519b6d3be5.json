@@ -1,0 +1,69 @@
+{
+  "batch": "112994cc0c519b6d3be5",
+  "records": [
+    {
+      "id": "0fa3f57e794e4395b486",
+      "status": "unavailable"
+    },
+    {
+      "id": "12f13a0aa78fbc698696",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/a-feminine-federation/9C9CDD6A47F5E8F3B43744EC045ECCE5",
+      "date": "2026-09-18",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "女性的联邦：两次世界大战之间争取和平与欧洲一体化的运动",
+      "summary": "本书利用历史档案重访二十世纪二三十年代的欧洲联邦主义运动，以泛欧联盟、新欧洲小组和妇女国际和平与自由联盟为研究对象。作者说明女性活动家怎样在跨国组织中提出融合和平、个人自由与合作的政治构想，并重新评价她们对欧洲一体化思想形成的贡献。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "fcd2b4b8578803322136",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63372",
+      "date": "2026-09-14",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "政治学"
+      ],
+      "translation": "都铎时期爱尔兰的宗教改革：亨利八世统治下的政治神学与君主治理",
+      "summary": "作者从政治神学、主权与宗教秩序的交叉关系入手，研究亨利八世时期英格兰对爱尔兰的统治。通过讨论效忠誓言、官职、君主权力和宗教制度，作者认为与罗马教廷决裂推动了都铎帝国政治的形成，同时加深爱尔兰的权威冲突和英格兰统治的不稳定。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "df5abc458d6418887588",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111405087/html",
+      "date": "2026-10-05",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系",
+        "国际政治经济学"
+      ],
+      "translation": "德古意特城市、基础设施与国际关系手册",
+      "summary": "该手册从城市外交和连接性基础设施两方面讨论国际秩序如何形成。各章涉及跨国城市网络、地方治理、运输、数字系统、港口以及基础设施融资。编者认为城市既参与国际治理，也依赖跨国制度环境；围绕基础设施的竞争会改变关于主权、外交和政治权力的传统理解。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "ba29ef00946b4c73707e",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691274652/polarization-and-international-politics",
+      "date": "2025-09-16",
+      "edition": "正式出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "极化与国际政治：极端党派对立如何威胁全球稳定",
+      "summary": "作者研究民主国家的国内党派极化怎样改变对外政策表现。运用跨国比较、民意调查及实验、政治人物行为数据和政策制定者访谈，本书考察稳定政策、可信信号及盟友承诺等机制，指出极化削弱民主领导人面临的国内约束，进而影响外交信誉和国际合作。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "b9180f2e4b1e184db154",
+      "status": "unavailable"
+    }
+  ]
+}
