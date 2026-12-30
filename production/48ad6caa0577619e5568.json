@@ -1,0 +1,38 @@
+{
+  "batch": "48ad6caa0577619e5568",
+  "records": [
+    {
+      "id": "b53a400e9ce083377ee5",
+      "status": "unavailable"
+    },
+    {
+      "id": "40b474c8c24781073f8f",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300281545/cross-purposes/",
+      "date": "2025-02-04",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "背道而驰：基督教与民主之间破裂的契约",
+      "summary": "作者讨论美国宗教制度的变化与自由民主所面临的困境，考察基督教传统在公民生活中承担的规范和社会功能。他反思世俗主义的局限以及部分宗教群体的政治化，主张宗教信徒与世俗自由主义者共同维护宗教自由与宪政原则，以回应美国民主制度的危机。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "cce05495cfad87fa24c7",
+      "status": "unavailable"
+    },
+    {
+      "id": "97aa1805f153abf8cd75",
+      "status": "unavailable"
+    },
+    {
+      "id": "e9fdb95cb35ee91994aa",
+      "status": "unavailable"
+    },
+    {
+      "id": "ca2c65bd5becdfaa9889",
+      "status": "unavailable"
+    }
+  ]
+}
