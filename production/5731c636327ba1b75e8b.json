@@ -1,0 +1,261 @@
+{
+  "batch": "5731c636327ba1b75e8b",
+  "records": [
+    {
+      "id": "638b14d26a57c1bc5240",
+      "translation": "Is Trump Just Chasing the Thrill of 'Winning'? Don’t Overlook Cuba’s 'Economic Dependence' on the United States",
+      "topics": [
+        "经济安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "d7f133691e80dd39bc11",
+      "translation": "UN Security Council Holds Emergency Meeting on Cuba; Guterres Speaks Out",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "496ebe04c0ba20ddf647",
+      "translation": "Russian President Putin Speaks by Phone with Cuban President Díaz-Canel",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "17a8c4d1d41e02513153",
+      "translation": "Jordan Completes Preparations for WeChat Pay",
+      "topics": [
+        "金融与投资",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "59b70df5bf020bcddd6b",
+      "translation": "独家：伊朗增加对面临政府压力的伊拉克民兵盟友的武器和资金支援",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "04ca46306c4e85b47997",
+      "translation": "西班牙国王提名保守派费霍竞选首相",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "adc44f98db06fb047a17",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d8cb27f16ce4a2623cbd",
+      "topics": [
+        "选举政治",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "4705db4d2d31f6e96035",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "bdc8681b56e0221a762c",
+      "translation": "尼日利亚提出2027年500亿美元预算方案",
+      "topics": []
+    },
+    {
+      "id": "3388788a2e9e92c59236",
+      "translation": "伊拉克着手解除与伊朗结盟团体的武装，德黑兰称与巴格达存在“误解”",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f1b5f2cfd8876078ffe3",
+      "translation": "朗姆酒生产商保乐力加在美国打击古巴后持续关注当地局势",
+      "topics": [
+        "金融与投资",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "412fcc372d638446b987",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "79cf88bfb3aea9df208d",
+      "translation": "西班牙国王结束政治磋商后提名费霍为首相",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "755b8d98b5aa05f16af2",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "831adc94a8435cef0254",
+      "translation": "Starting with 1,200 Cigars: A Look at a Century of US–Cuba Grievances",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6c37b2df1ce6710c6585",
+      "translation": "Year-End Report: Europe Accelerates Its Strategic Transformation Amid 'Growing Pains'",
+      "topics": [
+        "国际安全",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "09e7bb95aea552aee066",
+      "translation": "Xinhua Commentary: Inclusive Growth, Sharing the Fruits of Development More Widely and Equitably Among People of All Countries — Part Four of a Commentary Series on Studying and Understanding President Xi Jinping’s Important Speech at the G20 Leaders’ Summit",
+      "topics": [
+        "全球治理",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "56ad7f33dd7a0d96de15",
+      "translation": "Russian President Putin Speaks by Phone with Cuban President Díaz-Canel",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "cd8120d8efb6f1c838f7",
+      "translation": "International Observation: The Considerations and Dilemmas Behind the United States’ 'Limited Strikes' on Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "bda488dca916e712d8a1",
+      "translation": "Spanish King Nominates Feijóo as Candidate for Prime Minister",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "b3628a3dc5c253568f27",
+      "translation": "Finland to Spend 80 Million Euros on Counter-Drone Radar Systems",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "181b13f8e26eea19d20e",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "6dd819d17bec2e1a5416",
+      "translation": "South Korean Police Arrest 30 People over Alleged Cheating on U.S. College Entrance Exams",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "安理会召开古巴局势紧急会议",
+      "summary": "澎湃新闻报道，联合国安理会就古巴局势召开紧急会议，联合国秘书长古特雷斯就相关形势发声。",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "d7f133691e80dd39bc11"
+      ]
+    },
+    {
+      "name": "俄罗斯与古巴领导人通话",
+      "summary": "澎湃新闻与新华网均报道，俄罗斯总统普京同古巴国家主席迪亚斯－卡内尔进行电话交谈。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "496ebe04c0ba20ddf647",
+        "56ad7f33dd7a0d96de15"
+      ]
+    },
+    {
+      "name": "约旦推进微信支付",
+      "summary": "澎湃新闻报道，约旦已经完成微信支付相关准备工作，报道标题并未确认服务正式上线时间。",
+      "topics": [
+        "金融与投资",
+        "科技治理"
+      ],
+      "ids": [
+        "17a8c4d1d41e02513153"
+      ]
+    },
+    {
+      "name": "伊拉克民兵管控引发伊朗方面关注",
+      "summary": "路透社报道，伊拉克政府推进解除与伊朗结盟团体的武装，德黑兰称与巴格达存在误解。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "59b70df5bf020bcddd6b",
+        "3388788a2e9e92c59236"
+      ]
+    },
+    {
+      "name": "西班牙国王提名首相候选人",
+      "summary": "路透社、美国广播公司和新华网均报道，西班牙国王在政治磋商结束后提名费霍为首相候选人。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "04ca46306c4e85b47997",
+        "79cf88bfb3aea9df208d",
+        "bda488dca916e712d8a1"
+      ]
+    },
+    {
+      "name": "俄乌拟继续交换战俘",
+      "summary": "美联社报道称，俄罗斯和乌克兰将继续交换更多战俘，相关报道同时指出双方仍面临安全问题。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "412fcc372d638446b987"
+      ]
+    },
+    {
+      "name": "芬兰宣布防务采购安排",
+      "summary": "新华网报道，芬兰将投入八千万欧元用于相关防务采购，报道未说明采购完成及部署情况。",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "ids": [
+        "b3628a3dc5c253568f27"
+      ]
+    }
+  ]
+}
