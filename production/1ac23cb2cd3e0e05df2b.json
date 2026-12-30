@@ -1,0 +1,242 @@
+{
+  "batch": "1ac23cb2cd3e0e05df2b",
+  "records": [
+    {
+      "id": "c5decad74e60f905e7eb",
+      "translation": "Pakistani astronaut Zeeshan Ali: Back from space, telling children about dreams",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "1549b4555e5a2f9229da",
+      "translation": "Rubio subpoenaed by U.S. Senate over use of force against Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1711ea402ce2637c7c12",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "1714af576d5d85e55511",
+      "translation": "Takaichi criticized by Japanese politicians: Dependence on the U.S. has reached the point of confusing right and wrong",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3331b9a8938ce7871e50",
+      "translation": "Grid connection ceremony held for Kazakhstan’s largest solar and energy storage project, jointly built by China and Kazakhstan",
+      "topics": [
+        "气候与环境",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "cc265964de234a6bd453",
+      "translation": "Malaysia’s Cybercrime Act 2026 to take effect on January 1 next year",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "a33a8d5b0239e744824d",
+      "translation": "Where the iron boots tread, only ruins remain. Where are human rights? | New Cartoon Commentary",
+      "topics": [
+        "国际法"
+      ]
+    },
+    {
+      "id": "4869151a6e39e238e5c1",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "336e9752a4d43a784861",
+      "translation": "Kyrgyzstan and Uzbekistan implement border agreement, more than 1,000 people obtain new citizenship",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f830e3e20dbb0909ae81",
+      "translation": "A set of photos, a vial of powder, a false intelligence report… How absurd are America’s pretexts for using force abroad?",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ]
+    },
+    {
+      "id": "d1e6af23809829c30187",
+      "translation": "Cabinet minister resigns at year’s end; Japan’s opposition slams Takaichi’s major responsibility: A grave mistake",
+      "topics": []
+    },
+    {
+      "id": "b010ec52847c5eb60108",
+      "translation": "‘Coercion by force’ cannot bring Cuba down: With international condemnation, public protests and congressional checks imminent, is the Trump administration embarrassed again?",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "05af37ce65669d28b66b",
+      "translation": "Malaysia makes minor cabinet reshuffle; Zahid no longer deputy prime minister",
+      "topics": []
+    },
+    {
+      "id": "873cf8bbbb5eab5048cd",
+      "translation": "International law expert: Beware of Japan’s military expansion and arms buildup",
+      "topics": [
+        "国际法",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8017018530b3f48a6834",
+      "translation": "‘Hakuna Matata!’ Blessings across mountains and seas continue China-Kenya friendship",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "65b49daa6c10bc38883a",
+      "translation": "Global Outlook | Russian media: China’s experience in innovation and development is worth learning from",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "b33963a23655fbbea662",
+      "translation": "Escalating U.S.-Cuba tensions: How has the Trump administration moved step by step toward using force over the past year?",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "92e46728874c37f36157",
+      "translation": "Reflections on the Year Through Words · 2026 | David Ferguson: A fellow countryman in a foreign land",
+      "topics": []
+    },
+    {
+      "id": "a5c7fe4f836838ec484a",
+      "translation": "Cognition Studio | China secures its energy supply, making a contribution to the world, not posing a threat",
+      "topics": [
+        "经济安全",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "96a258f6aaba72d4ca9a",
+      "translation": "Winter in Changchun: Discovering the warmth of everyday life in the cold",
+      "topics": []
+    },
+    {
+      "id": "01cbaa5166bcae467832",
+      "translation": "New premises of Chinese Cultural Center in Astana officially open",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "192c867a5376b6b434da",
+      "translation": "China mediates the Cambodia-Thailand conflict: Bringing stability to regional peace",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e65e446a35219ae099f1",
+      "translation": "Cuba announces severance of diplomatic relations with the United States",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "74a1ac7711e411708f2f",
+      "translation": "Year-end Report | Asia-Pacific builds forces of certainty amid turbulence",
+      "topics": [
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美古关系进一步恶化",
+      "summary": "美国参议院就对古巴动武传唤国务卿鲁比奥，古巴则宣布与美国断交，相关行动引发国际争议。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "1549b4555e5a2f9229da",
+        "b010ec52847c5eb60108",
+        "e65e446a35219ae099f1"
+      ]
+    },
+    {
+      "name": "中哈合作能源项目并网",
+      "summary": "中国和哈萨克斯坦共同建设的哈萨克斯坦最大光储项目举行并网仪式。",
+      "topics": [
+        "气候与环境",
+        "金融与投资"
+      ],
+      "ids": [
+        "3331b9a8938ce7871e50"
+      ]
+    },
+    {
+      "name": "马来西亚网络犯罪立法",
+      "summary": "马来西亚《2026年网络犯罪法》定于2027年1月1日起生效。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "cc265964de234a6bd453"
+      ]
+    },
+    {
+      "name": "吉乌落实边界协议",
+      "summary": "吉尔吉斯斯坦与乌兹别克斯坦落实边界协议，逾千名人员获新国籍。",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ],
+      "ids": [
+        "336e9752a4d43a784861"
+      ]
+    },
+    {
+      "name": "阿斯塔纳中国文化中心启用新址",
+      "summary": "阿斯塔纳中国文化中心正式启用新址，属中国与哈萨克斯坦文化交流事项。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "01cbaa5166bcae467832"
+      ]
+    },
+    {
+      "name": "中国斡旋柬泰冲突",
+      "summary": "报道关注中国在柬埔寨与泰国冲突中的斡旋，认为此举有助地区和平稳定。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "192c867a5376b6b434da"
+      ]
+    }
+  ]
+}
