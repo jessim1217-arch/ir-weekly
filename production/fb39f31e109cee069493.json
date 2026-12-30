@@ -1,0 +1,76 @@
+{
+  "batch": "fb39f31e109cee069493",
+  "records": [
+    {
+      "id": "f162b3b6a501659b1170",
+      "status": "unavailable"
+    },
+    {
+      "id": "0290874206670abe1d8e",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/camp-fords-civil-war/EF0E966E62C79FE10F3B6B60FED2AF7C",
+      "date": "2026-09-17",
+      "edition": "纸质出版",
+      "subjects": [
+        "国家安全",
+        "政治学"
+      ],
+      "translation": "福特营的内战：邦联隐秘角落中的囚禁、社群与自然",
+      "summary": "本书以美国内战时期福特营及其周边地区为切入口，考察战争如何重组军人与平民、奴隶与难民的生活。作者将社会史、环境史和文化史结合，追溯囚禁体验及不同群体的相互依存关系，并考察地方社会如何在战后重新理解和纪念这段冲突历史。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "0b7f41aad072e1f2bfe0",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63358",
+      "date": "2026-09-10",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系"
+      ],
+      "translation": "北爱尔兰的公务员与和平建设：“让人们继续对话”",
+      "summary": "本书通过档案研究与三十余次精英访谈，探讨英国、爱尔兰和北爱尔兰行政体系在和平进程中的作用。作者将公共行政实践纳入和平建设分析，讨论公务员如何维持协商、跨境联系和制度连续性，进而解释正式政治机构陷入危机时行政合作为何仍能支撑政治稳定。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "90f86a0aa5aa43f21b62",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111170015/html",
+      "date": "2025-12-15",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "德古意特全球南方政党研究手册",
+      "summary": "该文集着眼于西方政党研究之外的理论与经验，讨论拉丁美洲、非洲、中东及东南亚政党的形成、组织方式和政治功能。各章比较不同政治体制下政党与国家、民众的关系，以及政治资金、社会分歧与党派认同等问题，拓展了关于政党制度及其与社会互动的研究视野。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "9697a209999cf62cbbc6",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691269467/the-regime-question-pdf-0",
+      "date": "2025-07-08",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "政体问题：欧洲与美国民主治理的基础",
+      "summary": "作者比较二战前英国、德国、法国和美国民主政治发展的历史，探讨围绕基本政体原则的争议如何影响代议制度。研究指出，当政体争论成为政治分歧的核心时，跨越政策分歧的议会联盟更难形成，行政权扩张与制度不稳定的风险随之增加。这一历史视角也有助于理解当代民主争议。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "d4e475e40b6bf6e1b7ef",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/the-loyalty-trap/9780231208154/",
+      "date": "2025-05-06",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "忠诚陷阱：日益威权化背景下公务员的忠诚冲突",
+      "summary": "作者根据对特朗普首个任期内美国联邦机构高级官员的深入访谈，分析公务员面对政治领导层压力时的角色冲突与伦理选择。研究讨论公务员如何处理职业规范、政治服从和民主责任之间的矛盾，指出常态下维护行政连续性的职业文化并不足以应对威权化领导，由此揭示公共机构的制度脆弱性。",
+      "basis": "出版社书介"
+    }
+  ]
+}
