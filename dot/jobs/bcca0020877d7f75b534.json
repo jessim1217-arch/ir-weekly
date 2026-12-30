@@ -1,0 +1,319 @@
+{
+ "batch": "bcca0020877d7f75b534",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812017",
+   "id": "892120f9165da766d7a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "国际观察丨美国“有限打击”古巴的考量与困境",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812015",
+   "id": "09c99bc339e9aa7fa37c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812001",
+   "id": "ca7c1524279dddf32ead",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "英国首相：不支持美国对古巴军事行动",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34811947",
+   "id": "72e44ca179d774c5b988",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
+   "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+   "id": "f16301718421ac566367",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Mexico would consider refuge for Cuban officials, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHdhZzdDcVlpQVltUF92cDBkNzYteF9rWkZrc1VIZUlWMVl6MkE2OGxBRzN6RmZYWjE4MFczb1hMN1hJcEZYZ3duaTRTQlh1NU5WejNfZkF6WXFGeVhWa3pWaGRRWWs4bHNVYVpuU011RGdpLUJBa2Uwell6dnRxcmw4cWtjVVlvQVVmU0t1QWk5TEhkREZoZ2RFSUcwOXRMdU95Z3ZxNHlaQVE",
+   "id": "21c032a674f0257e386e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw",
+   "id": "db285a119da015407eb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM",
+   "id": "fb67e2b2a1673081975d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Argentina raises 'golden passport' price to $500,000, adds residency rule",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk",
+   "id": "043b77a136e92e8e942f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn",
+   "id": "14413de6de7f8cc1317a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw",
+   "id": "f89f81351001ef537960",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "For most Cubans, day-to-day survival remains the priority",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR",
+   "id": "c357f85f9b471e5e3e76",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE",
+   "id": "ac676667f5b5bd84ee8a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y",
+   "id": "23d2234d14e00421012f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ",
+   "id": "6dca9ff980513911c8b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy",
+   "id": "d4c285ea1b93cc10b8c2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM",
+   "id": "1eb55c5821be465a7d58",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+   "id": "78023b3db8d70e09a248",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+   "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+   "id": "0e37c830a03f2b4eff08",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ripple Effects From the Cuba Strikes",
+   "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+   "id": "90c3b9bdede3a5d00db7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Pup Max I: The Vatican Has a New Best Friend",
+   "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+   "id": "eb2f9c5c3c6081d57cbc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Dirtier Air, Dirtier Water",
+   "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+   "id": "cfa60f29b537c9cd3b78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Several Cuban Activists Arrested After U.S. Strike",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+   "id": "8b4cc3b63d52ace0f90a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
+   "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
+   "id": "282066fa8864059319e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-30T17:45+08:00"
+}

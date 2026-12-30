@@ -1,0 +1,319 @@
+{
+ "batch": "fd70c57d36d4dcac1d67",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+   "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+   "id": "552da4ad4154f50de55d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+   "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+   "id": "69f3660ac69604b79718",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Can Trump’s counter-cartel coalition become the new front in isolating Cuba?",
+   "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba",
+   "id": "90d5945175164071f77a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757047.shtml",
+   "id": "b83cd57e5d27549f9dd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴驻华大使四度感谢中国，谈及美军袭击时用中文说了六个字",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757030.shtml",
+   "id": "cc79f929942e93dde488",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称鲁比奥正与古巴代表谈判 进展“非常顺利”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757023.shtml",
+   "id": "eb016c993ea53815a51c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称鲁比奥正与古巴代表谈判",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
+   "id": "dfc55d6a369095dfc671",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
+   "id": "dd628f77cebe936534a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "韩国济州航空空难两周年之际 韩政府发布中期调查报告",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756979.shtml",
+   "id": "15d31f51a78835724d95",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml",
+   "id": "40933e72d79fbc831cb1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "中方在安理会强烈谴责美国军事打击古巴",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
+   "id": "59d1c6a6ece79354c32d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "“典”观2026丨2026刷屏海外的“China+”",
+   "url": "https://www.news.cn/world/20261230/bfe73f7a83754c15ad7bbe222816bac2/c.html",
+   "id": "7a3f67f4bbfbac57224f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "联合国安理会就古巴局势举行紧急会议",
+   "url": "https://www.news.cn/world/20261230/3b24f22f77144d5cadca5f36db0b4481/c.html",
+   "id": "f4881e7d43d99ac9e6b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "胡塞武装媒体：红海港口城市穆哈遭袭 致多人死亡",
+   "url": "https://www.news.cn/world/20261230/96bf3d780529458ebf676972ec2d3e62/c.html",
+   "id": "d5e462d1bd86013c3857",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "曼谷无人机表演迎新年",
+   "url": "https://www.news.cn/world/20261230/b91857690f66432694f6f868a4eda2e5/c.html",
+   "id": "f7733fc2c697b6887e11",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古代表呼吁阻止美进一步侵犯",
+   "url": "https://www.news.cn/world/20261230/0a1b343b344e48ccbbf3c90ec8251ab6/c.html",
+   "id": "e65c3280778cbf8654bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
+   "url": "https://www.news.cn/world/20261230/24269ae29bec47a09d10af698747050e/c.html",
+   "id": "cef90952485e48f4c9ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国代表当场驳斥美方涉古巴无端指控",
+   "url": "https://www.news.cn/world/20261230/d01f95a763454eac87914612a90bf1ab/c.html",
+   "id": "3f7d7c170383954901fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称鲁比奥正与古巴代表谈判",
+   "url": "https://www.news.cn/world/20261230/4ec61b6b611b42eb9c9ade21b2728279/c.html",
+   "id": "bff88258fdce39e83849",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄总统助理：俄乌将交换1400名被俘人员",
+   "url": "https://www.news.cn/world/20261230/a1c1631e9ba448cbb3ae56cfa52d2e7a/c.html",
+   "id": "ef6edbde363c33cef9a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "朱昌日被补选为朝鲜最高人民会议常任委员会委员长",
+   "url": "https://www.news.cn/world/20261230/41e2e59eff5a40b5b5cc16cc206d640b/c.html",
+   "id": "00a2e7066344f8b18f81",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外媒：两架美F-16战机在亚利桑那机场跑道上相撞",
+   "url": "https://www.news.cn/world/20261230/5144148b7ca447ea97ddceaa08a0188f/c.html",
+   "id": "4d5d448d909871abbcdb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "特朗普称俄乌将交换1400名战俘 于31日开始新年停火",
+   "url": "https://news.cctv.com/2026/12/30/ARTIIabWKxi7nbM5CFwIqO8J261229.shtml",
+   "id": "74a9fb5d3fc462e04029",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "id": "ea179d07f0074fcf3955",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-30T17:45+08:00"
+}

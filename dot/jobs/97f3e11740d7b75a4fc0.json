@@ -1,0 +1,319 @@
+{
+ "batch": "97f3e11740d7b75a4fc0",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国AI公司Anthropic遭全球开发者社区抵制",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml",
+   "id": "2e6f18bdf450027462f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "隔了150公里，斗了67年：美国古巴这对老冤家，怎么又到了悬崖边？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml",
+   "id": "7f2f05d931fc239c095b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+   "id": "b2b9d3787e1eb30a5886",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+   "id": "f39de6dca414a127165d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+   "id": "69f082550a7eaaf086e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+   "id": "d71a307c5c0961100e9f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+   "id": "707ea504138719655e18",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+   "id": "89c772d8889e04528bf8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "id": "d6acc12966f8b385349f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "By attacking Cuba, what is Trump trying to achieve?",
+   "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816",
+   "id": "419900ec44a51a41267f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "After sweeping victories, Serbia's Student List must now get to work",
+   "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128",
+   "id": "f5e5c08e22c70f23458c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
+   "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366",
+   "id": "17f0478b69249369cd49",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "More than just doner: 65 years of Turkish cuisine in Germany",
+   "url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254",
+   "id": "5480a083664444c3ee99",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
+   "id": "eb9e1e603edca372041d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship",
+   "id": "9ac06355d37a141ddbc1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "MSF suspends South Sudan clinics after staff attacks",
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
+   "id": "4d9e94c13e89328df0a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN Security Council members spar over US strike on Cuba, international law",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+   "id": "378ab841b640f1936241",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
+   "id": "20e37e5fd4607d9fd2e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+   "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
+   "id": "759acd2a3eb52176ef22",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
+   "id": "66c576dce84b893fe4be",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba",
+   "id": "e13338bc81ab9be526da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba",
+   "id": "cc5efb34ba7c1e93b7df",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
+   "id": "f68db738c87827f9585c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now",
+   "id": "01698865eb7deec41fef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-30T17:45+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "3c447e46a764ef2e3c24",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+   "id": "0417039bf3eb2e7ff3d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "The end of the world? Why some experts are worried - and others aren't",
+   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+   "id": "0c1866357cf2acb312d6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro",
+   "id": "774e4c29f7c97465f02c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Muslims in German town to lose prayer space after AfD resolution",
+   "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
+   "id": "f23ff3aab767571f5880",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+   "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy",
+   "id": "698e87229bafc92740c3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+   "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border",
+   "id": "c7ded32d2bb4a240b956",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
+   "id": "ab03f4b8961bfde3325f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba",
+   "id": "e66e97acb7ab9e438982",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
+   "id": "550578432a99e1477fa2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+   "id": "e7ac05a9e800afae584e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine",
+   "id": "70e82d7c9fc04471e756",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中方在联合国安理会强烈谴责美国对古巴动武",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XWFlHQ1FUeS1GSkxFRFR2eE5qVU96MjBKNnExNVliMUpEMlJzcFdVV2lZd1hvekZFQTdMMXQ1cjdDUllBZ0RaTmRZT3kzZEZJZ1RuQVFsWHl2aHY5Wk9FOW9ITjJlaW9YcHZ0Nkd0M0RxZ1U",
+   "id": "ad0610c5e0dacc7522a8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国代表当场驳斥美方造谣抹黑",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSFp6TlZlR2Z6X2tuNk1XLVptd2FGQXF6MjVRNXVFMUhYYm5FOEJNUDA0SmI3ZkZmSFJ1VnhlQkJWdm5kZ3JDT2U1Z1RCbTBUekJtVENfYXgxWUZOVVp1aTJLLTZwSzAtSzJvUU9XMmJjUFU",
+   "id": "2770eb6c7c4446b77f36",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“四常”反对美国",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGd4N0NzSjd6dC03TUJTYzl5Q1owV2phM2pPYWZETm1INmY4c3NEZXRueW1DU2ZiVHV4NTRfNFltX3g4Vnd2RFF6aFB2VDhQbFNUUV9OOHl0RlpldHVGeWpnZ0tMcm9wb09MZFlXTXg1UUdjbnhzaXB5X0lXanQtSXJPYw",
+   "id": "1554c68b30c92af7179b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴不会放弃捍卫祖国和革命的权利，必要时不惜牺牲生命",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jM0hzLVBBQUk2Tk92ckVPcG9oZ0pvMHhZY0M1MzVUejlBVnlacmNfNVRweEpCczM1N0pQUk0wYWdsUXlqNTdLV3pOcUhvV3k4LWlNci12czk5c2RkUTVnRHB3LTF4dXJBcmtmaHAzQWxBSnM",
+   "id": "7b7cd4d285037433bff2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "金正恩强烈谴责美国侵犯古巴的行为",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812572",
+   "id": "0d4071ab93eb6ca76827",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普称鲁比奥正与古巴代表谈判，进展非常顺利",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812342",
+   "id": "548e30dded498d0547e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "朱昌日被补选为朝鲜最高人民会议常任委员会委员长",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812030",
+   "id": "6f6d337e4eaeb2316ba9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812022",
+   "id": "9bfe7d20fcf435a52bfd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
+   "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+   "id": "0fb97fca1d1015b8a269",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+   "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+   "id": "42d6e36edb6660a3d9e1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA",
+   "id": "39ea2495d18a1f85c797",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ",
+   "id": "9bc7a827d0e0de3ab4ba",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ",
+   "id": "617a5eccb35a967517da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-30T17:45+08:00"
+}

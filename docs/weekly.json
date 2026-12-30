@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2026-12-30T08:57+08:00",
+ "generatedBeijing": "2026-12-30T17:45+08:00",
  "start": "2026-12-24",
  "end": "2026-12-30",
  "firstIndexed": {
@@ -22,8 +22,8 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-30 05:44",
- "thinkCheck": "2026-12-29",
+ "newsCheck": "2026-12-30 10:26",
+ "thinkCheck": "2026-12-30",
  "zeroOrFailedJournals": [
   "国际论坛",
   "International Studies Review",
@@ -33,13 +33,11 @@
   "British Journal of Politics & International Relations",
   "American Journal of International Law"
  ],
- "zeroOrFailedFeeds": [
-  "Ifri"
- ],
+ "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 561,
- "missingTitlesAll": 561,
+ "pendingTitles": 644,
+ "missingTitlesAll": 644,
  "missingAcademicAnalysisAll": 12,
  "topics": {
   "cn": [],
