@@ -633,7 +633,9 @@
   ],
   "date": "2026-11-25",
   "url": "https://www.taylorfrancis.com/books/9781003570509",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-06"
  },
  "10.4324/9781003603931": {
   "doi": "10.4324/9781003603931",
@@ -648,7 +650,9 @@
   ],
   "date": "2026-11-25",
   "url": "https://www.taylorfrancis.com/books/9781003603931",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-06"
  },
  "10.4324/9781042000203": {
   "doi": "10.4324/9781042000203",
@@ -1211,23 +1215,6 @@
   "attempts": 1,
   "retry": "2026-12-28"
  },
- "10.1515/9783111170015": {
-  "doi": "10.1515/9783111170015",
-  "isbn": [
-   "9783111169415",
-   "9783111170015",
-   "9783111170152"
-  ],
-  "source": "De Gruyter",
-  "title": "De Gruyter Handbook of Political Parties of the Global South",
-  "author": "Lise Storm",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-03-15",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111170015/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9780691284323": {
   "doi": "10.1515/9780691284323",
   "isbn": [
@@ -1245,23 +1232,6 @@
   "attempts": 1,
   "retry": "2026-12-30",
   "status": "excluded"
- },
- "10.1515/9783112245958": {
-  "doi": "10.1515/9783112245958",
-  "isbn": [
-   "9783112245941",
-   "9783112245958",
-   "9783112245965"
-  ],
-  "source": "De Gruyter",
-  "title": "AI Ethics and Governance: Historical, Cultural, and Regulatory Perspectives",
-  "author": "Manuel Wörsdörfer",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-02-24",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112245958/html",
-  "seen": "2026-12-16"
  },
  "10.1515/9783111661704": {
   "doi": "10.1515/9783111661704",
@@ -2497,21 +2467,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111137162/html",
   "seen": "2026-12-16"
  },
- "10.1515/9780691269467": {
-  "doi": "10.1515/9780691269467",
-  "isbn": [
-   "9780691269467"
-  ],
-  "source": "Princeton University Press",
-  "title": "The Regime Question: Foundations of Democratic Governance in Europe and the United States",
-  "author": "Amel Ahmed",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-05-19",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9783111388175": {
   "doi": "10.1515/9783111388175",
   "isbn": [
@@ -2608,7 +2563,10 @@
   ],
   "date": "2025-04-11",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-06",
+  "status": "excluded"
  },
  "10.1515/9780691265575": {
   "doi": "10.1515/9780691265575",
@@ -2685,7 +2643,9 @@
   ],
   "date": "2025-03-17",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-06"
  },
  "10.1515/9781503642690": {
   "doi": "10.1515/9781503642690",
@@ -2700,7 +2660,9 @@
   ],
   "date": "2025-03-17",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-06"
  },
  "10.1515/9783111213101": {
   "doi": "10.1515/9783111213101",
@@ -2837,7 +2799,9 @@
   ],
   "date": "2025-01-15",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-06"
  },
  "10.1515/9783111553894": {
   "doi": "10.1515/9783111553894",
@@ -2941,23 +2905,6 @@
   "attempts": 1,
   "retry": "2027-01-03"
  },
- "10.1017/9781009627771": {
-  "doi": "10.1017/9781009627771",
-  "isbn": [
-   "9781009627771",
-   "9781009627825",
-   "9781009627795"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Camp Ford's Civil War: Captivity, Community, and Nature in the Dark Corner of the Confederacy",
-  "author": "Matthew M. Stith",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-09-17",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009627771/type/book",
-  "seen": "2026-12-16"
- },
  "10.1017/9781009739153": {
   "doi": "10.1017/9781009739153",
   "isbn": [
@@ -3007,7 +2954,9 @@
   ],
   "date": "2026-09-15",
   "url": "https://www.cambridge.org/core/product/identifier/9781047759281/type/element",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-06"
  },
  "10.1017/9781009658782": {
   "doi": "10.1017/9781009658782",
@@ -7688,38 +7637,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780198981602.001.0001": {
-  "doi": "10.1093/9780198981602.001.0001",
-  "isbn": [
-   "9780198981572",
-   "9780198981602"
-  ],
-  "source": "Oxford University Press",
-  "title": "Civil Servants and Peacebuilding in Northern Ireland: ‘Keep People Talking’",
-  "author": "Giada Lagana",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-09-10",
-  "url": "https://academic.oup.com/book/63358",
-  "seen": "2026-12-16"
- },
- "10.1093/9780191946592.001.0001": {
-  "doi": "10.1093/9780191946592.001.0001",
-  "isbn": [
-   "9780191946592",
-   "9780192856227"
-  ],
-  "source": "Oxford University Press",
-  "title": "The Governance of Migration in the European Union: Law, Politics, and the Emergence of ‘Formal Informality’",
-  "author": "Paul James Cardwell",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-07",
-  "url": "https://academic.oup.com/book/63354",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197908983.001.0001": {
   "doi": "10.1093/9780197908983.001.0001",
   "isbn": [
@@ -11793,36 +11710,6 @@
   "attempts": 1,
   "retry": "2027-01-03"
  },
- "10.7312/kuci20814": {
-  "doi": "10.7312/kuci20814",
-  "isbn": [
-   "9780231557283"
-  ],
-  "source": "Columbia University Press",
-  "title": "The Loyalty Trap: Conflicting Loyalties of Civil Servants Under Increasing Autocracy",
-  "author": "Jaime Lee Kucinskas",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-04-23",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.7312/cros21977": {
-  "doi": "10.7312/cros21977",
-  "isbn": [
-   "9780231562898"
-  ],
-  "source": "Columbia University Press",
-  "title": "The Political Army: How the U.S. Military Learned to Manage the Media and Public Opinion",
-  "author": "Thomas Crosbie",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2025-03-20",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.4159/9780674305335": {
   "doi": "10.4159/9780674305335",
   "isbn": [
@@ -11906,8 +11793,8 @@
   "date": "2026-03-03",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-26"
+  "attempts": 2,
+  "retry": "2027-01-06"
  },
  "10.4159/9780674303836": {
   "doi": "10.4159/9780674303836",
@@ -12081,36 +11968,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2027-01-04"
- },
- "10.12987/9780300281545": {
-  "doi": "10.12987/9780300281545",
-  "isbn": [
-   "9780300281545"
-  ],
-  "source": "Yale University Press",
-  "title": "Cross Purposes: Christianity&amp;#39;s Broken Bargain with Democracy",
-  "author": "Jonathan Rauch",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-01-16",
-  "url": "",
-  "seen": "2026-12-16"
- },
- "10.12987/9780300281163": {
-  "doi": "10.12987/9780300281163",
-  "isbn": [
-   "9780300281163"
-  ],
-  "source": "Yale University Press",
-  "title": "The Rivalry Peril: How Great-Power Competition Threatens Peace and Weakens Democracy",
-  "author": "Van Jackson, Michael Brenes",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-01-16",
-  "url": "",
-  "seen": "2026-12-16"
  },
  "10.7551/mitpress/15251.001.0001": {
   "doi": "10.7551/mitpress/15251.001.0001",
