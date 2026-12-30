@@ -1,0 +1,233 @@
+{
+  "batch": "ae307226a488d413d28c",
+  "records": [
+    {
+      "id": "3b36e425d9e7cb8ab43a",
+      "translation": "战斗、屈服还是起义？美国袭击后古巴有哪些选择？",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0113e708b1edf29c6330",
+      "translation": "伊朗官员谴责美国袭击古巴，警告其对和平构成‘紧迫威胁’",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fe5565affd7810e721ca",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "6cebbfab28783fccb38a",
+      "translation": "马来西亚安瓦尔排除扎希德重任副总理的可能，为其提供新职务",
+      "topics": []
+    },
+    {
+      "id": "869d634e64430206a9c9",
+      "translation": "‘There is a very distinctive phenomenon: The more the United States pressures Cuba, the more united Cuba becomes’",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "85da1c1ee2922108c832",
+      "translation": "Foreign Ministry: The United States should immediately cease military action against Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "82c1bf0c3cf78ab53630",
+      "translation": "Cuban Ambassador to China Alberto Blanco: The United States cannot isolate Cuba or strangle it economically",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "17c516e36403b2e734ef",
+      "translation": "Canada distances itself: It has nothing to do with us",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "634bab23fa17d86d7543",
+      "translation": "Takaichi ‘avoids’ condemning the United States; Yukio Hatoyama: Subservience taken to the extreme",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ad0fbe2797cf772fcd4e",
+      "translation": "U.S. policy toward Cuba has always been illegal and inhumane",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ]
+    },
+    {
+      "id": "7f5562e21e302f7f920d",
+      "translation": "Magician Liu Qian has participated in preparations for the Year of the Goat Spring Festival Gala",
+      "topics": []
+    },
+    {
+      "id": "49bee4bdd5015027e85d",
+      "translation": "Cuban Ambassador to China: Sincere thanks for China’s support and understanding",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "687c2f7d1b5574c53bd0",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1db2794f48f4ba3ac3d1",
+      "translation": "King of Spain nominates Feijóo as candidate for prime minister",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "e3b9e2cfce20b2f75e3d",
+      "translation": "U.S. Senate subpoenas Rubio over military action against Cuba",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "239c7c8f7850203ecdd7",
+      "translation": "TV adaptation of Harry Potter sparks controversy upon release: Whether to watch has become a question of ‘ethical consumption’",
+      "topics": []
+    },
+    {
+      "id": "89811d967668794f8416",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e734b84c0976b6d44649",
+      "translation": "Avoiding comment on U.S. military strikes against Cuba, Takaichi faces public criticism",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6247756ce6e55f3f8c8f",
+      "translation": "U.S. military action against Cuba results in flight cancellations or delays in multiple places",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "865cc86c13c37cdbd614",
+      "translation": "White House says Trump will meet several Latin American leaders",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "36584b8600cc74ba7f2d",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "95d8846c95a963c6c0d2",
+      "translation": "波兰警告俄罗斯企图利用领空侵入事件分裂北约",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e9cc35370fe2f8725ec9",
+      "translation": "意大利推迟对乌克兰的军事援助至2027年选举之后",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1a794410ee120e07821d",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "美国对古巴动武引发多方回应",
+      "summary": "伊朗和中国对美国军事行动表示反对，古巴驻华大使感谢中国支持；日本首相的表态遭批评，美国参议院质询国务卿。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "0113e708b1edf29c6330",
+        "85da1c1ee2922108c832",
+        "82c1bf0c3cf78ab53630",
+        "634bab23fa17d86d7543",
+        "49bee4bdd5015027e85d",
+        "e3b9e2cfce20b2f75e3d",
+        "e734b84c0976b6d44649",
+        "6247756ce6e55f3f8c8f"
+      ]
+    },
+    {
+      "name": "西班牙首相候选人提名",
+      "summary": "西班牙国王提名费霍为首相候选人，相关提名涉及西班牙政府组建进程。",
+      "topics": [
+        "选举政治"
+      ],
+      "ids": [
+        "1db2794f48f4ba3ac3d1"
+      ]
+    },
+    {
+      "name": "特朗普拟会见拉美领导人",
+      "summary": "白宫称特朗普将会见多个拉美国家领导人，涉及美国与拉美国家的外交关系。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "865cc86c13c37cdbd614"
+      ]
+    },
+    {
+      "name": "波兰警告北约内部团结面临挑战",
+      "summary": "波兰警告俄罗斯试图利用侵犯领空的相关事件分裂北约，关注联盟内部团结。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "95d8846c95a963c6c0d2"
+      ]
+    },
+    {
+      "name": "意大利推迟对乌军事援助",
+      "summary": "据报道，意大利将暂停对乌克兰的军事援助，直到2027年选举结束后。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "e9cc35370fe2f8725ec9"
+      ]
+    }
+  ]
+}
