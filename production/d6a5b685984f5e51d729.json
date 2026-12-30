@@ -1,0 +1,119 @@
+{
+  "batch": "d6a5b685984f5e51d729",
+  "records": [
+    {
+      "id": "6992f95dc42b86627f6a",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美",
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [
+        "US=U.S.",
+        "CU=Cuba"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "2f6444e4529a074a8fbb",
+      "topics": [
+        "外交政策",
+        "大国关系",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "东亚",
+        "北美",
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [
+        "CN=China",
+        "US=U.S.",
+        "CU=Cuba"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "b90cda6fc8a42cc104fe",
+      "topics": [
+        "外交政策",
+        "经济安全",
+        "国际安全"
+      ],
+      "concepts": [
+        "经济治国术"
+      ],
+      "methods": [],
+      "regions": [
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [
+        "CU=Cuba"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "d26be3d32fe130a4c457",
+      "topics": [
+        "全球治理",
+        "国际组织",
+        "国际秩序与战略"
+      ],
+      "concepts": [
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "9425a21398b9f7b796a6",
+      "topics": [
+        "外交政策",
+        "历史与思想"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美",
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [
+        "US=U.S.",
+        "CU=Cuba"
+      ],
+      "kind": 1,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "4044f4530265d2e416b6",
+      "topics": [
+        "移民与难民",
+        "社会与不平等"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "拉丁美洲与加勒比"
+      ],
+      "countries": [
+        "CU=Cuba"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    }
+  ]
+}
