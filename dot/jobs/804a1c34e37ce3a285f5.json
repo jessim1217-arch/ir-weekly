@@ -1,0 +1,205 @@
+{
+ "batch": "804a1c34e37ce3a285f5",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+   "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+   "id": "9fa5a0ace7a6716e52b6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+   "url": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+   "id": "6208ce425abd8c91f8fd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "South African police say 9 suspected illegal miners shot dead west of Johannesburg",
+   "url": "https://abcnews.com/International/wireStory/south-african-police-9-suspected-illegal-miners-shot-139144601",
+   "id": "934f6fccd21a3ce65477",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "与那霸惠子",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CeC1zUnJjenZxWm12NUd6RXBZN1BtMWw3bnNzQUowR0Y4SU1XajJZZDV1aDZZZnM4Mnc1X3A5U2ZhcE9iMWMxUjdlOFc1MkNaQTVWaA",
+   "id": "adf791369bb381a4eed8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least three killed after Israel shells UNRWA building in Gaza",
+   "url": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza",
+   "id": "97ca835e649396b36742",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+   "id": "eca96685590c9b3f8d72",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Carrier Tracker December 21, 2026: USS George H.W. Bush’s Middle East Combat Deployment Extended",
+   "url": "https://www.twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended",
+   "id": "53da457b37fb044b20e3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
+   "url": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
+   "id": "c71239290c9e2950000e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall",
+   "url": "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall",
+   "id": "fb708ea0d4ed2e81f835",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk",
+   "id": "c972f6c5ed399d25d7e1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+   "url": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
+   "id": "17c3de7d30d4cc6757a8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
+   "url": "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
+   "id": "a5fbc1c81dce129be822",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "苏丹西南部无人机袭击已致43人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752720.shtml",
+   "id": "f1cbf44fe6d951ad19ce",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+   "id": "e465720a3a635e120621",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iraq orders probe after drone strike kills Iraqi fighter and 3 Iranians",
+   "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+   "id": "385eb49f5509c6c950a1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
+   "url": "https://www.twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+   "id": "79c82df27dfc0b9cd17d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE",
+   "id": "fd9b6c8e0903233abf4b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Drone Strike in Iraq Kills Several Iranians",
+   "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+   "id": "a1b23efc1e56e588b6ef",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

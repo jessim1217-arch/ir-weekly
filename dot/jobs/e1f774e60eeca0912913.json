@@ -1,0 +1,205 @@
+{
+ "batch": "e1f774e60eeca0912913",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨非洲：在动荡中承压 在变局中寻路",
+   "url": "https://www.news.cn/world/20261229/522f024d3781455a871f7eb60b298409/c.html",
+   "id": "178495398d5743ff052f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "白宫称特朗普将会见多个拉美国家领导人",
+   "url": "https://www.news.cn/world/20261229/e8bf1e1413ea4904b9632e3ff22feb87/c.html",
+   "id": "df0bbc72304731be340a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美消息人士：古巴无人机项目威胁美国是“胡说八道”",
+   "url": "https://www.news.cn/world/20261229/7688602e520e4884ab51fd65c550a9ba/c.html",
+   "id": "dd3736c82123b38546c7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "实时数据显示多架美军机在古巴附近海域上空飞行",
+   "url": "https://www.news.cn/world/20261229/688d69e7907e4ab3b828365ebd9f5854/c.html",
+   "id": "01aa975bb48918cd0c6d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "One dead and five injured after California Sikh temple shooting",
+   "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+   "id": "cbe91d5498abd52757cf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
+   "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+   "id": "cf83eaaebefce0732a53",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+   "id": "62a1d3f65191e88a7473",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Seven killed as ethnic violence flares in India’s Manipur",
+   "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+   "id": "eaa68a15391e07942459",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国打击古巴消息或提前泄露",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34811245",
+   "id": "92371987c7446290cbbc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "更多细节披露！美国对古巴军事打击32分钟结束",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34809415",
+   "id": "b220553be6b853b0f209",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "实时数据显示多架美军机在古巴附近海域上空飞行",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34808615",
+   "id": "b986c8a767e8bf67f267",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1dKNEJtSjAzNDQ5SDAyUkotZEMwdWlYeV9DdGdnRlJYTUFQYi1hMTlyV280dVQ5Qm5rNFBSY1F4RmZYTkx3dUtlUVVKTkdyaFdwbmFvdkxlT0MwcjB0VDVkZWhqSDFuRHdHZWJDR1gxRjYxSVEzQlZxSF8tMDctNFhnN3FraWxWcVA4b2hKOUUxcEJyTHBZYVh5SDFMb09IN1NoaEREYVVPbTg0eWpoNUl5cFZ3NGhybEhVQjBCeWs",
+   "id": "c81e004db886eda71f64",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ivory Coast sends 750 troops to Haiti for anti-gang force",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVExLZzcwTklycFpMaTlqLWFQT21fZzdEb3gtUUwyMGJwTzdvblF5ejlyRkU5dC15WE40ZGd4UDE4V0tHZWxZa0FROG1lVUxOSFpmY3lISzlEaHkxc2FaVnhCOVU1VHFSQmw5YVAxSV9DbU1ZYjVGeS03VUpfclhBOUVuanJrMjU0djkzcEdtbmw0TlB6bHctTlVuOVF6dk95Ql9v",
+   "id": "65bc40daf15d3c2b98c0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Drone attack kills Indian seafarer in Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE",
+   "id": "7a5fa158cf9ed5baf6ed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+   "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+   "id": "d64c92473ad24bc088c0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
+   "url": "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
+   "id": "efcf179a01131e4b36c4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+   "url": "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
+   "id": "27b1df67a3473a6d0372",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+   "id": "e9943b2c886a5c9153d7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

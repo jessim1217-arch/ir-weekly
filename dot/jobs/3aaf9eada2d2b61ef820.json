@@ -1,0 +1,319 @@
+{
+ "batch": "3aaf9eada2d2b61ef820",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "African states condemn US strikes on Cuba",
+   "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
+   "id": "19e0c1c7b058a6bfeb84",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Pakistan's music finds listeners beyond political borders",
+   "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484",
+   "id": "85e8611fb513f55003ed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
+   "id": "34455aea7e229b281391",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
+   "id": "2cd974d14511221631b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+   "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen",
+   "id": "529e44b08716b4352523",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Which countries support US aggression towards Cuba, and why?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why",
+   "id": "9f63598e99cdd53c0754",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+   "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism",
+   "id": "5ede41a22735778cedf0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims",
+   "id": "2f60e4f241f525307960",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report",
+   "id": "ef07bd536165fd43d830",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate",
+   "id": "6e9558b3e85326939183",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+   "id": "93727ba416e8dc73e34d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10V0F2dlh3U1gySjNfVGVEYTl2b0dadEtrMHJpOTNSalpUdk5oTjVpVURZQTJ2dDhYZjRkVE1lZFNrU2l2VTVxa0hRWWJJdzhjR25MZ1VGNV90Q1pZNkRZT3A3Tmstb3VjQVBwYnNSdU5iMlk",
+   "id": "8c226bacc9c79d516302",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "腾势李慧谈U9与腾势Z定位差异：“大哥跑直线，我干弯道”",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xRERfN0hvc1dIWnYyR0tlNFB2NElXUFRmYmIzZ2M5STdXeVVoVGkwNVhHTzRCeUVrMGNmTDRfYVdLeTFPTTJNSVVSTkpVT0dWaUh3Y3pQc3JjX2ZzNUxUb3Vyak1NMWdyZDBmazI1UTh1dw",
+   "id": "3b80f8ee6760da924c1e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "炸弹未落，钱包先知：神秘账户如何伏击古巴空袭",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DU3lNbURzRTlWOFVma1JZa282cTZreGZaMEZDMFZyd3JTczJUTVZ1MDdrako4N0Y2NmlVRnRXMFBzWlJldG9DZVJxUk5ldnlRZ0p0bFE0VUJxOGxWMk4wM0U2dHFpZWVJQzVWM0p2cXI",
+   "id": "059780408100a2e6c3bd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "俄美商定明年1月举行新一轮乌克兰问题谈判",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34818258",
+   "id": "2ec9d93b522994bb3b49",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普称与普京就乌克兰问题通电话",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34817972",
+   "id": "56067d399c6c3e1c1627",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34817655",
+   "id": "55b66ce51f37fd05431e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4",
+   "id": "0aca515d1edcbe0bf59e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG92aWVoWXFDZmtMdncxcUxmaWI5NjZaRDVCeUVQS0dtYWozcDRCb2ZsRmhySWdsUzNENWo1ZHA2Z2ZtX3FhX1hLTGFLbTk1Vk5lY1NKSEc0cWFBQl9feU04RlE3Uk9fZ2ZRQ3ZRZ284OXRPWEZra1V2QkF5Qksyc1FobkJyeEhmbnh5bGgyWHhfc1FnZEVySXdtMk9idkFfRE80THV2c0lqMHRCXzFhSHBXLTNIcFM2N2hTc0ktQnp1NGc2OUpEemxYT0o",
+   "id": "e27e925d7f5e873b4062",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Banksy, anonymous no more, carries on with his cheeky street art",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlFFMS0yNkFSdTZBMWk2VFh6d2NvbDd4Wk5zXzdxRzh3SVFUTkJkdm96TGJFUzZsN1d1YjN4eUxBbnplQXFoZlNRa0FkaWtnVjNNNS1RRHJIbTZzXzFyN2NKNE40VlROT1gyWHBXbXdiLWdTRm1xTjkzRDdWYkpHNUlPMzVjLU4yb0pRTnVsQUlEZzlXVjRyNlNvZUk3SHFEbEdORlI1QQ",
+   "id": "73070500cc304d6d4937",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczh2NGhRaURuMThrQzkwWThaTU50Qjc4eGwxR1BZeEotSDFSTUVBLXBIMWZxUlF6ajJzdmRHV2JjY3F6NGVxOFBpZzdZRmJmZ1ZOVS1JRXpvVm9GUmhEc2ZaU3prQkxYVXM1UXlLd1hhSHpiUGthX0FxMjRFb1FKVjQ4OGo2bzkyOFRIdEFpUjJZRXk4cVNaWVh0Yng0UWxubFFfYXdiZHgzclYtWUE",
+   "id": "1296576a1cf836cf6469",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israel to advance settlement expansion plans in the occupied West Bank",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObE1uV0pQX3JkWERfUC1FQ3l6RXQwTk9WOGZXM2U3OXNtdEdjMkdoLVZ2cXo0Y1ZCMWxQcUw2LXdPb1BUYVh1XzlYREJWa0xsOWtYckxhV0dWWVBYOVNGam9SNXVnV2w3OEk3U0U1ekJZeDFCOEo2Q1h1YW5jV2ZYbVdyUERNMTRSemNpM2VQY29GNjZZdjFSRWRaOXlkaWUxM0RpMDhiM2lqQVN3OEJKbA",
+   "id": "265ec1fec9bd96fc538e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UN experts condemn US military strikes on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB",
+   "id": "5ac6aabad4bff5877c0b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iranian scientist was assassinated by Israel, Tasnim news agency reports",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms",
+   "id": "d97a4be4d84ac27951c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

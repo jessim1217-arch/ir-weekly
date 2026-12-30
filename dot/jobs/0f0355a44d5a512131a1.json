@@ -1,0 +1,59 @@
+{
+ "batch": "0f0355a44d5a512131a1",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国航司绕不开古巴上空，加勒比旅游业先感到了压力",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsM2xodE1rQmduWHV0SV92Q0JHTnNCNzlxeXI4RDBZal9uVmlPVmZUVFgwVlVjMm5JUVdQM3VLWld3YThoVEhNRXVzaThHbW43QTgyZ0Nfc2FWRkxoZ1lOUVV3",
+   "id": "c85484ff295ff615e7c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普穷兵黩武，欧洲今年连交三份“双标答卷”，就这？",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Fc0Y0VXFtWGNMRDlfYkNYVXF3NHJ5TnZ6M2xxN3JkQU9sdHZzTzlJanRPZTNMS2lJYkIyZWxTOWp4bXh0UUlfbXl2UE9PNS1WdlV2YnJWZFd0UGl3Qlg0a0FWOWUtZGROS3NkSnh1RTZ0dlk",
+   "id": "dfcf6fb6dc9115bde78b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩国济州航空两周年：致179人死亡，官方仍无定论",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTE9HejhYVF9nTUpsdmlOcEE0ZkhOTVRQTkxadXdWNC1BV3h4eUsydlpNNnItQ1dKOVdQaVFFRXE3emJQV1IxN0JWNFJPdlFvb1QydUlwSEJtZGNqYWtjOUZ0d0Q3cFAteUpFaWpkbWVoOEE",
+   "id": "f201ccccf4ad07f03f09",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "杨青：数字人民币难以消除“三元悖论”，但能让资本流动管理更精准",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WVTRYLXJPN1VZWmczN0FVeXFzdXk1T3pqSGNId04xRmR1a1BiZXVHTHBTSkJURFNUdENlVzh4Q3hPSGFHTUdOZXBVUWxYZGJKZXNhcTRtZWxoaU9oZ2VqMnlLMVEyLW1NWGc",
+   "id": "2800f1be91cc7c48f932",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

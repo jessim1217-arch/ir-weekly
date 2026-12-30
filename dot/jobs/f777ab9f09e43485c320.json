@@ -1,0 +1,105 @@
+{
+ "batch": "f777ab9f09e43485c320",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501790638",
+   "source": "Cornell University Press",
+   "title": "The Paramilitary Turn: Cold War Policing and the American Garrison State",
+   "author": "Ryan T. Reynolds",
+   "isbn": [
+    "9781501790638"
+   ],
+   "registered": "2026-12-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "369c8bbb115b018982a3"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/kenn20114",
+   "source": "Columbia University Press",
+   "title": "Coding Capitalism: Computers and the Remaking of the Postwar US Economy",
+   "author": "Devin Kennedy",
+   "isbn": [
+    "9780231566070"
+   ],
+   "registered": "2026-07-07",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b55d514dc4f2b88b8904"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.12987/9780300292589",
+   "source": "Yale University Press",
+   "title": "We Have Come to Be Destroyed: Growing Up in Cold War Britain",
+   "author": "Laura Tisdall",
+   "isbn": [
+    "9780300292589"
+   ],
+   "registered": "2026-05-05",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "3aca1a598b6292d865e0"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674303836",
+   "source": "Harvard University Press",
+   "title": "The Rise and Fall of Rational Control: The History of Modern Political Philosophy",
+   "author": "Harvey Claflin Mansfield",
+   "isbn": [
+    "9780674303836"
+   ],
+   "registered": "2026-01-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "a99bc73b3f998fcaa687"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781032668734",
+   "source": "Routledge",
+   "title": "Nordic Variations of Protestant Governance: Parish, Household, and State",
+   "author": "Nina J. Koefoed, Urban Claesson, Jørn Øyrehagen Sunde",
+   "isbn": [
+    "9781032668734"
+   ],
+   "registered": "2026-11-24",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781032668734",
+   "tasks": [
+    "book"
+   ],
+   "id": "a12977ebf74ff00e442f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009588072",
+   "source": "Cambridge University Press",
+   "title": "The Fascist Zeitgeist: Authoritarian Legacies and the Iberian Far Right",
+   "author": "Luca Manucci",
+   "isbn": [
+    "9781009588072",
+    "9781009588041",
+    "9781009588058"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009588072/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "07d4f836eedf3843da4e"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

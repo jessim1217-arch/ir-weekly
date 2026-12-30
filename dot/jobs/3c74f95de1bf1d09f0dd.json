@@ -1,0 +1,319 @@
+{
+ "batch": "3c74f95de1bf1d09f0dd",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo",
+   "id": "5a495fc63f741d46100c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'The space mission that's kept me awake at night'",
+   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
+   "id": "4cbe6f93f4403814a28f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+   "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
+   "id": "6f13f892e02d2b47081a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "id": "13ec33d14e9a9f62f739",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+   "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+   "id": "0c2b76e508c80e668a74",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+   "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+   "id": "30fc1709c374d5b79697",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "China nearing completion of new military runway in disputed South China Sea",
+   "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+   "id": "aff4be2f9cc9796cef73",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Lebanon’s video game developers on a quest to remake their country",
+   "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+   "id": "8ac072be2f78fc9d5d17",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "How has 20 years in the EU changed Bulgaria and Romania?",
+   "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754",
+   "id": "acdcb9bc9ca5598c6474",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+   "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day",
+   "id": "56ca021f3c53815166d6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+   "id": "39af2713fd78b110b175",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+   "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row",
+   "id": "7026993a70f7e0f4a536",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Turkiye says Russian-made S-400 missile systems have left the country",
+   "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
+   "id": "7a247f61fa1ecc287060",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel considers 427 new settlement homes in occupied West Bank",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank",
+   "id": "0962addee6aceb768fb3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+   "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves",
+   "id": "852f4ccb04b87a2ea1e5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger",
+   "id": "b6979f36189148f2100f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders",
+   "id": "1c38a6d609cedcf83025",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+   "id": "cffe0ed0b4e89658bdd9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "琉球主权归属，至今未确定",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16anJrRDB4cnVVdnE4QlVXUnpqNTA3WTJYRVVGYUQyVThPV3BtRUFEczhudXlvb05GQlRXSUF4T1VhemtJZjl4R0lqYkJxOFRUUXgxVldaUWJIVURTcm5weXBscUQwLVd1OGo2WUMxSzg1TVU",
+   "id": "f46455f997b7ca2ab4ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "金正恩：美国严重侵犯古巴，予以最强烈谴责",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NemxweTR1TUJqUzN2Y05fN1lNWUxWV2UwV2ltNUVBZXNEakdnSlg5c1l5TWpIZ1dqbmlQazA2czA2VWFMYmR3eTVwam1lNF9faXZ3a0NFWWdvLXNTcG1zclFoTWI3TmpoRkxXRHoxMmhCMjA",
+   "id": "5be18b4e04bc5e08e73a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "台军两架F-16在美相撞，疑似操作不慎造成追尾",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFdEczgtY3pZWTl2T3hTX3hBODI1Mk16eTJkc3hBYlJEemJPNUNPUU9ER0dtTVdPRzl5aUM2Y08tdGx4R1U0RnZENUZTN3hMYkQ3ejNsOHl1N2V5a2tCc21hZ1FqOEtIUHlHQ3MtbjIxNXV4ZlVUMFJTZ0pBaFJoVUxVOA",
+   "id": "8c038de416112971c544",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美霸权扰乱世界反噬自身：伊朗问题难解，通胀压力加大，中期选举转向",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34813723",
+   "id": "3614b49a8594e2ac3978",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "秘密、混乱与误判：两份调查暴露美国对伊开战筹备不足，导致连串悲剧",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812269",
+   "id": "578811bf4f4f374c5313",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Turkey says its Russian S-400 defence systems have left the country",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD",
+   "id": "aa12447c2d5c9ada1e61",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

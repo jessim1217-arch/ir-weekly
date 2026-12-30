@@ -1,0 +1,319 @@
+{
+ "batch": "0e8f1a5532732ef06029",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C",
+   "id": "642bb230672bd4dd096e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz",
+   "id": "160263fe2b2a228d44e5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0pJMGFOd1Nld0F1SXJBb01tQ2NkOE1ZMkM3WnFwZXBDU1BobW9QUmRfWGZwOGE2NkRqWXZka1NMS3lycDBZeE5JU1Z6SmVleU1XcUtXcXBoTWdWMEs4WXY1Y2U4VzJoOTdxNlVncU9JNXMtU2d6X0RvSHBSWmpVcDE2YVFwMmxvandXRmdzQU5FM2J4cGxUY2Zzd21pWVozZEF3NC1pM1MyV1dSaHhnYW1kRVJMc0No",
+   "id": "6f1cff7d1ec9767ca8ab",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4",
+   "id": "e8dd7eeb7920d24af00f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw",
+   "id": "86c4a5c07171263b2610",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF",
+   "id": "d039903a4b947c9dff6a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA",
+   "id": "10fc86f1a63b288c1712",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Indonesia says it does not re-export Nvidia chips",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw",
+   "id": "6cb735dc0f9ca11fa201",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw",
+   "id": "4417d45dbc5afb1b8630",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E",
+   "id": "cd519536d450355ecd36",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSMVUweC1oYUJNM3FlaW83UmsyWWVjOXk4YzNlODhNTzVNdUZBSFdEUnozbFgwcTVXX3dPWW4xdmdlOTNtRUh2NU8zVWk3M1ExUThWcjdlS1BKdHpzcHIyRzhiT3FmUDJHeS1YNl83a1JYMmNMbXJWSF9aejJTYTBzcC0yYk9iTHBfaE9fQ2ZXS2M",
+   "id": "a240bec62ffc45f3e22b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Award-Winning Australian Writer Denies Using A.I.",
+   "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+   "id": "08e2318bf1e00bb4bfa9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
+   "url": "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
+   "id": "01b9153a600633c059cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "A Rio de Janeiro school turns trauma into hope, winning a World’s Best School award",
+   "url": "https://abcnews.com/International/wireStory/rio-de-janeiro-school-turns-trauma-hope-winning-139261169",
+   "id": "7fff8e5809f846e34458",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "K-pop star Rain faces calls to cancel planned New Year performance in Myanmar",
+   "url": "https://abcnews.com/International/wireStory/pop-star-rain-faces-calls-cancel-planned-new-139257291",
+   "id": "42ead0c36e048cd0af54",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
+   "url": "https://abcnews.com/International/wireStory/nigeria-police-launch-manhunt-afrobeats-star-after-3-139257029",
+   "id": "26bcb3a9e493e55ab9ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "German police seek man over explosion at building collapse that killed 8",
+   "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+   "id": "8b4aadb194e9af3928b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+   "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+   "id": "649ef708977dd93eb221",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
+   "id": "2f49b714bcca199d89bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "id": "0dd44dbcbb8bd15561b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+   "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+   "id": "b721a2b48bbc0860bbd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Here are the climate highs and lows of 2026",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1FyblR5ZWhGMDhsN09IMk5lWUZzeTRJZUFpNVlZN21ZT05aS3hrN0pZN25Fa0RaemhTWHVvY0xUM0lLUjV0amNNMkViS3l6bGtwWHZmMjVDSmU3SlBMUnBYRjA0RDNLclJqVy15c1hDRjZ6bm42OW4xSjFkVnpfSXlJODFXR2ktS3ZKVdIBkgFBVV95cUxNSzllZU9DcG1uRlFWQmk4eFNReklTSkstcjNLTWE1MUdDcFdzTWxicV9kemFwSGNwZWQtbWhOVXZDOVZ4RnlEck96bGZXMllmSWpseUF6Mm4yZ1ZwbG9tSEx3aWl1ZjYwSklxUGxXMmVMeDc4V0hJMHdSeGo5N08zNW9KYnJwRHhWSUZVRWdqVGNldw",
+   "id": "64424acea01fdf25ea05",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Job titles of the future: Neural implant trainer",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOTlkUEdTRkVkYkM3c3I3ZXBKVVBTUVU5bVhrdXV2U0swcUtEajlwZGhYV0RFaTN1Rnk4eHF3c2NMOUlaV1lGcEtmbGVoYTFpTEV3UEdVc0ppZjhoQmpFZmtNVzNrVTR3WW5DMGNGQzJvdTVSOGFfZnFVdzZXdmVQVGhsWUlUcU5vS3NHSW9OSGJHSmh6TVFOdnl6bnktV2FYblHSAacBQVVfeXFMUDd1N2h6cVVIVlBtT19ybEp4UVppYV9lZEU4RUo2ZFpmU1NrcUZxYUpjTW1mbTRiMEJpYzRWNmRFOEhGeE9sRmhGN0ZpV2xpWjYwU081eVpZa3hfLWcyY3dtMkZxaTE0UzlfVVJWaThsVEl4THpiRFF5UkFwaWluOGx2My1iMXNKODlnaFZOTmF0dkRyOHFyZ2dad3ZWV3ROdXYyWVNtR2c",
+   "id": "0ebef7a4510279023379",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXAySTc0S05EN2h6dWRHVUFLeFJLZWFpak5PZkNQc2NtMmpKZ3JtRnhpX0tSN0haUHRkNXdzX2JHSS15cU1idG9OdlNaN08tT1FqQUE1Qm9uWnZwN1I0VXhNR1ZQYThPanhvZ05RZU1QT3NkVWtPNXNqTGljdkdUbk9TRGlKRG4ybll2X3dsSVlRMktxdy15ZG82ZHpnQjFGMUhTbi1rUDhwbTI2a3JEbUdYa0FWQQ",
+   "id": "d76cedb25f39cf7e707a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

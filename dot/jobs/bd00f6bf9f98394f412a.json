@@ -1,0 +1,18 @@
+{
+ "batch": "bd00f6bf9f98394f412a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "乌国防部长证实乌军袭击克里米亚大桥",
+   "url": "https://www.news.cn/world/20261220/58912426369a4f53b351fc820f9e99dc/c.html",
+   "id": "751a62a7b2343ec356ca",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

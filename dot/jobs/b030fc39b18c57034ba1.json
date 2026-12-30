@@ -1,0 +1,106 @@
+{
+ "batch": "b030fc39b18c57034ba1",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197923214.001.0001",
+   "source": "Oxford University Press",
+   "title": "SIPRI Yearbook 2026: Armaments, Disarmament and International Security",
+   "author": "Stockholm International Peace Research Institute",
+   "isbn": [
+    "9780197923207",
+    "9780197923214"
+   ],
+   "registered": "2026-08-28",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "4ab0ffe3ab58ad3843f4"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111661704",
+   "source": "De Gruyter",
+   "title": "Reforming Primary Elections: Voters, Campaigns, and the Future of Congressional Politics",
+   "author": "Robert G. Boatright, Richard Barton",
+   "isbn": [
+    "9783111664613",
+    "9783111661704",
+    "9783111663661"
+   ],
+   "registered": "2026-02-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111661704/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "9d967965f05dfce3ee46"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691231945",
+   "source": "Princeton University Press",
+   "title": "On Truth in Politics: Why Democracy Demands It",
+   "author": "Michael Patrick Lynch",
+   "isbn": [
+    "9780691231945"
+   ],
+   "registered": "2025-01-29",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "a18ee8f50b95c0cd6272"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503642089",
+   "source": "Stanford University Press",
+   "title": "An Outpost of Colonialism: The Hispanic Community of Mérida, Yucatán, 1690–1730",
+   "author": "Robert W. Patch",
+   "isbn": [
+    "9781503642089"
+   ],
+   "registered": "2025-03-17",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "e073b36fbe22af64f1ab"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501789052",
+   "source": "Cornell University Press",
+   "title": "Refusenik's Son: A Story of Spies, Bioweapons, and Cold War Survival",
+   "author": "Alex Goldfarb",
+   "isbn": [
+    "9781501789052"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "c22615fc2d3bbae94b58"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/alda22096",
+   "source": "Columbia University Press",
+   "title": "Women in Power: Fighting for Democracy in an Age of Authoritarianism",
+   "author": "Linda Robinson",
+   "isbn": [
+    "9780231565646"
+   ],
+   "registered": "2026-06-23",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "53fdb82d291105ba2dd2"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

@@ -1,0 +1,107 @@
+{
+ "batch": "b56ed66ff6f375abba2d",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781042052295",
+   "source": "Routledge",
+   "title": "The Geopolitics of Energy and Critical Raw Materials in the South Caucasus and Central Asia: Connectivity, Power, and Global Competition",
+   "author": "Agha Bayramov, Mustafa Ali Sezal",
+   "isbn": [
+    "9781042052295"
+   ],
+   "registered": "2026-11-24",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781042052295",
+   "tasks": [
+    "book"
+   ],
+   "id": "0b30f1a1fe7abda07f66"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009739153",
+   "source": "Cambridge University Press",
+   "title": "Shocks, Democracy, and Rural Unrest",
+   "author": "Jorge Mangonnet, Maria Victoria Murillo",
+   "isbn": [
+    "9781009739153",
+    "9781009739146",
+    "9781009739160"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009739153/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "85ce388c5c6d7bedeed7"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197908983.001.0001",
+   "source": "Oxford University Press",
+   "title": "Indian Foreign Policy",
+   "author": "Sumit Ganguly",
+   "isbn": [
+    "9780197908983"
+   ],
+   "registered": "2026-09-04",
+   "publisherPage": "https://academic.oup.com/book/63346",
+   "tasks": [
+    "book"
+   ],
+   "id": "4f5863bb970310892b8f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111692647",
+   "source": "De Gruyter",
+   "title": "Alternatives to War: Presidents’ Foreign Policy Decision-Making and Conflict Management with Iraq and North Korea, 1989-2009",
+   "author": "David J. Lorenzo",
+   "isbn": [
+    "9783111690834",
+    "9783111692647",
+    "9783111693866"
+   ],
+   "registered": "2026-02-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111692647/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "082b2df48a1493d203c3"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9780691265575",
+   "source": "Princeton University Press",
+   "title": "Translation Multiples: From Global Culture to Postcommunist Democracy",
+   "author": "Kasia Szymanska",
+   "isbn": [
+    "9780691265575"
+   ],
+   "registered": "2025-04-10",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "414df61ec23300563346"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503642386",
+   "source": "Stanford University Press",
+   "title": "Making Sanctuary Cities: Migration, Citizenship, and Urban Governance",
+   "author": "Rachel Humphris",
+   "isbn": [
+    "9781503642386"
+   ],
+   "registered": "2025-03-17",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "686ee00d4675554fc28d"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

@@ -1,0 +1,205 @@
+{
+ "batch": "3bbd6e52aa45b7c716dc",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Session Details: EmTech AI 2027",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHB2elFWZHJfd0JOckR2TGdNUkxQSTlteEYyaURINHRDU25HUEtka3dndzZ0NGo3UmdmeVpRUGxtUmo5SjBUZHNTZ3F0NmR0enVjU1FMREtvbXlpZnVYbUlkUDZXUy1yRHBhT2hWTEs5YnlmLWtGM2lYZU9PcVZUaU9GamJsUmQ2QXVWdGJhQmhfWE93VTVkQ3R3",
+   "id": "ba3271ea898a7d4ed713",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "面对4岁巴勒斯坦儿童，要开枪吗？以军官：“答案必须是肯定的”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zZlpfeGZFd0k5YURQWWVncmU1ZVBEdW5aTnRMM3FleWtsY3JDTzVlTnV1U3Q3WkZMRWJVRmdvNF9GMDFDSzc2cmlHTzVwcWlTR1dxSVpndzNuNGVOYUdWRW1xQkVNLVFLVV9YQXhmMWhRMGM",
+   "id": "adbd21c76e9ce6425f3c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port",
+   "id": "4d45c29a8d75cdd189fc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ",
+   "id": "17ef314cbb952f0de7f3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "也门政府军与胡塞武装激战致数十人死亡",
+   "url": "https://www.news.cn/world/20261226/ad3d781d56dc49fa9eb301c013b1100c/c.html",
+   "id": "5fc0060296d026b7e8ea",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor",
+   "id": "a79450d9c6e29fc7d2b5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+   "id": "b7d9eba7a50a0e4fd6b3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ",
+   "id": "b894c76b4b2ae8564944",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ",
+   "id": "4345035cc60293a3ad28",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "胡塞武装旗下媒体称也门两港口遭沙特空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755196.shtml",
+   "id": "2168baba383dcdca59c8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美军军舰被拍摄到出现在古巴近海",
+   "url": "https://www.news.cn/world/20261226/8d8f9482cbd646308833e54ef6d9ffcc/c.html",
+   "id": "046a4068ea3f99b1fb29",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "id": "d7980ddf41bdab553f2c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+   "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+   "id": "4a6300fd67d9b76511fa",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+   "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+   "id": "82d13deef77151b4d2f8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Chad says 56 soldiers killed in Boko Haram attack",
+   "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack",
+   "id": "4c7acb33a0025d23a689",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US warship spotted off Cuban coast as fears of a strike grow",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow",
+   "id": "382c1f8bee930ca0464d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "芬兰称疑似俄罗斯军机侵闯领空，几天前击落一“俄罗斯导弹”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34791491",
+   "id": "ac810d3c8e5a1f8a7de8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn",
+   "id": "af76feda66a0a06b6a73",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-26"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

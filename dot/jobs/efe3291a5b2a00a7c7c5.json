@@ -1,0 +1,319 @@
+{
+ "batch": "efe3291a5b2a00a7c7c5",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+   "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+   "id": "d055aefb3ccc852b348c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+   "id": "07d335fe97980a0de218",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+   "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
+   "id": "ba983721895f6b01bc04",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+   "url": "https://abcnews.com/International/wireStory/havana-neighborhood-doors-pocked-shrapnel-sleepless-night-after-139244923",
+   "id": "562a8dafc9f8cdf1c5ae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "US and Cuban diplomats spar at United Nations over airstrikes",
+   "url": "https://abcnews.com/International/wireStory/us-cuban-diplomats-spar-united-nations-airstrikes-139230720",
+   "id": "053e52df99540a81fd5d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+   "url": "https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/",
+   "id": "8edbbc2953567d7ea933",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "乌官员称乌俄预计1月7日再交换被俘人员",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
+   "id": "12e853e7c022aaf9a5ed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "厄尔尼诺致菲律宾农业损失逾110亿比索",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
+   "id": "9ff2d097aa5f64d5b8c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本有识之士：必须正视侵略历史 警惕重蹈战争覆辙",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757612.shtml",
+   "id": "26aac8e82826fa39d8f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2026中国热词刷屏海外社媒 外国人从“走近中国”到“带走中国”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757611.shtml",
+   "id": "4070bb525fb6204a1b77",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "马航明年元旦起禁带逾100瓦时充电宝登机",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757497.shtml",
+   "id": "7f31bfb529edf3cfb2a2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "谁架空了韩国股市",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757508.shtml",
+   "id": "0a511f990af12dd1975d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国老牌百货经营170年后关门",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757507.shtml",
+   "id": "29e6277d7e750ce2fcac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "茶香伴歌声！外国友人驻足琼中茶山合…",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860387.html",
+   "id": "3bee2a6cf531164e1cc4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "id": "656013b0fbc8aaa10dbe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "id": "1b27509b7eefdae4171d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Resident investigated after eight killed in German building collapse",
+   "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+   "id": "891941736925872ca47c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+   "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+   "id": "9788dfed35a13d56563b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Corsican crime figure shot dead in French Riviera",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
+   "id": "1ae5f5a5aa63c97edfbc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+   "id": "21fd844bc4cba488b323",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+   "id": "5f35d742d51413e40bd2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+   "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+   "id": "1b7d28c3953b73f4694a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+   "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+   "id": "1630b0d122f28a56ece4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "India's astrologers losing customers to AI apps",
+   "url": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191",
+   "id": "9be96968d32e7aec6e6a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

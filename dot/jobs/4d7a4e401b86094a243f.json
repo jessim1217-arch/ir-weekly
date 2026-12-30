@@ -1,0 +1,43 @@
+{
+ "batch": "4d7a4e401b86094a243f",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "A Guide to Trump’s Second-Term Military Strikes and Actions",
+   "url": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
+   "id": "194749ceb3c5f8d38819",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Nigeria Agonistes",
+   "url": "https://www.cfr.org/articles/nigeria-agonistes",
+   "id": "d6427941522150d5547f",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Who Decides When Allied Navies Act? - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13X0dXbkRTcnpwOWpQckdLcU5LZEN0dEcxWG1xdk9xd2x1U3lrTlpJQ09XOEV6UkZMRzZYTURLYUlwa1FXY0dOVTZXdWlfSDM0M3N2XzZuVmkyV0NCMHZheERzYzl4S3ZvN0hTMmlTcnRhZ3h3T1Fn",
+   "id": "a076285624fa62e4afdb",
+   "articleUrl": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/who-decides-when-allied-navies-act",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "c491dc90b0ea4bfbad84",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "西窗 | 中国冰雪经济，如何温暖世界？",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860681.html",
+   "id": "cc1a05a8dcad9c2ce492",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "外专观察 | 海南的椰子与咖啡，从地方特产到全球品牌",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860680.html",
+   "id": "66bb633b39f7a9f58190",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "巴基斯坦航天员穆罕默德·齐尚·阿里：把梦想写下来，终有一天会照进现实",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860678.html",
+   "id": "fd359e619ef2c3acb3f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "2026“大榕树”中国东盟本土青年中文教师能力提升训练营在曼谷举办",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860675.html",
+   "id": "23a1584b0f0fc95ed998",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "寻味海南｜一锅椰子鸡，解锁文昌热带农业",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860667.html",
+   "id": "33775333e5422dc1d9dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“永远不要给自己的梦想设限！”",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860589.html",
+   "id": "30f590891431a516d647",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | 竞争力从哪里来？以开放合作应对“保护主义逆流”",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860581.html",
+   "id": "769e59e83512e1054f3c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "认知工作室 | 漫评：“收紧出口”",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860573.html",
+   "id": "2deefd499be96971e714",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "2026年气候变化绿皮书在京发布",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860559.html",
+   "id": "fe37e19b5cea1b9eb305",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中巴合拍纪录片《发展之路—铁杆情谊》在巴基斯坦开播",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860557.html",
+   "id": "9ee9e60680bf541494d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国际观察：链通澜湄，织就下一张网",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860433.html",
+   "id": "3ba5194675931c85d3c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "战事·民生·党争——美国霸权扰乱世界反噬自身",
+   "url": "https://www.news.cn/world/20261230/825789144c6f4c67b92c1fe9c7b215f7/c.html",
+   "id": "537e0a53f22face7775c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "葡萄牙媒体：美国对外军事干预的手段如出一辙",
+   "url": "https://www.news.cn/world/20261230/9d23186f0be34bb89db024e3c1be0f1b/c.html",
+   "id": "dee464635f672bd60fc2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨新华社评出2026年国际十大新闻",
+   "url": "https://www.news.cn/world/20261230/accba6c2ee5341b092e6fc5642decfb2/c.html",
+   "id": "56fde21c3d3de885572d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "近镜头·总书记的2026丨胸怀天下 大道同行",
+   "url": "https://www.news.cn/world/20261230/01a697e11a524b5e93a2fda849edb312/c.html",
+   "id": "708c90af4041a7c532d7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：中方敦促美方正视国际社会的强烈呼声",
+   "url": "https://www.news.cn/world/20261230/eb4acc2b169f40d081ffe16baebba27b/c.html",
+   "id": "77a556c782a0cacfb20a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "深读丨美国军事打击古巴 专家深度解读",
+   "url": "https://www.news.cn/world/20261230/95faec169a0d476e87f6c5b8d23586a4/c.html",
+   "id": "1c8c63406969d0518aa2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "国际社会谴责美国打击古巴",
+   "url": "https://www.news.cn/world/20261230/61c67cf3e1c845b49445517735230f5e/c.html",
+   "id": "9aa921b28de2af62cd22",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称鲁比奥正与古巴方面进行会谈",
+   "url": "https://www.news.cn/world/20261230/270c806d04e74a39a175cdceabcfe10f/c.html",
+   "id": "143473da3af9175a046b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "金正恩：将在政治和军事上继续全力支持俄罗斯",
+   "url": "https://www.news.cn/world/20261230/2b2b4045663f4c0f87acfc216e4c5297/c.html",
+   "id": "994ecf6d2750631921f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "朝鲜对美最强硬基调未变",
+   "url": "https://www.news.cn/world/20261230/0ba615a93d91436db7e118b5f9aaef8d/c.html",
+   "id": "7664d33484aec7473069",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗革命卫队称两艘油轮在霍尔木兹海峡爆炸起火",
+   "url": "https://www.news.cn/world/20261230/0e4e817e4193477a80891647c4ed4e8f/c.html",
+   "id": "8de0dca0a24daf438cb2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+   "id": "d4cdce59fa468deab84a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+   "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+   "id": "ca3b4bb861432cfa53b0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-31T04:51+08:00"
+}
