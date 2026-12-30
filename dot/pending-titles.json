@@ -2,113 +2,6 @@
  "papers": [],
  "items": [
   {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml",
-   "title": "美国AI公司Anthropic遭全球开发者社区抵制",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756952.shtml",
-   "title": "隔了150公里，斗了67年：美国古巴这对老冤家，怎么又到了悬崖边？",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
-   "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-   "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-   "title": "US isolated as UN security council members condemn attack on Cuba",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
    "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
@@ -119,12 +12,18 @@
    "tags": [
     [
      "国际安全",
-     "军事议题"
+     "金融与投资"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "金融与投资",
+    "国际安全"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The Guardian",
@@ -135,134 +34,18 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816",
-   "title": "By attacking Cuba, what is Trump trying to achieve?",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128",
-   "title": "After sweeping victories, Serbia's Student List must now get to work",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366",
-   "title": "Can Iraq's crackdown on Kataib Hezbollah help Lebanon?",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254",
-   "title": "More than just doner: 65 years of Turkish cuisine in Germany",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
-   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship",
-   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
-   "title": "MSF suspends South Sudan clinics after staff attacks",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
-   "title": "UN Security Council members spar over US strike on Cuba, international law",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
-     "国际安全",
-     "国际法"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -273,26 +56,24 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily",
-   "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "国际组织",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际组织",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际组织",
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -303,142 +84,18 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba",
-   "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba",
-   "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter",
-   "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now",
-   "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34812017",
-   "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
     [
-     "国际安全",
-     "国际组织",
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34812015",
-   "title": "国际观察丨美国“有限打击”古巴的考量与困境",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34812001",
-   "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "国际组织",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34811947",
-   "title": "英国首相：不支持美国对古巴军事行动",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -450,126 +107,19 @@
    "kind": "news",
    "tags": [
     [
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObHdhZzdDcVlpQVltUF92cDBkNzYteF9rWkZrc1VIZUlWMVl6MkE2OGxBRzN6RmZYWjE4MFczb1hMN1hJcEZYZ3duaTRTQlh1NU5WejNfZkF6WXFGeVhWa3pWaGRRWWs4bHNVYVpuU011RGdpLUJBa2Uwell6dnRxcmw4cWtjVVlvQVVmU0t1QWk5TEhkREZoZ2RFSUcwOXRMdU95Z3ZxNHlaQVE",
-   "title": "Mexico would consider refuge for Cuban officials, sources say",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw",
-   "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM",
-   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU0wxWlFFdlRJMHRpUWhiOG1tcGUtcklZYXJCXy0xVlF0NU5LZnhNdlVHeDRSS3hWU3NWakpOTE5WTmhCWkZueHBOd2VhNzRvdzIzaUhEeWt2QXpRQUdPajQ5Y1BSX3RSZUdqaGtZRXhnSEg1ejVJNTdvMlFMQ056RWNQU2p6dmdvaWpQQ3ZSWlZrSUVYdnFBNnNvV2xYLUJsUlluSm5qb2tJMXNJUVlaYXh2Z2ZidUk",
-   "title": "Argentina raises 'golden passport' price to $500,000, adds residency rule",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOei1VT1dENm93MkJfZUdqN3dQeGdMQ09sSW4wMzBpNmo1VWNuSGFhRWtycVFXTnpqYVhQNXhZSTh6TDF2aVpKVUtNaF8xYzZfWmZDM2xzNmwwMUNEZC14TmQ5aW1SalRhYk9YbDBuSDludWJXb18zRWxacHZWbVNfRmw2TEtiR1ktREFWd0JBWU1HM0JVRUFWb0VPR1N3UUJDbnFBa0xwaFdUeVgwT1RzUG9CYXE1QzMyUTd1d2xn",
-   "title": "Putin phones Cuban president to express solidarity over 'illegal' US strike",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdnUzYkRneHduRm40RmFmbUNFazBqSjJUUUI5LVVBLUxqbEZNU0E2eU1tZHNlSmNmR2VZY2J0TU1KWTZTYkpFeFAxSDF6bU1OSmdoUmxHU3RDM2lYSVdtQzNOWndEai1vWU5ySXZjVjBNU3hfVHZUV042RWR6SVBDWDhDa0RONDVZa0U2T0VxdkVyT1FjR01uY291WkhHT0pfcGtndnRCUFZvdw",
-   "title": "Russia, Ukraine to exchange 1,400 prisoners of war on December 30 to 31",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR",
-   "title": "For most Cubans, day-to-day survival remains the priority",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -580,29 +130,18 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y",
-   "title": "Musk, Altman among AI bosses to face Congress under heightened Democratic scrutiny",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
     [
-     "科技治理",
-     "前沿科技治理"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -614,46 +153,19 @@
    "kind": "news",
    "tags": [
     [
-     "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy",
-   "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "军事议题"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM",
-   "title": "US and Cuban diplomats spar at United Nations over airstrikes",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The New York Times",
@@ -664,308 +176,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-   "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
-   "title": "Ripple Effects From the Cuba Strikes",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-   "title": "Pup Max I: The Vatican Has a New Best Friend",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-   "title": "Dirtier Air, Dirtier Water",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-   "title": "Several Cuban Activists Arrested After U.S. Strike",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-   "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-   "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
-   "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
      "国际安全",
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba",
-   "title": "Can Trump’s counter-cartel coalition become the new front in isolating Cuba?",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757047.shtml",
-   "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757030.shtml",
-   "title": "古巴驻华大使四度感谢中国，谈及美军袭击时用中文说了六个字",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757023.shtml",
-   "title": "特朗普称鲁比奥正与古巴代表谈判 进展“非常顺利”",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756990.shtml",
-   "title": "特朗普称鲁比奥正与古巴代表谈判",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
-   "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756979.shtml",
-   "title": "韩国济州航空空难两周年之际 韩政府发布中期调查报告",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml",
-   "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756956.shtml",
-   "title": "中方在安理会强烈谴责美国军事打击古巴",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/bfe73f7a83754c15ad7bbe222816bac2/c.html",
-   "title": "“典”观2026丨2026刷屏海外的“China+”",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/3b24f22f77144d5cadca5f36db0b4481/c.html",
-   "title": "联合国安理会就古巴局势举行紧急会议",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -977,317 +201,23 @@
    "kind": "news",
    "tags": [
     [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/b91857690f66432694f6f868a4eda2e5/c.html",
-   "title": "曼谷无人机表演迎新年",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/0a1b343b344e48ccbbf3c90ec8251ab6/c.html",
-   "title": "古代表呼吁阻止美进一步侵犯",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/24269ae29bec47a09d10af698747050e/c.html",
-   "title": "中方在联合国安理会强烈谴责美国军事打击古巴",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "国际组织",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/d01f95a763454eac87914612a90bf1ab/c.html",
-   "title": "中国代表当场驳斥美方涉古巴无端指控",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/4ec61b6b611b42eb9c9ade21b2728279/c.html",
-   "title": "特朗普称鲁比奥正与古巴代表谈判",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/a1c1631e9ba448cbb3ae56cfa52d2e7a/c.html",
-   "title": "俄总统助理：俄乌将交换1400名被俘人员",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/41e2e59eff5a40b5b5cc16cc206d640b/c.html",
-   "title": "朱昌日被补选为朝鲜最高人民会议常任委员会委员长",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261230/5144148b7ca447ea97ddceaa08a0188f/c.html",
-   "title": "外媒：两架美F-16战机在亚利桑那机场跑道上相撞",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "央视网",
-   "url": "https://news.cctv.com/2026/12/30/ARTIIabWKxi7nbM5CFwIqO8J261229.shtml",
-   "title": "特朗普称俄乌将交换1400名战俘 于31日开始新年停火",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-   "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro",
-   "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution",
-   "title": "Muslims in German town to lose prayer space after AfD resolution",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy",
-   "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border",
-   "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
-   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
      "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba",
-   "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz",
-   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-30"
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -1299,154 +229,23 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine",
-   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
      "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XWFlHQ1FUeS1GSkxFRFR2eE5qVU96MjBKNnExNVliMUpEMlJzcFdVV2lZd1hvekZFQTdMMXQ1cjdDUllBZ0RaTmRZT3kzZEZJZ1RuQVFsWHl2aHY5Wk9FOW9ITjJlaW9YcHZ0Nkd0M0RxZ1U",
-   "title": "中方在联合国安理会强烈谴责美国对古巴动武",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSFp6TlZlR2Z6X2tuNk1XLVptd2FGQXF6MjVRNXVFMUhYYm5FOEJNUDA0SmI3ZkZmSFJ1VnhlQkJWdm5kZ3JDT2U1Z1RCbTBUekJtVENfYXgxWUZOVVp1aTJLLTZwSzAtSzJvUU9XMmJjUFU",
-   "title": "中国代表当场驳斥美方造谣抹黑",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcGd4N0NzSjd6dC03TUJTYzl5Q1owV2phM2pPYWZETm1INmY4c3NEZXRueW1DU2ZiVHV4NTRfNFltX3g4Vnd2RFF6aFB2VDhQbFNUUV9OOHl0RlpldHVGeWpnZ0tMcm9wb09MZFlXTXg1UUdjbnhzaXB5X0lXanQtSXJPYw",
-   "title": "“四常”反对美国",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jM0hzLVBBQUk2Tk92ckVPcG9oZ0pvMHhZY0M1MzVUejlBVnlacmNfNVRweEpCczM1N0pQUk0wYWdsUXlqNTdLV3pOcUhvV3k4LWlNci12czk5c2RkUTVnRHB3LTF4dXJBcmtmaHAzQWxBSnM",
-   "title": "古巴不会放弃捍卫祖国和革命的权利，必要时不惜牺牲生命",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34812572",
-   "title": "金正恩强烈谴责美国侵犯古巴的行为",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34812342",
-   "title": "特朗普称鲁比奥正与古巴代表谈判，进展非常顺利",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34812030",
-   "title": "朱昌日被补选为朝鲜最高人民会议常任委员会委员长",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34812022",
-   "title": "两架F-16战机在美国亚利桑那州一机场发生碰撞并起火",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -1463,7 +262,12 @@
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "军事议题"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "TWZ",
@@ -1480,22 +284,12 @@
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptMDFja1FrNzBCRVdka2RWMi1MdV9udU03bUctcWw5amFSTEE3NXp1SUJ4RG9yXzRPRXhmSE1iWGF0REN1Nl9XQ2l5TEJPZEpwV2hfOThRdnI2bnNTWElNTmxidW5ZWWVTNTNGRkVHTE1aX3JlS0I5eWdlVEZXTm9FaUp0ODZrTGhWVTEzZGVvT3RfekljMVNibER5dzVWalppSkdYN3MxdkdyeEpJQ2N3eTRBX1VaS1dwa2NjenZDQmlMXzBFdnVLMA",
-   "title": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "军事议题"
    ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1506,11 +300,24 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1522,27 +329,19 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
+     "国际安全",
+     "外交政策"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM",
-   "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际安全",
+    "外交政策"
    ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1553,26 +352,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1AwVTJNcmVIYm9TNm9ZX3ptX0MxdkdYZFMwVWl6UHA3Ny1wUUtUZk41dWNpS0Q5WlZ6T2dBUkVFNDFSVnZuRUczRnZlM3NkVEhoVG02MTNBbWg0X1BIemhRWjhHeW9FWUt5VUlXdHpGNXNwMUFlbXBpNW1nUTFTc1hfeV9NdXE3SkhwWEhWZU5mZHhkcWxuNFJIVUVZeUhycFNad25VM2RBdE5WNk5HZ29DbHdMenZNbFFMRjVNSnV0X1RGZ3c0THhKTQ",
-   "title": "Zelenskiy says it is absurd for Russia to proclaim solidarity with Cuba while preparing Ukraine strikes",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "国际安全",
+     "外交政策"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -1583,106 +376,18 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA",
-   "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
-   "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-   "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
-   "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
-     "国际安全"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-   "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-   "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1694,12 +399,21 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平",
+    "军事议题"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1712,12 +426,24 @@
    "tags": [
     [
      "国际安全",
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际安全",
+    "军事议题",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -1728,61 +454,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
-   "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "title": "A Guide to Trump’s Second-Term Military Strikes and Actions",
-   "url": "https://www.cfr.org/articles/guide-trumps-second-term-military-strikes-and-actions",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
     [
      "国际安全",
-     "军事议题"
+     "政治暴力与恐怖主义"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "title": "Nigeria Agonistes",
-   "url": "https://www.cfr.org/articles/nigeria-agonistes",
-   "source": "CFR",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "收录日期",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "政治暴力与恐怖主义",
+    "国际安全"
    ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -4741,113 +3426,6 @@
    "eventChecked": true
   },
   {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756944.shtml",
-   "title": "普京与古巴国家主席通话",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756936.shtml",
-   "title": "马来西亚警方查获逾300公斤疑似冰毒",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756926.shtml",
-   "title": "联合国安理会就古巴局势举行紧急会议",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
-   "title": "US strike on Havana in maps and images",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
-   "title": "How the rivalry between the US and Cuba began",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739",
-   "title": "What did Hasina achieve by trying to enter Bangladesh?",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074",
-   "title": "Who decides which African stories gain global visibility?",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile",
    "title": "Finland boosts air defences after shooting down Russian missile",
@@ -4857,134 +3435,23 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control",
-   "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba",
-   "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TWl9KaGwxY0x5cTlhbEhqU3V1STVVeGxFWVV4U3JXYTlKdzBSUzRWVHNnXzJEUnZVcmI1SmtaN20yblpLQlBWM3hCMFVjT0d3MklKa005cmhtcDVvMnNTUXVMd0wzdw",
-   "title": "特朗普只是为了“赢学”爽一把？别忽略古巴对美国的“经济依附”",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34811478",
-   "title": "联合国安理会就古巴局势举行紧急会议，古特雷斯发声",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34811353",
-   "title": "俄总统普京同古巴国家主席迪亚斯-卡内尔通电话",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34811258",
-   "title": "约旦完成微信支付准备工作",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR",
-   "title": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVQ4UUxySVlKdTZaY29kWVBhWTRsUHdRcGY3WFVqa19mZi0wendSTUp5Tmowb0ZyMW5ja2p6XzJXMEp0MHJLZloyM19YWGFVMFhXX3JBeFpsQklEY3Z2UGdfc1AxWDFiVWplVko4MFJ4UTVpSDczTExqaTRhZzF5TDhWaDNOWGtSN2NxT1ZtOVZ3MkdHQy1NeV9TQ0dSU3BIY3plU19sTGlRQUk",
-   "title": "Spanish king nominates conservative Feijoo for premiership bid",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -4995,11 +3462,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -5010,11 +3486,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "选举政治",
+     "政治暴力与恐怖主义"
+    ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "选举政治",
+    "政治暴力与恐怖主义"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -5027,57 +3512,18 @@
    "tags": [
     [
      "国际安全",
-     "军事议题"
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0ExczVET2JWd1prdVQ5NExNYWphSXFPTm1ZYU1wZEprdzZIZE1Yel9wQ2hZNVFXWHZmS1BsNWQ2aG1nNnV6ekxhdnl1eXNYbjh2Q21PcVZESW9reTMxa05wejFlNjVqeXZ6MFF5QTE4eHdaRlBWS21Mc0pwa215YnNwT3pYdE5ORmNscDhwNk5HZw",
-   "title": "Nigeria proposes $50 billion budget for 2027",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZlNCcEJfSVY5N2Z1UHlZckdGTjJRdF9UNGFxRWxzRl9nQ2ZCbXAyNmFCbnRyN19OYlY3TEhwWnZtMGtuMWwtVVdmNW1fR0NKZjRaQTRxMkFvaVY1VGhLV19mZXoxczN1eVFrWmJuOURBcnRxYmhFTU5uNUpQTVZlUGdlbFdZRV9zal91WFlhNHpVTWRnb0cyMHlxSlBJUV9Ec3FQYnpDMU1aLUQwZGViWmFkaDFXbWhtWW5Pd0hIRkJaTG83WGJIS2xxUmx3QQ",
-   "title": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdXBFQ2VWMml3eXNrbk9JQ3MwRnZJS1BiNzVMZEhrdmVwWDhfNGtJQjRuREJ5bU5wWUFXTnV4ZFFjdGJWcmFpWkNTYzE0UUd3Y2VwMkRVMy1lc01TczlHV2lyUnJXSmRBalZKa0VYRDhleVp2azRQZUJjSG9pWHFLVTBOUzNaOGJhNU04aW1ITGxsclk0WHFIZnlPVnZvTndSSFNnRHZTREV1eThwSEd5LXR0OUM",
-   "title": "Rum maker Pernod Ricard is monitoring Cuba following US strikes",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Associated Press",
@@ -5089,28 +3535,23 @@
    "kind": "news",
    "tags": [
     [
-     "冲突与和平",
-     "军事议题"
+     "外交政策",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/spains-king-nominates-feijo-prime-minister-after-wrapping-139235952",
-   "title": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "外交政策"
    ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "外交政策"
+   ],
+   "eventChecked": true
   },
   {
    "source": "ABC News",
@@ -5121,118 +3562,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/a3048af0b0cd43608325ca13a36bd3de/c.html",
-   "title": "从1200支雪茄开始，看美国古巴百年恩怨",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/d031cecf26a9446fbd0f474c4824fd53/c.html",
-   "title": "年终报道丨欧洲在“阵痛”中加快战略转型",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/f93fc758f0244c92b09375c187851621/c.html",
-   "title": "新华述评丨包容增长，让发展成果更多更公平惠及各国人民——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之四",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/0950957f39b7420eaf06f567329ea1aa/c.html",
-   "title": "俄总统普京同古巴国家主席迪亚斯-卡内尔通电话",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/56b9cadf90d74f909211da2d04e6df1b/c.html",
-   "title": "国际观察丨美国“有限打击”古巴的考量与困境",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/c372b2d8dd844a60965c95e2e28327b4/c.html",
-   "title": "西班牙国王提名费霍为首相候选人",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/8ca6a502958e42598798da20fdfd6b93/c.html",
-   "title": "芬兰将斥资8000万欧元采购反无人机雷达系统",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
     [
-     "军事议题"
+     "国际安全",
+     "政治暴力与恐怖主义"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "政治暴力与恐怖主义",
+    "国际安全"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -5244,44 +3587,19 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20261229/8d0c65c6947a487a90654d7d5527f140/c.html",
-   "title": "涉美国大学入学考试作弊 韩国警方逮捕30人",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2026-12-30",
+   "newsTopics": [
+    "冲突与和平",
+    "国际安全"
    ],
-   "seen": "2026-12-30"
-  },
-  {
-   "title": "Chips and Minerals: The Limits of U.S.-China Economic Statecraft - CSIS | Center for Strategic and International Studies",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0s2V2RLWW1vQksxT1gySkxjZzF2ZUxsbXAxbUlRSXlFOE5IRjVQN0Y2dTM4TjFrdTNlaXFLaG5QLTJ3Y0QwS2FqbHY4TDVTSWtDWHYwWTBxNFdYY01IZlpSSmpnbTFOdUdpTHozczFLU3k2dWdFZnM0dkZFVVZWOGVSd1VwSVQ4M1EtSA",
-   "source": "CSIS",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "大国关系"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "title": "Inaugural CSIS Geopolitics Forecast - CSIS | Center for Strategic and International Studies",
@@ -12239,21 +10557,6 @@
    "seen": "2026-12-22"
   },
   {
-   "title": "Can Le Pen afford to pick a fight with Germany? - l'Institut français des relations internationales (IFRI)",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaUI0Y3pzV3g5RHhucXRGV1dwV1d5NWtMTUFQN3ZSZnFHOXRBdXFUVU1OcUoyelhLVXc2TG5aRnJ5S3IzY2t6WldScmEyNmFWVWY0RG9DQ2pQa25fR2hldFVQYnBFNW94amFkZ2VOTGtuQVZmZzdzUkxVLW9BYjVnR0ZyclBIZGFQa1VJ",
-   "source": "Ifri",
-   "month": "2026-12",
-   "date": "2026-12-19",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
-  },
-  {
    "title": "Russia and Eurasia - Royal United Services Institute (RUSI)",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmhCRjZwUW1EUFlBM3QtVkhaT2lrMXlVMWNIM0ViLWY4NGJiQ0djNkpFOFdfTGlZOS1kMHpKNTY5c0FrNl9sZEkzcFU4OGZQNDN1cm10bTM4SHVWU1Nlbnc0RXhhTVp3bUFkQnNTZndKem1GM2Y2cG1VYURyM2xkbFRsdUR6NWRtYXFBZTFlYWs",
    "source": "RUSI",
@@ -12938,23 +11241,6 @@
     []
    ],
    "seen": "2026-12-21"
-  },
-  {
-   "title": "Why the World’s Push to Diversify Energy Is a Chance to Rethink U.S. Leadership - Center for a New American Security | CNAS",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHl3Z0t1aDBERmZsOGZ5bTZ2Qkc1MElScVQ4eXlhX01SdE1UdVRGMEdJeTkzNEI3ckY4R3FvVEtJY1NURlFMeWRPMXBERE8yMHRYVjVibWc3SUxYYmVtSklIQnp0dGZNZVh5V2NSenMwR2l4b01ZTXd0eWV3TnJPSzJFWm15S2tQQ2h0azhVVzdvN0hoYWJ0NHpjWm1fT25SNE1yTkhtUG1tM3prZlVibTVyMXdMRVhZNFNVcjNn",
-   "source": "CNAS",
-   "month": "2026-12",
-   "date": "2026-12-07",
-   "basis": "新闻索引",
-   "kind": "think",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30"
   },
   {
    "title": "AI Policy Lab - Center for a New American Security | CNAS",
