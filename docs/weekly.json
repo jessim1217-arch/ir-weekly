@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-30T20:18+08:00",
+ "generatedBeijing": "2026-12-30T23:34+08:00",
  "start": "2026-12-24",
  "end": "2026-12-30",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
-  "think": 39,
-  "news": 1473
+  "think": 44,
+  "news": 1591
  },
  "published": {
   "cn": 0,
   "en": 4,
-  "think": 5,
-  "news": 1350
+  "think": 6,
+  "news": 1468
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -36,9 +36,9 @@
  "zeroOrFailedFeeds": [],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 637,
- "missingTitlesAll": 637,
- "missingAcademicAnalysisAll": 1,
+ "pendingTitles": 514,
+ "missingTitlesAll": 514,
+ "missingAcademicAnalysisAll": 6,
  "topics": {
   "cn": [],
   "en": [
@@ -81,42 +81,42 @@
     2
    ],
    [
+    "大国关系",
+    1
+   ],
+   [
     "外交政策",
     1
    ],
    [
     "国际安全",
-    1
-   ],
-   [
-    "科技治理",
     1
    ]
   ],
   "news": [
    [
     "外交政策",
-    505
+    567
    ],
    [
     "国际安全",
-    434
+    480
    ],
    [
     "冲突与和平",
-    288
+    310
    ],
    [
     "军事议题",
-    88
-   ],
-   [
-    "科技治理",
-    76
+    94
    ],
    [
     "选举政治",
-    76
+    83
+   ],
+   [
+    "科技治理",
+    82
    ]
   ]
  },
@@ -200,16 +200,14 @@
   {
    "group": "think",
    "source": "CSIS",
-   "title": "The United States Attacks Cuba—What’s Next? - CSIS | Center for Strategic and International Studies",
-   "alternate": "美国攻击古巴，接下来会怎样？",
-   "published": "2026-12-28",
-   "indexed": "2026-12-29",
+   "title": "Chips and Minerals: The Limits of U.S.-China Economic Statecraft - CSIS | Center for Strategic and International Studies",
+   "alternate": "芯片与矿产：中美经济治国术的限度",
+   "published": "2026-12-29",
+   "indexed": "2026-12-30",
    "topics": [
-    "外交政策",
-    "国际安全",
-    "冲突与和平"
+    "大国关系"
    ],
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ray16NVp6bzVfTkxwemZVLUthblg3SlZDZUQtdVhzaC1qUVpwcVZhYnBZSEF5TnpwdDVZSG5UVk1jWnc3bTNZQlcweWVBengydnVDc2pESVNEbE1NN2FwMjkyN0MzcWJRQVBYN00tVUt1dHlZdnc"
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0s2V2RLWW1vQksxT1gySkxjZzF2ZUxsbXAxbUlRSXlFOE5IRjVQN0Y2dTM4TjFrdTNlaXFLaG5QLTJ3Y0QwS2FqbHY4TDVTSWtDWHYwWTBxNFdYY01IZlpSSmpnbTFOdUdpTHozczFLU3k2dWdFZnM0dkZFVVZWOGVSd1VwSVQ4M1EtSA"
   },
   {
    "group": "think",
@@ -277,80 +275,84 @@
   },
   {
    "group": "news",
-   "source": "The New York Times",
-   "title": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-   "alternate": "势单力薄且火力处于劣势，古巴在美国打击后几乎无力反击",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
-   "topics": [
-    "国际安全",
-    "外交政策",
-    "冲突与和平",
-    "军事议题"
-   ],
-   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html"
-  },
-  {
-   "group": "news",
    "source": "中国新闻网",
-   "title": "巴基斯坦航天员齐尚·阿里：从太空归来，向孩子们讲述梦想",
-   "alternate": "Pakistani astronaut Zeeshan Ali: Back from space, telling children about dreams",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
+   "title": "美国AI公司Anthropic遭全球开发者社区抵制",
+   "alternate": "U.S. AI company Anthropic faces a boycott by the global developer community",
+   "published": "2026-12-30",
+   "indexed": "2026-12-30",
    "topics": [
     "科技治理"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756909.shtml"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml"
   },
   {
    "group": "news",
-   "source": "人民网",
-   "title": "认知工作室 | 中国端稳能源饭碗，给世界的是贡献，不是威胁",
-   "alternate": "Cognition Studio | China secures its energy supply, making a contribution to the world, not posing a threat",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
+   "source": "BBC",
+   "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "alternate": "中国和俄罗斯在联合国紧急会议上强烈批评美国后，美国为其对古巴的攻击辩护",
+   "published": "2026-12-30",
+   "indexed": "2026-12-30",
    "topics": [
-    "经济安全",
-    "气候与环境"
+    "国际安全",
+    "国际组织",
+    "外交政策",
+    "国际法"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1229/c1002-40860027.html"
-  },
-  {
-   "group": "news",
-   "source": "新华网",
-   "title": "年终报道丨亚太在风浪中凝聚确定性力量",
-   "alternate": "Year-end Report | Asia-Pacific builds forces of certainty amid turbulence",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
-   "topics": [
-    "外交政策"
-   ],
-   "url": "https://www.news.cn/world/20261229/48003b9e23504227b6fdd436040e5463/c.html"
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
   },
   {
    "group": "news",
    "source": "The Guardian",
-   "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-   "alternate": "分裂与回避：美国盟友对古巴遭袭的回应再次未能通过可信度考验",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
+   "title": "US isolated as UN security council members condemn attack on Cuba",
+   "alternate": "联合国安理会成员谴责对古巴的攻击，美国陷入孤立",
+   "published": "2026-12-30",
+   "indexed": "2026-12-30",
    "topics": [
     "国际安全",
-    "外交政策"
+    "国际组织",
+    "外交政策",
+    "国际法"
    ],
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis"
+   "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
   },
   {
    "group": "news",
    "source": "DW",
-   "title": "Hasina's failed return poses a dilemma for India",
-   "alternate": "哈西娜返国失败使印度陷入两难",
-   "published": "2026-12-29",
-   "indexed": "2026-12-29",
+   "title": "By attacking Cuba, what is Trump trying to achieve?",
+   "alternate": "特朗普攻击古巴究竟想实现什么目的？",
+   "published": "2026-12-30",
+   "indexed": "2026-12-30",
    "topics": [
+    "国际安全",
     "外交政策"
    ],
-   "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937"
+   "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "alternate": "援助组织称，今年有逾5700人试图前往西班牙时死亡",
+   "published": "2026-12-30",
+   "indexed": "2026-12-30",
+   "topics": [
+    "移民与难民"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
+   "alternate": "British and French Permanent Representatives to the United Nations: We Do Not Support U.S. Military Action Against Cuba",
+   "published": "2026-12-30",
+   "indexed": "2026-12-30",
+   "topics": [
+    "国际安全",
+    "国际组织",
+    "外交政策"
+   ],
+   "url": "https://www.thepaper.cn/newsDetail_forward_34812017"
   }
  ],
  "books": {
