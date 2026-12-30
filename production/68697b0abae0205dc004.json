@@ -1,0 +1,71 @@
+{
+  "batch": "68697b0abae0205dc004",
+  "records": [
+    {
+      "id": "f8cdd14483d810e159c8",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63354",
+      "date": "2026-09-07",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "欧盟移民治理：法律、政治与“正式的非正式性”的形成",
+      "summary": "本书从制度主义和建构主义出发，追溯欧盟正规与非正规移民治理的演变，分析传统指令、条例与非正式政策工具的关系。作者指出，治理日益依赖非正式安排，其程序保障和透明度不足，可能削弱欧盟关于人权、国际法与民主治理的条约承诺。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "03aafe5652fabd39cc61",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112245958/html",
+      "date": "2026-06-01",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "人工智能伦理与治理：历史、文化与监管视角",
+      "summary": "本书通过七篇论文讨论人工智能的历史、流行文化中的技术伦理、监管政治与科技企业的市场权力。作者以秩序自由主义为参照，对照美国加利福尼亚州与欧盟的人工智能规则，讨论为什么需要强化监管以及反垄断干预的伦理和经济根据。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "82328bda1faa3e0f848b",
+      "status": "excluded"
+    },
+    {
+      "id": "b486f90071d11e682154",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/the-political-army/9780231219785/",
+      "date": "2025-03-11",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国家安全",
+        "国际关系史"
+      ],
+      "translation": "政治化的军队：美国军方如何学会管理媒体与公众舆论",
+      "summary": "本书考察美国陆军与媒体、民选政府及公众之间关系的历史变化。作者依据军政档案及对记者、公共事务人员和军方人士的访谈，分析新闻关系逐步制度化如何改变军队的政治影响，并讨论这种变化对民主监督及文武关系的含义。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "80e27d06100f52e55ec1",
+      "status": "unavailable"
+    },
+    {
+      "id": "17cfa68f373324f85842",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300281163/the-rivalry-peril/",
+      "date": "2025-01-28",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全",
+        "政治学"
+      ],
+      "translation": "竞争的危险：大国竞争如何威胁和平并削弱民主",
+      "summary": "两位作者审视美国以对华大国竞争为主轴的国内与外交政策，认为持续竞争的代价被低估，包括经济不平等、排外情绪和民主多元主义受损。他们讨论地缘政治对抗如何挤压气候变化等全球议题的合作空间，并主张以更具民主问责性的外交缓和紧张。",
+      "basis": "出版社书介"
+    }
+  ]
+}
