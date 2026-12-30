@@ -2,6 +2,372 @@
  "papers": [],
  "items": [
   {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml",
+   "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "央视网",
+   "url": "https://news.cctv.com/2026/12/31/ARTIIWwMNQSL2ua3YdnicIzs261231.shtml",
+   "title": "古巴国家主席：古巴无人机从未对美国造成威胁",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+   "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+   "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393",
+   "title": "Emirati business women hit new record in 2026 ― despite gender bias",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote",
+   "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous",
+   "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows",
+   "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange",
+   "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34818811",
+   "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [
+     "国际组织"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34818421",
+   "title": "金正恩：2027年要更加重视发展同中国的关系",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34818418",
+   "title": "普京：俄方寻求持久、全面、和平解决乌克兰问题",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp",
+   "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv",
+   "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ",
+   "title": "Markets in 2026: Bombs, bonds and bots",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+   "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+   "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
    "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
@@ -2100,6 +2466,1049 @@
   },
   {
    "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
+   "title": "乌官员称乌俄预计1月7日再交换被俘人员",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757532.shtml",
+   "title": "厄尔尼诺致菲律宾农业损失逾110亿比索",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757612.shtml",
+   "title": "日本有识之士：必须正视侵略历史 警惕重蹈战争覆辙",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757611.shtml",
+   "title": "2026中国热词刷屏海外社媒 外国人从“走近中国”到“带走中国”",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757497.shtml",
+   "title": "马航明年元旦起禁带逾100瓦时充电宝登机",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757508.shtml",
+   "title": "谁架空了韩国股市",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "中国新闻网",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757507.shtml",
+   "title": "法国老牌百货经营170年后关门",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "人民网",
+   "url": "https://world.people.com.cn/n1/2026/1230/c1002-40860387.html",
+   "title": "茶香伴歌声！外国友人驻足琼中茶山合…",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "栏目目录",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+   "title": "Resident investigated after eight killed in German building collapse",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+   "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo",
+   "title": "Corsican crime figure shot dead in French Riviera",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+   "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+   "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+   "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/india-s-astrologers-losing-customers-to-ai-apps/a-80321191",
+   "title": "India's astrologers losing customers to AI apps",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
+   "title": "African states condemn US strikes on Cuba",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "DW",
+   "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484",
+   "title": "Pakistan's music finds listeners beyond political borders",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah",
+   "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
+   "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen",
+   "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why",
+   "title": "Which countries support US aggression towards Cuba, and why?",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/ben-gvir-appointment-head-of-knesset-child-rights-body-draws-criticism",
+   "title": "Ben-Gvir’s appointment as head of Knesset child rights body draws criticism",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims",
+   "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/how-2027-will-be-year-of-the-machines-with-fewer-jobs-for-brits-report",
+   "title": "How 2027 will be ‘year of the machines’ with fewer jobs for Brits: Report",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate",
+   "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+   "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10V0F2dlh3U1gySjNfVGVEYTl2b0dadEtrMHJpOTNSalpUdk5oTjVpVURZQTJ2dDhYZjRkVE1lZFNrU2l2VTVxa0hRWWJJdzhjR25MZ1VGNV90Q1pZNkRZT3A3Tmstb3VjQVBwYnNSdU5iMlk",
+   "title": "英法常驻联合国代表：不支持美国对古巴发动军事打击",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "国际组织",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xRERfN0hvc1dIWnYyR0tlNFB2NElXUFRmYmIzZ2M5STdXeVVoVGkwNVhHTzRCeUVrMGNmTDRfYVdLeTFPTTJNSVVSTkpVT0dWaUh3Y3pQc3JjX2ZzNUxUb3Vyak1NMWdyZDBmazI1UTh1dw",
+   "title": "腾势李慧谈U9与腾势Z定位差异：“大哥跑直线，我干弯道”",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DU3lNbURzRTlWOFVma1JZa282cTZreGZaMEZDMFZyd3JTczJUTVZ1MDdrako4N0Y2NmlVRnRXMFBzWlJldG9DZVJxUk5ldnlRZ0p0bFE0VUJxOGxWMk4wM0U2dHFpZWVJQzVWM0p2cXI",
+   "title": "炸弹未落，钱包先知：神秘账户如何伏击古巴空袭",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34818258",
+   "title": "俄美商定明年1月举行新一轮乌克兰问题谈判",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34817972",
+   "title": "特朗普称与普京就乌克兰问题通电话",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "澎湃新闻",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34817655",
+   "title": "玉渊谭天丨美国卡住算力，就能锁定AI的胜负吗？",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "全球速报",
+   "kind": "news",
+   "tags": [
+    [
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4",
+   "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG92aWVoWXFDZmtMdncxcUxmaWI5NjZaRDVCeUVQS0dtYWozcDRCb2ZsRmhySWdsUzNENWo1ZHA2Z2ZtX3FhX1hLTGFLbTk1Vk5lY1NKSEc0cWFBQl9feU04RlE3Uk9fZ2ZRQ3ZRZ284OXRPWEZra1V2QkF5Qksyc1FobkJyeEhmbnh5bGgyWHhfc1FnZEVySXdtMk9idkFfRE80THV2c0lqMHRCXzFhSHBXLTNIcFM2N2hTc0ktQnp1NGc2OUpEemxYT0o",
+   "title": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlFFMS0yNkFSdTZBMWk2VFh6d2NvbDd4Wk5zXzdxRzh3SVFUTkJkdm96TGJFUzZsN1d1YjN4eUxBbnplQXFoZlNRa0FkaWtnVjNNNS1RRHJIbTZzXzFyN2NKNE40VlROT1gyWHBXbXdiLWdTRm1xTjkzRDdWYkpHNUlPMzVjLU4yb0pRTnVsQUlEZzlXVjRyNlNvZUk3SHFEbEdORlI1QQ",
+   "title": "Banksy, anonymous no more, carries on with his cheeky street art",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczh2NGhRaURuMThrQzkwWThaTU50Qjc4eGwxR1BZeEotSDFSTUVBLXBIMWZxUlF6ajJzdmRHV2JjY3F6NGVxOFBpZzdZRmJmZ1ZOVS1JRXpvVm9GUmhEc2ZaU3prQkxYVXM1UXlLd1hhSHpiUGthX0FxMjRFb1FKVjQ4OGo2bzkyOFRIdEFpUjJZRXk4cVNaWVh0Yng0UWxubFFfYXdiZHgzclYtWUE",
+   "title": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObE1uV0pQX3JkWERfUC1FQ3l6RXQwTk9WOGZXM2U3OXNtdEdjMkdoLVZ2cXo0Y1ZCMWxQcUw2LXdPb1BUYVh1XzlYREJWa0xsOWtYckxhV0dWWVBYOVNGam9SNXVnV2w3OEk3U0U1ekJZeDFCOEo2Q1h1YW5jV2ZYbVdyUERNMTRSemNpM2VQY29GNjZZdjFSRWRaOXlkaWUxM0RpMDhiM2lqQVN3OEJKbA",
+   "title": "Israel to advance settlement expansion plans in the occupied West Bank",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPanluZFhKcFF1WU5QRXQtNWJWV2lKeXVsRlhLcTZFQXVfUm1lUEhmdkZpZ2NERmFfalMzYTgwWEExTndKWW1mY2RIQ2tTRXVUR2E2cHlyXy1xOFBUWTRwS0czeEZyaElOZVhHWVRpc005algySHV4VkFNdmkwenNRWFcyX1dfTVhaTWhKUDBTYTd4dXVvVkR4YnhB",
+   "title": "UN experts condemn US military strikes on Cuba",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms",
+   "title": "Iranian scientist was assassinated by Israel, Tasnim news agency reports",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C",
+   "title": "Pope Leo calls for 'sincere and constructive' US-Cuba talks after airstrikes",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz",
+   "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "金融与投资",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0pJMGFOd1Nld0F1SXJBb01tQ2NkOE1ZMkM3WnFwZXBDU1BobW9QUmRfWGZwOGE2NkRqWXZka1NMS3lycDBZeE5JU1Z6SmVleU1XcUtXcXBoTWdWMEs4WXY1Y2U4VzJoOTdxNlVncU9JNXMtU2d6X0RvSHBSWmpVcDE2YVFwMmxvandXRmdzQU5FM2J4cGxUY2Zzd21pWVozZEF3NC1pM1MyV1dSaHhnYW1kRVJMc0No",
+   "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4",
+   "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw",
+   "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF",
+   "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA",
+   "title": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw",
+   "title": "Indonesia says it does not re-export Nvidia chips",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw",
+   "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Associated Press",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E",
+   "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Associated Press",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2thcmVLNmwtZTRPTTFzWFhEYlc3OWpNdjZSMVUweC1oYUJNM3FlaW83UmsyWWVjOXk4YzNlODhNTzVNdUZBSFdEUnozbFgwcTVXX3dPWW4xdmdlOTNtRUh2NU8zVWk3M1ExUThWcjdlS1BKdHpzcHIyRzhiT3FmUDJHeS1YNl83a1JYMmNMbXJWSF9aejJTYTBzcC0yYk9iTHBfaE9fQ2ZXS2M",
+   "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+   "title": "Award-Winning Australian Writer Denies Using A.I.",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
+   "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/rio-de-janeiro-school-turns-trauma-hope-winning-139261169",
+   "title": "A Rio de Janeiro school turns trauma into hope, winning a World’s Best School award",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pop-star-rain-faces-calls-cancel-planned-new-139257291",
+   "title": "K-pop star Rain faces calls to cancel planned New Year performance in Myanmar",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/nigeria-police-launch-manhunt-afrobeats-star-after-3-139257029",
+   "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+   "title": "German police seek man over explosion at building collapse that killed 8",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+   "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
+   "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "WIRED",
+   "url": "https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/",
+   "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "公开订阅",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1FyblR5ZWhGMDhsN09IMk5lWUZzeTRJZUFpNVlZN21ZT05aS3hrN0pZN25Fa0RaemhTWHVvY0xUM0lLUjV0amNNMkViS3l6bGtwWHZmMjVDSmU3SlBMUnBYRjA0RDNLclJqVy15c1hDRjZ6bm42OW4xSjFkVnpfSXlJODFXR2ktS3ZKVdIBkgFBVV95cUxNSzllZU9DcG1uRlFWQmk4eFNReklTSkstcjNLTWE1MUdDcFdzTWxicV9kemFwSGNwZWQtbWhOVXZDOVZ4RnlEck96bGZXMllmSWpseUF6Mm4yZ1ZwbG9tSEx3aWl1ZjYwSklxUGxXMmVMeDc4V0hJMHdSeGo5N08zNW9KYnJwRHhWSUZVRWdqVGNldw",
+   "title": "Here are the climate highs and lows of 2026",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [
+     "气候与环境"
+    ],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOTlkUEdTRkVkYkM3c3I3ZXBKVVBTUVU5bVhrdXV2U0swcUtEajlwZGhYV0RFaTN1Rnk4eHF3c2NMOUlaV1lGcEtmbGVoYTFpTEV3UEdVc0ppZjhoQmpFZmtNVzNrVTR3WW5DMGNGQzJvdTVSOGFfZnFVdzZXdmVQVGhsWUlUcU5vS3NHSW9OSGJHSmh6TVFOdnl6bnktV2FYblHSAacBQVVfeXFMUDd1N2h6cVVIVlBtT19ybEp4UVppYV9lZEU4RUo2ZFpmU1NrcUZxYUpjTW1mbTRiMEJpYzRWNmRFOEhGeE9sRmhGN0ZpV2xpWjYwU081eVpZa3hfLWcyY3dtMkZxaTE0UzlfVVJWaThsVEl4THpiRFF5UkFwaWluOGx2My1iMXNKODlnaFZOTmF0dkRyOHFyZ2dad3ZWV3ROdXYyWVNtR2c",
+   "title": "Job titles of the future: Neural implant trainer",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXAySTc0S05EN2h6dWRHVUFLeFJLZWFpak5PZkNQc2NtMmpKZ3JtRnhpX0tSN0haUHRkNXdzX2JHSS15cU1idG9OdlNaN08tT1FqQUE1Qm9uWnZwN1I0VXhNR1ZQYThPanhvZ05RZU1QT3NkVWtPNXNqTGljdkdUbk9TRGlKRG4ybll2X3dsSVlRMktxdy15ZG82ZHpnQjFGMUhTbi1rUDhwbTI2a3JEbUdYa0FWQQ",
+   "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+   "month": "2026-12",
+   "date": "2026-12-30",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "中国新闻网",
    "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756341.shtml",
    "title": "普京：俄导弹因技术故障侵入芬兰领空",
    "month": "2026-12",
@@ -3690,6 +5099,51 @@
     []
    ],
    "seen": "2026-12-30"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Fc0Y0VXFtWGNMRDlfYkNYVXF3NHJ5TnZ6M2xxN3JkQU9sdHZzTzlJanRPZTNMS2lJYkIyZWxTOWp4bXh0UUlfbXl2UE9PNS1WdlV2YnJWZFd0UGl3Qlg0a0FWOWUtZGROS3NkSnh1RTZ0dlk",
+   "title": "特朗普穷兵黩武，欧洲今年连交三份“双标答卷”，就这？",
+   "month": "2026-12",
+   "date": "2026-12-29",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTE9HejhYVF9nTUpsdmlOcEE0ZkhOTVRQTkxadXdWNC1BV3h4eUsydlpNNnItQ1dKOVdQaVFFRXE3emJQV1IxN0JWNFJPdlFvb1QydUlwSEJtZGNqYWtjOUZ0d0Q3cFAteUpFaWpkbWVoOEE",
+   "title": "韩国济州航空两周年：致179人死亡，官方仍无定论",
+   "month": "2026-12",
+   "date": "2026-12-29",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
+  },
+  {
+   "source": "观察者网",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WVTRYLXJPN1VZWmczN0FVeXFzdXk1T3pqSGNId04xRmR1a1BiZXVHTHBTSkJURFNUdENlVzh4Q3hPSGFHTUdOZXBVUWxYZGJKZXNhcTRtZWxoaU9oZ2VqMnlLMVEyLW1NWGc",
+   "title": "杨青：数字人民币难以消除“三元悖论”，但能让资本流动管理更精准",
+   "month": "2026-12",
+   "date": "2026-12-29",
+   "basis": "新闻索引",
+   "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2026-12-31"
   },
   {
    "source": "Al Jazeera",
