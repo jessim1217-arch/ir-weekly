@@ -1,0 +1,242 @@
+{
+  "batch": "c491dc90b0ea4bfbad84",
+  "records": [
+    {
+      "id": "cc1a05a8dcad9c2ce492",
+      "translation": "West Window | How can China's ice and snow economy warm the world?",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "66bb633b39f7a9f58190",
+      "translation": "Foreign Experts' Observations | Hainan's coconuts and coffee: from local specialties to global brands",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "fd359e619ef2c3acb3f2",
+      "translation": "Pakistani astronaut Muhammad Zeeshan Ali: Write down your dreams, and one day they will come true",
+      "topics": []
+    },
+    {
+      "id": "23a1584b0f0fc95ed998",
+      "translation": "2026 'Great Banyan Tree' training camp to enhance the abilities of young local Chinese-language teachers in China and ASEAN held in Bangkok",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "33775333e5422dc1d9dd",
+      "translation": "A Taste of Hainan | A pot of coconut chicken reveals Wenchang's tropical agriculture",
+      "topics": []
+    },
+    {
+      "id": "30f590891431a516d647",
+      "translation": "'Never set limits on your dreams!'",
+      "topics": []
+    },
+    {
+      "id": "769e59e83512e1054f3c",
+      "translation": "Cognition Studio | Where does competitiveness come from? Responding to the 'countercurrent of protectionism' with open cooperation",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "2deefd499be96971e714",
+      "translation": "Cognition Studio | Cartoon commentary: 'Tightening exports'",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "fe37e19b5cea1b9eb305",
+      "translation": "2026 Climate Change Green Book released in Beijing",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "9ee9e60680bf541494d2",
+      "translation": "China-Pakistan co-produced documentary 'The Road to Development—Ironclad Friendship' begins airing in Pakistan",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3ba5194675931c85d3c4",
+      "translation": "International Observation: Connecting the Lancang-Mekong region, weaving the next network",
+      "topics": [
+        "区域一体化",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "537e0a53f22face7775c",
+      "translation": "War, livelihoods and partisan strife: US hegemony disrupts the world and rebounds on itself",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "dee464635f672bd60fc2",
+      "translation": "Portuguese media: The United States' methods of foreign military intervention follow the same pattern",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "56fde21c3d3de885572d",
+      "translation": "Year-end report | Xinhua selects the top ten international news stories of 2026",
+      "topics": []
+    },
+    {
+      "id": "708c90af4041a7c532d7",
+      "translation": "Close-up: The General Secretary's 2026 | Holding the world in mind, walking together along the great path",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "77a556c782a0cacfb20a",
+      "translation": "Foreign Ministry: China urges the United States to face up to the strong calls of the international community",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1c8c63406969d0518aa2",
+      "translation": "In-depth | Experts analyze US military strikes on Cuba",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "9aa921b28de2af62cd22",
+      "translation": "International community condemns US strikes on Cuba",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "143473da3af9175a046b",
+      "translation": "Trump says Rubio is holding talks with Cuba",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "994ecf6d2750631921f5",
+      "translation": "Kim Jong Un: North Korea will continue to fully support Russia politically and militarily",
+      "topics": [
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "7664d33484aec7473069",
+      "translation": "North Korea's toughest stance toward the United States remains unchanged",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8de0dca0a24daf438cb2",
+      "translation": "Iran's Revolutionary Guard says two oil tankers exploded and caught fire in the Strait of Hormuz",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d4cdce59fa468deab84a",
+      "translation": "韩国今年预计将首次在70年内实现零境外收养",
+      "topics": []
+    },
+    {
+      "id": "ca3b4bb861432cfa53b0",
+      "translation": "澳大利亚获奖作家遭人工智能使用指控，杂志因此撤下其作品",
+      "topics": [
+        "科技治理"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "中国东盟教师培训",
+      "summary": "二零二六年中国东盟本土青年中文教师能力提升训练营在泰国曼谷举行。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "23a1584b0f0fc95ed998"
+      ]
+    },
+    {
+      "name": "中国气候变化研究",
+      "summary": "二零二六年气候变化绿皮书在北京正式发布，议题涉及气候变化及相关风险。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "fe37e19b5cea1b9eb305"
+      ]
+    },
+    {
+      "name": "中巴合拍纪录片播出",
+      "summary": "中国与巴基斯坦合作制作的纪录片《发展之路—铁杆情谊》在巴基斯坦开始播出。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "9ee9e60680bf541494d2"
+      ]
+    },
+    {
+      "name": "古巴局势与外交回应",
+      "summary": "国际社会谴责美国对古巴的军事行动，中方敦促美方回应国际呼声，特朗普称鲁比奥正与古巴方面会谈。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "77a556c782a0cacfb20a",
+        "1c8c63406969d0518aa2",
+        "9aa921b28de2af62cd22",
+        "143473da3af9175a046b"
+      ]
+    },
+    {
+      "name": "朝鲜对俄及对美政策",
+      "summary": "金正恩表示将继续在政治和军事上全力支持俄罗斯，并称朝鲜对美国的强硬立场没有改变。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "994ecf6d2750631921f5",
+        "7664d33484aec7473069"
+      ]
+    },
+    {
+      "name": "霍尔木兹海峡航运安全",
+      "summary": "伊朗革命卫队声称霍尔木兹海峡发生涉及两艘油轮的安全事件，相关说法有待进一步核实。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "8de0dca0a24daf438cb2"
+      ]
+    }
+  ]
+}
