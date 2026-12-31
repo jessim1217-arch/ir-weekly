@@ -1,0 +1,209 @@
+{
+  "batch": "efe3291a5b2a00a7c7c5",
+  "records": [
+    {
+      "id": "d055aefb3ccc852b348c",
+      "translation": "教宗良十四世的梵蒂冈住所迎来一只名叫马克斯的6个月大松狮犬",
+      "topics": []
+    },
+    {
+      "id": "07d335fe97980a0de218",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ba983721895f6b01bc04",
+      "translation": "美国特使称叙利亚与以色列下一轮谈判尚无日期，并推动建设性对话",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "562a8dafc9f8cdf1c5ae",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "053e52df99540a81fd5d",
+      "translation": "美国与古巴外交官就空袭在联合国交锋",
+      "topics": [
+        "全球治理",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8edbbc2953567d7ea933",
+      "translation": "美国国家航空航天局一项气候变化计划在特朗普任内蓬勃发展，也将有助于情报活动",
+      "topics": [
+        "科技治理",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "12e853e7c022aaf9a5ed",
+      "translation": "Ukrainian officials say Ukraine and Russia are expected to exchange prisoners again on January 7",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "9ff2d097aa5f64d5b8c1",
+      "translation": "El Niño causes more than 11 billion pesos in agricultural losses in the Philippines",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "26aac8e82826fa39d8f5",
+      "translation": "Japanese intellectuals: Japan must face its history of aggression and guard against repeating the mistakes of war",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "4070bb525fb6204a1b77",
+      "translation": "Chinese buzzwords of 2026 sweep overseas social media as foreigners go from 'getting closer to China' to 'taking China with them'",
+      "topics": []
+    },
+    {
+      "id": "7f31bfb529edf3cfb2a2",
+      "translation": "Malaysia Airlines to ban power banks exceeding 100 watt-hours on board from New Year's Day",
+      "topics": []
+    },
+    {
+      "id": "0a511f990af12dd1975d",
+      "translation": "Who Is Hollowing Out South Korea's Stock Market?",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "29e6277d7e750ce2fcac",
+      "translation": "Long-established French department store closes after 170 years",
+      "topics": []
+    },
+    {
+      "id": "3bee2a6cf531164e1cc4",
+      "topics": []
+    },
+    {
+      "id": "656013b0fbc8aaa10dbe",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1b27509b7eefdae4171d",
+      "translation": "Meta人工智能负责人为泄露录音中使用侮辱性词语并称人类“愚蠢”道歉",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "891941736925872ca47c",
+      "topics": []
+    },
+    {
+      "id": "9788dfed35a13d56563b",
+      "translation": "在尼日利亚空难中幸存的副驾驶在医院去世",
+      "topics": []
+    },
+    {
+      "id": "1ae5f5a5aa63c97edfbc",
+      "topics": []
+    },
+    {
+      "id": "21fd844bc4cba488b323",
+      "translation": "尽管首映礼取消，新版《沙丘》电影仍将在中国上映",
+      "topics": []
+    },
+    {
+      "id": "5f35d742d51413e40bd2",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "1b7d28c3953b73f4694a",
+      "translation": "教宗良十四世敦促美国与古巴在哈瓦那遭袭后开启“真诚对话”",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "1630b0d122f28a56ece4",
+      "translation": "以色列阿拉伯裔议员就贝塔耶路撒冷队比赛中的种族主义口号向国际足联投诉",
+      "topics": []
+    },
+    {
+      "id": "9be96968d32e7aec6e6a",
+      "translation": "印度占星师的客户正在流向人工智能应用",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "俄乌交换被俘人员安排",
+      "summary": "乌克兰官员称俄乌预计将在1月7日再次交换被俘人员，相关安排仍以当事方表态为准。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "12e853e7c022aaf9a5ed"
+      ]
+    },
+    {
+      "name": "叙以谈判时间未定",
+      "summary": "美国特使称叙利亚和以色列下一轮谈判尚未确定日期，并希望推动建设性对话。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "ba983721895f6b01bc04"
+      ]
+    },
+    {
+      "name": "美古在联合国交锋",
+      "summary": "美国与古巴外交官在联合国围绕美方对古巴的军事行动展开交锋。",
+      "topics": [
+        "全球治理",
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "053e52df99540a81fd5d"
+      ]
+    },
+    {
+      "name": "菲律宾农业受厄尔尼诺影响",
+      "summary": "报道指出，厄尔尼诺现象已使菲律宾农业蒙受超过一百一十亿比索的损失。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "9ff2d097aa5f64d5b8c1"
+      ]
+    },
+    {
+      "name": "教宗呼吁美古对话",
+      "summary": "教宗良十四世在美古紧张局势下呼吁双方展开真诚对话，寻求外交途径。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "1b7d28c3953b73f4694a"
+      ]
+    }
+  ]
+}
