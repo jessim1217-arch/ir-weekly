@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-31T20:44+08:00",
+ "generatedBeijing": "2026-12-31T23:44+08:00",
  "start": "2026-12-25",
  "end": "2026-12-31",
  "firstIndexed": {
   "cn": 0,
   "en": 27,
-  "think": 26,
-  "news": 1483
+  "think": 30,
+  "news": 1636
  },
  "published": {
   "cn": 0,
   "en": 0,
-  "think": 4,
-  "news": 1388
+  "think": 5,
+  "news": 1541
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -38,13 +38,21 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 593,
- "missingTitlesAll": 593,
- "missingAcademicAnalysisAll": 0,
+ "pendingTitles": 436,
+ "missingTitlesAll": 436,
+ "missingAcademicAnalysisAll": 4,
  "topics": {
   "cn": [],
   "en": [],
   "think": [
+   [
+    "科技治理",
+    2
+   ],
+   [
+    "前沿科技治理",
+    1
+   ],
    [
     "经济安全",
     1
@@ -60,40 +68,32 @@
    [
     "外交政策",
     1
-   ],
-   [
-    "国际安全",
-    1
-   ],
-   [
-    "冲突与和平",
-    1
    ]
   ],
   "news": [
    [
     "外交政策",
-    582
+    636
    ],
    [
     "国际安全",
-    491
+    520
    ],
    [
     "冲突与和平",
-    338
-   ],
-   [
-    "军事议题",
-    96
+    374
    ],
    [
     "科技治理",
-    88
+    97
+   ],
+   [
+    "军事议题",
+    97
    ],
    [
     "经济安全",
-    74
+    85
    ]
   ]
  },
@@ -176,6 +176,19 @@
   },
   {
    "group": "think",
+   "source": "RAND",
+   "title": "When AI Changes Work: What Happens to Jobs, Pay, and the Federal Budget? - RAND",
+   "alternate": "当人工智能改变工作方式：就业、薪酬和联邦预算会发生什么变化？",
+   "published": "2026-12-30",
+   "indexed": "2026-12-31",
+   "topics": [
+    "科技治理",
+    "前沿科技治理"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vdm5NVnZTRVdZQ1hkUXJOaU8zOGEybk5BN1hvZC1Hc1JNUEZmekt0bkY5MlhJbmZfR0FzdUJCYjJHNnlyQlRLWGVhRE9GU3hNb0JLbWZjRlJTR1N2bHZfZ2FyVDdNZThxU0NOazRR"
+  },
+  {
+   "group": "think",
    "source": "CSIS",
    "title": "Chips and Minerals: The Limits of U.S.-China Economic Statecraft - CSIS | Center for Strategic and International Studies",
    "alternate": "芯片与矿产：中美经济治国术的限度",
@@ -201,18 +214,6 @@
     "国内政治与公共政策"
    ],
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw"
-  },
-  {
-   "group": "think",
-   "source": "RAND",
-   "title": "Higher Doses of Buprenorphine May Be Needed to Address Fentanyl Addiction - RAND",
-   "alternate": "应对芬太尼成瘾可能需要更高剂量的丁丙诺啡",
-   "published": "2026-12-21",
-   "indexed": "2026-12-25",
-   "topics": [
-    "公共卫生"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjBIckpjM1lpVWlOUDJ2MkY2dWJLanpmX0h4MVVHWWM2cHhmVzRlQl9uZ1NmcWt3Qm9Ib3VBN3h2RkdjRVNHcjhRaVVPLXBhdDVoOTREUmcxZnJ6dU04YXNxVXdtY1ltRHA3Zy1hQXFaUHFsaFlqX2lxV1BHUGRlYVE5clp0c2NWSUlhLXdfbFZjZFlYWm5NaDRZcUFYaEV3LTVYRWE3SENiQQ"
   },
   {
    "group": "think",
@@ -257,35 +258,22 @@
   {
    "group": "news",
    "source": "中国新闻网",
-   "title": "美总统特朗普称其与俄总统普京进行通话 讨论俄乌战事",
-   "alternate": "US President Trump says he spoke with Russian President Putin about the Russia-Ukraine war",
+   "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
+   "alternate": "Putin and Trump speak by phone for 40 minutes, discussing the Russia-Ukraine situation, Cuba and other issues",
    "published": "2026-12-31",
    "indexed": "2026-12-31",
    "topics": [
     "外交政策",
+    "大国关系",
     "冲突与和平"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757621.shtml"
-  },
-  {
-   "group": "news",
-   "source": "央视网",
-   "title": "古巴国家主席：古巴无人机从未对美国造成威胁",
-   "alternate": "Cuban president: Cuban drones have never posed a threat to the United States",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "国际安全",
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://news.cctv.com/2026/12/31/ARTIIWwMNQSL2ua3YdnicIzs261231.shtml"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-   "alternate": "古巴总统迪亚斯-卡内尔称古巴“不会向帝国屈膝”",
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "alternate": "乌克兰与俄罗斯之间第二次为期48小时的停火生效",
    "published": "2026-12-31",
    "indexed": "2026-12-31",
    "topics": [
@@ -293,47 +281,56 @@
     "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+   "alternate": "“聚焦家庭是有意为之”：或将左右古巴危机走向的卡斯特罗家族成员",
+   "published": "2026-12-31",
+   "indexed": "2026-12-31",
+   "topics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out"
   },
   {
    "group": "news",
    "source": "Al Jazeera",
-   "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-   "alternate": "西班牙国王提名右翼领导人参加议会首相选举",
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "alternate": "巴勒斯坦裔公民遭袭后，以色列总统谴责种族主义",
    "published": "2026-12-31",
    "indexed": "2026-12-31",
    "topics": [
-    "选举政治"
+    "国际安全"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote"
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国外交，正在走出一条前人没有走过的路",
+   "alternate": "Chinese diplomacy is forging a path no one has taken before",
+   "published": "2026-12-31",
+   "indexed": "2026-12-31",
+   "topics": [
+    "外交政策"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CV1ZQWEFzVFEyTG1wSzBFS01aUk4tQ1RHMXAySFB3MGdjeE5pOUhNMnA2Y1FPblFYMm9sQ3N3eVBscXZZd0pScWJaTEptZlQ1b01mWndoU1BuSDJWSjFkWURZTmVOUQ"
   },
   {
    "group": "news",
    "source": "澎湃新闻",
-   "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
-   "alternate": "Cuba's Permanent Representative to the United Nations denies any negotiations between Cuba and the United States",
+   "title": "新华社记者初见基辅：人们对轰鸣震天的发电机、防空警报习以为常",
+   "alternate": "A Xinhua reporter's first impressions of Kyiv: People have grown accustomed to roaring generators and air raid sirens",
    "published": "2026-12-31",
    "indexed": "2026-12-31",
    "topics": [
-    "国际安全",
-    "国际组织",
-    "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34818811"
-  },
-  {
-   "group": "news",
-   "source": "Reuters",
-   "title": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says",
-   "alternate": "克里姆林宫称美国正筹划1月举行新一轮俄乌和平谈判",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "外交政策",
-    "冲突与和平"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34820353"
   }
  ],
  "books": {
