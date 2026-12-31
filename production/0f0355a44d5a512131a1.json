@@ -1,0 +1,46 @@
+{
+  "batch": "0f0355a44d5a512131a1",
+  "records": [
+    {
+      "id": "c85484ff295ff615e7c8",
+      "translation": "US Airlines Cannot Avoid Cuban Airspace, and Caribbean Tourism Is Already Feeling the Pressure",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "dfcf6fb6dc9115bde78b",
+      "translation": "Trump's Militarism: Europe Has Submitted Three 'Double-Standard' Responses This Year—Is That All?",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f201ccccf4ad07f03f09",
+      "topics": []
+    },
+    {
+      "id": "2800f1be91cc7c48f932",
+      "translation": "Yang Qing: The Digital Renminbi Is Unlikely to Eliminate the Impossible Trinity, but It Can Make Capital Flow Management More Precise",
+      "topics": [
+        "科技治理",
+        "金融与投资"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "古巴局势影响加勒比旅游业",
+      "summary": "报道指出美国航司难以绕开古巴空域，加勒比旅游业已感受到局势带来的压力。",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "c85484ff295ff615e7c8"
+      ]
+    }
+  ]
+}
