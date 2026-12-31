@@ -13,8 +13,8 @@
   "date": "2026-12-15",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-23"
+  "attempts": 2,
+  "retry": "2027-01-07"
  },
  "10.1515/9783112217856": {
   "doi": "10.1515/9783112217856",
@@ -847,8 +847,8 @@
   "date": "2026-09-15",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-24"
+  "attempts": 2,
+  "retry": "2027-01-07"
  },
  "10.1515/9781503648098": {
   "doi": "10.1515/9781503648098",
@@ -1233,23 +1233,6 @@
   "retry": "2026-12-30",
   "status": "excluded"
  },
- "10.1515/9783111661704": {
-  "doi": "10.1515/9783111661704",
-  "isbn": [
-   "9783111664613",
-   "9783111661704",
-   "9783111663661"
-  ],
-  "source": "De Gruyter",
-  "title": "Reforming Primary Elections: Voters, Campaigns, and the Future of Congressional Politics",
-  "author": "Robert G. Boatright, Richard Barton",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-02-15",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111661704/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9783111444529": {
   "doi": "10.1515/9783111444529",
   "isbn": [
@@ -1265,23 +1248,6 @@
   ],
   "date": "2026-02-15",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111444529/html",
-  "seen": "2026-12-16"
- },
- "10.1515/9783111692647": {
-  "doi": "10.1515/9783111692647",
-  "isbn": [
-   "9783111690834",
-   "9783111692647",
-   "9783111693866"
-  ],
-  "source": "De Gruyter",
-  "title": "Alternatives to War: Presidents’ Foreign Policy Decision-Making and Conflict Management with Iraq and North Korea, 1989-2009",
-  "author": "David J. Lorenzo",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-02-15",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111692647/html",
   "seen": "2026-12-16"
  },
  "10.1515/9783112241288": {
@@ -2568,21 +2534,6 @@
   "retry": "2027-01-06",
   "status": "excluded"
  },
- "10.1515/9780691265575": {
-  "doi": "10.1515/9780691265575",
-  "isbn": [
-   "9780691265575"
-  ],
-  "source": "Princeton University Press",
-  "title": "Translation Multiples: From Global Culture to Postcommunist Democracy",
-  "author": "Kasia Szymanska",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-04-10",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9781503643017": {
   "doi": "10.1515/9781503643017",
   "isbn": [
@@ -2613,7 +2564,9 @@
   ],
   "date": "2025-03-17",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-07"
  },
  "10.1515/9781503642386": {
   "doi": "10.1515/9781503642386",
@@ -2628,7 +2581,9 @@
   ],
   "date": "2025-03-17",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-07"
  },
  "10.1515/9781503642454": {
   "doi": "10.1515/9781503642454",
@@ -2771,21 +2726,6 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111522180/html",
   "seen": "2026-12-16"
  },
- "10.1515/9780691231945": {
-  "doi": "10.1515/9780691231945",
-  "isbn": [
-   "9780691231945"
-  ],
-  "source": "Princeton University Press",
-  "title": "On Truth in Politics: Why Democracy Demands It",
-  "author": "Michael Patrick Lynch",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-01-29",
-  "url": "",
-  "seen": "2026-12-16"
- },
  "10.1515/9781501779213": {
   "doi": "10.1515/9781501779213",
   "isbn": [
@@ -2904,40 +2844,6 @@
   "seen": "2026-12-16",
   "attempts": 1,
   "retry": "2027-01-03"
- },
- "10.1017/9781009739153": {
-  "doi": "10.1017/9781009739153",
-  "isbn": [
-   "9781009739153",
-   "9781009739146",
-   "9781009739160"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Shocks, Democracy, and Rural Unrest",
-  "author": "Jorge Mangonnet, Maria Victoria Murillo",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-15",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009739153/type/element",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009588072": {
-  "doi": "10.1017/9781009588072",
-  "isbn": [
-   "9781009588072",
-   "9781009588041",
-   "9781009588058"
-  ],
-  "source": "Cambridge University Press",
-  "title": "The Fascist Zeitgeist: Authoritarian Legacies and the Iberian Far Right",
-  "author": "Luca Manucci",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-15",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009588072/type/element",
-  "seen": "2026-12-16"
  },
  "10.1017/9781047759281": {
   "doi": "10.1017/9781047759281",
@@ -7637,21 +7543,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009499866/type/book",
   "seen": "2026-12-16"
  },
- "10.1093/9780197908983.001.0001": {
-  "doi": "10.1093/9780197908983.001.0001",
-  "isbn": [
-   "9780197908983"
-  ],
-  "source": "Oxford University Press",
-  "title": "Indian Foreign Policy",
-  "author": "Sumit Ganguly",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-09-04",
-  "url": "https://academic.oup.com/book/63346",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197923214.001.0001": {
   "doi": "10.1093/9780197923214.001.0001",
   "isbn": [
@@ -7666,7 +7557,9 @@
   ],
   "date": "2026-08-28",
   "url": "",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-07"
  },
  "10.1093/9780197862896.001.0001": {
   "doi": "10.1093/9780197862896.001.0001",
@@ -11573,40 +11466,6 @@
   "url": "https://academic.oup.com/book/59235",
   "seen": "2026-12-16"
  },
- "10.7312/kenn20114": {
-  "doi": "10.7312/kenn20114",
-  "isbn": [
-   "9780231566070"
-  ],
-  "source": "Columbia University Press",
-  "title": "Coding Capitalism: Computers and the Remaking of the Postwar US Economy",
-  "author": "Devin Kennedy",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-07-07",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-24"
- },
- "10.7312/alda22096": {
-  "doi": "10.7312/alda22096",
-  "isbn": [
-   "9780231565646"
-  ],
-  "source": "Columbia University Press",
-  "title": "Women in Power: Fighting for Democracy in an Age of Authoritarianism",
-  "author": "Linda Robinson",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-06-23",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-25"
- },
  "10.7312/etem21999": {
   "doi": "10.7312/etem21999",
   "isbn": [
@@ -11810,8 +11669,8 @@
   "date": "2026-01-20",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-27"
+  "attempts": 2,
+  "retry": "2027-01-07"
  },
  "10.4159/9780674302198": {
   "doi": "10.4159/9780674302198",
@@ -11933,23 +11792,6 @@
   "attempts": 1,
   "retry": "2026-12-23",
   "status": "excluded"
- },
- "10.12987/9780300292589": {
-  "doi": "10.12987/9780300292589",
-  "isbn": [
-   "9780300292589"
-  ],
-  "source": "Yale University Press",
-  "title": "We Have Come to Be Destroyed: Growing Up in Cold War Britain",
-  "author": "Laura Tisdall",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-05-05",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-26"
  },
  "10.12987/yale/9780300273977.001.0001": {
   "doi": "10.12987/yale/9780300273977.001.0001",
@@ -26996,7 +26838,9 @@
   ],
   "date": "2026-11-24",
   "url": "https://www.taylorfrancis.com/books/9781042052295",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-07"
  },
  "10.4324/9781032668734": {
   "doi": "10.4324/9781032668734",
@@ -27011,7 +26855,9 @@
   ],
   "date": "2026-11-24",
   "url": "https://www.taylorfrancis.com/books/9781032668734",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-07"
  },
  "10.4324/9781003781974": {
   "doi": "10.4324/9781003781974",
