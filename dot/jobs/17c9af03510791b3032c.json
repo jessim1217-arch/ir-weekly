@@ -1,0 +1,319 @@
+{
+ "batch": "17c9af03510791b3032c",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml",
+   "id": "a7ee9cce45cc6bb03135",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "金正恩：2027年要更加重视发展同中国的关系",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757630.shtml",
+   "id": "368703e5f543942ef406",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美联储会议纪要：几乎所有官员预计未来将继续加息",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757626.shtml",
+   "id": "f6a27f083a425dfda035",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "欧盟《反森林砍伐条例》正式实施",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757624.shtml",
+   "id": "7ee8f98659a9f3110999",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+   "id": "9ff4eda3644c5689ac29",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+   "id": "33a78ee637777882bfd1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+   "id": "1cb6e3dc98d62ca461d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "The 'quiet' Indian films that made a mark in 2026",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
+   "id": "a313bbf200c8c53f0965",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+   "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+   "id": "db7436fa360c86b45140",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+   "id": "b556ffa6921d76df1ffd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+   "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "id": "2c029b1d574a5a4ecea2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+   "id": "fafc062d0e4e470c62fc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens",
+   "id": "bff96f67d2bfab3fea27",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel",
+   "id": "b50279022f87bf2ea7ae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+   "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb",
+   "id": "0f1d6ef8a8cd422c059e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group",
+   "id": "42a9bbed8e5071ea3f03",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
+   "id": "3bf3fc5560432bc993b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Greece to enforce social media ban for under-15s from January 1",
+   "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1",
+   "id": "e99d9de5b512b09148ae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "New Ukraine peace talks possible in January, Kremlin says",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
+   "id": "bba4adf783b32c211f05",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "In Lebanon’s capital, one crisis bleeds into the next",
+   "url": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next",
+   "id": "243e022204fbd03f4364",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+   "id": "3e6eee991341a0a8f4d3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next",
+   "id": "1bac6ee5aa6857e7451b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国外交，正在走出一条前人没有走过的路",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CV1ZQWEFzVFEyTG1wSzBFS01aUk4tQ1RHMXAySFB3MGdjeE5pOUhNMnA2Y1FPblFYMm9sQ3N3eVBscXZZd0pScWJaTEptZlQ1b01mWndoU1BuSDJWSjFkWURZTmVOUQ",
+   "id": "5e81a9646cd2209db8cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "新华社记者初见基辅：人们对轰鸣震天的发电机、防空警报习以为常",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34820353",
+   "id": "8763a085691c2c8a8f34",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2026-12-31T17:46+08:00"
+}

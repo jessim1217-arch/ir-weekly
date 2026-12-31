@@ -1,0 +1,319 @@
+{
+ "batch": "fcd1e4467ac63330ba0b",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "叮咚！2027 心愿卡已送达！全球友人都在期待什么？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757718.shtml",
+   "id": "1a8bb90bcabaa81a2a4c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757731.shtml",
+   "id": "3b3f5bd041ab370055f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄美元首通话讨论乌克兰问题谈判及古巴局势",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757636.shtml",
+   "id": "7fbdb1b9937cfd8f876f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "金正恩发表施政演说：2027年要更加重视发展同中国的关系",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757663.shtml",
+   "id": "6507d8044a04b40bc58c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗最高领袖穆杰塔巴罕见照片密集曝光；特朗普被曝正考虑重启对伊大规模军事打击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757662.shtml",
+   "id": "318f46760d576cc0410c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄国防部：新年期间特别军事行动全线临时停火",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757654.shtml",
+   "id": "a7012f40a7d4d1fc88fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：特朗普召开内阁级会议 讨论是否重启对伊朗空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757652.shtml",
+   "id": "b3fabbdfc48e75b9760d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨亚欧：冲突下寻和平 变局中拓合作",
+   "url": "https://www.news.cn/world/20261231/b654c20cad384e2a92179032a9e9db9b/c.html",
+   "id": "9ed21f82d3f81f8ed613",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄乌双方再次交换被俘人员",
+   "url": "https://www.news.cn/world/20261231/7a452a9ef00b41a6a9f25775db5d35bc/c.html",
+   "id": "03e22a4e0a6f4db23aa0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中俄两国元首互致新年贺电",
+   "url": "https://www.news.cn/world/20261231/868e96383fd147ceadae62c67ac3b79c/c.html",
+   "id": "6f1bd69f4b78a03ce3de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "外交部：中方对美方有关法案强烈不满、坚决反对",
+   "url": "https://www.news.cn/world/20261231/ffbf5bfce0bc4ef5ba72521863d1a590/c.html",
+   "id": "541499c2c7ecadcd800f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：中情局评估发现古巴自制无人机无法抵达美本土",
+   "url": "https://www.news.cn/world/20261231/f909dc67cc99486cb631dae88e79f770/c.html",
+   "id": "4fa22b64f7002d6bfd28",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+   "url": "https://www.news.cn/world/20261231/fead907cde874af4ace531c4a3873ba4/c.html",
+   "id": "dab8c4ac941e60d51908",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华时评｜化解全球经济失衡需携手共答",
+   "url": "https://www.news.cn/world/20261231/15d816c70883475385dddec8a1f47858/c.html",
+   "id": "5c98188a49f8a1cb2fc6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "多点连线丨中东2026——安全困局难解 地缘变局加速",
+   "url": "https://www.news.cn/world/20261231/f47d6feea2cf46808010ece59440d58a/c.html",
+   "id": "dd0ad5e06906f3d4bb12",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "联大通过2027年度联合国常规预算",
+   "url": "https://www.news.cn/world/20261231/4055c9849aeb402a84099fa1413b951d/c.html",
+   "id": "f42ad3c79d7411e7cb6f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "金正恩：2027年要更加重视发展同中国的关系",
+   "url": "https://www.news.cn/world/20261231/02344b4a909e41a298290c9cefc719fa/c.html",
+   "id": "8af8ac198fc33bae1b80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "俄国防部宣布新年期间特别军事行动全线临时停火",
+   "url": "https://www.news.cn/world/20261231/b4a57845f32443e6bf527070a7de56bb/c.html",
+   "id": "ecc1123b8c6944a89a4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "会议纪要显示美联储官员倾向继续加息",
+   "url": "https://www.news.cn/world/20261231/f367310c748248d69d23ec10c4b038aa/c.html",
+   "id": "d7dc93249e3a6ba929fd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "联合国秘书长古特雷斯告别纽约联合国总部",
+   "url": "https://www.news.cn/world/20261231/d39ad815c4d1422181414d0246bf251d/c.html",
+   "id": "4be24be1a00d8bcbe60a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+   "id": "ee2753a48299ffe6e1ff",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+   "id": "ef7cd36e774a82c056fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "id": "38baa55cf1e78cc893c0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+   "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+   "id": "078fd79647382aa7eafa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2026-12-31T17:46+08:00"
+}

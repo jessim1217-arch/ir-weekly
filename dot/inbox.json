@@ -169,6 +169,13 @@
    "deadline": "2026-12-31T14:30+08:00"
   },
   {
+   "batch": "31def04128c6fa1dc141",
+   "category": "report",
+   "count": 10,
+   "file": "dot/jobs/31def04128c6fa1dc141.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
    "batch": "bfb7d8dba694fb7e02a3",
    "category": "academic",
    "count": 6,
@@ -293,9 +300,65 @@
    "count": 6,
    "file": "dot/jobs/b030fc39b18c57034ba1.json",
    "deadline": "2026-12-31T14:30+08:00"
+  },
+  {
+   "batch": "17c9af03510791b3032c",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/17c9af03510791b3032c.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
+   "batch": "0ff39431342c7a5f1401",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/0ff39431342c7a5f1401.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
+   "batch": "012b5b60cc514303ff9a",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/012b5b60cc514303ff9a.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
+   "batch": "fcd1e4467ac63330ba0b",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/fcd1e4467ac63330ba0b.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
+   "batch": "7d02802c107a17a52162",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/7d02802c107a17a52162.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
+   "batch": "7c9cad2ca0b5a9f05c4c",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/7c9cad2ca0b5a9f05c4c.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
+   "batch": "6e95261fe8b0133d3838",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/6e95261fe8b0133d3838.json",
+   "deadline": "2027-01-01T02:30+08:00"
+  },
+  {
+   "batch": "bba0011220836be98f88",
+   "category": "news",
+   "count": 2,
+   "file": "dot/jobs/bba0011220836be98f88.json",
+   "deadline": "2027-01-01T02:30+08:00"
   }
  ],
- "generated": "2026-12-31T04:51+08:00",
+ "generated": "2026-12-31T17:46+08:00",
  "lastReview": {
   "time": "2026-12-30T23:34+08:00",
   "accepted": {

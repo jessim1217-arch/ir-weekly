@@ -1,0 +1,319 @@
+{
+ "batch": "6e95261fe8b0133d3838",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+   "id": "cd297d353f885f84b591",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Cuban Officials Say They Are Digging In for a Fight",
+   "url": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
+   "id": "5e796a350ef1e95e81e8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+   "url": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
+   "id": "5b61a66ae17b58812e2b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Wildfire Was Rare in Highland Scotland. Now It’s Charred, and Scared.",
+   "url": "https://www.nytimes.com/2026/12/31/world/europe/wildfire-climate-change-scotland-cairngorms.html",
+   "id": "12f51e6f28e31a8ad107",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+   "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+   "id": "f1202d053c4304f2ea69",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+   "url": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+   "id": "aa94155fd6ef25b5966c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+   "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+   "id": "a0c488393766d69062ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+   "id": "1e87999ea41b53cdae5f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Australian supermarket chain expects to resume online services",
+   "url": "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
+   "id": "eedb0e6d9b235ea99dfe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Panama’s ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal",
+   "url": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589",
+   "id": "eccc8f6124a98fcf7afb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads",
+   "url": "https://abcnews.com/International/wireStory/gambia-safe-haven-vultures-now-turning-dead-heads-139275620",
+   "id": "d80ce7cc1897aed508bd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "三次太空行走后，国际空间站修好了“空调”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YdERZRlc5QjlRazhvNUFMbUpaYThKeE1rbFBMbWhjNzVrOERERjVROHhwcnlnc1c0cXgySlQ2NTJKZjc3UmtjNlBTb2Y4NjlJWm1Zbi14Q0pUeWdtMGdSOENQUERWRXpoallxR0xESmhmWHc",
+   "id": "fe4605a3d1334bca965f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新闻分析丨AI会产生人类无法掌控的自我意识吗",
+   "url": "https://www.news.cn/world/20261230/fdf3cee2c85a4660b52cea5a96df8934/c.html",
+   "id": "e12392477b13ff847b4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "法媒：法国正考虑在乌克兰领空拦截俄罗斯导弹",
+   "url": "https://www.news.cn/world/20261230/1a37cbba43b34b1994136fd6cfbd2ed5/c.html",
+   "id": "e19a43df06ac9ca71b8f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "那些年，新华社记者镜头下坚韧且浪漫的古巴",
+   "url": "https://www.news.cn/world/20261230/943aeaedf4e344a08eab053fc0439299/c.html",
+   "id": "ff78f3ba1af1995bb09d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨拉美局势风云激荡 中拉关系持续深化",
+   "url": "https://www.news.cn/world/20261230/aa10c16aa25c4435b8cf447763b04558/c.html",
+   "id": "9a4b3426e8656656e591",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "观天下·人物丨西班牙获提名首相费霍和他的“账本政治”",
+   "url": "https://www.news.cn/world/20261230/f0f02c159d444efb86cb77fa2723067f/c.html",
+   "id": "b4dbe74916511d70796e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古美代表激烈交锋 美在安理会遭广泛批评",
+   "url": "https://www.news.cn/world/20261230/860415cdbf2147f8bddeec1d9ecd412d/c.html",
+   "id": "02fc04151bf62696ad4e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "经济热点问答丨美国袭击古巴如何冲击国际能源运输",
+   "url": "https://www.news.cn/world/20261230/c3d4b632bfee44de96bcb972fceeb296/c.html",
+   "id": "5cf4fbfc0fe1a4b372d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "民调：六成美国民众反对美国升级对古巴军事行动",
+   "url": "https://www.news.cn/world/20261230/9125d1f178334997a3890fad99d86c54/c.html",
+   "id": "8b595fa6aab6e56ee6be",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "古巴国家主席：古巴无人机从未对美国造成威胁",
+   "url": "https://www.news.cn/world/20261230/0d9007791c1d443892013a3be5eba7b2/c.html",
+   "id": "0623443fb762306b4635",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国向加沙地带提供新一批紧急人道主义物资援助",
+   "url": "https://www.news.cn/world/20261230/ad362eb61ee54b42b78b5259de8bdf53/c.html",
+   "id": "74f2d396ff8b507aadbf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新闻分析丨塞尔维亚新总统面临三大任务",
+   "url": "https://www.news.cn/world/20261230/2b972501bfd84bab82099bff982e1e7b/c.html",
+   "id": "1eea1507e730ef657da7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗称捣毁4个“与美以有关联的”恐怖组织行动小组",
+   "url": "https://www.news.cn/world/20261230/d432bba397e44fbe8a8c68ab5356c299/c.html",
+   "id": "36d3032c78467c5cf255",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2026-12-31T17:46+08:00"
+}

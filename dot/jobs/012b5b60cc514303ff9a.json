@@ -1,0 +1,319 @@
+{
+ "batch": "012b5b60cc514303ff9a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Uganda to begin pumping crude oil exports in January, president says",
+   "url": "https://abcnews.com/International/wireStory/uganda-begin-pumping-crude-oil-exports-january-president-139268629",
+   "id": "eede087efdaa7dc4347b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Somali pirates hijack a fishing vessel as piracy resurges",
+   "url": "https://abcnews.com/International/wireStory/somali-pirates-hijack-fishing-vessel-piracy-resurges-139267281",
+   "id": "d4552dba2efa697b0930",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Cholera outbreak kills at least 9, infects over 700 in northern Mozambique",
+   "url": "https://abcnews.com/International/wireStory/cholera-outbreak-kills-9-infects-700-northern-mozambique-139266654",
+   "id": "a4d275d940dbc3fd7bcd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Anglo American establishes $100M fund for those affected by Chile toxic spills",
+   "url": "https://abcnews.com/International/wireStory/anglo-american-establishes-100-million-fund-directly-affected-139266479",
+   "id": "05414377e8c0780194f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "MIT_Plaid_Final.pdf",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaU56d1ZSXzN1RmthOWJoN09Wa2VSOHZZRlBpRG83LU9UQ1A1bk1JSnhTSW1mUW5yYjJ5cTVEbERzZmZzdE1nLW5CcTA0U3NnMHBva29UR2pYUFpXQWluT20tTFNXdk40cUZqMmpOWFp5M2thN3VDcmVwWHcxdEJTaTJ1Vm4",
+   "id": "f4d38eb3ac7f9a47b31f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "第40届非盟峰会定档2027年1月末在亚的斯亚贝巴举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757954.shtml",
+   "id": "21c24b48557e3ba4d0e3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757920.shtml",
+   "id": "1cb933ab8dba22174083",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "南非2026：政坛“悬峙”、治安承压与国际角力",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757915.shtml",
+   "id": "fa0aef865170add35d4b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "雅万高铁在圣诞新年假期期间发送外籍旅客逾1.5万人次",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757904.shtml",
+   "id": "1b11d37328dd109940fa",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印尼东爪哇附近海域发生6.8级地震",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757881.shtml",
+   "id": "cd7953c30dd069dcc965",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美出口管制法案损人害己",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757913.shtml",
+   "id": "341d09a6f10638b9203a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "纽约举行抗议活动 反对美政府对古巴滥用武力",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757886.shtml",
+   "id": "28221296a382752bcfe6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "【大使共话“十五五”】马尔代夫驻华大使：中国的经济体量和增速给全球经济带来积极影响",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757729.shtml",
+   "id": "cc908d97d0fcd7347358",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "土耳其一大巴坠崖致23人死亡25人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757833.shtml",
+   "id": "49e6631d86ec910f28e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "日本宫崎县拟设外国人“监视员”？ 民众猛批：赤裸裸的歧视",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757832.shtml",
+   "id": "aa298bd47e90c90fbef7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国民主党拟下周着手阻止政府继续对古巴动武",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757829.shtml",
+   "id": "2ba8788caa502b2232e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2026年法国影院观影人次达1.9亿 创2019年以来新高",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757794.shtml",
+   "id": "b2f408d0bbb81015128b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "中国援莱索托医疗队获当地民众赞誉",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757790.shtml",
+   "id": "cd4b823e71df48185a16",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "阿联酋检方将迪拜航空行凶副驾驶移交法院",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757813.shtml",
+   "id": "222347d378b83880e623",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称已就军事打击古巴致函美国会",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757807.shtml",
+   "id": "3344609168ba3487b238",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "深化澜湄环境合作 共绘绿色发展新篇章",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757736.shtml",
+   "id": "2bf8a10521d03df603b1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印尼爪哇岛南部海域发生6.0级地震",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml",
+   "id": "fc02edf3f78dd85c1f42",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2026国际风云十大瞬间：变局、危机、考验、革新与告别",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757737.shtml",
+   "id": "ed0ebffaa13b4f52b9a7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "国际锐评丨认清日本海外“洗脑”工程的深层图谋",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757723.shtml",
+   "id": "aa51aa32c7610caae6f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2026-12-31T17:46+08:00"
+}

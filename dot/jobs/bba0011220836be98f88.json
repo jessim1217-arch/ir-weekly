@@ -1,0 +1,33 @@
+{
+ "batch": "bba0011220836be98f88",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国的昏招，古巴的危机与转机",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44U1M5dHBzVzYwdmVVMnVJQUE4SWJCQlo0aF8xQnFVMjNQN0c4UzY4R0dnTGx3UnlZRjdCMTJFQkZaY1JSS0c2Y2NURE9fTkR5RVdjakNJdlNVQ0RJRkJtektRZ2tBQW16MF9yUjQzakdVMzA",
+   "id": "3433aa31f4b1a104437c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "朱杰进：人民币跨境支付做加法，数字货币跨境支付另建平台",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0U2tnaXhHRjNxYzVxYlpZV0dJTmVBaFJ5cGxvMkl3NW1qOHFtTkRxWUhUbGRxSFRXdzVqZkxIR3BldWp6MHRaYzNvY2RIX0hxV1YxTG9SMXY3S3plQXFhSUNnY29xLWhkanRndWRDYURqM3dWdWhoQzRB",
+   "id": "32b895daf93dbe91a89c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2026-12-31T17:46+08:00"
+}
