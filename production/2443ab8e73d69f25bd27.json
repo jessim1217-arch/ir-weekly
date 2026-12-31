@@ -1,0 +1,272 @@
+{
+  "batch": "2443ab8e73d69f25bd27",
+  "records": [
+    {
+      "id": "a7d23fc36b879731dcfb",
+      "translation": "Finnish president: Putin apologized after a Russian missile mistakenly entered Finnish airspace; \"this is very rare\"",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "895c210be9e139c8c7cc",
+      "translation": "Welcome to Chinese Restaurants | Diners from various countries: 'Chinese food is the best cuisine'",
+      "topics": []
+    },
+    {
+      "id": "30bf0778deb90592a24e",
+      "translation": "Croatian prime minister praises Chinese enterprises as reliable partners",
+      "topics": [
+        "外交政策",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "8933a12857a659323eac",
+      "translation": "China demonstrates valuable stability and pragmatism",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "95019368eaef42d523f9",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "4f19849ad57ae0f0aea3",
+      "translation": "Springer Nature restores access to research content following cybersecurity incident",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "8b38ae80bdbf9a6c7195",
+      "translation": "CEOs of five major AI companies, including Musk and Zuckerberg, will testify before the US Congress",
+      "topics": [
+        "科技治理",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "7156e818c3e3dcb1bcce",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8fe9f31b76e0e7503830",
+      "translation": "'Don't use military force against Cuba!' People in many countries take to the streets to protest US military action",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0d13b677107c2fb62515",
+      "translation": "SpaceX plans to deploy 605 satellites to build a 'Moonlink' Earth-Moon communications network; Musk comments",
+      "topics": [
+        "科技治理",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "0ca14db49dc15c240869",
+      "translation": "Magnitude 4.9 earthquake strikes Japan's Aomori Prefecture, felt in multiple locations",
+      "topics": []
+    },
+    {
+      "id": "aa1f1dfa49e4dac4ca9d",
+      "translation": "Continued global warming and a super El Niño intensify climate risks",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "04b495bf3ff2b14ef678",
+      "translation": "Kim Jong Un says hardline stance toward the US remains unchanged and strongly condemns US military attack on Cuba",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "11c619c9984426119d60",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f8063b0f2b262180ff9d",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "be388c6db2b6886be721",
+      "translation": "Kim Jong Un: North Korea's toughest stance in response to US hostile policy remains unchanged",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "190a35c9d6ab7b66e89d",
+      "translation": "Japan plans price rises for 4,445 food and beverage products; rising prices spark public dissatisfaction with Takaichi",
+      "topics": []
+    },
+    {
+      "id": "3c0fe8fb8acb75fbe088",
+      "translation": "Trump misses the 'big result', Netanyahu sees a new 'setback', Jensen Huang wins the 'revival round'... a roundup of international figures in 2026",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "b8d5fe3b23af9f848d1e",
+      "translation": "Photo exhibition and promotional event marking the 45th anniversary of the China Yearbook held in Moscow",
+      "topics": []
+    },
+    {
+      "id": "cbd1dee6392792bc9db0",
+      "translation": "Fault strands a high-speed train in France, disrupting passenger rail services",
+      "topics": []
+    },
+    {
+      "id": "ecb8a85cbe29be6e7b0c",
+      "translation": "Kim Jong Un strongly condemns US attack on Cuba: the US has again crossed a red line it should not have crossed",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6ad9f263dcf36d3e9c91",
+      "translation": "KCNA: Ju Chang Il elected as chairman of the Standing Committee of the Supreme People's Assembly of North Korea in a by-election",
+      "topics": []
+    },
+    {
+      "id": "386bb2bdf2c21fe31329",
+      "translation": "Indonesia's Maritime Silk Road Institute holds opening ceremony for the 2027 student cohort",
+      "topics": []
+    },
+    {
+      "id": "f7994029cec60833c5d9",
+      "translation": "Brazilian President Lula speaks by phone with Cuba's president, expressing solidarity with the Cuban people",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "芬俄领空争议",
+      "summary": "芬兰总统表示，俄罗斯总统普京就俄方误入芬兰领空一事道歉，并称这种情况十分罕见。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "a7d23fc36b879731dcfb"
+      ]
+    },
+    {
+      "name": "克罗地亚认可对华合作",
+      "summary": "克罗地亚总理称赞中国企业是可靠的合作伙伴，对双边合作作出积极评价。",
+      "topics": [
+        "外交政策",
+        "金融与投资"
+      ],
+      "ids": [
+        "30bf0778deb90592a24e"
+      ]
+    },
+    {
+      "name": "土耳其与美国讨论防务安排",
+      "summary": "据报道，土耳其国防部长向美国国防部长通报了本国防务安排方面的变化。",
+      "topics": [
+        "军事议题",
+        "外交政策"
+      ],
+      "ids": [
+        "95019368eaef42d523f9"
+      ]
+    },
+    {
+      "name": "美国国会人工智能听证",
+      "summary": "报道指出，包括马斯克与扎克伯格在内的五大人工智能公司首席执行官将赴美国国会作证。",
+      "topics": [
+        "科技治理",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "8b38ae80bdbf9a6c7195"
+      ]
+    },
+    {
+      "name": "霍尔木兹海峡航运安全",
+      "summary": "印度外交部就霍尔木兹海峡发生的一起商业航运安全事件公布了相关情况。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "7156e818c3e3dcb1bcce"
+      ]
+    },
+    {
+      "name": "古巴局势与国际反应",
+      "summary": "多国民众抗议美国军事行动，金正恩谴责美方，巴西总统卢拉致电古巴国家主席表达声援。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "8fe9f31b76e0e7503830",
+        "04b495bf3ff2b14ef678",
+        "be388c6db2b6886be721",
+        "ecb8a85cbe29be6e7b0c",
+        "f7994029cec60833c5d9"
+      ]
+    },
+    {
+      "name": "地月通信网络计划",
+      "summary": "SpaceX计划建设地月通信网络，并由马斯克就相关卫星部署规划发表意见。",
+      "topics": [
+        "科技治理",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "0d13b677107c2fb62515"
+      ]
+    },
+    {
+      "name": "全球气候风险",
+      "summary": "相关报道指出，全球持续变暖与超强厄尔尼诺现象叠加，使气候风险进一步加剧。",
+      "topics": [
+        "气候与环境"
+      ],
+      "ids": [
+        "aa1f1dfa49e4dac4ca9d"
+      ]
+    },
+    {
+      "name": "也门冲突局势",
+      "summary": "也门胡塞武装称沙特在也门采取军事行动，相关消息目前属于该方公布的说法。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "f8063b0f2b262180ff9d"
+      ]
+    }
+  ]
+}
