@@ -1,0 +1,57 @@
+{
+  "batch": "f777ab9f09e43485c320",
+  "records": [
+    {
+      "id": "369c8bbb115b018982a3",
+      "status": "unavailable"
+    },
+    {
+      "id": "b55d514dc4f2b88b8904",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/coding-capitalism/9780231566070/",
+      "date": "2026-07-07",
+      "edition": "正式出版",
+      "subjects": [
+        "国际政治经济学"
+      ],
+      "translation": "资本主义的编码：计算机与战后美国经济的重塑",
+      "summary": "作者利用企业、计算机研究机构、监管者和金融机构档案，追溯电子计算技术在战后美国制造业、管理活动和金融市场中的应用。书中解释产业需求如何塑造早期计算技术，以及数字化管理反过来怎样改变企业组织、劳动关系与市场运行。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "3aca1a598b6292d865e0",
+      "status": "verified",
+      "publisherPage": "https://yalebooks.yale.edu/book/9780300279528/we-have-come-to-be-destroyed/",
+      "date": "2026-05-05",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学",
+        "国际关系史"
+      ],
+      "translation": "我们来此是为了被毁灭：冷战英国的成长经历",
+      "summary": "本书从儿童和青少年的经验出发，重述冷战时期英国的社会政治史。作者考察青少年面对福利国家扩张、核裁军运动、性别规范与新自由主义兴起时的反应，说明年轻人虽然常被排除在公共决策之外，却以多种方式回应并挑战成人世界的制度与观念。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a99bc73b3f998fcaa687",
+      "status": "unavailable"
+    },
+    {
+      "id": "a12977ebf74ff00e442f",
+      "status": "unavailable"
+    },
+    {
+      "id": "07d4f836eedf3843da4e",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/abs/fascist-zeitgeist/8EFC017B557100419CC82F4933557126",
+      "date": "2026-09-15",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "法西斯时代精神：威权遗产与伊比利亚极右翼",
+      "summary": "作者以西班牙和葡萄牙为研究对象，解释长期威权统治结束后，曾受到社会排斥的极右翼势力为何重新获得选举支持。研究结合原创调查数据，考察集体记忆与威权怀旧怎样影响政治态度，并分析政治人物及媒体能见度在其中的作用。",
+      "basis": "出版社摘要"
+    }
+  ]
+}
