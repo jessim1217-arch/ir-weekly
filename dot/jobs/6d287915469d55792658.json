@@ -1,0 +1,205 @@
+{
+ "batch": "6d287915469d55792658",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+   "id": "af9b63af16bc47a07a02",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+   "id": "4b2209ece56aa4255abd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+   "id": "cb14bb7a0ff2c70bdecc",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "沙特称拦截胡塞武装导弹，碎片坠落致2死24伤",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34794759",
+   "id": "9294cfa607b109c15ed9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Three children, one adult killed in Florida mass stabbing",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8",
+   "id": "fa46a835a74078affa97",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA",
+   "id": "6e9e8c26eb5a6e824b99",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
+   "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
+   "id": "1cd6283a5d00ca1460cd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军称打死黎真主党武装总参谋长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+   "id": "bc98738e82209d585b0a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "id": "c44a28c8cc66514f935d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+   "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+   "id": "12327e92ce73ef89cb5c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军称打死黎真主党武装总参谋长",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34795119",
+   "id": "f028659772a2aeeef1d5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+   "id": "5526924b2288b2ad67e7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄媒称约20架美国军机向佛罗里达州集结 古巴国家主席称不会投降",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755530.shtml",
+   "id": "592709b633d1bd82fd46",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "沙特拦截胡塞武装巡航导弹 造成2死24伤",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755502.shtml",
+   "id": "c30d8db2cc7acb4ff488",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "也门一学校遭袭致7死60伤",
+   "url": "https://world.people.com.cn/n1/2026/1227/c1002-40858593.html",
+   "id": "d73f2b9b2fcff5960abb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以军打死哈马斯约旦河西岸总部负责人",
+   "url": "https://www.news.cn/world/20261227/69863d559f7d4c42a9e97751db3e4e8b/c.html",
+   "id": "3da5eb44a1bdc7177ad5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+   "id": "2f6db0fa031b9422c3fd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "id": "c4f661004819fc6e8d88",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-27"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

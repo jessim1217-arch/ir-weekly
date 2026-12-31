@@ -1,0 +1,124 @@
+{
+ "batch": "dfe995a3627bead40c81",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+   "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+   "id": "f6870ba83bea6bd5e4cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+   "id": "43745c6f7bfa4e025158",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The QR Code Backlash Is Back",
+   "url": "https://www.wired.com/story/the-qr-code-backlash-is-back/",
+   "id": "c63e1affb49f20611121",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "The Biggest Bet in Prediction Markets Isn’t Sports. It’s ‘Perps’",
+   "url": "https://www.wired.com/story/expired-tired-wired-prediction-markets-perps/",
+   "id": "2572e11adbaf9f7c0966",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "WIRED",
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "id": "622152bf6b5b97c73e00",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "How Copenhagen charts a path forward for clean shipping",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUW9EckhEM2t6SGt3TjBmdHFmdGtQSFhvT3hwZFhUN3JRLVk5UDlUc1Q0WXZ5dklMWXV0aEtTREVGUG5LLURUZUJJajZCY1BQMHAwcGJ5ZEt4aDdoWnYycjlIN0lnU3RHNXl1eTBHb1RwNjJjRXlHOWJfeXFRc09DOUtqTkJxYUVXMUItNUpOQTF0WmRPMDJCSHZfTWhvRXNy0gGmAUFVX3lxTE9uaEdRcmxrUFU5Z1lLd0xyNXFMcTc5ZlFGbUVYNTBtSTFZckplM2VQYlhTRTNCcklDYjBFZEM3azRISEZ4SndRQll4LUdXQUxKZHJnS192UFR4TmVVMFJtUmdGdlczMmZDbEFLaUVGYjNxdEFYQWV1LTZDTW1KSUxoeDJTR1VOa3l6NWpWZTlJUHdTOGl3RGF3T2FETjZaRDNhbnd6VVE",
+   "id": "7cbfe1cccf1c4533c928",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普：鲁比奥正与古巴代表谈判，进展“非常顺利”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoLVZ2aWJUOWhpejhPZTdIVzc0d2xlZHJFaDlMUTdPTTVqcW11TWJBNFo5N3BPazhDUTQwUGtfNWJNWUFSVlBBbEtfajBWNlhqRTBuNExZWWpOV3UwVkw1T3VpQlM5NVZNSzRYbHR2R0ltV2s",
+   "id": "723db1ce7271386022f2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "前国际奥委会主席巴赫：说体育和政治无关的，虚伪！",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85UzlPUG1ubHNKZk1wSVlWRW1KbE4xSlFsb3psV2lpQjVKdzdTam55bDRpSFY3NEp4M1BEMVRxd0p1clduOGhZSU1qaFgyQU54aE9XT056TUFnOFNXQzVTZjVJMjdGLWZaZ0x2RmxuUmkyQWM",
+   "id": "106590c11a55c28a0158",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "蔡翠红：美国试图拉起“AI铁幕”，全球科技产业将被迫选边站？",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkRlB4Wlh3OU9EODdwRGdqU2NxdmdVOEpJR1piMzlZNEs3NTZvT2hvcHJWZHQyd2xNOVl0Ri1WYkFhTXhnb3I3MzdNSXhMemtNdGJqMjdJallwR1VtNWpPZXMzcTVhVmVu",
+   "id": "1c76870f729d1cd08ccb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

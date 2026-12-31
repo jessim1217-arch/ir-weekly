@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2026-12-31T23:44+08:00",
- "start": "2026-12-25",
- "end": "2026-12-31",
+ "generatedBeijing": "2027-01-01T05:00+08:00",
+ "start": "2026-12-26",
+ "end": "2027-01-01",
  "firstIndexed": {
   "cn": 0,
-  "en": 27,
-  "think": 30,
-  "news": 1636
+  "en": 0,
+  "think": 28,
+  "news": 1375
  },
  "published": {
   "cn": 0,
   "en": 0,
-  "think": 5,
-  "news": 1541
+  "think": 4,
+  "news": 1298
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2026-12-25",
- "newsCheck": "2026-12-31 15:42",
+ "newsCheck": "2026-12-31 23:58",
  "thinkCheck": "2026-12-31",
  "zeroOrFailedJournals": [
   "国际论坛",
@@ -38,8 +38,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 436,
- "missingTitlesAll": 436,
+ "pendingTitles": 541,
+ "missingTitlesAll": 541,
  "missingAcademicAnalysisAll": 4,
  "topics": {
   "cn": [],
@@ -73,107 +73,31 @@
   "news": [
    [
     "外交政策",
-    636
+    582
    ],
    [
     "国际安全",
-    520
+    457
    ],
    [
     "冲突与和平",
-    374
+    339
    ],
    [
     "科技治理",
-    97
+    76
    ],
    [
     "军事议题",
-    97
+    76
    ],
    [
     "经济安全",
-    85
+    69
    ]
   ]
  },
  "reading": [
-  {
-   "group": "en",
-   "source": "International Affairs",
-   "title": "Embracing vulnerability: towards a deeper understanding of power in peacekeeping",
-   "alternate": "拥抱脆弱性：迈向对维和行动中权力的更深刻理解",
-   "published": "2026-12-24",
-   "indexed": "2026-12-25",
-   "topics": [
-    "冲突与和平",
-    "国际安全"
-   ],
-   "url": "https://doi.org/10.1093/ia/iiag179"
-  },
-  {
-   "group": "en",
-   "source": "Review of International Studies",
-   "title": "Measuring religious statecraft: Introducing the Religious Soft Power Index",
-   "alternate": "衡量宗教治国术：宗教软实力指数的引入",
-   "published": "2026-12-23",
-   "indexed": "2026-12-25",
-   "topics": [
-    "外交政策",
-    "民族与宗教"
-   ],
-   "url": "https://doi.org/10.1017/s0260210526102587"
-  },
-  {
-   "group": "en",
-   "source": "International Theory",
-   "title": "Atoms and void: towards a quantum phenomenology for international relations",
-   "alternate": "原子与虚空：迈向国际关系的量子现象学",
-   "published": "2026-12-23",
-   "indexed": "2026-12-25",
-   "topics": [
-    "国际关系学科与方法"
-   ],
-   "url": "https://doi.org/10.1017/s1752971926100475"
-  },
-  {
-   "group": "en",
-   "source": "Politics",
-   "title": "Does near equal dear? Introducing the concept of regional affective polarization",
-   "alternate": "地理上的接近是否等于情感上的亲近？区域情感极化概念的引入",
-   "published": "2026-12-23",
-   "indexed": "2026-12-25",
-   "topics": [
-    "国内政治与公共政策"
-   ],
-   "url": "https://doi.org/10.1177/02633957261516428"
-  },
-  {
-   "group": "en",
-   "source": "JCMS-Journal of Common Market Studies",
-   "title": "Navigating Strategic Ambiguity in European Development Policy: Can Informal Governance Provide Direction?",
-   "alternate": "应对欧洲发展政策中的战略模糊性：非正式治理能否指明方向？",
-   "published": "2026-12-22",
-   "indexed": "2026-12-25",
-   "topics": [
-    "发展与援助",
-    "外交政策"
-   ],
-   "url": "https://doi.org/10.1111/jcms.70217"
-  },
-  {
-   "group": "en",
-   "source": "Journal of Peace Research",
-   "title": "Target and divide? (Un)even repression and opposition (dis)coordination in authoritarian regimes",
-   "alternate": "打击与分化？威权政体中（不）均衡的镇压与反对派的（失）协调",
-   "published": "2026-12-22",
-   "indexed": "2026-12-25",
-   "topics": [
-    "国内政治与公共政策",
-    "人权与人道事务"
-   ],
-   "url": "https://doi.org/10.1093/jopres/xjag074"
-  },
   {
    "group": "think",
    "source": "RAND",
@@ -336,7 +260,7 @@
  "books": {
   "checked": "2026-12-16",
   "total": 213,
-  "firstIndexed": 68,
+  "firstIndexed": 58,
   "published": 0,
   "failedPrefixes": [],
   "pending": 1710

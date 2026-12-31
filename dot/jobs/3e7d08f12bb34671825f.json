@@ -1,0 +1,205 @@
+{
+ "batch": "3e7d08f12bb34671825f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
+   "url": "https://www.news.cn/world/20261228/0ea3fdb6a8ec4895a66f4cc9703ae663/c.html",
+   "id": "f4a8452ad7a4ff096366",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+   "id": "d5d71b07da52bf990e9c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Three blasts rock Lebanon’s Beirut suburbs",
+   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs",
+   "id": "5c69e1def122779def74",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "黎巴嫩真主党证实：武装总参谋长遭以军空袭身亡",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TVUtpVVFzYjlBMWtoRUM5MVhfUEVpclU0SkZOS0pVV0wwc21BMy1nSF9oN2Iyemg0ekxQZ3NqdFZCUDEzQ3dzZFU0TXhWcUFvdDBCRGlpUzNJQmQ4N3BDNDgtemtZOXAxeUMwc2gwX2NlOXc",
+   "id": "c6b222df814a7f5098d8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian drone strikes on Ukraine kill one in Kyiv and six elsewhere",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkJibGZyX0RCeWpXVHpmM2RhRmgzdnFTM0x1YmdrZWtFWGQ0aUhrM2xNbGdTNkNqZms0TkRqd18wdlVRaldwYlpMRDVReHVxQ05rb2lXaUEtTl9QdVU2RHhSRjFoY1JjZElFRFVLb3hqdWNrMXZXdmRWSlU1ZG4xbXpWWE5XREpGb3RGT1NpY0Vlb285M3RtUEVBMWNBR3FfQTZ2cW9PbEx3VzRBWVZrYTkxdlFtWEk0",
+   "id": "a01eec708d69e8827e25",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Japan executes 2 death row inmates including 2016 care home killer",
+   "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+   "id": "4028e56d71bc65c59bb8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古巴称美军袭击已致1人受伤 古巴武装力量处于全面战备状态",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756185.shtml",
+   "id": "22286abc59eb608af947",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "古共中央机关报确认哈瓦那港遭美军袭击",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756143.shtml",
+   "id": "9b42aaf1175098110dd6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "胡塞武装对沙特实施四轮“重大军事行动” 也门塔伊兹及周边地区局势升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756098.shtml",
+   "id": "e0b940e3f43687e00e4c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军袭击古巴四处军用仓库 美官员称“并未进入古巴领空”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756119.shtml",
+   "id": "5f0fb7fba176e6affc03",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：鲁比奥正与古巴官员对话 行动不涉地面部队",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756106.shtml",
+   "id": "5f60198946df7db083d3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称美国战机向古巴投下32枚导弹",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756078.shtml",
+   "id": "b77d242c6b7cc18f2273",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒称特朗普在海湖庄园指挥对古巴军事打击",
+   "url": "https://www.news.cn/world/20261228/0a178ffc30df4b55a5a10e8aa2ed458f/c.html",
+   "id": "dcbc4b1427c7789040b1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称对古巴军事设施发动精确打击",
+   "url": "https://www.news.cn/world/20261228/1afe8646e7904d9eaf122179fdcb8fa9/c.html",
+   "id": "60cca2e298d42871376b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美防长称F-35战机对古巴实施打击",
+   "url": "https://www.news.cn/world/20261228/97c8d4428eb24f5b860e2d01d2e943f2/c.html",
+   "id": "a4bd953fd519fffe5462",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国加州枪击已造成6人受伤",
+   "url": "https://www.news.cn/world/20261228/8102bec95e8047668f05f7bd17558b9c/c.html",
+   "id": "56d5d9b2c636d302f246",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+   "id": "15b33127deed295da839",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US launches ‘precision strike’ against Cuba, Trump says",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "id": "016cdb8fc170781f3fe6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

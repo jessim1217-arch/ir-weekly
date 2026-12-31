@@ -1,0 +1,205 @@
+{
+ "batch": "06bc2d0c7c35db9996bd",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iranian state media carry video threatening Trump shooting",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB",
+   "id": "9765770167708ed1187e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+   "url": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+   "id": "930b3989a9b06101667b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+   "id": "8007606e648a11115b11",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+   "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+   "id": "fa1d10f17bba78f568df",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
+   "id": "d529d42784aff9a07569",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says",
+   "id": "49fc63d61a899055b513",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
+   "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+   "id": "6506885d007ef11c3df0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE",
+   "id": "7bdf1908254f0744b916",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ",
+   "id": "3f8ff6786cdf59b14812",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+   "id": "31dec31309db94a02e67",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "胡塞武装媒体：红海港口城市穆哈遭袭 致多人死亡",
+   "url": "https://www.news.cn/world/20261230/96bf3d780529458ebf676972ec2d3e62/c.html",
+   "id": "d83b131f88590bd43f09",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike",
+   "id": "bd1214dea1a4a7f3c674",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
+   "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+   "id": "80afb76ca2f334f70dd7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+   "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+   "id": "54b9004da180930823c5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ",
+   "id": "1f1b7fa0598ee95eaa8e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cuba arrests dissident hours after US attack, activist group says",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw",
+   "id": "87dbae6144c4b1f13340",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian air attack strikes buildings in Kyiv, mayor says",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB",
+   "id": "91fa7db1551e1eb1c1be",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+   "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+   "id": "403ca0ffcfe5232c661a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

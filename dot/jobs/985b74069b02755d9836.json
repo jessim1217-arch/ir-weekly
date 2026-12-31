@@ -1,0 +1,43 @@
+{
+ "batch": "985b74069b02755d9836",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "Our Favorite Foreign Policy Charts and Maps of 2026",
+   "url": "https://www.cfr.org/articles/our-favorite-foreign-policy-charts-and-maps-of-2026",
+   "id": "a442aef1e2fa3d3b6af6",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "CFR",
+   "title": "How Renewed Civil War in Yemen Is Deepening the Humanitarian Crisis",
+   "url": "https://www.cfr.org/articles/how-renewed-civil-war-in-yemen-is-deepening-the-humanitarian-crisis",
+   "id": "fca7119be289be08b29f",
+   "tasks": [
+    "study",
+    "reportReview"
+   ],
+   "date": ""
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Who Decides When Allied Navies Act? - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13X0dXbkRTcnpwOWpQckdLcU5LZEN0dEcxWG1xdk9xd2x1U3lrTlpJQ09XOEV6UkZMRzZYTURLYUlwa1FXY0dOVTZXdWlfSDM0M3N2XzZuVmkyV0NCMHZheERzYzl4S3ZvN0hTMmlTcnRhZ3h3T1Fn",
+   "id": "a076285624fa62e4afdb",
+   "articleUrl": "https://www.rusi.org/explore-our-research/publications/rusi-newsbrief/who-decides-when-allied-navies-act",
+   "tasks": [
+    "reportReview"
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

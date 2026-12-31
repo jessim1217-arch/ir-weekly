@@ -1,0 +1,319 @@
+{
+ "batch": "eeb4d2b209b093815b88",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "纪录片《同心而行丨青春与梦想》",
+   "url": "https://www.news.cn/world/20261231/2516278c62934b49b03109ca4b6a840b/c.html",
+   "id": "04f88e6bfcd81e62f279",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "一幅揭露美式霸权的漫画引发海外网民共鸣",
+   "url": "https://www.news.cn/world/20261231/f1ea3bc2fce74b5eb00a6e5763c0d319/c.html",
+   "id": "51111a46970383df2c9b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "观天下·人物丨古特雷斯这十年：在风暴中守护联合国",
+   "url": "https://www.news.cn/world/20261231/af8f2da362d642259ed045a60be30676/c.html",
+   "id": "a5906b21dad64f0667ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "新华社评出2026年国际十大新闻",
+   "url": "https://www.news.cn/world/20261231/18ac66d8671d48c688fd2ff6893b6bb5/c.html",
+   "id": "efa5a882976ec58cf779",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "法国总理：法国正面临前所未有的网络攻击",
+   "url": "https://www.news.cn/world/20261231/114b7740fc52456a9901bf74a2488804/c.html",
+   "id": "fb977547dedda6254670",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "金正恩向普京致贺电说朝鲜将坚定不移支持俄罗斯",
+   "url": "https://www.news.cn/world/20261231/8bf69bd8807f4afe81b7c80d2c29c0ad/c.html",
+   "id": "7cc51c0b4d53a1eba025",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+   "id": "4a35b6a3e96321730981",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+   "id": "bff27c2e5fe2c9168326",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+   "id": "714225a5d57f30c2b18c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+   "id": "3ab7e25d70be53d7d137",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+   "id": "45de001499d27d2f9704",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Former Liberia vice-president ordered back to prison over drug charges",
+   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+   "id": "99b30c7f3e6a25e0585e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Why has the US banned Chinese cars?",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
+   "id": "7f77da7a27cfce090ba2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+   "id": "47486d99bf7783837093",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "China accused of crackdown on unofficial Christian groups in 2026",
+   "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+   "id": "3a11df8ef75450d34d4a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+   "id": "b9dca4ab391894051c9f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+   "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
+   "id": "0cfb2bbec13b7258def0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Palestinian-American goes on hunger strike in Israeli detention",
+   "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+   "id": "3e0edc924887625873de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "id": "24022dd9ce119b757455",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "After US airstrikes, an uneasy calm in Havana",
+   "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266",
+   "id": "4ef697b001758213944b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "India's space start-ups struggle to lift off commercially",
+   "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929",
+   "id": "431eb085c7f5ded3b326",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Ban on Czech beer? Government looks to restrict alcohol sales",
+   "url": "https://www.dw.com/en/ban-on-czech-beer-government-looks-to-restrict-alcohol-sales/a-80321081",
+   "id": "67fba9d22dfa524aba23",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why was JD Vance missing when Trump announced the Cuba strikes?",
+   "url": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes",
+   "id": "9655213d8bf546d5d6d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
+   "id": "62d5ee2129b7e2522b55",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

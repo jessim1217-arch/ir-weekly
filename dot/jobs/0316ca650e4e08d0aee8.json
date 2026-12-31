@@ -1,0 +1,205 @@
+{
+ "batch": "0316ca650e4e08d0aee8",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+   "id": "c89ffd197fd772b14c47",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+   "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+   "id": "dc2d2d63f85ee6802aaf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+   "id": "2a1975ba89a2c7f55550",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+   "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+   "id": "8800c41ba111270f2fd9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+   "id": "15dc43bd4bacbb9cbe73",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group",
+   "id": "80d571cc337767b7ad24",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june",
+   "id": "de29c2c3629546ad1936",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba",
+   "id": "060698fec8c9a1a7652c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+   "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+   "id": "53d52e9844854bcb37e4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
+   "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
+   "id": "705d8d2864db8b0321c8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw",
+   "id": "a38f3c15f4b2dde964f9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+   "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "id": "69df7be0242e145a5d17",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "MIT_Plaid_Final.pdf",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaU56d1ZSXzN1RmthOWJoN09Wa2VSOHZZRlBpRG83LU9UQ1A1bk1JSnhTSW1mUW5yYjJ5cTVEbERzZmZzdE1nLW5CcTA0U3NnMHBva29UR2pYUFpXQWluT20tTFNXdk40cUZqMmpOWFp5M2thN3VDcmVwWHcxdEJTaTJ1Vm4",
+   "id": "9270c8250f4e0fde08d1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：中情局评估发现古巴自制无人机无法抵达美本土",
+   "url": "https://www.news.cn/world/20261231/f909dc67cc99486cb631dae88e79f770/c.html",
+   "id": "32dd9ad55dac98096e15",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "id": "390471e63149852de068",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Chinese engines are powering new wave of Russian drones, experts say",
+   "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+   "id": "eb708c7da594ebd6393b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+   "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+   "id": "3e78edc33c3da8909335",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE",
+   "id": "a2aefcf64f1aa7815cc7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

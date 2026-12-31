@@ -1,0 +1,205 @@
+{
+ "batch": "f9e6ec40710584d00355",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+   "id": "e9943b2c886a5c9153d7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ",
+   "id": "baac62b8c2da6b892502",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2szVU9IMTM2eEx6bVBkQVBPMFFxSjhiaTZHNmR5YVhONjI2UEt0R1ZIaHVjd0xBbHo2REtvZl9JakNEeEV5bEFSSWlPQlBJcFJiRmlZSEhRdTlBcGRaYW5wZmFXZ1FUTm5tRlZuZ1ZUeE9hbEdCMDFQdUxYd1lYNjdkRVpsOU53eUtZRXZsTS1hQlhBTklUREVsdHllYTlOVTRoRXVRdzJwUl9nY3pwdmMtekZkeE90SnNLSGdvTEk",
+   "id": "672525b72a9b60a64fd1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkIwWkZRUXBRN0VDdzB4TjBSMUs3NUQ4NEQ2M3dacmhDWV9iSDF3TGQyd0RQaXlZWUxZX01UbXd3OWNycXlqRmV0d1BlV1ZVRmc5NVNRU2dyNXFXSXo1ZDF5UFhLWVNuWkNhSXEyd2JIZzlLZ0NhZUd1RHhSTXNkWWluX2lVQkJjTUJhYU82VUlkeF8tdGpVdTlkdmtvbU5aRDdPUmpma1hsYXd4SzB2X2lDUHA5cURPcy1nUGQ2WHJhTEdB",
+   "id": "1551e9880b5448cb52a4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw",
+   "id": "bf5cc76225fa0d2c6d3a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region",
+   "url": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862",
+   "id": "4f0586a9468294c01031",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "胡塞武装媒体：红海港口城市穆哈遭袭致30人死亡",
+   "url": "https://www.news.cn/world/20261229/2067f41b6c52439eada8435892182928/c.html",
+   "id": "adf697f45235c36ad83b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩国济州航空两周年：致179人死亡，官方仍无定论",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kTE9HejhYVF9nTUpsdmlOcEE0ZkhOTVRQTkxadXdWNC1BV3h4eUsydlpNNnItQ1dKOVdQaVFFRXE3emJQV1IxN0JWNFJPdlFvb1QydUlwSEJtZGNqYWtjOUZ0d0Q3cFAteUpFaWpkbWVoOEE",
+   "id": "1e4f0335cb6fd2b30810",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "id": "5d594d60df49157ca607",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB",
+   "id": "ea60b3b12344bb1187c1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "id": "5c26212b070e718386a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
+   "id": "eca8dbefd4221b5843b7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
+   "id": "57c67b258716832fea6b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美军大批军机集结，古巴强硬回应：不惜一切代价",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QMi1lS1VoUVN1d1E5SnBZbmc0c3M0UExrQlI4SlFVNWw5M2luZm02Q3lTLUl0ZG5IUWlQYmIwT0EwX0RlZnh3eVkzelNzT0ZqWlgyWWp5NUxzN2drbzBsR3BMUWVsM2JDUHNpcFUtU1pEb1U",
+   "id": "4e41c783c9ef19861891",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Houthis claim responsibility for attack on Saudi power station",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE",
+   "id": "7476ec35a0e8cda60ce1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ",
+   "id": "5dc3df6a82a24a5411a4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "遭以军空袭的黎巴嫩多海特霍斯地区",
+   "url": "https://world.people.com.cn/n1/2026/1228/c1002-40858995.html",
+   "id": "43665a1c9966ada1c2da",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "遭以军空袭的黎巴嫩多海特霍斯地区",
+   "url": "https://www.news.cn/world/20261228/fbe077ca88e945c2afa72d6ddf367e0f/c.html",
+   "id": "c2c61e30a6fc6a4356c2",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

@@ -1,0 +1,91 @@
+{
+ "batch": "a769a7624107dee90999",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "Digital sovereignty and the means to European digital security: identification of the goals related to digital sovereignty from legal texts published by the European Union",
+   "url": "https://doi.org/10.1080/09662839.2026.2627905",
+   "original": "Europe is taking the lead in positioning itself at the forefront of digital governance with the accelerating transformation of global digital markets, which is reflected in policies that have frequently addressed digital sovereignty in their communications. However, the lack of conceptual agreement on the fundamental objectives of digital sovereignty leads to diverse interpretations by different actors within the European jurisdiction, expanding its scope but narrowing the intensity with which it is enforced. This article aims to solidify the concept of sovereignty in cyberspace in response to the digital insecurity in Europe amid increasing geopolitical tensions by examining the fundamental objectives of the European Union (EU) within its notion of digital sovereignty. It uses Gioia methodology [Gioia et al., 2013. Seeking qualitative rigor in inductive research: Notes on the Gioia methodology. Organizational research methods, 16 (1), 15–31] as a theoretical approach towards qualitatively examining 79 legal documents selected via a rigorous screening process to identify six dimensions of the EU's strategic and digital goals while discussing its relevance to digital sovereignty. By analysing these dimensions, we provide actionable insights on digital sovereignty from the EU legislation grounded in empirical evidence and highlight the gaps in its implementation.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Siraj Anand, Shawn Donnelly, Michel Ehrenhard, Lambert J. M. Nieuwenhuis, Abhishta Abhishta",
+   "id": "1d5583edd22e1fc5b710",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-03-12"
+  },
+  {
+   "group": "en",
+   "source": "Contemporary Security Policy",
+   "title": "Control-by-design? Autonomous weapons systems as technopolitical projects",
+   "url": "https://doi.org/10.1080/13523260.2026.2635959",
+   "original": "This article critically examines the control-by-design imaginary in the development of autonomous weapons systems (AWS): the belief that technical safeguards and human ingenuity can resolve the risks they pose. Adopting a technopolitical lens, it conceptualizes AWS design as a heterogeneous process shaped by technical, institutional, and political forces. The analysis highlights two key practices: encoding target profiles and determining and validating error rates. It argues that control-by-design remains partial and fragile, yet is temporarily stabilized through design and testing processes that translate political and military judgments about legitimate targets and acceptable error into classificatory models and performance thresholds, creating provisional assurances of control. However, this imaginary is continually unsettled by the dynamics of military innovation—geopolitical competition, institutional pressures for speed and advantage, and operational demands—that sideline legal and ethical concerns. Moreover, AWS operate in dynamic, adversarial environments that destabilize pre-encoded classifications and risk-based testing, evaluation, verification, and validation.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Berenike Prem",
+   "id": "20cfa40592528b072f88",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-03-06"
+  },
+  {
+   "group": "en",
+   "source": "Contemporary Security Policy",
+   "title": "A paradigmatic study of strategic partnerships in international relations: Concepts, debates and theorizations",
+   "url": "https://doi.org/10.1080/13523260.2026.2622863",
+   "original": "The term “strategic partnership” would not have been identifiable as a codified phenomenon within the International Relations (IR) lexicon until relatively recently. Over the past three decades, the label became widely adopted in the realm of international diplomacy to specifically denominate cases of augmented bilateral relationships between states (and other actors). Tapping into the accumulating corpus of IR literature that has responded to this development, this article seeks to build out the strategic partnership paradigm as a cogent referent for study within the discipline. It does this through a reinterrogation of existing conceptual assumptions, an evaluation of theoretical and analytical research methodologies, and an identification of remaining gaps in our epistemic knowledge of the phenomenon. In the process, it reaffirms the author's case for recognizing strategic partnerships as distinctive modes of security cooperation, with the more robust (“strong”) cases to be classified as security alignments.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Thomas Wilkins",
+   "id": "0dc3f49932961bb2f53a",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-03-01"
+  },
+  {
+   "group": "en",
+   "source": "Bulletin of the Atomic Scientists",
+   "title": "Plasma weapons and deterrence in the age of emerging military technologies",
+   "url": "https://doi.org/10.1080/00963402.2026.2628508",
+   "original": "The emergence of plasma-based directed-energy weapon systems necessitates a reconceptualization of deterrence theory. Plasma weapons are advanced, experimental systems designed to project superheated, ionized gas (plasma) or create conductive plasma channels to damage, disable, or destroy targets at long distances using electrical, thermal, and electromagnetic energy. Unlike nuclear deterrence, which is anchored in the logic of catastrophic retaliation, plasma deterrence may function through precision, disruption, and strategic ambiguity. Drawing on 31 semi-structured interviews, this study examines the technological foundations, operational potential, and strategic implications of plasma weapons. While these weapon systems are not deployed yet and are unlikely to supplant nuclear arsenals in their destructive capacity, they may complement or reshape deterrence through enhanced precision, scalability, usability, and cost-effectiveness. The proposed analytical framework situates plasma technologies within a post-nuclear deterrence paradigm, thereby enabling assessment of their normative, legal, and strategic ramifications.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Mohammad Eslami",
+   "id": "02638a95a101b672130a",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-03-12"
+  },
+  {
+   "group": "en",
+   "source": "Bulletin of the Atomic Scientists",
+   "title": "AI in the information ecosystem and its impact on nuclear escalation",
+   "url": "https://doi.org/10.1080/00963402.2026.2628486",
+   "original": "Artificial intelligence (AI) is transforming the information ecosystem. AI tools can generate realistic deepfakes, synthetic feeds, and fabricated accounts at scale. These could flood analysts during crises with large volumes of information that overload their capabilities. In turn, the stream of misinformation could interact with the cognitive biases of decision makers, possibly driving them toward quick escalation over deliberate action. Consequently, AI brings a significant possibility of elevating nuclear escalation risks by amplifying disinformation, overloading analysts, compressing decision timelines, and exploiting human cognitive and institutional vulnerabilities in sociotechnical systems for nuclear command and control. This article considers three hypothetical, but plausible, scenarios where AI could have a role in nuclear escalation: Taiwan, a US-North Korean confrontation, and a NATO exercise triggering a crisis in Europe. These scenarios show how AI can shape perceptions, contaminate intelligence, and destabilize signaling. Acting primarily as a threat multiplier, AI can worsen the impact of degraded information environments, especially under personalist leaders who favor their own intuition over evidence-based analysis produced by professional intelligence agencies. Mitigating the risk posed by AI to the information environment demands stronger verification, crisis processes, and resistance to politicized intelligence.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Herbert Lin",
+   "id": "42264439b825d070593e",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-03-12"
+  },
+  {
+   "group": "en",
+   "source": "Bulletin of the Atomic Scientists",
+   "title": "How AI use in scholarly publishing threatens research integrity, lessens trust, and invites misinformation",
+   "url": "https://doi.org/10.1080/00963402.2026.2628491",
+   "original": "Since 2023, a significant number of published scholarly papers show signs of having been edited using AI tools. Many of these will have been cases where it was used for copyediting or translation, but some have been substantially or entirely generated by large language models—and readers cannot easily tell which is which. AI tools, meanwhile, are also being used to review papers and as intermediaries in search and discovery tools, in ways that are not always well understood, and academic databases are starting to show signs of being affected by AI-generated hallucinated research. These tools are placing additional stresses on the integrity of the scholarly publishing system, potentially making it more vulnerable to organized and intentional disinformation campaigns.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Andrew Gray",
+   "id": "597c373aba562dc97986",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-03-12"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

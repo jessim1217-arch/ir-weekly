@@ -1,0 +1,108 @@
+{
+ "batch": "8d6c934263abbf1a2cf9",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003778462",
+   "source": "Routledge",
+   "title": "The Routledge Handbook on Digital India Case Studies: e-Governance Management Cases",
+   "author": "Raghu Raman, Monica Singhania",
+   "isbn": [
+    "9781003778462"
+   ],
+   "registered": "2026-11-24",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003778462",
+   "tasks": [
+    "book"
+   ],
+   "id": "43b0f43462a2c67fda9a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009658782",
+   "source": "Cambridge University Press",
+   "title": "The Parisian Musical Avant-Garde during the Great War: Jane Bathori’s Concerts in War and Peace",
+   "author": "Barbara L. Kelly",
+   "isbn": [
+    "9781009658782",
+    "9781009658737",
+    "9781009658751"
+   ],
+   "registered": "2026-09-11",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009658782/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "5e8e64f358c5cba61b67"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197862896.001.0001",
+   "source": "Oxford University Press",
+   "title": "When the Second Vote Decides: A Comprehensive Analysis of Runoff Elections in the United States",
+   "author": "Charles S Bullock, III",
+   "isbn": [
+    "9780197862896",
+    "9780197862865"
+   ],
+   "registered": "2026-08-26",
+   "publisherPage": "https://academic.oup.com/book/63284",
+   "tasks": [
+    "book"
+   ],
+   "id": "53b39d7baa4a5d9e55c1"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783111444529",
+   "source": "De Gruyter",
+   "title": "De Gruyter Handbook of the Psychology of Terrorism",
+   "author": "Clark R. McCauley, Sophia Moskalenko, Gina Scott Ligon",
+   "isbn": [
+    "9783111443980",
+    "9783111444529",
+    "9783111444956"
+   ],
+   "registered": "2026-02-15",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111444529/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "08b92669c8ee93896ffc"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503648470",
+   "source": "Stanford University Press",
+   "title": "Writing on Water: Cold War Literary Translations and the Chinese Diaspora",
+   "author": "L. Maria Bo",
+   "isbn": [
+    "9781503648470"
+   ],
+   "registered": "2026-11-10",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "8c83408cb35640976e98"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501788437",
+   "source": "Cornell University Press",
+   "title": "Archival Research for International Relations",
+   "author": "Joshua R. Itzkowitz Shifrinson",
+   "isbn": [
+    "9781501788437"
+   ],
+   "registered": "2026-08-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "8799be4811387811ca31"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

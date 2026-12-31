@@ -1,0 +1,106 @@
+{
+ "batch": "bb2bbebd480cc87e71b4",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/9780197847176.001.0001",
+   "source": "Oxford University Press",
+   "title": "Aristotle in the Antebellum South: Natural Slavery, Democracy, and the Ancients",
+   "author": "Daniel S Richter",
+   "isbn": [
+    "9780197847183",
+    "9780197847152"
+   ],
+   "registered": "2026-08-25",
+   "publisherPage": "https://academic.oup.com/book/63275",
+   "tasks": [
+    "book"
+   ],
+   "id": "c77515eaffe0f688c1d2"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112241288",
+   "source": "De Gruyter",
+   "title": "With One Eye on the Horizon: Air Force Special Operations and Military Reforms of the 1980s",
+   "author": "Samuel Kero Ward",
+   "isbn": [
+    "9783112241271",
+    "9783112241288",
+    "9783112241295"
+   ],
+   "registered": "2026-02-12",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112241288/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "6a74a6c94615e9de4472"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503648227",
+   "source": "Stanford University Press",
+   "title": "Politics of the Periphery: Governance and Elections in Brazil’s Urban Margins",
+   "author": "Martijn Koster",
+   "isbn": [
+    "9781503648227"
+   ],
+   "registered": "2026-10-20",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "3e06911a1f1536fbc79a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787720",
+   "source": "Cornell University Press",
+   "title": "Unions, Race, and Popular Democracy: Building a Progressive Labor Movement",
+   "author": "Kim Scipes",
+   "isbn": [
+    "9781501787720"
+   ],
+   "registered": "2026-08-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "e00105ebeb94e640d7ce"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/odin20268",
+   "source": "Columbia University Press",
+   "title": "Treachery and Diplomacy: The Shadow Politics of US-Africa Relations",
+   "author": "Sobukwe Odinga",
+   "isbn": [
+    "9780231566391"
+   ],
+   "registered": "2026-04-21",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "76b36f2fb445b3d87910"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674300804",
+   "source": "Harvard University Press",
+   "title": "Strange Stability: How Cold War Scientists Set Out to Control the Arms Race and Ended Up Serving the Military-Industrial Complex",
+   "author": "Benjamin Wilson",
+   "isbn": [
+    "9780674300804"
+   ],
+   "registered": "2025-11-18",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "dae1906f9c12254ddf1f"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

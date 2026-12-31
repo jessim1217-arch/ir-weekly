@@ -1,0 +1,319 @@
+{
+ "batch": "b74f15310fcef4dbd1b6",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "专访 | 中非携手70载 合作底气从何来？",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml",
+   "id": "e255fb795200438046c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "南非兰特汇率跌破18关口 创2021年以来最大年度跌幅",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758253.shtml",
+   "id": "45bad7a74b2e83d37e54",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml",
+   "id": "f3d71e97f7117aee59c2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "毛宁发布多条帖文，转发国家主席习近平二〇二七年新年贺词",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758245.shtml",
+   "id": "06dbdac43291a248cfbc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "（国际观察）出口增逾四成 马来西亚抢抓AI红利推动产业升级",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758232.shtml",
+   "id": "31bf54db37a9f2745a39",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "捐赠侵华日军罪行相册的美国小伙埃文·凯尔：感谢习近平主席的新年祝福",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758224.shtml",
+   "id": "c8128b42151d44d77c1b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印尼经济增长提速 多季度保持5%以上增长",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758184.shtml",
+   "id": "1b46610a73a5fd5d0794",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "南非报告寨卡病毒感染病例 患者曾赴越南旅行",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758182.shtml",
+   "id": "4ee294040e982b866076",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "内塔尼亚胡不愿搬离临时官邸，以色列新总理上任三周仍住酒店",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758196.shtml",
+   "id": "0a627a3267b06e0f12cb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "【国际微访谈】齐尚·阿里：中国空间站向世界敞开大门 和平利用太空正当时",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758021.shtml",
+   "id": "56dc4e7d763a8a5a7c6d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "俄罗斯青年眼中的2026年中俄关系",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758017.shtml",
+   "id": "2c828e03d9442c7cc47c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "全球媒体聚焦|外媒热议中国AI发展路径与竞争优势",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758007.shtml",
+   "id": "6009330b1a4e28f47cfe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "从产业韧性到创新驱动 欧媒赞中国高质量发展为欧中合作开辟新空间",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758000.shtml",
+   "id": "2568de85a7df5939cda3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "沙特拦截一枚弹道导弹 也门政府军对胡塞武装发动48次空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml",
+   "id": "00c3d0d482da42d5ec8e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "高市政府战略误判的执迷与代价",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861522.html",
+   "id": "566b6b458ba25aa1edf0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "海报：RCEP为推动双多边经贸合作注入强大动力",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861514.html",
+   "id": "ff08d1c7afe73e0032bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国援桑医疗队走进桑给巴尔国立大学",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861456.html",
+   "id": "f7338d66c70481f851f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "从老茶树到新茶香，在琼中品味海南大叶茶",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861455.html",
+   "id": "35f73f2428869386ba95",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "海南的稻米与茶叶：从传统农耕到地方风味与特色产业",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861417.html",
+   "id": "6e9e8de7a78f6d01039b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "两位追梦人，同一颗航天初心｜听齐尚·阿里与库拉姆·达乌德怎么说",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861363.html",
+   "id": "a5cd41b3279e5315b88c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国驻日本大使馆举办在日留学生新年音乐会暨留学生艺术团成立仪式",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861361.html",
+   "id": "325072869ae5080c0699",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "下周四有空一起吃夜宵吗？——聊聊中国人的“第四餐”",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861343.html",
+   "id": "fd15fdf6425a93bbc005",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "雅万高铁年末假期期间外籍旅客同比增长20%",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861331.html",
+   "id": "cd88f5b9ba90f500e7c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "Follow Xi｜看见内蒙古：绿动北疆 开放新局",
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861256.html",
+   "id": "42ce0c3b35a306496e92",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}

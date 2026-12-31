@@ -1,0 +1,319 @@
+{
+ "batch": "69bff0921b438ad48df8",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+   "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran",
+   "id": "077ede447eae486748c0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+   "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
+   "id": "a4ab00a6ca0ff075791c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+   "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats",
+   "id": "702213ea3b2e19e82e06",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+   "id": "472a4b806cbb0e7d8aa8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+   "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says",
+   "id": "7f88c4865523f5fea037",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir",
+   "id": "a98a45bef7175ac0874a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+   "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank",
+   "id": "938af2bad5e662954606",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美国高官当面羞辱，拉美多国元首集体沉默",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14WC1DUmVPc0tMZDNRMXRXeHRUdHJ0QjV4d0FReVhGNHdFTUxkR1FOU21HbXp4aFhEa3hCVGRieTRMZ21Dejd0VmZ0SlZfWVpzMk5GdHdFQnFBWENxTEo5ZXFXMTBvOWw1Wl9DU0Z6U1B1SGs",
+   "id": "e01e180efa6df8be1a80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "北京明代石牌坊被乱涂画，官方：进一步研究制定涂污清除实验性方案",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhemNYRkFJb3JkcXR6VHliX3JXVkduWDNVRThnd3lfNVlYLW41VFUxWEFFa1BtbTBqbDRGUG5ZM2NqSzBtZzc2ZWJkLUxZY2pYMXQxWDdzSWhLVjBXYUtvbmwxTWUtZw",
+   "id": "58826bd07d180bcf990c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "孟加拉国宣布采购歼-10CE，国防部回应",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUS0JHdU5yMEJvQ0d6Uk5oMlMtVHd0MHdwR3pLWXIyLWFOUVMyNDJXNU03aUdDMEVwUzlhcE5ZWGlSb3h6U2dlTzAyQk9zZlNRODRpYXJKOUlNUWkxU09CREs5c0t6cy1KVEhTQVVDNlktMDg",
+   "id": "4c349da4f04b56d69933",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "腾讯“海军”向“陆军”开炮？",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95dGxPcDlodjl1c0E3QVpVOTR3enVfS29vSlk2X1ZPTERPQUlYM1Zkal8yQklCYV9EdnNjZzRjWENmR1pWc3hoSDhJdTJGbWVNazVZRlpXelY5VzJCcjVaYjRoNTZtOHFRRl83anI1NzVuWlpW",
+   "id": "fd9a3a406df2e82e07f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "连飞905.6公里，宁德时代混动电池助2吨级eVTOL创纪录",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lVE5ZZzZIV3BpTWl5aDBfQ2pCN2Y3Q08yalFsWWFvX05GRXVocVZyNEhoVkFWTC1xMzVCSlFLUXFlTEZnd3Z6a2NXZE1OcENNR2RBVnUzRmpaWEhWeFpPZy1IajNDRW5BcGVnNC1CQXNHdw",
+   "id": "28769ab27b062c27ca05",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩存储巨头豪掷近500亿，抢购光刻机",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vMFlPT1p5blZQSzZJT0txS1ZsME1oY3h4aXllZW5zdnFXeU41UHBsYm9aVm5zU3dBSHpuMFA0U3hYb00xVHkyaHVhZVg3T1BlVDUzS3NEYkRvRjZFYV9FM1JWOWxFMUFSN0N5aWpTcUlycDIt",
+   "id": "d19e92e932710c0ace43",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "阿里在微信里悄悄做起短剧",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92X0doZzNva19hbUVfRXM2NGYyRHRWV1N2cFVTdkVsaWZ4OHoxd2JSSUdNaTRzZFhEN3VoYXFXZUUyMkxsQnpTSzZNX0ZQZjZldVM2RDNxb0pxd09QUS1sYWdMeW9mb1pPcWZMSWlGanZoNnFV",
+   "id": "50ed4acd35f4d6cdac6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗战事担忧刺激国际油价大涨",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34828504",
+   "id": "6504e1e5657bc7ab1dbe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "印控克什米尔地区雪崩已致超65人死亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34827450",
+   "id": "4604ae985623295dddf6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "印控克什米尔地区发生雪崩，数十人恐被埋",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34824899",
+   "id": "364f9f28ef6ba49ba9b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "新华社刊文：这几天，老卡斯特罗那句口号为何在古巴刷屏",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34824741",
+   "id": "5a190e889e63d5647bdb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "World to welcome 2027 with fireworks and hopes for peace",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA",
+   "id": "df6176fee6c1348c1006",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump's Washington makeover faces New Year's Eve showdown",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc",
+   "id": "26a4bf239ce5f694a011",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3",
+   "id": "9ae97c396cec69ba7a46",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw",
+   "id": "86a321662c2363b2d21d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4",
+   "id": "5f266414942bf25bbf35",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Storm Eric set to disrupt New Year rail travel in France",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS0V6NnFaNjQ4REFSRXgtNmoxQ29KVWJWRWs0RUQtRzhJREZJVDNIbzZMZW5tS1BuTVFpdU5BcXYtLV9yX3NOOHg1RHdnMmwxc3RJckZPVzVUWmY1XzNHT0NxRkRPb3I2LU0tTzVmb0k1bWQ3cjN4WFFseGZpd3phUTJCbWM2VjRxNlRZVXUza1RfeDZQeExNd2QtNA",
+   "id": "c0559f26022d7093cfec",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2027-01-01T04:59+08:00"
+}
