@@ -1,0 +1,319 @@
+{
+  "batch": "17c9af03510791b3032c",
+  "records": [
+    {
+      "id": "a7ee9cce45cc6bb03135",
+      "translation": "Putin and Trump speak by phone for 40 minutes, discussing the Russia-Ukraine situation, Cuba and other issues",
+      "topics": [
+        "外交政策",
+        "大国关系",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "368703e5f543942ef406",
+      "translation": "Kim Jong Un: Greater emphasis should be placed on developing relations with China in 2027",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f6a27f083a425dfda035",
+      "translation": "Federal Reserve minutes: Almost all officials expect further interest rate increases",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "7ee8f98659a9f3110999",
+      "translation": "EU Deforestation Regulation formally takes effect",
+      "topics": [
+        "国际贸易",
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "9ff4eda3644c5689ac29",
+      "translation": "乌克兰与俄罗斯之间第二次为期48小时的停火生效",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "33a78ee637777882bfd1",
+      "translation": "在“咬伤俱乐部”建立情谊：你希望永远不会加入的鲨鱼袭击幸存者团体",
+      "topics": []
+    },
+    {
+      "id": "1cb6e3dc98d62ca461d3",
+      "translation": "加利福尼亚州再遭冬季风暴侵袭，新年游行面临不确定性",
+      "topics": []
+    },
+    {
+      "id": "a313bbf200c8c53f0965",
+      "translation": "2026年那些产生影响的“安静”的印度电影",
+      "topics": []
+    },
+    {
+      "id": "db7436fa360c86b45140",
+      "translation": "“聚焦家庭是有意为之”：或将左右古巴危机走向的卡斯特罗家族成员",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b556ffa6921d76df1ffd",
+      "translation": "古巴总统誓言永不投降，各国领导人谴责特朗普的空袭",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2c029b1d574a5a4ecea2",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fafc062d0e4e470c62fc",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "bff96f67d2bfab3fea27",
+      "translation": "巴勒斯坦裔公民遭袭后，以色列总统谴责种族主义",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b50279022f87bf2ea7ae",
+      "translation": "“令人悲哀、恶心的笑话”：舒默选择支持以色列的费特曼进入参议院重要委员会",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "0f1d6ef8a8cd422c059e",
+      "translation": "议员呼吁以色列释放拥有美国国籍的巴勒斯坦人哈特姆·穆赫塔塞布",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ]
+    },
+    {
+      "id": "42a9bbed8e5071ea3f03",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "3bf3fc5560432bc993b9",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "e99d9de5b512b09148ae",
+      "translation": "希腊将从1月1日起实施针对15岁以下人群的社交媒体禁令",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "bba4adf783b32c211f05",
+      "translation": "克里姆林宫称，乌克兰和平谈判可能于1月重启",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "243e022204fbd03f4364",
+      "translation": "在黎巴嫩首都，一场危机接着另一场危机",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3e6eee991341a0a8f4d3",
+      "topics": [
+        "国际安全",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "1bac6ee5aa6857e7451b",
+      "translation": "特朗普称美国在委内瑞拉赚了数十亿美元。古巴是下一个吗？",
+      "topics": [
+        "外交政策",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "5e81a9646cd2209db8cc",
+      "translation": "Chinese diplomacy is forging a path no one has taken before",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8763a085691c2c8a8f34",
+      "translation": "A Xinhua reporter's first impressions of Kyiv: People have grown accustomed to roaring generators and air raid sirens",
+      "topics": [
+        "冲突与和平"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "普京与特朗普通话",
+      "summary": "据中国新闻网报道，俄罗斯总统普京与美国总统特朗普通电话，讨论俄乌局势、古巴等外交问题。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "a7ee9cce45cc6bb03135"
+      ]
+    },
+    {
+      "name": "朝鲜领导人谈对华关系",
+      "summary": "金正恩表示，朝鲜在2027年应更加重视发展同中国的关系，体现其对双边外交关系的关注。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "368703e5f543942ef406"
+      ]
+    },
+    {
+      "name": "美联储公布会议纪要",
+      "summary": "据中国新闻网报道，美联储会议纪要显示，几乎所有官员预期未来仍将继续加息。",
+      "topics": [
+        "金融与投资"
+      ],
+      "ids": [
+        "f6a27f083a425dfda035"
+      ]
+    },
+    {
+      "name": "欧盟反森林砍伐条例实施",
+      "summary": "欧盟《反森林砍伐条例》正式实施，涉及森林保护及相关商品贸易规则的执行。",
+      "topics": [
+        "国际贸易",
+        "气候与环境"
+      ],
+      "ids": [
+        "7ee8f98659a9f3110999"
+      ]
+    },
+    {
+      "name": "俄乌第二次停火生效",
+      "summary": "BBC报道称，乌克兰和俄罗斯之间第二次为期48小时的停火已经生效。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "9ff4eda3644c5689ac29"
+      ]
+    },
+    {
+      "name": "古巴总统回应美方行动",
+      "summary": "古巴总统表示永不投降，多国领导人谴责特朗普对古巴采取的军事行动。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "b556ffa6921d76df1ffd"
+      ]
+    },
+    {
+      "name": "胡塞武装宣称对沙特采取行动",
+      "summary": "据卫报报道，也门胡塞武装宣称对沙特采取军事行动，相关说法尚属该组织单方面声明。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "2c029b1d574a5a4ecea2"
+      ]
+    },
+    {
+      "name": "霍尔木兹海峡航运安全",
+      "summary": "半岛电视台报道，伊朗战争持续影响霍尔木兹海峡航运安全，商船面临进一步风险。",
+      "topics": [
+        "国际安全",
+        "国际贸易"
+      ],
+      "ids": [
+        "fafc062d0e4e470c62fc"
+      ]
+    },
+    {
+      "name": "希腊实施未成年人社交媒体禁令",
+      "summary": "据半岛电视台报道，希腊将从1月1日起实施针对15岁以下人群的社交媒体禁令。",
+      "topics": [
+        "科技治理"
+      ],
+      "ids": [
+        "e99d9de5b512b09148ae"
+      ]
+    },
+    {
+      "name": "以色列总统谴责种族主义",
+      "summary": "据半岛电视台报道，在巴勒斯坦裔公民遭遇袭击后，以色列总统公开谴责种族主义。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "bff96f67d2bfab3fea27"
+      ]
+    },
+    {
+      "name": "议员呼吁以色列释放美国公民",
+      "summary": "据半岛电视台报道，议员呼吁以色列释放拥有美国国籍的巴勒斯坦人哈特姆·穆赫塔塞布。",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ],
+      "ids": [
+        "0f1d6ef8a8cd422c059e"
+      ]
+    },
+    {
+      "name": "黎巴嫩北部安全局势",
+      "summary": "半岛电视台报道以色列对黎巴嫩采取军事行动，黎巴嫩安全局势继续受到地区冲突影响。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "3bf3fc5560432bc993b9"
+      ]
+    },
+    {
+      "name": "克里姆林宫谈和平谈判",
+      "summary": "据半岛电视台报道，克里姆林宫表示，新的乌克兰和平谈判可能在1月份举行。",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ],
+      "ids": [
+        "bba4adf783b32c211f05"
+      ]
+    }
+  ]
+}
