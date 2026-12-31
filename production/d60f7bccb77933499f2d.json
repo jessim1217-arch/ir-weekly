@@ -1,0 +1,69 @@
+{
+  "batch": "d60f7bccb77933499f2d",
+  "records": [
+    {
+      "id": "f2fe1ff436f2abbe2e52",
+      "topics": [
+        "经济安全",
+        "政治经济与产业",
+        "大国关系"
+      ],
+      "concepts": [
+        "经济治国术",
+        "战略竞争"
+      ],
+      "methods": [],
+      "regions": [
+        "北美",
+        "东亚"
+      ],
+      "countries": [
+        "US=U.S.",
+        "CN=China"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "ead3af1b82d79224663a",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "3f6c293c4ee411e12c7a",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "DE=Germany"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "ab3c3af2b9e777ec6f2f",
+      "topics": [
+        "能源与资源",
+        "经济安全",
+        "外交政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=U.S."
+      ],
+      "kind": 0
+    }
+  ]
+}
