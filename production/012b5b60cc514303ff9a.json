@@ -1,0 +1,235 @@
+{
+  "batch": "012b5b60cc514303ff9a",
+  "records": [
+    {
+      "id": "eede087efdaa7dc4347b",
+      "translation": "乌干达总统称，该国将于1月开始输送出口原油",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "d4552dba2efa697b0930",
+      "translation": "海盗活动再度增加，索马里海盗劫持一艘渔船",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a4d275d940dbc3fd7bcd",
+      "translation": "莫桑比克北部霍乱疫情已造成至少9人死亡、逾700人感染",
+      "topics": [
+        "全球治理"
+      ]
+    },
+    {
+      "id": "05414377e8c0780194f6",
+      "translation": "英美资源集团设立1亿美元基金，援助智利有毒物质泄漏事件受影响者",
+      "topics": [
+        "气候与环境",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "f4d38eb3ac7f9a47b31f",
+      "topics": []
+    },
+    {
+      "id": "21c24b48557e3ba4d0e3",
+      "translation": "40th African Union Summit scheduled for late January 2027 in Addis Ababa",
+      "topics": [
+        "国际组织",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "1cb933ab8dba22174083",
+      "translation": "2027 New Year Gala 'Bridge of Friendship: Harmony Between China and Cambodia' held in Phnom Penh",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fa0aef865170add35d4b",
+      "translation": "South Africa in 2026: Political impasse, pressure on public security and international rivalries",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1b11d37328dd109940fa",
+      "translation": "Jakarta–Bandung high-speed railway carries more than 15,000 foreign passenger trips during Christmas and New Year holidays",
+      "topics": [
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "cd7953c30dd069dcc965",
+      "translation": "Magnitude 6.8 earthquake strikes waters near East Java, Indonesia",
+      "topics": []
+    },
+    {
+      "id": "341d09a6f10638b9203a",
+      "translation": "US export control bill harms others and itself",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "28221296a382752bcfe6",
+      "translation": "Protest held in New York against US government's abuse of force against Cuba",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "cc908d97d0fcd7347358",
+      "translation": "Ambassadors on the 15th Five-Year Plan: Maldivian ambassador to China says China's economic size and growth rate positively affect the global economy",
+      "topics": [
+        "外交政策",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "49e6631d86ec910f28e6",
+      "translation": "Bus plunges off cliff in Türkiye, killing 23 and injuring 25",
+      "topics": []
+    },
+    {
+      "id": "aa298bd47e90c90fbef7",
+      "translation": "Japan's Miyazaki Prefecture plans to appoint foreigner 'monitors'? Residents condemn it as blatant discrimination",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "2ba8788caa502b2232e9",
+      "translation": "US Democrats plan to begin efforts next week to stop the government from using further military force against Cuba",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b2f408d0bbb81015128b",
+      "translation": "French cinema attendance reaches 190 million in 2026, highest since 2019",
+      "topics": []
+    },
+    {
+      "id": "cd4b823e71df48185a16",
+      "translation": "Chinese medical aid team in Lesotho earns praise from local residents",
+      "topics": [
+        "发展与援助",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "222347d378b83880e623",
+      "translation": "UAE prosecutors refer Dubai airline co-pilot accused of an attack to court",
+      "topics": []
+    },
+    {
+      "id": "3344609168ba3487b238",
+      "translation": "Trump says he has sent a letter to the US Congress regarding military strikes on Cuba",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2bf8a10521d03df603b1",
+      "translation": "Deepening Lancang–Mekong environmental cooperation to write a new chapter in green development",
+      "topics": [
+        "气候与环境",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "fc02edf3f78dd85c1f42",
+      "translation": "Magnitude 6.0 earthquake strikes waters south of Indonesia's Java Island",
+      "topics": []
+    },
+    {
+      "id": "ed0ebffaa13b4f52b9a7",
+      "translation": "Ten defining moments of world affairs in 2026: Change, crises, tests, innovation and farewells",
+      "topics": []
+    },
+    {
+      "id": "aa51aa32c7610caae6f6",
+      "translation": "International commentary: Recognizing the deeper agenda behind Japan's overseas 'brainwashing' campaign",
+      "topics": [
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "乌干达拟启动原油出口",
+      "summary": "乌干达总统表示，该国计划于一月开始输送用于出口的原油，消息涉及该国石油贸易发展。",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ],
+      "ids": [
+        "eede087efdaa7dc4347b"
+      ]
+    },
+    {
+      "name": "索马里海盗活动回升",
+      "summary": "媒体报道称索马里海盗活动再度增加，并有渔船遭到劫持，显示当地海上安全问题持续受到关注。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "d4552dba2efa697b0930"
+      ]
+    },
+    {
+      "name": "非盟峰会安排",
+      "summary": "第四十届非洲联盟峰会计划于二〇二七年一月末在埃塞俄比亚首都亚的斯亚贝巴举行。",
+      "topics": [
+        "国际组织",
+        "区域一体化"
+      ],
+      "ids": [
+        "21c24b48557e3ba4d0e3"
+      ]
+    },
+    {
+      "name": "美国对古巴动武引发国内反对",
+      "summary": "纽约举行反对美国政府对古巴动武的抗议活动；美国民主党拟推动限制政府继续使用武力，特朗普称已致函国会。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "28221296a382752bcfe6",
+        "2ba8788caa502b2232e9",
+        "3344609168ba3487b238"
+      ]
+    },
+    {
+      "name": "日本宫崎县外国人监视员争议",
+      "summary": "日本宫崎县拟设置外国人监视员的消息引发当地民众批评，有民众认为这一安排构成歧视。",
+      "topics": [
+        "移民与难民"
+      ],
+      "ids": [
+        "aa298bd47e90c90fbef7"
+      ]
+    },
+    {
+      "name": "中国医疗援助莱索托",
+      "summary": "中国派驻莱索托的医疗援助团队获得当地居民赞誉，报道关注中国与莱索托的医疗合作。",
+      "topics": [
+        "发展与援助"
+      ],
+      "ids": [
+        "cd4b823e71df48185a16"
+      ]
+    }
+  ]
+}
