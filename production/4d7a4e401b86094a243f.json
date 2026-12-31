@@ -1,0 +1,36 @@
+{
+  "batch": "4d7a4e401b86094a243f",
+  "records": [
+    {
+      "id": "194749ceb3c5f8d38819",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "d6427941522150d5547f",
+      "topics": [
+        "选举政治",
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "非洲"
+      ],
+      "countries": [
+        "NG=Nigeria"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "a076285624fa62e4afdb",
+      "status": "unavailable"
+    }
+  ]
+}
