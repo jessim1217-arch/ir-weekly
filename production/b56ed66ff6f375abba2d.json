@@ -1,0 +1,69 @@
+{
+  "batch": "b56ed66ff6f375abba2d",
+  "records": [
+    {
+      "id": "0b30f1a1fe7abda07f66",
+      "status": "unavailable"
+    },
+    {
+      "id": "85ce388c5c6d7bedeed7",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/shocks-democracy-and-rural-unrest/BB17EE87C379E3BE921DA4F5082505BD",
+      "date": "2026-09-15",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "冲击、民主与农村动荡",
+      "summary": "作者以南美农业繁荣期为背景，比较阿根廷与巴拉圭，并参照巴西和玻利维亚的案例，考察经济冲击为何导致不同形式的农村抗议。研究认为，社会群体进入正式政策决策渠道的机会，以及代表性组织的凝聚力，共同影响其政治行动。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "4f5863bb970310892b8f",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63346",
+      "date": "2026-09-04",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际关系史"
+      ],
+      "translation": "印度外交政策",
+      "summary": "本书第三版梳理印度从独立初期的不结盟外交到当代战略调整的历史，讨论领导人选择、国内制度条件与国际体系结构的相互作用。作者关注冷战结束后印度的经济改革、战略伙伴关系和地区安全挑战，分析其全球地位诉求面临的制度约束。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "082b2df48a1493d203c3",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111692647/html",
+      "date": "2026-02-16",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全",
+        "国际关系史"
+      ],
+      "translation": "战争的替代方案：1989—2009年美国总统的外交政策决策与对伊拉克、朝鲜的冲突管理",
+      "summary": "本书对比三届美国政府处理与伊拉克和朝鲜争端的四个历史案例，分析总统如何评估外交谈判、经济制裁与军事行动之间的政策选择。作者提出以决策者对政策耐心和灵活性的判断为核心的分析框架，解释冲突管理路径为何有所不同。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "414df61ec23300563346",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691265575/translation-multiples-pdf-0",
+      "date": "2025-05-27",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "多重译本：从全球文化到后共产主义民主",
+      "summary": "作者比较英语世界的实验性翻译实践与1989年后波兰的文化转型，以文学和艺术中的多版本翻译为材料，讨论不同诠释如何同时获得表达空间。书中分析并置译本如何呈现不同意识形态立场，并为多元政治讨论提供文化载体。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "686ee00d4675554fc28d",
+      "status": "unavailable"
+    }
+  ]
+}
