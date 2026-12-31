@@ -1,0 +1,286 @@
+{
+  "batch": "fcd1e4467ac63330ba0b",
+  "records": [
+    {
+      "id": "1a8bb90bcabaa81a2a4c",
+      "translation": "Ding-dong! Your 2027 wish card has arrived! What are friends around the world looking forward to?",
+      "topics": []
+    },
+    {
+      "id": "3b3f5bd041ab370055f6",
+      "translation": "Kim Jong Un sends Putin a congratulatory message saying North Korea will steadfastly support Russia",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "7fbdb1b9937cfd8f876f",
+      "translation": "Russian and US leaders discuss negotiations on Ukraine and the situation in Cuba by phone",
+      "topics": [
+        "大国关系",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6507d8044a04b40bc58c",
+      "translation": "Kim Jong Un delivers policy speech: Greater emphasis will be placed on developing relations with China in 2027",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "318f46760d576cc0410c",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "translation": "Rare photos of Iran's Supreme Leader Mojtaba released in succession; Trump reportedly considering resuming large-scale military strikes against Iran"
+    },
+    {
+      "id": "a7012f40a7d4d1fc88fe",
+      "translation": "Russian Defense Ministry: Temporary ceasefire across the entire front of the special military operation during the New Year period",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b3fabbdfc48e75b9760d",
+      "translation": "Foreign media: Trump holds cabinet-level meeting to discuss whether to resume airstrikes against Iran",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "9ed21f82d3f81f8ed613",
+      "translation": "Year-end report: Asia and Europe seek peace amid conflict and expand cooperation amid changing circumstances",
+      "topics": [
+        "冲突与和平",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "03e22a4e0a6f4db23aa0",
+      "translation": "Russia and Ukraine exchange prisoners again",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "6f1bd69f4b78a03ce3de",
+      "translation": "Chinese and Russian heads of state exchange New Year greetings",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "541499c2c7ecadcd800f",
+      "translation": "Foreign Ministry: China strongly dissatisfied with and firmly opposes relevant US legislation",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "4fa22b64f7002d6bfd28",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "dab8c4ac941e60d51908",
+      "translation": "Putin and Trump hold phone conversation on Ukraine, Cuba and other issues",
+      "topics": [
+        "大国关系",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "5c98188a49f8a1cb2fc6",
+      "translation": "Xinhua commentary: Resolving global economic imbalances requires a joint response",
+      "topics": [
+        "全球治理",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "dd0ad5e06906f3d4bb12",
+      "translation": "Multi-location report: Middle East in 2026—Security dilemma remains unresolved as geopolitical changes accelerate",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f42ad3c79d7411e7cb6f",
+      "translation": "UN General Assembly approves the United Nations regular budget for 2027",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "8af8ac198fc33bae1b80",
+      "translation": "Kim Jong Un: Greater emphasis will be placed on developing relations with China in 2027",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "ecc1123b8c6944a89a4e",
+      "translation": "Russian Defense Ministry announces temporary ceasefire across the entire front of the special military operation during the New Year period",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d7dc93249e3a6ba929fd",
+      "translation": "Minutes show Federal Reserve officials inclined to continue raising interest rates",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "4be24be1a00d8bcbe60a",
+      "translation": "UN Secretary-General Guterres bids farewell to United Nations headquarters in New York",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "ee2753a48299ffe6e1ff",
+      "translation": "特朗普签署禁止中国汽车进入美国市场的法案",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "ef7cd36e774a82c056fe",
+      "translation": "伍尔沃斯称网络攻击使这家澳大利亚超市巨头损失6.47亿（原文货币符号为$）",
+      "topics": [
+        "科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "38baa55cf1e78cc893c0",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "078fd79647382aa7eafa",
+      "translation": "30年后，南非非国大在该国政坛的主导地位是否正在减弱？",
+      "topics": [
+        "选举政治"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "朝鲜对俄支持表态",
+      "summary": "金正恩向俄罗斯总统普京发出贺电，表示朝鲜将坚定不移地支持俄罗斯，重申朝俄关系立场。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "3b3f5bd041ab370055f6"
+      ]
+    },
+    {
+      "name": "美俄领导人通话",
+      "summary": "俄罗斯和美国两国领导人通过电话讨论乌克兰问题谈判、古巴局势及其他共同关注的议题。",
+      "topics": [
+        "大国关系",
+        "冲突与和平"
+      ],
+      "ids": [
+        "7fbdb1b9937cfd8f876f",
+        "dab8c4ac941e60d51908"
+      ]
+    },
+    {
+      "name": "朝鲜对华关系政策",
+      "summary": "金正恩在施政演说中表示，朝鲜将在二〇二七年更加重视发展同中国的关系，明确来年政策方向。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "6507d8044a04b40bc58c",
+        "8af8ac198fc33bae1b80"
+      ]
+    },
+    {
+      "name": "美国讨论对伊朗政策",
+      "summary": "据外国媒体报道，特朗普举行内阁级会议讨论是否恢复针对伊朗的军事行动，相关决定尚未得到确认。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "318f46760d576cc0410c",
+        "b3fabbdfc48e75b9760d"
+      ]
+    },
+    {
+      "name": "俄罗斯宣布临时停火",
+      "summary": "俄罗斯国防部宣布在新年期间实施临时停火安排，报道未说明相关安排的实际落实情况。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "a7012f40a7d4d1fc88fe",
+        "ecc1123b8c6944a89a4e"
+      ]
+    },
+    {
+      "name": "俄乌交换被俘人员",
+      "summary": "俄罗斯和乌克兰再次进行被俘人员交换，报道未提供其他有关交换安排的具体信息。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "03e22a4e0a6f4db23aa0"
+      ]
+    },
+    {
+      "name": "中俄元首互致新年贺电",
+      "summary": "中国和俄罗斯两国国家元首互致新年贺电，以外交方式向对方表达新年祝愿。",
+      "topics": [
+        "大国关系",
+        "外交政策"
+      ],
+      "ids": [
+        "6f1bd69f4b78a03ce3de"
+      ]
+    },
+    {
+      "name": "联合国通过常规预算",
+      "summary": "联合国大会通过二〇二七年度联合国常规预算，完成该年度预算的一项正式决策程序。",
+      "topics": [
+        "国际组织",
+        "全球治理"
+      ],
+      "ids": [
+        "f42ad3c79d7411e7cb6f"
+      ]
+    },
+    {
+      "name": "美国签署中国汽车禁入法案",
+      "summary": "特朗普签署一项禁止中国汽车进入美国市场的法案，具体执行办法在该报道标题中未予说明。",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ],
+      "ids": [
+        "ee2753a48299ffe6e1ff"
+      ]
+    }
+  ]
+}
