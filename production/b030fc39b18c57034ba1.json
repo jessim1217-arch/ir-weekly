@@ -1,0 +1,67 @@
+{
+  "batch": "b030fc39b18c57034ba1",
+  "records": [
+    {
+      "id": "4ab0ffe3ab58ad3843f4",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/sipri-yearbook/book/63291",
+      "date": "2026-08-28",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "斯德哥尔摩国际和平研究所2026年年鉴：军备、裁军与国际安全",
+      "summary": "年鉴汇集研究人员对2025年国际安全事务的年度分析，按国际冲突、和平进程、军费及军备政策、军控与不扩散等领域组织章节，并涵盖人工智能、网络与空间安全治理。其目录提供了观察地区安全变化及国际安全制度发展的系统性研究入口。",
+      "basis": "出版社目录"
+    },
+    {
+      "id": "9d967965f05dfce3ee46",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111661704/html",
+      "date": "2026-02-02",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "改革初选：选民、竞选与国会政治的未来",
+      "summary": "本书汇集对美国国会初选制度的研究，考察初选选民的代表性、候选人的竞选选择及初选与国会政治极化之间的关系。各章比较非党派初选等改革方案的可能影响，指出制度改革有望改善选举质量，但不同方案及实际执行效果仍存在争议。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a18ee8f50b95c0cd6272",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/ebook/9780691231945/on-truth-in-politics",
+      "date": "2025-04-15",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "论政治中的真相：民主为何需要它",
+      "summary": "作者从美国实用主义哲学传统出发，讨论事实、知识和真相对于民主政治的规范价值。书中反驳政治信念与真假无关的看法，认为维护民主需要能够支持公开推理的知识制度，并主张加强教育、媒体以及社会对科学和历史的共同承诺。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "e073b36fbe22af64f1ab",
+      "status": "unavailable"
+    },
+    {
+      "id": "c22615fc2d3bbae94b58",
+      "status": "unavailable"
+    },
+    {
+      "id": "53fdb82d291105ba2dd2",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/women-in-power/9780231563888/",
+      "date": "2026-06-23",
+      "edition": "正式出版",
+      "subjects": [
+        "政治学",
+        "国际关系"
+      ],
+      "translation": "掌权的女性：在威权主义时代捍卫民主",
+      "summary": "作者通过欧洲、亚洲、大洋洲和加勒比地区女性政治领导人的案例，讨论性别歧视、数字技术造成的政治伤害与民主制度受到的压力。书中比较这些领导人应对社会政治挑战、推进国内改革和参与国际合作的经验，从中提炼关于女性政治参与和民主治理的启示。",
+      "basis": "出版社书介"
+    }
+  ]
+}
