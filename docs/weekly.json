@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2027-01-01T21:13+08:00",
- "start": "2026-12-26",
- "end": "2027-01-01",
+ "generatedBeijing": "2027-01-02T00:04+08:00",
+ "start": "2026-12-27",
+ "end": "2027-01-02",
  "firstIndexed": {
-  "cn": 0,
-  "en": 0,
-  "think": 28,
-  "news": 1493
+  "cn": 16,
+  "en": 40,
+  "think": 23,
+  "news": 1426
  },
  "published": {
   "cn": 0,
-  "en": 0,
+  "en": 27,
   "think": 4,
-  "news": 1416
+  "news": 1353
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -35,12 +35,37 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 626,
- "missingTitlesAll": 626,
- "missingAcademicAnalysisAll": 0,
+ "pendingTitles": 482,
+ "missingTitlesAll": 482,
+ "missingAcademicAnalysisAll": 58,
  "topics": {
   "cn": [],
-  "en": [],
+  "en": [
+   [
+    "国际安全",
+    10
+   ],
+   [
+    "冲突与和平",
+    7
+   ],
+   [
+    "军事议题",
+    3
+   ],
+   [
+    "金融与投资",
+    1
+   ],
+   [
+    "区域一体化",
+    1
+   ],
+   [
+    "大国关系",
+    1
+   ]
+  ],
   "think": [
    [
     "科技治理",
@@ -70,31 +95,110 @@
   "news": [
    [
     "外交政策",
-    610
+    614
    ],
    [
     "国际安全",
-    484
+    462
    ],
    [
     "冲突与和平",
-    364
-   ],
-   [
-    "军事议题",
-    84
+    354
    ],
    [
     "科技治理",
-    80
+    74
+   ],
+   [
+    "国际组织",
+    72
    ],
    [
     "经济安全",
-    76
+    72
    ]
   ]
  },
  "reading": [
+  {
+   "group": "cn",
+   "source": "当代世界",
+   "title": "亚太合作鹏程万里",
+   "alternate": "A Bright Future for Asia-Pacific Cooperation",
+   "published": "",
+   "indexed": "2027-01-01",
+   "topics": [],
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011002&type=journalArticle&nav=1&langType=1"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Stretching the stockpile: anticipatory resilience and Nordic preparedness pamphlets",
+   "alternate": "延展储备：预期性韧性与北欧应急准备手册",
+   "published": "2026-12-31",
+   "indexed": "2027-01-01",
+   "topics": [],
+   "url": "https://doi.org/10.1093/secdia/xhag033"
+  },
+  {
+   "group": "en",
+   "source": "Contemporary Security Policy",
+   "title": "Beyond institutional survival: Formal and substantive resilience under hybrid warfare in Ukraine",
+   "alternate": "超越制度存续：乌克兰混合战争环境下的形式韧性与实质韧性",
+   "published": "2026-12-30",
+   "indexed": "2027-01-01",
+   "topics": [],
+   "url": "https://doi.org/10.1080/13523260.2026.2779746"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Is ‘peace’ the problem? Fifty years of peace research centres in Australia and New Zealand",
+   "alternate": "“和平”是问题所在吗？澳大利亚与新西兰和平研究中心的五十年",
+   "published": "2026-12-30",
+   "indexed": "2027-01-01",
+   "topics": [
+    "冲突与和平"
+   ],
+   "url": "https://doi.org/10.1080/10357718.2026.2781966"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Peace Research",
+   "title": "Introducing the Special Political Mission Finance and Personnel dataset",
+   "alternate": "特别政治任务经费与人员数据集介绍",
+   "published": "2026-12-29",
+   "indexed": "2027-01-01",
+   "topics": [
+    "金融与投资"
+   ],
+   "url": "https://doi.org/10.1093/jopres/xjag103"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "The dynamic sequence of wedging, binding and state’s response: Sino-American competition on 5G in Germany and Sweden (2016–2024)",
+   "alternate": "楔入、绑定与国家回应的动态序列：2016年至2024年德国和瑞典5G领域的中美竞争",
+   "published": "2026-12-29",
+   "indexed": "2027-01-01",
+   "topics": [
+    "大国关系"
+   ],
+   "url": "https://doi.org/10.1080/09662839.2026.2780651"
+  },
+  {
+   "group": "en",
+   "source": "International Studies Quarterly",
+   "title": "Credible Compensation in Military Coalitions",
+   "alternate": "军事联盟中的可信补偿",
+   "published": "2026-12-29",
+   "indexed": "2027-01-01",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "url": "https://doi.org/10.1093/isq/sqag111"
+  },
   {
    "group": "think",
    "source": "RAND",
@@ -122,20 +226,6 @@
     "大国关系"
    ],
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON0s2V2RLWW1vQksxT1gySkxjZzF2ZUxsbXAxbUlRSXlFOE5IRjVQN0Y2dTM4TjFrdTNlaXFLaG5QLTJ3Y0QwS2FqbHY4TDVTSWtDWHYwWTBxNFdYY01IZlpSSmpnbTFOdUdpTHozczFLU3k2dWdFZnM0dkZFVVZWOGVSd1VwSVQ4M1EtSA"
-  },
-  {
-   "group": "think",
-   "source": "Carnegie",
-   "title": "Sinking or Digging In? Russia’s Trajectory After Five Years of War - Carnegie Endowment for International Peace",
-   "alternate": "走向衰落，还是固守不退？五年战争后的俄罗斯走向",
-   "published": "2026-12-24",
-   "indexed": "2026-12-26",
-   "topics": [
-    "冲突与和平",
-    "国际秩序与战略",
-    "国内政治与公共政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUUdQZjgwYzQtQ04wNnJfam5QN0NLOFQ0UFVSeDlpcHVlejJjR04xUXBaS25kREZnd3YxTzVBNEhQb3d1c1p4VXUza2VfNWJ3YThYalBkbWZLUi12dVQtVlg0bE4xOHh3RE1NeGk5djh5R0pUbl90bXVoaFAxbF9MVHhuRGdHUVk3LVg0LXR6a2dIWi1oaXR0ekF0c0tJZw"
   },
   {
    "group": "think",
@@ -178,87 +268,100 @@
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMkkxMWlfTm1lYUJkbFBkSjAtWWJ0c2lXTURFeThuVzZ6VGRvMEZja0VBMTZqalZCSGhDdW84RVpYUmhxV1IwT05JSnlnNDN6clZwY3V5N0FkWDVoZjNEbzBzRVJQcVJXOWRxQklOaU1leXJNOWRCTFhveEpSQW5iZlN1UnFIbWJkMVlqdHpfVlV3RkZVODJRVS1qcFBOaTBkbDVYekl2THEtTlBpRkY3SXo0UVgzdmc5clRtZUNBM3o3cU5URmVic0xVTTg4YXhtTWYtdE0zSk9SYnNJcUdmSjJpY3FNS3pCYXhWX3JmeGJwdw"
   },
   {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
-   "alternate": "内塔尼亚胡否认知晓以色列分享有关古巴境内伊朗无人机的情报",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
+   "group": "think",
+   "source": "CNAS",
+   "title": "Why the World’s Push to Diversify Energy Is a Chance to Rethink U.S. Leadership - Center for a New American Security | CNAS",
+   "alternate": "为何全球推动能源多元化是重新思考美国领导地位的契机",
+   "published": "2026-12-07",
+   "indexed": "2026-12-30",
    "topics": [
-    "国际安全",
-    "大国关系"
+    "能源与资源",
+    "经济安全",
+    "外交政策"
    ],
-   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba"
-  },
-  {
-   "group": "news",
-   "source": "TWZ",
-   "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
-   "alternate": "五角大楼报告：中国正着眼于第六代舰载战斗机",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHl3Z0t1aDBERmZsOGZ5bTZ2Qkc1MElScVQ4eXlhX01SdE1UdVRGMEdJeTkzNEI3ckY4R3FvVEtJY1NURlFMeWRPMXBERE8yMHRYVjVibWc3SUxYYmVtSklIQnp0dGZNZVh5V2NSenMwR2l4b01ZTXd0eWV3TnJPSzJFWm15S2tQQ2h0azhVVzdvN0hoYWJ0NHpjWm1fT25SNE1yTkhtUG1tM3prZlVibTVyMXdMRVhZNFNVcjNn"
   },
   {
    "group": "news",
    "source": "中国新闻网",
-   "title": "专访 | 中非携手70载 合作底气从何来？",
-   "alternate": "Interview | Seventy years of China–Africa partnership: Where does the confidence in cooperation come from?",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
+   "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
+   "alternate": "US 30-year mortgage rate rises to 7.25%, hitting a six-week high",
+   "published": "2027-01-01",
+   "indexed": "2027-01-01",
    "topics": [
-    "外交政策",
-    "发展与援助"
+    "金融与投资"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml"
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml"
   },
   {
    "group": "news",
-   "source": "人民网",
-   "title": "高市政府战略误判的执迷与代价",
-   "alternate": "The Takaichi government's persistence in strategic misjudgment and its costs",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
+   "source": "Al Jazeera",
+   "title": "Lula excludes former environment minister from new cabinet",
+   "alternate": "卢拉将前环境部长排除在新内阁之外",
+   "published": "2027-01-01",
+   "indexed": "2027-01-01",
+   "topics": [
+    "气候与环境"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普被曝尚未决定对伊朗动武",
+   "alternate": "Trump reportedly has yet to decide whether to take military action against Iran",
+   "published": "2027-01-01",
+   "indexed": "2027-01-01",
    "topics": [
     "国际安全",
     "外交政策"
    ],
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861522.html"
+   "url": "https://www.thepaper.cn/newsDetail_forward_34830062"
   },
   {
    "group": "news",
-   "source": "新华网",
-   "title": "一幅揭露美式霸权的漫画引发海外网民共鸣",
-   "alternate": "A cartoon exposing American-style hegemony resonates with overseas internet users",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "大国关系"
-   ],
-   "url": "https://www.news.cn/world/20261231/f1ea3bc2fce74b5eb00a6e5763c0d319/c.html"
-  },
-  {
-   "group": "news",
-   "source": "BBC",
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "alternate": "伊朗警告已做好战斗准备，据报道特朗普正考虑美国发动大规模打击",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
+   "source": "TWZ",
+   "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
+   "alternate": "特朗普考虑再次对伊朗采取军事行动，同时五角大楼调整应对古巴可能报复的应急计划",
+   "published": "2027-01-01",
+   "indexed": "2027-01-01",
    "topics": [
     "国际安全",
-    "冲突与和平"
+    "外交政策",
+    "军事议题"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+   "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
+   "alternate": "乌克兰总统泽连斯基解除前军队总司令扎卢日内的驻英国大使职务",
+   "published": "2027-01-01",
+   "indexed": "2027-01-01",
+   "topics": [
+    "外交政策"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
+   "alternate": "遭受美国关税冲击后，加拿大汽车产业面临新的贸易威胁",
+   "published": "2027-01-01",
+   "indexed": "2027-01-01",
+   "topics": [
+    "经济安全",
+    "国际贸易"
+   ],
+   "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
   }
  ],
  "books": {
   "checked": "2027-01-01",
   "total": 221,
-  "firstIndexed": 66,
+  "firstIndexed": 56,
   "published": 0,
   "failedPrefixes": [],
   "pending": 1720
@@ -269,7 +372,7 @@
   "updated": "2027-01-01T13:13:17Z"
  },
  "originalAbstracts": {
-  "cn": 958,
-  "en": 2708
+  "cn": 974,
+  "en": 2730
  }
 }
