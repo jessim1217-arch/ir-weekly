@@ -1,96 +1,19 @@
 {
- "jobs": [
-  {
-   "batch": "6a7bcb84a21495ff3462",
-   "category": "academic",
-   "count": 18,
-   "file": "dot/jobs/6a7bcb84a21495ff3462.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "ecf04d6f6c0223f6140d",
-   "category": "academic",
-   "count": 18,
-   "file": "dot/jobs/ecf04d6f6c0223f6140d.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "7c7d466563df33f7c652",
-   "category": "academic",
-   "count": 18,
-   "file": "dot/jobs/7c7d466563df33f7c652.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "464320f19393d29dbc59",
-   "category": "academic",
-   "count": 2,
-   "file": "dot/jobs/464320f19393d29dbc59.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "38a64305eb52d9f48c1b",
-   "category": "report",
-   "count": 6,
-   "file": "dot/jobs/38a64305eb52d9f48c1b.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "7cb78443f5ef8743ca25",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/7cb78443f5ef8743ca25.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "76067d0fea9a76e511af",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/76067d0fea9a76e511af.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "08c69538b3606a56227e",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/08c69538b3606a56227e.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "21cbf68d4ff661d1cbcc",
-   "category": "news",
-   "count": 24,
-   "file": "dot/jobs/21cbf68d4ff661d1cbcc.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  },
-  {
-   "batch": "0abdab507959dbcedd9e",
-   "category": "news",
-   "count": 1,
-   "file": "dot/jobs/0abdab507959dbcedd9e.json",
-   "deadline": "2027-01-02T02:30+08:00"
-  }
- ],
+ "jobs": [],
  "generated": "2027-01-01T18:05+08:00",
  "lastReview": {
-  "time": "2027-01-01T21:13+08:00",
+  "time": "2027-01-02T00:04+08:00",
   "accepted": {
-   "translation": 121,
-   "abstractZh": 22,
-   "study": 4,
-   "topics": 105,
-   "eventReviews": 105,
-   "reportReview": 2,
-   "bookDeferred": 10,
-   "book": 8
+   "translation": 142,
+   "reportTitle": 2,
+   "topics": 97,
+   "eventReviews": 97
   },
   "needsBackup": {
-   "translation": 330,
-   "abstractZh": 2
+   "translation": 11
   },
   "needsDotRetry": {
-   "reportTitle": 90,
-   "reportReview": 1
+   "reportTitle": 4
   }
  },
  "abstractBacklog": {
