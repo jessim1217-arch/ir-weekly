@@ -1,0 +1,67 @@
+{
+  "batch": "8dd30bd55665287ee9fb",
+  "records": [
+    {
+      "id": "09eec0b6c6f580dd3023",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/film-diplomacy/9780231220002/",
+      "date": "2026-05-05",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际关系史"
+      ],
+      "translation": "电影外交：土耳其与美国关系的媒介史",
+      "summary": "作者依据土耳其与美国两国的档案，追踪教育电影从二十世纪三十年代到冷战时期的传播网络。研究揭示电影如何联系两国政府与社会机构，推动特定的发展和公民身份观念，同时参与界定社会成员资格，说明媒介实践在国际合作与国家身份形成中的作用。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "1b019a7b38de3859fecd",
+      "status": "verified",
+      "publisherPage": "https://press.princeton.edu/books/hardcover/9780691257877/the-roman-world-war",
+      "date": "2026-04-07",
+      "edition": "纸质出版",
+      "subjects": [
+        "国际关系史"
+      ],
+      "translation": "罗马世界大战：从三月十五日到克娄巴特拉自杀",
+      "summary": "本书以罗马共和国最后阶段的多方政治竞争为研究对象，将欧洲、亚洲和北非的相关历史纳入分析。作者关注亚美尼亚等地政治行动者在罗马权力格局演变中的参与，说明共和国的内部冲突与此前的帝国扩张相互作用，地方政权拥有影响历史进程的独立利益。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "a503a2b781a2f8ca992e",
+      "status": "unavailable"
+    },
+    {
+      "id": "a9be161e688cfdb7dd0f",
+      "status": "verified",
+      "publisherPage": "https://mitpress.mit.edu/9780262049597/the-weaponization-of-expertise/",
+      "date": "2025-03-04",
+      "edition": "纸质出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "专业知识的武器化：精英如何助长民粹主义",
+      "summary": "两位法学研究者以新冠疫情时期的公共政策为案例，讨论专家权威、制度信任与民粹主义之间的关系。他们认为当知识机构排斥质疑和不确定性、专家的判断被视为不可争辩的结论时，公众对制度的信任可能受损。书中以此反思专业知识在民主治理中的运用。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "c5ccc51b5cb11aab1973",
+      "status": "unavailable"
+    },
+    {
+      "id": "3df17e78424e75767cd8",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/a-kingdom-of-righteousness/334A2A2C832B57CE12EC7D952696C601",
+      "date": "2026-09-09",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际关系史"
+      ],
+      "translation": "义之王国：传统朝鲜的理学与政治理论",
+      "summary": "本书考察高丽末年至朝鲜王朝的政治思想演变，分析儒家义观念如何由个人德性转化为公共政治原则。作者讨论君主和士大夫在内政与国家间关系中如何处理规范与现实之间的张力，以此解释儒家政治框架在不同历史条件下的调整及其政治现实主义。",
+      "basis": "出版社书介"
+    }
+  ]
+}
