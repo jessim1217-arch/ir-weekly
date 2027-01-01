@@ -1,0 +1,247 @@
+{
+  "batch": "eeb4d2b209b093815b88",
+  "records": [
+    {
+      "id": "04f88e6bfcd81e62f279",
+      "translation": "Documentary: Moving Forward Together | Youth and Dreams",
+      "topics": []
+    },
+    {
+      "id": "51111a46970383df2c9b",
+      "translation": "A cartoon exposing American-style hegemony resonates with overseas internet users",
+      "topics": [
+        "大国关系"
+      ]
+    },
+    {
+      "id": "a5906b21dad64f0667ac",
+      "translation": "World affairs profile | Guterres over the past decade: Protecting the United Nations amid storms",
+      "topics": [
+        "国际组织"
+      ]
+    },
+    {
+      "id": "efa5a882976ec58cf779",
+      "translation": "Xinhua selects the ten biggest international news stories of 2026",
+      "topics": []
+    },
+    {
+      "id": "fb977547dedda6254670",
+      "translation": "French prime minister: France faces unprecedented cyberattacks",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "7cc51c0b4d53a1eba025",
+      "translation": "Kim Jong Un sends congratulatory message to Putin, saying North Korea will unwaveringly support Russia",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "4a35b6a3e96321730981",
+      "translation": "克什米尔一村庄被雪崩掩埋，至少31人死亡、数十人失踪",
+      "topics": []
+    },
+    {
+      "id": "bff27c2e5fe2c9168326",
+      "translation": "伊朗警告已做好战斗准备，据报道特朗普正考虑美国发动大规模打击",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "714225a5d57f30c2b18c",
+      "translation": "哈瓦那的古巴民众告诉BBC，他们希望生活改善，但质疑美国的军事打击能否带来帮助",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "3ab7e25d70be53d7d137",
+      "translation": "新墨西哥州调查指称一名英国女性被贩运至爱泼斯坦的牧场",
+      "topics": []
+    },
+    {
+      "id": "45de001499d27d2f9704",
+      "translation": "土耳其旅游巴士发生事故，23人死亡、25人受伤",
+      "topics": []
+    },
+    {
+      "id": "99b30c7f3e6a25e0585e",
+      "translation": "利比里亚前副总统因毒品相关指控被勒令重返监狱",
+      "topics": []
+    },
+    {
+      "id": "7f77da7a27cfce090ba2",
+      "translation": "美国为何禁止中国汽车？",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "47486d99bf7783837093",
+      "translation": "佛罗里达州共和党人称特朗普无法在古巴复制委内瑞拉战略",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "3a11df8ef75450d34d4a",
+      "translation": "中国被指在2026年打压非官方基督教团体",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "b9dca4ab391894051c9f",
+      "topics": []
+    },
+    {
+      "id": "0cfb2bbec13b7258def0",
+      "translation": "停火结束，乌克兰人将在停电和袭击威胁中迎来新年",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3e0edc924887625873de",
+      "translation": "一名巴勒斯坦裔美国人在以色列拘留期间绝食抗议",
+      "topics": [
+        "国际法"
+      ]
+    },
+    {
+      "id": "24022dd9ce119b757455",
+      "translation": "克什米尔村庄遭雪崩掩埋，数十人恐已死亡",
+      "topics": []
+    },
+    {
+      "id": "4ef697b001758213944b",
+      "translation": "美国空袭后，哈瓦那陷入不安的平静",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "431eb085c7f5ded3b326",
+      "translation": "印度太空初创企业难以实现商业起飞",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "67fba9d22dfa524aba23",
+      "translation": "禁止捷克啤酒？政府考虑限制酒类销售",
+      "topics": []
+    },
+    {
+      "id": "9655213d8bf546d5d6d4",
+      "translation": "特朗普宣布对古巴发动军事打击时，JD·万斯为何缺席？",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "62d5ee2129b7e2522b55",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "国际组织"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "法国网络安全",
+      "summary": "法国总理表示其国家面临前所未有的网络攻击，法国网络安全问题受到关注。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "fb977547dedda6254670"
+      ]
+    },
+    {
+      "name": "朝鲜重申支持俄罗斯",
+      "summary": "新华社报道金正恩向普京发贺电，表示朝鲜将坚定不移地支持俄罗斯。",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ],
+      "ids": [
+        "7cc51c0b4d53a1eba025"
+      ]
+    },
+    {
+      "name": "伊朗回应美国军事政策",
+      "summary": "BBC报道特朗普据称正考虑对伊朗采取进一步军事行动，伊朗表示已做好应对准备。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "bff27c2e5fe2c9168326"
+      ]
+    },
+    {
+      "name": "古巴局势与美国政策",
+      "summary": "BBC、卫报等报道古巴民众对美方行动的疑虑及美国政界对古巴政策的讨论。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "714225a5d57f30c2b18c",
+        "47486d99bf7783837093",
+        "4ef697b001758213944b",
+        "9655213d8bf546d5d6d4"
+      ]
+    },
+    {
+      "name": "美国限制中国汽车",
+      "summary": "BBC关注美国禁止中国汽车的政策背景及相关贸易问题。",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ],
+      "ids": [
+        "7f77da7a27cfce090ba2"
+      ]
+    },
+    {
+      "name": "俄乌新年停火结束",
+      "summary": "卫报报道俄乌停火结束之际，乌克兰民众仍面临停电及安全威胁。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "0cfb2bbec13b7258def0"
+      ]
+    },
+    {
+      "name": "也门呼吁联合国介入",
+      "summary": "半岛电视台报道也门有关各方呼吁联合国对胡塞武装军事行动采取措施。",
+      "topics": [
+        "国际安全",
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "62d5ee2129b7e2522b55"
+      ]
+    }
+  ]
+}
