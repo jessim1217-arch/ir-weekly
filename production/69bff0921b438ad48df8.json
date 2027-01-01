@@ -1,0 +1,229 @@
+{
+  "batch": "69bff0921b438ad48df8",
+  "records": [
+    {
+      "id": "077ede447eae486748c0",
+      "translation": "德黑兰称科学家遭暗杀：以色列在伊朗实施杀戮的历史",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a4ab00a6ca0ff075791c",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "702213ea3b2e19e82e06",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "472a4b806cbb0e7d8aa8",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "7f88c4865523f5fea037",
+      "translation": "联合国难民署称，2026年至少4400人在海上遇难或失踪",
+      "topics": [
+        "移民与难民",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "a98a45bef7175ac0874a",
+      "translation": "最新消息：印控克什米尔地区雪崩已造成至少65人死亡",
+      "topics": []
+    },
+    {
+      "id": "938af2bad5e662954606",
+      "translation": "真主党抗议者封堵黎巴嫩中央银行附近道路",
+      "topics": []
+    },
+    {
+      "id": "e01e180efa6df8be1a80",
+      "translation": "Senior US official humiliates leaders to their faces, heads of several Latin American countries remain silent",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "58826bd07d180bcf990c",
+      "translation": "Beijing Ming-dynasty stone archway defaced with graffiti; authorities to further study and develop experimental removal plan",
+      "topics": []
+    },
+    {
+      "id": "4c349da4f04b56d69933",
+      "topics": [
+        "国际安全",
+        "军事议题",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fd9a3a406df2e82e07f6",
+      "translation": "Tencent’s ‘navy’ opens fire on its ‘army’?",
+      "topics": []
+    },
+    {
+      "id": "28769ab27b062c27ca05",
+      "translation": "Flying 905.6 kilometers nonstop: CATL hybrid battery powers two-ton-class eVTOL to a record",
+      "topics": [
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "d19e92e932710c0ace43",
+      "translation": "South Korean memory chip giant spends nearly 50 billion to snap up lithography machines",
+      "topics": [
+        "经济安全",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "50ed4acd35f4d6cdac6b",
+      "translation": "Alibaba quietly starts making short dramas on WeChat",
+      "topics": []
+    },
+    {
+      "id": "6504e1e5657bc7ab1dbe",
+      "translation": "Concerns over war in Iran trigger sharp rise in international oil prices",
+      "topics": [
+        "经济安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "4604ae985623295dddf6",
+      "translation": "Avalanche in Indian-administered Kashmir has killed more than 65 people",
+      "topics": []
+    },
+    {
+      "id": "364f9f28ef6ba49ba9b6",
+      "translation": "Avalanche strikes Indian-administered Kashmir, dozens feared buried",
+      "topics": []
+    },
+    {
+      "id": "5a190e889e63d5647bdb",
+      "translation": "Xinhua article: Why has that slogan from Fidel Castro gone viral in Cuba in recent days?",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "df6176fee6c1348c1006",
+      "translation": "全球将以烟花和对和平的期盼迎接2027年",
+      "topics": []
+    },
+    {
+      "id": "26a4bf239ce5f694a011",
+      "translation": "特朗普对华盛顿的改造面临新年前夜的对决",
+      "topics": []
+    },
+    {
+      "id": "9ae97c396cec69ba7a46",
+      "translation": "俄乌互相指责违反新年停火协议，同时交换700名战俘",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "86a321662c2363b2d21d",
+      "translation": "习近平称中国实现全年主要经济目标，预计经济增长约4.6%",
+      "topics": [
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "5f266414942bf25bbf35",
+      "translation": "据称特朗普考虑恢复打击，伊朗警告已做好重返战争的准备",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c0559f26022d7093cfec",
+      "translation": "风暴埃里克预计将扰乱法国新年的铁路出行",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "土耳其与美国防务合作",
+      "summary": "半岛电视台报道土耳其预计恢复参与美国有关防务合作项目，具体进展尚待确认。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "a4ab00a6ca0ff075791c"
+      ]
+    },
+    {
+      "name": "海上移民遇难与失踪",
+      "summary": "联合国难民署称，二〇二六年至少四千四百人在海上遇难或失踪。",
+      "topics": [
+        "移民与难民",
+        "国际组织"
+      ],
+      "ids": [
+        "7f88c4865523f5fea037"
+      ]
+    },
+    {
+      "name": "孟加拉国国防采购",
+      "summary": "观察者网报道孟加拉国宣布开展国防采购，中国国防部对此作出回应。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "4c349da4f04b56d69933"
+      ]
+    },
+    {
+      "name": "伊朗局势影响国际油价",
+      "summary": "澎湃新闻报道，市场对伊朗战事的担忧刺激国际油价出现大幅上涨。",
+      "topics": [
+        "经济安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "6504e1e5657bc7ab1dbe"
+      ]
+    },
+    {
+      "name": "俄乌停火争议及战俘交换",
+      "summary": "路透社报道俄乌互相指责对方违反新年停火安排，双方同时交换战俘。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "9ae97c396cec69ba7a46"
+      ]
+    },
+    {
+      "name": "伊朗回应美方政策",
+      "summary": "据路透社报道，特朗普据称考虑再次对伊朗采取军事行动，伊朗表示已做好应对战争的准备。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "5f266414942bf25bbf35"
+      ]
+    }
+  ]
+}
