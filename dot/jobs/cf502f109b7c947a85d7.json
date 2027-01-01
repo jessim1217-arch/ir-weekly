@@ -1,0 +1,319 @@
+{
+ "batch": "cf502f109b7c947a85d7",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ",
+   "id": "4f35723b7538fa2b7d4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg",
+   "id": "9c7e96a3362391afda4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Mary Bell, notorious British child killer, has died, BBC reports",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRmWEhGc1ZiQnUtUkpZbmRjVl9Cd2s3MnNUZnBiY1dLM0hTVmVqY2ZlTmxISDBtSkVtQm5IcVl0a2xYcU5Kd24yckJKSjY3SHRrWHBYTk9sMHU2MWQzSFkwRGgtak9xejd2bENRNFAySDdLLTgzTjYySzRzYTE0R0NxOE0yamdBT25GUV94NGtLUGhIRENySkVyZVBPOHFUWVlMRlI0N3p0UQ",
+   "id": "d613385b3384227c87fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Indian shares slip as Middle East worries push oil above $90",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ",
+   "id": "1316a745531997a450fb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ",
+   "id": "0cf21c6fb06e11b19f98",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+   "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+   "id": "00c420ea298638c19463",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+   "id": "c22b3ac6d30aef7c9b14",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+   "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
+   "id": "d1a5ca4d159eac53b811",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+   "id": "83d0bbc8a8dc5ada390e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+   "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+   "id": "08c65032a951100a2fc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+   "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+   "id": "a275fad67b8747a9679f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
+   "url": "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
+   "id": "d1780802b625bfefa2c1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+   "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+   "id": "a0b8ed6518e1dc41a47b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing",
+   "url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098",
+   "id": "6d2101ad610e3ce7067c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+   "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
+   "id": "24d5661bd2433ee2e7b2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+   "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
+   "id": "52bf15ab338685c2a1bb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+   "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+   "id": "15eca4afda93120d8f34",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+   "url": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281",
+   "id": "b98f013ecf6bdc37c92d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "Until breathing feels good",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXJROW83a2xfbHo1QzBCRmhNaDhLUzlyajAyb193RVBJNDNnbWhFWkM3aTcyNzdJQWdMdHhIQzRnSDJEVjRCMFpfZUUzWlFUZzBuSjF6OEhKajltdm9HejlscnpPTGVjaV9MUURLN2ZjQUd2ZUNNTHJUVFNwMFNQaHFvTlFRMW94cWNoblYzYjHSAZYBQVVfeXFMTkg5WEJJWHh1OFVlbVRCTUFldGp4YUtyV0VSTHY1MUxXRU9mdE5Qcm1WOGV0RTJoeDFhWnFIN2R0N181SXdpTVpkOWZ5NXVwb0RWNFpKc0ZIMTNhUHBWS1M1ZFZDeU5IMWZ6YzEtWnRiV1N4ck5Qdm1kazYzblRCdzI5MEk2SUV0a0RxZ3F4bkVMNHpqbzlR",
+   "id": "1a5cbd6945a50f2a7aed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
+   "id": "e887cf8304fb61528c04",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "尼泊尔2026年入境游客量创新高 中国游客增近四成",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758730.shtml",
+   "id": "817957741cca3982c3eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "纽约时报广场百万人迎新年 中国元素增添文化韵味",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758630.shtml",
+   "id": "dad3e614b4b639e6941e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美国白宫宣布对加拿大乘用车加征关税",
+   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861905.html",
+   "id": "8a59d72c41a7ae983360",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "刚果（布）总统萨苏将访华",
+   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861717.html",
+   "id": "11207654bb4877ac74c9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

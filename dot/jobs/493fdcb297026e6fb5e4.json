@@ -1,0 +1,319 @@
+{
+ "batch": "493fdcb297026e6fb5e4",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+   "id": "ad16927228cb882289e5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+   "id": "610097a2a6d5e0d0ad34",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "id": "844061f1b2902568e5b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Europe's crucial elections: What to expect in 2027",
+   "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488",
+   "id": "c93dd0a15f2a5463ddd2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz",
+   "id": "6764283ab8ab7bea2a80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba relying on China to develop drones, US intel assessment claims",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report",
+   "id": "78da286c942df37f7372",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+   "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir",
+   "id": "6f6f63c3a23974e64c11",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+   "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank",
+   "id": "2f26c91b99c73f90aaa5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw",
+   "id": "90ebb6da2e485571152e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN",
+   "id": "9de4760248fd28e8f96f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5",
+   "id": "39ccdde14672fe4ca739",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+   "id": "4c377c9a8b6323c1d5e6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "id": "ed02406d451cf0bf7e2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+   "id": "44dd7f5ff6d5310de8a3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+   "id": "4af867586669e5f3d508",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
+   "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
+   "id": "59e34c3babbace474bbb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+   "url": "https://abcnews.com/International/wireStory/number-migrants-arriving-uk-after-crossing-english-channel-139298471",
+   "id": "55e06e7807d9d11349b9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
+   "url": "https://abcnews.com/International/wireStory/new-year-netherlands-started-calmer-note-year-after-139298326",
+   "id": "24e4ef5da5e9efd5abed",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "url": "https://abcnews.com/International/wireStory/ukraine-russian-attacks-kill-6-sides-trade-accusations-139296576",
+   "id": "e55840fa26016e8c2f75",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
+   "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
+   "id": "0900c2dfecc664347297",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
+   "id": "f2cf63330b9441a69d7d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
+   "id": "fa339bc72cf90e9c7392",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "谈及古美对话，古巴国家主席最新发声",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
+   "id": "1e295856ce16e7e51dd4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "2026年新华社年度照片·国际新闻",
+   "url": "https://www.news.cn/world/20270101/5f4b97a736e24fdfb5a78097c6142bce/c.html",
+   "id": "f1dfe96b9247b3d4819e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

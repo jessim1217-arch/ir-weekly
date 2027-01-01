@@ -1,0 +1,205 @@
+{
+ "batch": "11ba5fae417efab21369",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "One dead, five wounded, after shooting at Sikh temple in California",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw",
+   "id": "9863a849c48f95b3f6c4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0",
+   "id": "b78d5fd92f36bceaa767",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Satellite Imagery Shows at Least Eight Buildings in Naval Facility Were Damaged or Destroyed",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
+   "id": "5f853c4ce2b757da246d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
+   "id": "5a689103ed69a0451920",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "An attack by gunmen kills at least 18 people in northwestern Nigeria, a lawmaker and residents say",
+   "url": "https://abcnews.com/International/wireStory/attack-gunmen-kills-18-people-northwestern-nigeria-lawmaker-139219484",
+   "id": "3365ce1ca0384db6ef44",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美军参联会主席：美军战机仍在空中待命",
+   "url": "https://www.news.cn/world/20261229/5d51c6e9d3d34ba8ad9c4646aee5b31c/c.html",
+   "id": "35f6235c8b11f81365c8",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "韩笑鹏：赶在1月3日前袭击古巴，特朗普想打出一场怎样的政治豪赌？",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtSW9jNjFBRVRqQmlvUk43NGM0YmVUQkNITmNZMjl6Y2Jzc0F6V05TQzN5T2pZWVloWDBaa1ZRckVSbEtBQ3dmMHhVLUVFMlhRLXJQRGM4OFpjTHdyOFJubXZTN09qeE1oeWc",
+   "id": "c98436868a57267a24cf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Houthi-run Saba says at least 15 killed in Saudi strike on Yemen's Mocha",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg",
+   "id": "cef23331d3c1f04453d3",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY",
+   "id": "ae45e603436372921a07",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "id": "ae101c97f0782a203168",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+   "id": "a2b2734a4e1653598dee",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+   "id": "bab2f1aa12efeda6a8a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
+   "url": "https://www.foxnews.com/world/us-forces-take-out-iranian-sea-drone-suspected-attempting-plant-mines-critical-waterway",
+   "id": "7e0b422207c495913b79",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：古巴革命领袖已指示家人“若美军入侵古巴，就杀死他”",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756875.shtml",
+   "id": "5ba5913a72c4047c6a85",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "实时数据显示多架美军机在古巴附近海域上空飞行",
+   "url": "https://www.news.cn/world/20261229/688d69e7907e4ab3b828365ebd9f5854/c.html",
+   "id": "01aa975bb48918cd0c6d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "One dead and five injured after California Sikh temple shooting",
+   "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+   "id": "cbe91d5498abd52757cf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+   "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap",
+   "id": "62a1d3f65191e88a7473",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Seven killed as ethnic violence flares in India’s Manipur",
+   "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur",
+   "id": "eaa68a15391e07942459",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

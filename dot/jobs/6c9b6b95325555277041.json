@@ -1,0 +1,108 @@
+{
+ "batch": "6c9b6b95325555277041",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112211793",
+   "source": "De Gruyter",
+   "title": "Digital Currencies and Blockchain Technology in International Politics: The Future of Global Governance?",
+   "author": "Fait Muedini",
+   "isbn": [
+    "9783112211977",
+    "9783112211793",
+    "9783112211823"
+   ],
+   "registered": "2027-01-01",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112211793/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "be6a6e1f7286309094f6"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009781831",
+   "source": "Cambridge University Press",
+   "title": "Democracy Speaks: School Boards, Public Discourse, and the Fight to Be Heard",
+   "author": "Jonathan E. Collins",
+   "isbn": [
+    "9781009781831",
+    "9781009781848",
+    "9781009781862"
+   ],
+   "registered": "2026-12-23",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009781831/type/book",
+   "tasks": [
+    "book"
+   ],
+   "id": "54942505e1c80167508d"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781315202518",
+   "source": "Routledge",
+   "title": "Air Warfare: An Introduction",
+   "author": "Michael P. Kreuzer",
+   "isbn": [
+    "9781315202518"
+   ],
+   "registered": "2026-12-22",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781315202518",
+   "tasks": [
+    "book"
+   ],
+   "id": "3ba239261d1085d2bd3a"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780197813003.001.0001",
+   "source": "Oxford University Press",
+   "title": "Regulating the Use of Force in International Law: Principles, Perspectives, Challenges",
+   "author": "Martin Faix, Marko Svicevic",
+   "isbn": [
+    "9780197813003",
+    "9780197813034"
+   ],
+   "registered": "2026-12-17",
+   "publisherPage": "https://academic.oup.com/book/63723",
+   "tasks": [
+    "book"
+   ],
+   "id": "ffc041a0efb9018945bb"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503648104",
+   "source": "Stanford University Press",
+   "title": "Art for War: Heritage Looting, Blood Antiquities, and the International Fight Against Terrorism Financing",
+   "author": "Costanza Musu",
+   "isbn": [
+    "9781503648104"
+   ],
+   "registered": "2026-09-29",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "0438fed1eefbaf4896b1"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787423",
+   "source": "Cornell University Press",
+   "title": "Frontiers of Need: American Humanitarianism and the Nigerian Civil War",
+   "author": "Brian McNeil",
+   "isbn": [
+    "9781501787423"
+   ],
+   "registered": "2026-08-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "609fbde4980c2e004007"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

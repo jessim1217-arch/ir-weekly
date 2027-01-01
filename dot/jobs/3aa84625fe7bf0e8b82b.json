@@ -1,0 +1,107 @@
+{
+ "batch": "3aa84625fe7bf0e8b82b",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781503648098",
+   "source": "Stanford University Press",
+   "title": "The Arms Control Paradox: Managing Uncertainty in an Insecure World",
+   "author": "Amy J. Nelson",
+   "isbn": [
+    "9781503648098"
+   ],
+   "registered": "2026-09-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "57e7095572f72656f54f"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9781501787904",
+   "source": "Cornell University Press",
+   "title": "The Unorthodox: Soviet Protestants in Cold War Ukraine and Russia",
+   "author": "Miriam Dobson",
+   "isbn": [
+    "9781501787904"
+   ],
+   "registered": "2026-07-15",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "b922e5cb8b7b954b7636"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674300590",
+   "source": "Harvard University Press",
+   "title": "A History of Political Conflict: Elections and Social Inequalities in France, 1789–2022",
+   "author": "Julia Cagé, Thomas Piketty",
+   "isbn": [
+    "9780674300590"
+   ],
+   "registered": "2025-07-28",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "52bc7f5932a7d422a61c"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/bhan20820",
+   "source": "Columbia University Press",
+   "title": "Attention and Alienation: The International Political Economy of Information and Communication Technologies",
+   "author": "Aarushi Bhandari",
+   "isbn": [
+    "9780231557313"
+   ],
+   "registered": "2025-11-14",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "82ccf959efacd1694e08"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112242094",
+   "source": "De Gruyter",
+   "title": "The Red Globe: Writing the World in Eastern European Travel Literature of the Cold War",
+   "author": "Clemens Günther, Matthias Schwartz, Susanne Frank",
+   "isbn": [
+    "9783112242087",
+    "9783112242094",
+    "9783112242100"
+   ],
+   "registered": "2026-12-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112242094/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "ca2a07ae7d0bd0d2f160"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009695633",
+   "source": "Cambridge University Press",
+   "title": "Affective Polarization and Electoral Behavior in Comparative Perspective",
+   "author": "Diego Garzia, Frederico Ferreira da Silva",
+   "isbn": [
+    "9781009695633",
+    "9781009695671",
+    "9781009695664"
+   ],
+   "registered": "2026-12-21",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009695633/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "484992286f7604edd38c"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

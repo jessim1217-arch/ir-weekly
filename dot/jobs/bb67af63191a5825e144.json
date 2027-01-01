@@ -1,0 +1,205 @@
+{
+ "batch": "bb67af63191a5825e144",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "更多细节披露！美国对古巴军事打击32分钟结束",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34809415",
+   "id": "b220553be6b853b0f209",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "实时数据显示多架美军机在古巴附近海域上空飞行",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34808615",
+   "id": "b986c8a767e8bf67f267",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1dKNEJtSjAzNDQ5SDAyUkotZEMwdWlYeV9DdGdnRlJYTUFQYi1hMTlyV280dVQ5Qm5rNFBSY1F4RmZYTkx3dUtlUVVKTkdyaFdwbmFvdkxlT0MwcjB0VDVkZWhqSDFuRHdHZWJDR1gxRjYxSVEzQlZxSF8tMDctNFhnN3FraWxWcVA4b2hKOUUxcEJyTHBZYVh5SDFMb09IN1NoaEREYVVPbTg0eWpoNUl5cFZ3NGhybEhVQjBCeWs",
+   "id": "c81e004db886eda71f64",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Drone attack kills Indian seafarer in Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE",
+   "id": "7a5fa158cf9ed5baf6ed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+   "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+   "id": "d64c92473ad24bc088c0",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+   "url": "https://abcnews.com/International/wireStory/militant-attacks-surged-pakistan-2026-drone-rose-sharply-139232659",
+   "id": "27b1df67a3473a6d0372",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+   "id": "e9943b2c886a5c9153d7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Tanker attacked off Iraq, another in Hormuz, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOElRUjVVUnhMYUE4MG43dXpBRnNsYkwxelJ2dkVlZXlnM1B6Rk9zOG5SWUhRaG1QVUhsd2hnOEZJYjlxNEEtWXNpWktKRmtZVEc4eXJtSmhoX3V5Y2x6cXA0LXlPU3RQQko3Y05YV2NyNnk1M1ExSUp6NGU0RXZIOHdhTV9VM25ELS05TUc3TTBrV2xiQkhFYzVGUEV4elJlTVN2ZzVuRQ",
+   "id": "baac62b8c2da6b892502",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricketer held",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2szVU9IMTM2eEx6bVBkQVBPMFFxSjhiaTZHNmR5YVhONjI2UEt0R1ZIaHVjd0xBbHo2REtvZl9JakNEeEV5bEFSSWlPQlBJcFJiRmlZSEhRdTlBcGRaYW5wZmFXZ1FUTm5tRlZuZ1ZUeE9hbEdCMDFQdUxYd1lYNjdkRVpsOU53eUtZRXZsTS1hQlhBTklUREVsdHllYTlOVTRoRXVRdzJwUl9nY3pwdmMtekZkeE90SnNLSGdvTEk",
+   "id": "672525b72a9b60a64fd1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Explosions heard near Ethiopian military camp close to Sudanese border, witnesses say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkIwWkZRUXBRN0VDdzB4TjBSMUs3NUQ4NEQ2M3dacmhDWV9iSDF3TGQyd0RQaXlZWUxZX01UbXd3OWNycXlqRmV0d1BlV1ZVRmc5NVNRU2dyNXFXSXo1ZDF5UFhLWVNuWkNhSXEyd2JIZzlLZ0NhZUd1RHhSTXNkWWluX2lVQkJjTUJhYU82VUlkeF8tdGpVdTlkdmtvbU5aRDdPUmpma1hsYXd4SzB2X2lDUHA5cURPcy1nUGQ2WHJhTEdB",
+   "id": "1551e9880b5448cb52a4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw",
+   "id": "bf5cc76225fa0d2c6d3a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region",
+   "url": "https://abcnews.com/International/wireStory/cameroon-12-soldiers-killed-ambush-islamist-militants-lake-139235862",
+   "id": "4f0586a9468294c01031",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "胡塞武装媒体：红海港口城市穆哈遭袭致30人死亡",
+   "url": "https://www.news.cn/world/20261229/2067f41b6c52439eada8435892182928/c.html",
+   "id": "adf697f45235c36ad83b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks kill at least 13 across Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine",
+   "id": "5d594d60df49157ca607",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB",
+   "id": "ea60b3b12344bb1187c1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+   "id": "5c26212b070e718386a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755714.shtml",
+   "id": "eca8dbefd4221b5843b7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz",
+   "id": "57c67b258716832fea6b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

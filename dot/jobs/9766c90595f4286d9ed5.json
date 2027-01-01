@@ -1,0 +1,205 @@
+{
+ "batch": "9766c90595f4286d9ed5",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+   "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+   "id": "5a3f4ae278ec97172b7c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+   "id": "6ddbfb364049c7f2117c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+   "id": "9df6785c888051906cb4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Resident investigated after eight killed in German building collapse",
+   "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+   "id": "6b1618a3f75ecf81151b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
+   "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate",
+   "id": "fad364dc74462bf86c88",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children",
+   "id": "5f6dee5b7a5e6f361d1d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4",
+   "id": "c5337c1adcd9186569cd",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw",
+   "id": "c0b20a5fdc0d9597db7f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF",
+   "id": "27f33b24f70ade5e0ea6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw",
+   "id": "582b37d488d39832130a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Nigeria police launch manhunt for Afrobeats star after 3 die in concert unrest",
+   "url": "https://abcnews.com/International/wireStory/nigeria-police-launch-manhunt-afrobeats-star-after-3-139257029",
+   "id": "f6afe65cfe957e003fc9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "German police seek man over explosion at building collapse that killed 8",
+   "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+   "id": "a680404699d1bb40e44a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally",
+   "id": "bf5262621bfe0e79305b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "One dead, five injured in ‘targeted’ attack at a Sikh temple in California",
+   "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california",
+   "id": "ea9dafd2713fac1167c1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+   "id": "9765cc95121748c9174a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+   "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+   "id": "47bd4cf6f85a6b05252f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ",
+   "id": "d582e5c1b3f9fbcf92ed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM",
+   "id": "1e9e3c78d2be7e192554",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

@@ -1,0 +1,59 @@
+{
+ "batch": "942ce19855f237402120",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "99次发射创历史新高，2026中国航天交出了怎样的答卷？",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvNmJhX3pzRXZpejNGM0lfblZFR01hNVoxTWc0S2pKdUJQYVBWYkRpLXh1dHlpZVdaQnZpcVhYOHo2REFXTjNFUkNPNGZhemlmUk1CWHNDTkJhUXp2Z3NRVWI2NGd2QQ",
+   "id": "e76696783d655cd536a4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "习近平：在全国政协新年茶话会上的讲话",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSU54NmdyY19kb3ZzZEtJVXpoSGpMSGJ3S2ZsLVRYNW45NnRHTDZmdXhDOVQ2bFNMNk5LZ05DMUxLMDg5TXVrcUpGU1c1THI3Zjl1VVNKU3pHbWpsa296R05PelRNZw",
+   "id": "464196dc96592304ed41",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "提前三年实现？当了70多年“婴儿输出国”，韩国今年有望“清零”",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LVjNOSWJNT3NBMWZEbk5ISzl2ajlOV1pMWV93Qnh0ZEJlQTNIcDE2dGd4RjRkUXpjU3FKdjY5LXFZczNHNjg0Vl9pamtPMGdWanFTalk0MW11ekZkbXNSTnBkV1hDMlQ1Mm4zaGNpTFYzbzQ",
+   "id": "ee07e7255a37222cbb0d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "从13%到0：中国电池失去缓冲带",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3UWpRRW96ZTVtSE54dDFaYWRHZ3pOWUp1TzhwTkFZTVVOVFdTR1psQmFueGMtUFZJVGFMTUFKM0YxZEtWWTVtV0xzNExBekZmOVhDeUpWdmZ1U3VJMDlKV1NlbTVDWnJPcG1OVw",
+   "id": "c8aea94648870143fef1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

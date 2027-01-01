@@ -1,6 +1,336 @@
 {
- "jobs": [],
- "generated": "2027-01-01T18:05+08:00",
+ "jobs": [
+  {
+   "batch": "25067647ada751838402",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/25067647ada751838402.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "1c962fd4086eae8a572f",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/1c962fd4086eae8a572f.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "5f48bd8a7a867e6d3e7b",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/5f48bd8a7a867e6d3e7b.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "7bb1296ecac8ca50b801",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/7bb1296ecac8ca50b801.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "9766c90595f4286d9ed5",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/9766c90595f4286d9ed5.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "11ba5fae417efab21369",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/11ba5fae417efab21369.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "bb67af63191a5825e144",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/bb67af63191a5825e144.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "7340321058c9c93e0faf",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/7340321058c9c93e0faf.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "ae1c7a34ade304382786",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/ae1c7a34ade304382786.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "b43f9c68048626b9bff2",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/b43f9c68048626b9bff2.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "7df8c437f4c48ee0ff82",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/7df8c437f4c48ee0ff82.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "656487d7d69b3f32bf53",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/656487d7d69b3f32bf53.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "aed52ade1d6014775c0c",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/aed52ade1d6014775c0c.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "05948ee400b78ae730a7",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/05948ee400b78ae730a7.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "eabf2a7d0c4930652b9c",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/eabf2a7d0c4930652b9c.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "6aed4d2739d8d68092df",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/6aed4d2739d8d68092df.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "2dca41be6674b3d94137",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/2dca41be6674b3d94137.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "f60cae73a1efc4076e32",
+   "category": "news",
+   "count": 18,
+   "file": "dot/jobs/f60cae73a1efc4076e32.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "6ecf3eabcdc757c89af7",
+   "category": "news",
+   "count": 17,
+   "file": "dot/jobs/6ecf3eabcdc757c89af7.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "9a7c139db7ff88385185",
+   "category": "report",
+   "count": 18,
+   "file": "dot/jobs/9a7c139db7ff88385185.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "7cb6b65b5c338e6cea09",
+   "category": "report",
+   "count": 18,
+   "file": "dot/jobs/7cb6b65b5c338e6cea09.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "31021e2afe1445f7ce9e",
+   "category": "report",
+   "count": 18,
+   "file": "dot/jobs/31021e2afe1445f7ce9e.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "72fd8ada908344431084",
+   "category": "report",
+   "count": 18,
+   "file": "dot/jobs/72fd8ada908344431084.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "d221fd55180d0b5332c9",
+   "category": "report",
+   "count": 18,
+   "file": "dot/jobs/d221fd55180d0b5332c9.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "424f315bfa2a9e11f54d",
+   "category": "report",
+   "count": 4,
+   "file": "dot/jobs/424f315bfa2a9e11f54d.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "b3351b7048f187524d52",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/b3351b7048f187524d52.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "910cf4063c32c619c648",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/910cf4063c32c619c648.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "6c651ef43c519c41fbed",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/6c651ef43c519c41fbed.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "8c736b4b04d32dc90228",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/8c736b4b04d32dc90228.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "3605cb4dc54e1afd8356",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/3605cb4dc54e1afd8356.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "dfeddf24280441e5d511",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/dfeddf24280441e5d511.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "9f6f11b7722f16610641",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/9f6f11b7722f16610641.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "1826d8d86337bb6e8819",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/1826d8d86337bb6e8819.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "5c161ecc6d0efa78ec03",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/5c161ecc6d0efa78ec03.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "44791ca1125630cab5b6",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/44791ca1125630cab5b6.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "c49f206264a604126a80",
+   "category": "academic",
+   "count": 6,
+   "file": "dot/jobs/c49f206264a604126a80.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "0ff0dbcfa67db1721870",
+   "category": "academic",
+   "count": 1,
+   "file": "dot/jobs/0ff0dbcfa67db1721870.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "493fdcb297026e6fb5e4",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/493fdcb297026e6fb5e4.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "eae021ad36d457015769",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/eae021ad36d457015769.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "cf502f109b7c947a85d7",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/cf502f109b7c947a85d7.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "8b7c3e27dc8b61ad9be3",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/8b7c3e27dc8b61ad9be3.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "ee5c69362d5aa0de02a6",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/ee5c69362d5aa0de02a6.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "942ce19855f237402120",
+   "category": "news",
+   "count": 4,
+   "file": "dot/jobs/942ce19855f237402120.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "7955cb1124f612880a59",
+   "category": "report",
+   "count": 1,
+   "file": "dot/jobs/7955cb1124f612880a59.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "6c9b6b95325555277041",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/6c9b6b95325555277041.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "5c58fd5fa2df96272c5c",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/5c58fd5fa2df96272c5c.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "3aa84625fe7bf0e8b82b",
+   "category": "book",
+   "count": 6,
+   "file": "dot/jobs/3aa84625fe7bf0e8b82b.json",
+   "deadline": "2027-01-02T14:30+08:00"
+  }
+ ],
+ "generated": "2027-01-02T05:26+08:00",
  "lastReview": {
   "time": "2027-01-02T00:04+08:00",
   "accepted": {
@@ -17,7 +347,7 @@
   }
  },
  "abstractBacklog": {
-  "waitingForSlot": 57,
+  "waitingForSlot": 35,
   "archiveOnly": 545
  }
 }

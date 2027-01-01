@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2027-01-02T00:04+08:00",
+ "generatedBeijing": "2027-01-02T05:26+08:00",
  "start": "2026-12-27",
  "end": "2027-01-02",
  "firstIndexed": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2027-01-01",
- "newsCheck": "2027-01-01 18:41",
+ "newsCheck": "2027-01-02 02:44",
  "thinkCheck": "2027-01-01",
  "zeroOrFailedJournals": [
   "World Politics",
@@ -35,8 +35,8 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 482,
- "missingTitlesAll": 482,
+ "pendingTitles": 559,
+ "missingTitlesAll": 559,
  "missingAcademicAnalysisAll": 58,
  "topics": {
   "cn": [],

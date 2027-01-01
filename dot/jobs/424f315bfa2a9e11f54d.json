@@ -1,0 +1,51 @@
+{
+ "batch": "424f315bfa2a9e11f54d",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "Alexander W. Butler - Center for a New American Security | CNAS",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aczc2aVU2TnA1eUJfaXpmN2ZzX0ZZdWpVQl85cXZ2WXFHVnlDREo1Rm1aWkc2WG5wZVFIOUgtdGVoMy1ERERITE84U2p6d05q",
+   "id": "4855348b9c6e9e6a8606",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "IISS",
+   "title": "Events & External Relations Coordinator, IISS-Americas - The International Institute for Strategic Studies",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlZUSzhMaWJxYXZ4RWNPWl9CaTVudWZsaWlKME55MTBOb1kzaTRmSkVVVkVJSEo4a1V6b1V2dFp0VnhkekxvUm1vM05LdzVhemU1ajRIS1lpcVcxUjUwSnVpRlJxdDk1VWZnUEpDb1F4Z21zRjc1cGVqcjFSOUdQR3BGS0tUMEVSdkMxUDBwLXFkTEhiWVVyejhyVQ",
+   "id": "2b020fc0bddc621deb77",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Illegal, Unreported and Unregulated Fishing and Climate Change - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa05QcURCYk5RUmhWTVNmUF9JdWJFbjdUSXdEZkw1V1ZwbGt6d1dnZFd5MTJ4dEFOaVRSM2Y3SE05T2hwZFNoX3RtbUxZN3AtLXNiWFJZS0tuVDRJTlZVdnFfMmEwa3FadU5lamQ1cmNaZzFZbUV6bmg4YmYzYkRiNDYtMWpneDVPNThPUDl4ODFjNHAyOFRwVVRoa0lfMkhSZDd4dklOYlVNSXQwOG1rM3Q5RUNmV2I4eWsw",
+   "id": "5798dc9010052220c8d3",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "group": "think",
+   "source": "CNAS",
+   "title": "AI Policy Lab - Center for a New American Security | CNAS",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yUEN1eTBCdTFxWF9lNEdzdWZ4ZXhOMEtzMUlPUHZxRTZ4d29WRENVd3pyaElmV240RFE0VHQwLUMweG4wQS1qUE9BNGZDRDdOcmRUcXJ3",
+   "id": "ceac30805aec005b0985",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-11-10"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

@@ -1,0 +1,74 @@
+{
+ "batch": "5c161ecc6d0efa78ec03",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Is ‘peace’ the problem? Fifty years of peace research centres in Australia and New Zealand",
+   "url": "https://doi.org/10.1080/10357718.2026.2781966",
+   "id": "dbd47fa1405de9f3f380",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Dependence and contested diversification: a ustralia’s heavy rare earth supply chains",
+   "url": "https://doi.org/10.1080/10357718.2026.2781962",
+   "id": "7e3c097e83ed5efcf6e5",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Regional fisheries cooperation in the South China Sea:challenges, lessons and pathways towards a Regional Fisheries Management Organisation",
+   "url": "https://doi.org/10.1080/10357718.2026.2783315",
+   "id": "011384472fa17803699f",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "Institutional surrogacy as a response to gridlock in global governance: Why the Human Rights Council has supplanted the Security Council for investigating conflicts",
+   "url": "https://doi.org/10.1017/s0260210526102575",
+   "id": "414a58eea2b8c3ffe30a",
+   "tasks": [
+    "study",
+    "privateTranslation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Land tenure security: a human rights-based approach with particular implications for agrarian settings",
+   "url": "https://doi.org/10.1080/14747731.2026.2784021",
+   "id": "dfd1d94d66a4132c5510",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Beyond nobility: histoxic lies and coloniality in climate politics",
+   "url": "https://doi.org/10.1080/14747731.2026.2780360",
+   "id": "b00ef45288898f88dae8",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

@@ -1,0 +1,205 @@
+{
+ "batch": "1c962fd4086eae8a572f",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+   "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+   "id": "53d52e9844854bcb37e4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw",
+   "id": "a38f3c15f4b2dde964f9",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+   "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+   "id": "69df7be0242e145a5d17",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "MIT Technology Review",
+   "title": "MIT_Plaid_Final.pdf",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaU56d1ZSXzN1RmthOWJoN09Wa2VSOHZZRlBpRG83LU9UQ1A1bk1JSnhTSW1mUW5yYjJ5cTVEbERzZmZzdE1nLW5CcTA0U3NnMHBva29UR2pYUFpXQWluT20tTFNXdk40cUZqMmpOWFp5M2thN3VDcmVwWHcxdEJTaTJ1Vm4",
+   "id": "9270c8250f4e0fde08d1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：中情局评估发现古巴自制无人机无法抵达美本土",
+   "url": "https://www.news.cn/world/20261231/f909dc67cc99486cb631dae88e79f770/c.html",
+   "id": "32dd9ad55dac98096e15",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "id": "390471e63149852de068",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Chinese engines are powering new wave of Russian drones, experts say",
+   "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+   "id": "eb708c7da594ebd6393b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
+   "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says",
+   "id": "3e78edc33c3da8909335",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE",
+   "id": "a2aefcf64f1aa7815cc7",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Iranian state media carry video threatening Trump shooting",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB",
+   "id": "9765770167708ed1187e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+   "url": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+   "id": "930b3989a9b06101667b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "沙特拦截一枚弹道导弹 也门政府军对胡塞武装发动48次空袭",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757996.shtml",
+   "id": "011e83b070c32366af4d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
+   "id": "715ba5efcaa8cab57758",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
+   "id": "e26ea6e1103dee9c5c2e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+   "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
+   "id": "c7d23995260c7c79976b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+   "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats",
+   "id": "b103d2b6fb09527d7ae1",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
+   "id": "043ce1fe2d261a7d61ed",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "孟加拉国宣布采购歼-10CE，国防部回应",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUS0JHdU5yMEJvQ0d6Uk5oMlMtVHd0MHdwR3pLWXIyLWFOUVMyNDJXNU03aUdDMEVwUzlhcE5ZWGlSb3h6U2dlTzAyQk9zZlNRODRpYXJKOUlNUWkxU09CREs5c0t6cy1KVEhTQVVDNlktMDg",
+   "id": "02a14fa9ac86f5dac297",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

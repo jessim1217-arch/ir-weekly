@@ -1,0 +1,86 @@
+{
+ "batch": "8c736b4b04d32dc90228",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Pacific Review",
+   "title": "The strange absence of geoeconomics in Southeast Asia: rethinking the regional economic-security nexus",
+   "url": "https://doi.org/10.1080/09512748.2026.2781635",
+   "id": "1b9e6bac08b4719f021b",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "group": "en",
+   "source": "Pacific Review",
+   "title": "The politics of strategic autonomy in Southeast Asia: intra-regional hierarchical contests amid great-power rivalry on the mainland",
+   "url": "https://doi.org/10.1080/09512748.2026.2784215",
+   "id": "a81946f9d73422c25f24",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Whole-of-government approaches to security? The widening scope and narrow architecture of national security documents",
+   "url": "https://doi.org/10.1093/secdia/xhag030",
+   "id": "24a8568bd40453e96e9e",
+   "original": "Abstract\nCritical security scholarship has long argued that “security” is widening but the national security and defence documents in which governments make such claims have received little systematic attention. This article separates two things that the literature has not previously distinguished: issue widening, which is the inclusion of nonmilitary concerns in security agendas, and approach widening, which is the specification of governmental and cross-sectoral mechanisms for addressing them. Using 660 documents from 118 countries, published between 1987 and 2025, each construct is measured separately through AI-assisted content analysis calibrated against 93 human-coded documents. Issue widening is near-ubiquitous, since almost 9 documents in 10 identify security concerns beyond the traditional military domain. Approach widening is not, and the 2 are only weakly correlated, because most documents gesture towards interagency coordination, nongovernmental involvement, and implementation without institutional specificity. Genuinely integrated strategies, which combine wide scope with developed institutional architecture, account for only 1 document in 25, a pattern holding across regime types, income groups, and alliance memberships. The article argues that wide-security language functions as iterative genre performance rather than as institutional commitment, with implications for discursive approaches to security, the widening debate, and the study of documents as political practice.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Andrew W Neal",
+   "tasks": [
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "“Seeing through soldier eyes”: making war watchable through military reality TV",
+   "url": "https://doi.org/10.1093/secdia/xhag034",
+   "id": "43077ddb8ae37bdff03d",
+   "original": "Abstract\nHow are peacekeeping narratives mediated through the military reality TV format, what affordances can we ascribe to the genre and how does it make war “watchable”? We conduct a visual narrative analysis of three Swedish military reality TV shows: “Peace Force”, “War for Peace” and “Peace Soldier”, which aired between 2007–2023 and depict soldiers deployed to Afghanistan and Mali. These shows constitute “seasons” of Swedish peacekeeping in an era of a relatively stable “peace nation” brand. The viewer is offered a figurative opportunity to see war “through soldier eyes”, handling death, love, conflict and being away from home. Advancing the concept of “watchable” war, we argue that military reality TV is analytically productive to understand the legitimization process where military violence becomes familiar, legitimate and entertaining. This can be studied by considering the narrative structure of a reality TV script, shaping perceptions of security by producing it as a managed regime of visibility and performance. We develop a narrative framework to intervene in how to study war through a dramaturgy considering episodic arcs, ranging from “introducing the cast” to “the reunion”, and tropes, including confessionals, forming/betraying the pact, and the hero/villain-edit.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Elin Berg, Moa Peldán",
+   "tasks": [
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "Stretching the stockpile: anticipatory resilience and Nordic preparedness pamphlets",
+   "url": "https://doi.org/10.1093/secdia/xhag033",
+   "id": "4a6c6822a6c663db19eb",
+   "original": "Abstract\nIn the second half of 2024, residents across the Nordics received similar items in their postboxes and email inboxes. The governments of Denmark, Norway, Sweden, and Finland distributed emergency preparedness pamphlets detailing how residents must prepare for disruption, crisis, and war. While there were a range of measures outlined across the four pamphlets, a central theme across all was the need, and indeed responsibility, for residents to stockpile. Through a close reading of the textual and visual data in these pamphlets, we engage with the concepts of resilience and stockpiling to ask how is the resilient subject configured and expected to prepare? And how can we reimagine the concept of the stockpile to better account for and conceptualize preparedness practices? Ultimately, we argue for what we term a conceptual stretching of the stockpile, beyond its material bounds, to encompass resilience building practices. In so doing, we see preparedness as productive and thus lay bare the ways in which the neoliberal state co-opts civilian bodies and practices of the responsibilized citizen, to (re)configure residents as temporary security actors.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Louise Ridden, Luise Bendfeldt",
+   "tasks": [
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "en",
+   "source": "Security Dialogue",
+   "title": "The performative politics of Useful Fiction: imaginaries of future war as worldmaking",
+   "url": "https://doi.org/10.1093/secdia/xhag028",
+   "id": "f4a34c9a281351ea7050",
+   "tasks": [
+    "study",
+    "privateTranslation"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

@@ -1,0 +1,205 @@
+{
+ "batch": "ae1c7a34ade304382786",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美防长称F-35战机对古巴实施打击",
+   "url": "https://www.news.cn/world/20261228/97c8d4428eb24f5b860e2d01d2e943f2/c.html",
+   "id": "a4bd953fd519fffe5462",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国加州枪击已造成6人受伤",
+   "url": "https://www.news.cn/world/20261228/8102bec95e8047668f05f7bd17558b9c/c.html",
+   "id": "56d5d9b2c636d302f246",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+   "id": "15b33127deed295da839",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US launches ‘precision strike’ against Cuba, Trump says",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "id": "016cdb8fc170781f3fe6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+   "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail",
+   "id": "bfe314b27bf48cd42b21",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba live: Trump hails Havana port attack as criticism rolls in",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba",
+   "id": "b5180d8ab63bde4d498c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴国家主席：袭击造成一人受伤，古巴进入全面战备状态",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XbjBNbG1sS1JPMHJPRmpqRW5TUUVOdVlEU3JfS3d6eFZrUTZENWlCNnl4cUpBQ3p2T282a2I5bllhcm9BUnRnb2dhUlV2MnNQTEpxTlRHSFVqdFNsQUFkQnZNZEhkM2M3Z192bFlDci1hNDg",
+   "id": "a05d6609849b1223be8b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "美军对古巴实施“精准打击”，哈瓦那港军事设施遭摧毁",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xX3k1X1FOOGdxV084Sl9RRU1xRHhRcFI3Y2ZjNnU0Z2ZMUGJUSnp3T2I1bTdMLWRaYmVIQ09LdDItb1FEMUlVbmxUVXFnNXhhYU9qX2ZYS0RFT0VKdnYzd2FYcl8wN2ppdkVHVmtHbUg3bGVTOS16Yi1vQVcwdw",
+   "id": "fa010e8a939913e92d54",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "杭州一汽车在路口冲撞人群，多人倒地受伤",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xTFYtNkRKRTVJUURNNHl5QVJfUWlwVG1oYW15WmtsUE5JalBrWUdKU1VOVHU4U1pFQUN2MTJwdHdIVGVfdTV5M200X3FCajhSWHlBWGpFX184X1B2N0N5cmIwbFpvZw",
+   "id": "a1d75d9a2dfd9ba36000",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "古巴称美军袭击已致1人受伤，古巴武装力量处于全面战备状态",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34803646",
+   "id": "52cd97c4b95ff97348fb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "古共中央机关报确认哈瓦那港遭美军袭击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34803413",
+   "id": "36aefc980139be82eddb",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普：鲁比奥正与古巴官员对话，行动不涉地面部队",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34803088",
+   "id": "a673beda10026a3a2d00",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cuban state media confirms US strikes on Havana port",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1N2LWVzRTdBejBwSVFWOFlZZHZXMTlsb2o0bjZ2TmRSLUZmUTdVbG10TzRQQS02WTdnekNHMjNqM1laUGdORDhjNmViaGhBaTduTnhINXBDU0xVN21RbjE4bXd2cDN4Rl9ZSExuaTFSNlpHZlhseGpFTDNBdVhfOVlqVERMZHhVa0ZvdGJiRHV3VHJ4YnFzWkhhOUd1dXFTWkE",
+   "id": "7f64ab05cb0ddb40b5b5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cubans jolted out of bed by US military strikes on Havana port",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTJubWQ5OE12dWM3UXdEa3VOSkhNQkl6eE8tU3ljSVJrMDcyYnB6dGFraTZQMEh3ZlVZTElRRDN5b2FlZHlSMzV4eWVYZjYzc3FBU2pGREFaRkE5QW9rNDI3N213Wk04b0JqZTJyTENCX2pvOFpQaUdKUHRBTzFudW04UFdpakVmd294cG4tOVFTNGh2OWkyMUdOa3NNVjE3M1Q3Sjd3Szg1bFU",
+   "id": "25e3131675ed19558387",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Live Updates: U.S. Attack on Cuba Targets Drones and Missiles, Trump Says",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "id": "9d9d5f3c9c2c98acb35e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+   "id": "ed1e9e7bf5e52fcb3d0e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Here’s the latest.",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+   "id": "40d44f81d982cf4cf173",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+   "url": "https://abcnews.com/International/wireStory/gunmen-kill-8-christmas-day-attack-mozambique-market-139208728",
+   "id": "5da725e4ff337216913d",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

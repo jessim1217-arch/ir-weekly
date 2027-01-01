@@ -1,0 +1,81 @@
+{
+ "batch": "910cf4063c32c619c648",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Space Policy",
+   "title": "Between strategic necessity and prestigious ambition: A qualitative study of space-policy interpretations in Pakistan",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101810",
+   "id": "8f60c1de19001e80d4f2",
+   "tasks": [
+    "study"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Journal of Strategic Studies",
+   "title": "The ‘New World Order’ myth: G.H.W. Bush, the Gulf crisis, and the origins of liberal hegemony",
+   "url": "https://doi.org/10.1080/01402390.2026.2758410",
+   "id": "bf0064271645848c85e1",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Strategic Studies",
+   "title": "Beyond the definitional debate: Patterns and problems in contemporary grand strategy scholarship",
+   "url": "https://doi.org/10.1080/01402390.2026.2770176",
+   "id": "cc1bf9f962d8dac84993",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Intervention and Statebuilding",
+   "title": "The Constraints on Southern Agency in the Second Cold War",
+   "url": "https://doi.org/10.1080/17502977.2026.2765149",
+   "id": "fdcb3caac01b96f52ceb",
+   "tasks": [
+    "study"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "British Journal of Politics & International Relations",
+   "title": "Process design and strategic adaptation: The Catalonia–Spain negotiations",
+   "url": "https://doi.org/10.1177/13691481261515542",
+   "id": "f847c64f4fe845e3dbdf",
+   "original": "In October 2019, tensions between Catalonia and Spain reached a breaking point after years of escalating confrontation. Despite the adverse conditions, however, representatives of the parties launched a negotiation process that fundamentally transformed their relationship over the following five years. Rather than being an exceptional case, these negotiations demonstrate the challenges involved in complex political negotiations, as well as the mechanisms through which they can evolve. We argue that this type of transformation can be explained by a recursive feedback mechanism comprising two main components: process design and strategic adaptation. Process design establishes the initial architecture of negotiations, while strategic adaptation explains how parties respond to feedback generated throughout the process. This can include adjusting elements of the initial architecture when necessary. We conceptualise negotiations as a recursive feedback process, whereby initial conditions, the parties’ decisions, external events and preliminary outcomes continuously shape negotiation dynamics. Our empirical analysis is based on 20 interviews with members of the negotiating teams appointed by the governments of Spain and Catalonia and with third parties who supported the process. Our findings contribute to conflict resolution and negotiation theory by explaining how negotiations evolve in situations of deep distrust and political uncertainty.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Julián Arévalo, Marta Rovira",
+   "tasks": [
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "group": "en",
+   "source": "British Journal of Politics & International Relations",
+   "title": "The affective nature of sustainability governance: The case of the Future Generations in Wales",
+   "url": "https://doi.org/10.1177/13691481261515541",
+   "id": "0793ef6eb4c57e5a73a6",
+   "original": "\n                    In 2015, the passing of the Well-being of Future Generations Act made Wales the first legislature to protect the interests of future generations. Regarded as a hope-bearing piece of legislation, the Act reflects more than a commitment to sustainability. Indeed, drawing from literature on green and affective nationalisms, the paper argues that it embodies a deeply affective vision of the future, one upheld by three emotional registers: hope, pride and togetherness. These discourses, in turn, contribute to the articulation of a distinct Welsh identity. However, while the Act promises to be at the foundation of a radically different, profoundly hopeful, future-oriented Welsh polity, the paper interrogates the limits of this vision. Affective nation-building processes can easily be co-opted – and the Act’s overarching\n                    hopeful\n                    focus risks obscuring the structural causes at the heart of the climate crisis. As it remains intrinsically linked to national identity, the Act’s transformative potential is constrained by what is deemed ‘politically viable’ within the current Welsh political system. What makes the Future Generations rhetoric so emotionally and politically compelling may also limit its capacity to challenge the conditions that produced it in the first place. Ultimately, this paper contributes to broader debates on the affective nature of nationalism, calling for greater attention to the way emotional registers can become tools of nation-building.\n                  ",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Morgane Dirion",
+   "tasks": [
+    "study",
+    "abstractZh"
+   ],
+   "date": "2026-12-23"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

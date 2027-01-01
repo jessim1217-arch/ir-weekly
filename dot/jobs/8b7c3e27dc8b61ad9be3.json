@@ -1,0 +1,319 @@
+{
+ "batch": "8b7c3e27dc8b61ad9be3",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "我在这些重要场合邂逅中国",
+   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861681.html",
+   "id": "8adb109649b33fe6928c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国使馆确认在古巴中国同胞均安全",
+   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861665.html",
+   "id": "0d11fa3693a972dfaaa4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "古巴国家主席：可通过相互尊重的对话处理古美矛盾",
+   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861663.html",
+   "id": "125aef8a8d3dc2c051bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
+   "id": "bd15e29fb35391414646",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "In pictures: World rings in new year with spectacular celebrations",
+   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
+   "id": "196a00004417860c2e94",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+   "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+   "id": "17d80353f07e3eddc182",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+   "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+   "id": "2e7e761d67ca6eac8243",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "id": "c9d635bc156646ce311b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "id": "2d74ed2bb05449158f5b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+   "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+   "id": "b8fb1235da877cb7b8d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Can Japan break China's grip on rare earths?",
+   "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758",
+   "id": "efc5072e89b5b947d346",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+   "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics",
+   "id": "36dc692504e061ed9624",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba’s Castro makes first address since US attack",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack",
+   "id": "715da9fb1a856ad0889d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Tens of thousands rally in Istanbul in support of Palestine",
+   "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
+   "id": "7d1441e995b8c0ac376a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+   "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters",
+   "id": "59e810c38e17b21f56bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
+   "id": "94755509dbc0520a626f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran to host meeting with five regional countries: Why it matters",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+   "id": "5448dabbf835aaac8397",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite",
+   "id": "8042e082dcd0e99a7149",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普：不排除向古巴派地面部队",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91SC1GV0xPQkQ5MmxkbFc1dHFiaWN5ZW5jcUZqcEpqYTFQS3dhX0Vfa1Z5bWxOUG5CZmE5RDBianRESzNEeUxmcFZmT3FvTURTMy1VRFZHOXFKMGwxT3pUcGdMWXVaT2ZzUm5EclBzanBiZVk",
+   "id": "07517bf8ff8396b0201f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普称在古巴问题上不排除任何选项，包括派遣地面部队",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34835935",
+   "id": "b4471978b71f247ededc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国已有5个州因网络攻击宣布进入紧急状态",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34835827",
+   "id": "1cc56fdac9eaf1a0fb9f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美使馆发安全警报，特朗普称美国正从古巴撤侨",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34834664",
+   "id": "d8c121d5bffd25e8ffb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Historic election gains put new faces in power as Congress convenes",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ",
+   "id": "c85a5d0f6653e00d0286",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc",
+   "id": "aa65e4ea9a95b42cdeb0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

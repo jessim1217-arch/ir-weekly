@@ -1,0 +1,108 @@
+{
+ "batch": "5c58fd5fa2df96272c5c",
+ "category": "book",
+ "records": [
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4159/9780674305335",
+   "source": "Harvard University Press",
+   "title": "Pentagon Capitalism: How the Cold War US Military Modeled Itself on Private Business",
+   "author": "A. J. Murphy",
+   "isbn": [
+    "9780674305335"
+   ],
+   "registered": "2026-08-04",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "1eccd395956dac37e598"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.7312/shal21865",
+   "source": "Columbia University Press",
+   "title": "Varieties of Power: Women’s Political Representation in Arab Parliaments",
+   "author": "Marwa Shalaby",
+   "isbn": [
+    "9780231562393"
+   ],
+   "registered": "2025-11-14",
+   "publisherPage": "",
+   "tasks": [
+    "book"
+   ],
+   "id": "8a184d5a155655f658c0"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1515/9783112246443",
+   "source": "De Gruyter",
+   "title": "Empire of Memory: Historical Narratives, Geopolitics, and the Legacy of Russian Imperialism",
+   "author": "Przemyslaw Łukasik, Jan Rydel, Stefan Troebst",
+   "isbn": [
+    "9783112246436",
+    "9783112246443",
+    "9783112246450"
+   ],
+   "registered": "2026-12-30",
+   "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112246443/html",
+   "tasks": [
+    "book"
+   ],
+   "id": "1f44c32f29b78cc44cd9"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1017/9781009585071",
+   "source": "Cambridge University Press",
+   "title": "Multispecies Resistance under Chemical Colonialism: Stories from South America",
+   "author": "Azucena Castro",
+   "isbn": [
+    "9781009585071",
+    "9781009585057",
+    "9781009585033"
+   ],
+   "registered": "2026-12-22",
+   "publisherPage": "https://www.cambridge.org/core/product/identifier/9781009585071/type/element",
+   "tasks": [
+    "book"
+   ],
+   "id": "685c5f471a67292ba769"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.4324/9781003538219",
+   "source": "Routledge",
+   "title": "The Neoliberalisation of Green Party Politics: How the Market Took Over Green Language in Europe",
+   "author": "Risto-Matti Matero",
+   "isbn": [
+    "9781003538219"
+   ],
+   "registered": "2026-12-22",
+   "publisherPage": "https://www.taylorfrancis.com/books/9781003538219",
+   "tasks": [
+    "book"
+   ],
+   "id": "b054b026f358e2036f90"
+  },
+  {
+   "group": "book",
+   "url": "https://doi.org/10.1093/oso/9780198989493.001.0001",
+   "source": "Oxford University Press",
+   "title": "Torture and the Recognition of Psychological Suffering in International Law",
+   "author": "Ergün Cakal",
+   "isbn": [
+    "9780198989493",
+    "9780198989479"
+   ],
+   "registered": "2026-08-20",
+   "publisherPage": "https://academic.oup.com/book/63181",
+   "tasks": [
+    "book"
+   ],
+   "id": "242cdd2c9dbe989926bf"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

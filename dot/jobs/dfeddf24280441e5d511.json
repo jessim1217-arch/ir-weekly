@@ -1,0 +1,79 @@
+{
+ "batch": "dfeddf24280441e5d511",
+ "category": "academic",
+ "records": [
+  {
+   "group": "cn",
+   "source": "当代世界",
+   "title": "全面从严治党是推进中国式现代化的坚强保障",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011015&type=journalArticle&nav=1&langType=1",
+   "id": "8372d42efca405821fe8",
+   "tasks": [
+    "study"
+   ],
+   "date": ""
+  },
+  {
+   "group": "cn",
+   "source": "当代世界",
+   "title": "从中国共产党二十届五中全会看中国式现代化的世界意义",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011016&type=journalArticle&nav=1&langType=1",
+   "id": "87a742a86a6a5d90182e",
+   "tasks": [
+    "study"
+   ],
+   "date": ""
+  },
+  {
+   "group": "cn",
+   "source": "当代世界",
+   "title": "真正的多边主义方能引领亚太合作行稳致远",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011017&type=journalArticle&nav=1&langType=1",
+   "id": "164b885e0d392ff00a59",
+   "tasks": [
+    "study"
+   ],
+   "date": ""
+  },
+  {
+   "group": "cn",
+   "source": "当代世界",
+   "title": "“蓝色海啸”后美国两党各有难关",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011018&type=journalArticle&nav=1&langType=1",
+   "id": "75f617a59c676d6e42fb",
+   "tasks": [
+    "study"
+   ],
+   "date": ""
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Prototype research as a qualitative method for studying academic life under illiberalism: the case of Turkey",
+   "url": "https://doi.org/10.1080/14747731.2026.2620848",
+   "original": "Academics working in the fields of gender studies (gender, women and masculinity studies) navigate a unique set of professional challenges, including institutional discrimination, societal pushback, and political pressures related to their research. This article presents the results of twelve semi-structured interviews with gender studies scholars in Turkey, illustrating their struggles, coping strategies, and the solidarity (or lack thereof) within their academic environments. Via what we refer as Prototype Research, we create archetypes based on the experiences of these individuals, we illuminate the structural barriers they face, the diverse methods of coping, and the ambivalence of institutional support, particularly within the context of Turkey's increasingly conservative and authoritarian political climate. These prototypes provide an insight to the pressing issues faced by gender studies scholars in Turkey and emphasize the need for more proactive institutional measures to protect academic freedom and support scholars in contentious fields.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Hande Eslen-Ziya, Ezgi Pehlivanlı",
+   "id": "e45a4886d20bb345f086",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-02-10"
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "The ties that bind: reassessing the political significance of the BRICS amid Russia’s War on Ukraine",
+   "url": "https://doi.org/10.1080/14747731.2026.2624158",
+   "original": "Many have dismissed the BRICS as merely a ‘mirage’, questioning their ability to translate economic might into collective power in international politics. As this article shows, however, the significance of the BRICS as a political force was strikingly demonstrated amid the Russian invasion of Ukraine. The BRICS coalesced around Russia, undermining international efforts to isolate and ostracize Putin, while refusing to condemn Russia’s military aggression or to join Western sanctions. Rather than fading into irrelevance as many predicted, the BRICS have experienced a resurgence amid growing geopolitical tensions. When the group was created, many hoped it would serve as a counterweight to the G7 and help democratize the global order by giving greater voice and influence to the Global South. Instead, the group’s response to the Ukraine war suggests that it is increasingly undermining rather than strengthening core principles of the liberal international order.",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Kristen Hopewell",
+   "id": "10aeb110dde97d583bcd",
+   "tasks": [
+    "abstractZh"
+   ],
+   "date": "2026-02-25"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}

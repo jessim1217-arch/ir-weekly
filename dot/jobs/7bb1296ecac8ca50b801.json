@@ -1,0 +1,205 @@
+{
+ "batch": "7bb1296ecac8ca50b801",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+   "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+   "id": "54b9004da180930823c5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ",
+   "id": "1f1b7fa0598ee95eaa8e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Russian air attack strikes buildings in Kyiv, mayor says",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB",
+   "id": "91fa7db1551e1eb1c1be",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+   "url": "https://www.foxnews.com/world/us-strike-cuba-shipyard-crushed-iran-style-drone-blockade-florida-strait-expert-says",
+   "id": "403ca0ffcfe5232c661a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+   "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
+   "id": "29f505ef30e66d062e8f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+   "url": "https://www.foxnews.com/world/christians-found-beheaded-mozambique-after-jihadists-raid-pre-christmas-church-service",
+   "id": "7d9bb73f1457a42759d6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印度外交部：霍尔木兹海峡一商船遇袭致一名印度船员死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757271.shtml",
+   "id": "277e807f8693f868e69a",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "比利时警方新年前夕挫败枪击及爆炸图谋 逮捕未成年人等嫌犯",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757169.shtml",
+   "id": "00efd15d97e5c34018be",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
+   "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
+   "id": "23893a73391e5efd287e",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
+   "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
+   "id": "7b1fd694db4b50c067b5",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "China nearing completion of new military runway in disputed South China Sea",
+   "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+   "id": "671b1b9585953f32256b",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+   "id": "24d242d0682446d36262",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "German police suspect blast that killed eight was deliberate",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ",
+   "id": "1be3879d68b0a4974b6f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China holds naval, air patrols around disputed Scarborough Shoal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg",
+   "id": "d39790f354c643f52ffe",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln",
+   "id": "2c8cde8000ca026d63fe",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "A vessel is ablaze after a projectile strike off the UAE coast and other Mideast news",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMnFucWNnTVZzVENWQWd1VUhuOHg5SHJXSVczRmhpMEdZRDRUanpMekpDcVIxVWFkZWY4QXVCQ29JWjBqclYxWTdvbDY5cmZZdFZ6d3IwWlYwN25IcWFMbVdMYmdZUnlXSGprTms5bEhVYnZ1Skdzb2d4cl9iRFF5NmgyYnZyUHJCdTdkaTlPMmpmaURrQ2w5M2lBRHhNZzY1VVl0aUFDcw",
+   "id": "e647af69c39e410c6ec4",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Russia Strikes Ukrainian Cities Hours Before a Truce, Again",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-cease-fire.html",
+   "id": "297bb0afc0112353fb02",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+   "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+   "id": "db182a2fc74f36010734",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2027-01-02T05:26+08:00"
+}
