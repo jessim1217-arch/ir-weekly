@@ -1,0 +1,319 @@
+{
+ "batch": "76067d0fea9a76e511af",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M",
+   "id": "c70cdc2dc0abf8eb531f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn",
+   "id": "7cec7555b3baab1a1b6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Armed military vehicles and soldiers posted in Cuba's capital days after US attack",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlmcmY5eEoxd19qWG85V0laMDBDS0Fjd1kyNEN5T3lsUl9vWlNleEFfeHpzRnVTTFgwWTUteHhvcy1Qa243M2xWcncwVmU0ZEVCVDhKRVVwWnhRbkVpMEVIVlRqYXh4NU1GVjN6dmVaMmRVdXRmVlRidnFZQS1NaEtmdzc5VHlfcS14R19fS1FzRl9fbkhtMWUxU19Yc2hIUnhBRjI0SXFnaTNfVV9KOWV4azQ0Zmx1U0czVg",
+   "id": "36927f062f8da81a4642",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw",
+   "id": "5b361525a99dae092d70",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU53bEF0TDYyOWdWUVl0a0hoU1A3VmhKbmI2bHRlT2xXV3RsSzg1SHlwbC1HT21XM01ldV93Wms1dHZzM29WR3J2MWtpMzNHUzVDUExKbDEyQ05hNmNacEFPMFpLSW8xbkFkN1N2YS1FNDAwRElKTTRZWEVBWUFNSE0xdVd3SFNBUlZReGJUekk2dw",
+   "id": "13c3fcb76a220f1a5db0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+   "url": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+   "id": "1c05f49c63918567dba2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
+   "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+   "id": "e45983b09860f2585c24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Islamic State Militants Behead 34 Catholics in Mozambique",
+   "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+   "id": "133c31a2b79ac9da0488",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+   "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike",
+   "id": "75f889d74033ccb00803",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
+   "url": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
+   "id": "d7044d71233d31e93be7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+   "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+   "id": "99310dc82e883a3efcc3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+   "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
+   "id": "16dbea01bdd8d3a6c02a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Home security footage captures US strike on Cuba",
+   "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
+   "id": "80b500934a3c8c4a0a4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Hungarian police to probe possible racist motive in fatal shooting of Roma girl",
+   "url": "https://abcnews.com/International/wireStory/hungarian-police-probe-racist-motive-fatal-shooting-9-139285524",
+   "id": "892593b81b5ebcb628ea",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml",
+   "id": "ff36af0ef046a8a906cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "70万个气球、33声钟响、1360公斤心愿彩纸……全球相继迎接2027年",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758304.shtml",
+   "id": "dfaa906a6f9f180e8f60",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
+   "id": "fb0e63daa88f964056e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2026年小船偷渡抵英人数降至六年新低",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758295.shtml",
+   "id": "804cb4d3e6517288213f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "世界各地迎新年",
+   "url": "https://www.news.cn/world/20270101/cc2c2e17e2c74aeba5785bfd062d62ea/c.html",
+   "id": "3e2d9148f9c0d62e3860",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "悉尼：烟花庆新年",
+   "url": "https://www.news.cn/world/20270101/658c86fe7b8e45e1afe20b8402809fe5/c.html",
+   "id": "ec095fe87a5672329dbc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国使馆确认在古巴中国同胞均安全",
+   "url": "https://www.news.cn/world/20270101/e3eee03666174784b3782b6e833dc704/c.html",
+   "id": "347541eb9388e42a5295",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称尚未决定是否再袭伊朗",
+   "url": "https://www.news.cn/world/20270101/c0289a20e0fe43c7a2739f7a03d508d0/c.html",
+   "id": "68778d69c51ea4a23164",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "刚果（金）政府与反政府联盟同意人道主义停火",
+   "url": "https://www.news.cn/world/20270101/62abdb3963684d6b91e7480931fc6b34/c.html",
+   "id": "5f1a54a15de662a397dd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "挪威将担任2027年欧安组织轮值主席国",
+   "url": "https://www.news.cn/world/20270101/5e6f6b2b86eb43e39bdafd32d91cdf4d/c.html",
+   "id": "3b79c79097a8b78ff82e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  }
+ ],
+ "created": "2027-01-01T18:05+08:00"
+}

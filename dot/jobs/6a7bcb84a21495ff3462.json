@@ -1,0 +1,211 @@
+{
+ "batch": "6a7bcb84a21495ff3462",
+ "category": "academic",
+ "records": [
+  {
+   "group": "en",
+   "source": "Contemporary Security Policy",
+   "title": "Beyond institutional survival: Formal and substantive resilience under hybrid warfare in Ukraine",
+   "url": "https://doi.org/10.1080/13523260.2026.2779746",
+   "id": "a4f6f36da5e2f9b7835f",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "en",
+   "source": "European Journal of International Relations",
+   "title": "Spectacular imperial feminism: A visual narrative analysis of Brazil’s Women, Peace and Security agenda",
+   "url": "https://doi.org/10.1177/13540661261515601",
+   "id": "6ada714ec8100a9adaba",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Columba Achilleos-Sarll, Francesca Melhuish",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Peace Research",
+   "title": "Introducing the Special Political Mission Finance and Personnel dataset",
+   "url": "https://doi.org/10.1093/jopres/xjag103",
+   "id": "93ff42a564121803a955",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Peace Research",
+   "title": "Short-term security or long-term democratic stability? Evidence from Ecuador’s “criminal war”",
+   "url": "https://doi.org/10.1093/jopres/xjag094",
+   "id": "020920fac2bff8ee01ae",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "author": "Juan Masullo, Davide Morisi",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "en",
+   "source": "Journal of Peace Research",
+   "title": "Parting gifts: on repeat interviews and “narrative shifts” in postconflict ethnography",
+   "url": "https://doi.org/10.1093/jopres/xjag104",
+   "id": "16df7de4e2181db03737",
+   "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+   "author": "Jelena Golubović",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "Who securitises European defence? Institutional differentiation in EU security discourse, 2000–2024",
+   "url": "https://doi.org/10.1080/09662839.2026.2779111",
+   "id": "bd3634bad2c8587bfbdf",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "The dynamic sequence of wedging, binding and state’s response: Sino-American competition on 5G in Germany and Sweden (2016–2024)",
+   "url": "https://doi.org/10.1080/09662839.2026.2780651",
+   "id": "429aafd7df02f1255812",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "European Security",
+   "title": "Ontological security and discourse asymmetry: how EU institutions construct the Ukraine and Gaza crises",
+   "url": "https://doi.org/10.1080/09662839.2026.2774119",
+   "id": "c38024de9eace0c3abfe",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-20"
+  },
+  {
+   "group": "en",
+   "source": "International Studies Quarterly",
+   "title": "Credible Compensation in Military Coalitions",
+   "url": "https://doi.org/10.1093/isq/sqag111",
+   "id": "9c55e02af233135ef6a6",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "A different kind of diplomacy: the contribution of Australia’s law enforcement to foreign policy",
+   "url": "https://doi.org/10.1080/10357718.2026.2780192",
+   "id": "530a4e03d7db09292149",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Status as a language game: Indonesia’s ‘ Negara Besar ’ and ‘Middle power’ narratives under Joko Widodo",
+   "url": "https://doi.org/10.1080/10357718.2026.2778740",
+   "id": "5dd5c668df6fc60a7779",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-25"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Middle power strategic narrative in the contested Indo-Pacific: Indonesia’s oscillating diplomatic posture 2004–2024",
+   "url": "https://doi.org/10.1080/10357718.2026.2780200",
+   "id": "ef0ebc8fd291b6c6c123",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Is ‘peace’ the problem? Fifty years of peace research centres in Australia and New Zealand",
+   "url": "https://doi.org/10.1080/10357718.2026.2781966",
+   "id": "0bfcb8b05b7a71203a61",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Dependence and contested diversification: a ustralia’s heavy rare earth supply chains",
+   "url": "https://doi.org/10.1080/10357718.2026.2781962",
+   "id": "860066a4e6b3564cb392",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Australian Journal of International Affairs",
+   "title": "Regional fisheries cooperation in the South China Sea:challenges, lessons and pathways towards a Regional Fisheries Management Organisation",
+   "url": "https://doi.org/10.1080/10357718.2026.2783315",
+   "id": "009ed3c5ca411479a675",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "en",
+   "source": "Review of International Studies",
+   "title": "Institutional surrogacy as a response to gridlock in global governance: Why the Human Rights Council has supplanted the Security Council for investigating conflicts",
+   "url": "https://doi.org/10.1017/s0260210526102575",
+   "id": "812d85163d52b44a972c",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Land tenure security: a human rights-based approach with particular implications for agrarian settings",
+   "url": "https://doi.org/10.1080/14747731.2026.2784021",
+   "id": "2532f2519005e21fa2ad",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "group": "en",
+   "source": "Globalizations",
+   "title": "Beyond nobility: histoxic lies and coloniality in climate politics",
+   "url": "https://doi.org/10.1080/14747731.2026.2780360",
+   "id": "3932a443d94542341986",
+   "tasks": [
+    "translation"
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "created": "2027-01-01T18:05+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "21cbf68d4ff661d1cbcc",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E",
+   "id": "668c87293fb23f05d21f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "'History shall judge': Macron defends his record in last New Year speech",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN051ZGxCWUluc3pjWmhFeEZQb1FsZTdaOUNjVC1IQ2pLR21PQ09KRGhCUUlWNnI0YjJHWHVYM1VxeVVSUXhaMWhZam43M2NSSGVjcF9MeFZZSHowR09SNEplSnI0YXZUeTJ4S05kMGxSUXgyRXlhb3JvbDJ1WGxiemRPMjFPVUdwS29PYWlpV2hDcEl2STBSbXZWTXFWWUN4dk9VNzBRYm1FM2lG",
+   "id": "bb1791efda7aa528e8da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Cuba releases dissident detained shortly after US attack, activist group says",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWdwVmNnLWRPMlF6Z1g4bGJUY3B1V2hISHpfWk5Xdk5lWlhEdHZWX2hmQW41QmswVHA0U2NYcUQwckllMko5aWpPNkF2VVRhTUlfQjh5b3hGZVQ0TzdsTlhKS2tXbUdHd0Flc3o0LVRpZVk0N0ZtbUpBMEQ4bmxTWUcySHRydmRrWDlScGtjc1N6eTAwM2RlcWhEMnVRcDBPUDNiNDFldFBsS1BrWE1qREdPeHJROTBOWk1vbTF4UDBMVXJsSkE",
+   "id": "2be3a31ba07d1748699b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw",
+   "id": "98b4866ba3c678649b67",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Macron says in his farewell New Year's Eve address that 'history will judge' his 10 years in power",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUFlVzVjMXBQb3NYd0R0VHI4MEZQYUd3NDVXdE1nUERJenladjlNX05aMFphM0stVEQ2bWlhYUoxVVdXalFPc2V4ZnRVX0VTODRRcTBRTXN1Q1J3aGZTWFBxWTJ5dWlMQTdEUkFjeUtpU1ViUHdiamwwanpBYWZaT1NJT1NUM1ZBa21OQW51NVFwdXRybjR5Rkw4VQ",
+   "id": "3b3c7762aaa7cdf6c4b7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Panama’s Ricardo Martinelli Sentenced to Prison in Odebrecht Scandal",
+   "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html",
+   "id": "e9b88df100dbdbdfa9a6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
+   "url": "https://www.foxnews.com/world/tehran-says-revenge-khamenei-killing-certain-trump-weighs-iran-dust-off",
+   "id": "60cca1b75b55feea2e94",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+   "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable",
+   "id": "f667385b743a30297c92",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Palestinian-American detained by Israel on hunger strike, says family",
+   "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family",
+   "id": "a50aefa4632c568856b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "领克回应“2027年推出首款换电车型”：暂未收到相关消息",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lQ1F5Ql9LdDRsRmVLdGdNdnFaLTUxMlNoVG56bVl3ZFJhMEs2UzdMZTNfa3h6Vjl2MlMtdTkxRmNrTVdhNUNKVTMxelJDMGRycFhIN3l0NXFzbFJpUXpGcU1R",
+   "id": "0f5b2535cbc57671851c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "真相π| AI生成的内容都没法溯源，肉眼根本分辨不出？",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HaEprZi1FRndzOHVrbmJqd1RBZjVwWUJ1a2drYnY1SmFRNWhOQi1jZlY0cXpVMldSMjV6Nm84RHlVa0pTNlMtZDE1dGpaa0VwdXlydGI2SFdfSE11TVRNMVhnSFRHRzB3ejdtdkhB",
+   "id": "b4cf6b3824492e6533d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Ukraine touts 2026 battlefield gains as Russian advance stalls",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1d3UVpVZzBESDlqQXc3eFY4Wm1YZV9sa3pFU1pKbEh1RlBzeXBOWktwVjg4T2t6bjBTRmZINU81dG5Ud3J3Y0dkTFhQejBWSXpuY3RwZnhzZGdZQjZTdldvV3BZYkVKZjZOdGNyVFBYOHhRc2dsZU1RclNnSFVBYk04ZHE4cTNUTWdURHFWNnFzQ2tpVUtLUWRhWkFUX25vRVlVUXdPN0Vla0Ja",
+   "id": "7d717db22f58950a8992",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "China strips Politburo member under investigation of parliamentary post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSkxlbklIelFpY0NwNUIyejVlQk1TdDRMTzV2UVZKMC1VYnRLU29lOVZOMEVBOVhRX203ZDFybjdDSkpkSUF3a0RtVXJYWHdXU3dvamdrSTl2M2JmNUxwYlpnRlJfSndJWnNtT1JacHFjelFBZzBwOFgxbkRPR3VranRlbURHRi1EWG1tWWgwLXNsQVBFWlRvSlhCQ3cwTWladE5tNXctRk53M0pxM3ZobE13MGZpX2s",
+   "id": "638963cb94f1e6e550b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israel aims to revive India-Middle East-Europe economic corridor plan",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2xuR0VoZkFSeEJDdWZ3RWxKaW5YcWN6VVNVR2FnUDdXRHd0UG1rQ2dJcGQyemJnYWZUaUdRNmZ4cFI2X1lTbVRHem5fRGhQNEZIeVRoQ3Z4MVBid3JZWXlzTmYwN3hNTHlmdWJta29PWFc5bVR1QXFBbDZjcDdfSXd0bjN3SE9pSVlHMFRtRWkteTRoOE5veDA2czE5M1NacFFobzAzSWVoR3RJdmZjRURyMHVwU3EzMVRGag",
+   "id": "60acc5e174a7f357e4e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "She fled a deadly siege in Ukraine. Then Russia gave her home to a stranger.",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ1cxTWU5X201a3Y1ZWY0Q08xUVRGb3VKVFpWOGNSU2UtNHU2SXpiSXlhY2hSQ1lhXzUtVmdxS01mamkxdUszdlkzc2tVczFGWU04RXVWZXlnSEZfU3BLbThfRG1TOUJjcWM2ZWNqY1RBYjY1a2pYaVNWZE5LSFdFUGFabmNjLUx4OWtJb1BoOU5WQ3k0WWhlMkhCckYxTTJMTm9tVXZRd0YtclRBT0Nub2ZMQ1IwdzJTM0hVRFNUTENKQUE",
+   "id": "ec66b60d71cd23f71dbd",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA",
+   "id": "5679f285285e36359373",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Pope calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0",
+   "id": "f6e97c5ded43a862a214",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "微视频丨中国机遇清单",
+   "url": "https://www.news.cn/world/20261231/beac03ab768940878a893379c17aca41/c.html",
+   "id": "5e24f8ec43a4e6603290",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "年终报道丨中东在分化与重构中探寻新局",
+   "url": "https://www.news.cn/world/20261231/386a6419715340f18a07e22a8f21e9dc/c.html",
+   "id": "f28a86593cc91bb42236",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "董希淼：数字人民币可在商业支付服务不足的地方发挥优势",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FOHV6c29NSW1Db3ItdEFxRjF2V25scDRDRDJ4cVphNzFZTGg2NTlaM3dPRDhFMllyTEpTZ3V1U0N6MW8tVWVJa05laW1vWUJoOTh6VW5FZFZ4Y3poa1llUk9nbUk1SHlHOWc",
+   "id": "8624aea1d8ae2b7d627b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "维杰·普拉沙德|古巴并不孤单：主权不是强者的特权",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iTkFrbTk2WlkxVlF1MVpfUDRpNWRwNHgxYy11R0QwMkxFaU40NGc0blI2bzNiNmV4SnB1V2k3bUN3ZGhkTFRnRG12cnJwajZjMEh5cFdQd1ZTZEhjWk1fVFE0RF9oLU12WWFZ",
+   "id": "2c7b8a60d6e598352de4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "马宁任中国足协裁判委员会主任，孙葆洁因工作原因不再担任",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RVFVDVk1sMlU2Q3ZhYUdlblp3MkRkSk9BUHFIX0Mtc0FKU1hRR0JSdVB5UEVzYUc5V3JWbTFOSmRwZUdlMnM1NHA2NHJDR0JhblFwQTlueUNLZ09TYXZwdg",
+   "id": "237d468b78275aa97d01",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "福特中国高层变阵，吴胜波的本土管理班底更强了",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3amMwTXNzS2VaU0lJNlpWM2lJaTNjTm1yQk9XODZhX084dkwwNEZkamJKUVRoWDZjU0R1LXgtcGlfSi16MkxlMHZLVkx1T2FOTHBaaTJjWjNjZDg4cGNQekxR",
+   "id": "8e199a679dbf5664ab6c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "国家卫健委：2030年力争实现老年人存留牙数24颗及以上",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mYWRpWFp4NHAtdElZSUk0OTdmaTdYNG94dUJDWmhGUWwzWGJjSEJzYWFENVlQcmZRdnROQ1FaUFkyVmI3UlVnazExWlJwdWhMaGsxTG9KblY5bGJCd1NhRWVDV2Y3UQ",
+   "id": "2438879c161f82b6b871",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2027-01-01T18:05+08:00"
+}

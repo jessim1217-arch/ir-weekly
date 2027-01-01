@@ -1,0 +1,29 @@
+{
+ "batch": "464320f19393d29dbc59",
+ "category": "academic",
+ "records": [
+  {
+   "group": "cn",
+   "source": "当代世界",
+   "title": "真正的多边主义方能引领亚太合作行稳致远",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011017&type=journalArticle&nav=1&langType=1",
+   "id": "9bd0a3c256f518d28133",
+   "tasks": [
+    "translation"
+   ],
+   "date": ""
+  },
+  {
+   "group": "cn",
+   "source": "当代世界",
+   "title": "“蓝色海啸”后美国两党各有难关",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011018&type=journalArticle&nav=1&langType=1",
+   "id": "e498de4e7de58061fcc1",
+   "tasks": [
+    "translation"
+   ],
+   "date": ""
+  }
+ ],
+ "created": "2027-01-01T18:05+08:00"
+}

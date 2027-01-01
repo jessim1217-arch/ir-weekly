@@ -176,6 +176,41 @@
    "deadline": "2027-01-01T14:30+08:00"
   },
   {
+   "batch": "6a7bcb84a21495ff3462",
+   "category": "academic",
+   "count": 18,
+   "file": "dot/jobs/6a7bcb84a21495ff3462.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "ecf04d6f6c0223f6140d",
+   "category": "academic",
+   "count": 18,
+   "file": "dot/jobs/ecf04d6f6c0223f6140d.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "7c7d466563df33f7c652",
+   "category": "academic",
+   "count": 18,
+   "file": "dot/jobs/7c7d466563df33f7c652.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "464320f19393d29dbc59",
+   "category": "academic",
+   "count": 2,
+   "file": "dot/jobs/464320f19393d29dbc59.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "38a64305eb52d9f48c1b",
+   "category": "report",
+   "count": 6,
+   "file": "dot/jobs/38a64305eb52d9f48c1b.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
    "batch": "9deb2e916c0eb9dddce2",
    "category": "academic",
    "count": 6,
@@ -272,9 +307,44 @@
    "count": 6,
    "file": "dot/jobs/bb2bbebd480cc87e71b4.json",
    "deadline": "2027-01-01T14:30+08:00"
+  },
+  {
+   "batch": "7cb78443f5ef8743ca25",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/7cb78443f5ef8743ca25.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "76067d0fea9a76e511af",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/76067d0fea9a76e511af.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "08c69538b3606a56227e",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/08c69538b3606a56227e.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "21cbf68d4ff661d1cbcc",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/21cbf68d4ff661d1cbcc.json",
+   "deadline": "2027-01-02T02:30+08:00"
+  },
+  {
+   "batch": "0abdab507959dbcedd9e",
+   "category": "news",
+   "count": 1,
+   "file": "dot/jobs/0abdab507959dbcedd9e.json",
+   "deadline": "2027-01-02T02:30+08:00"
   }
  ],
- "generated": "2027-01-01T04:59+08:00",
+ "generated": "2027-01-01T18:05+08:00",
  "lastReview": {
   "time": "2026-12-31T23:44+08:00",
   "accepted": {
@@ -291,7 +361,7 @@
   }
  },
  "abstractBacklog": {
-  "waitingForSlot": 40,
-  "archiveOnly": 532
+  "waitingForSlot": 57,
+  "archiveOnly": 545
  }
 }

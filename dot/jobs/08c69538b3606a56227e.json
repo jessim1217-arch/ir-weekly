@@ -1,0 +1,319 @@
+{
+ "batch": "08c69538b3606a56227e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "美国总统特朗普签署航空安全法案",
+   "url": "https://news.cctv.com/2027/01/01/ARTIyzher3yUcONMBOpI9B9Y270101.shtml",
+   "id": "a17888211673fd4abe28",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "At least 60 dead after avalanche buries Kashmir village",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+   "id": "1092a77ce93bcdde04d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+   "id": "77422a1a831be7db92fc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+   "id": "8f387ae10b95fbbdbfb6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+   "id": "ec86054aa883c220db38",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "South Africans turn to drones to help tackle sky-high crime rate",
+   "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+   "id": "02f08d02f4187d59d2b8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+   "id": "dfe071e3dd21c2be3114",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Nigeria recalls UN ambassador over Cuba remarks",
+   "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks",
+   "id": "fbb4c4747535fef41766",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages",
+   "id": "9d47f6f4cb9f57a41e37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Betting on the Cuba strike: What we know",
+   "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know",
+   "id": "5af642956825b85cd886",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Kenya aid cuts deepen refugee hunger",
+   "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger",
+   "id": "dbd1d0962646b6a843c0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+   "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+   "id": "2cad0160afa44573d875",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+   "id": "0d4c70753564573bc01a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+   "id": "29f069d91f875fdd83bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+   "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+   "id": "847bd478b9f1bb0963da",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+   "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting",
+   "id": "dc8f27478133bc9dbc76",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+   "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
+   "id": "40412ffa449ca50b5566",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "中国使馆确认：目前所有在古同胞均安全无虞",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlJINko4V2stXzVMTHdlRXNhdDJ0X0g1WUMtd1YtR1dTUWdMdzV5bl9OeDdHaWI1RUpIelVPT2lLNGZSSW5la1c5QzlPeVQxZ3VwRlc3WV9nMU0xTDQ3N2ZqX2tMTWQ2ZGNmQzlCVFlCbjhQZHFJTnNJd19sYXdPYXIxQQ",
+   "id": "c470690312e552be8986",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "蒂亚戈·诺加拉：150公里外的美国，为什么压不垮古巴这座岛？",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51X0Q5a2g3R3pmMVVVUEtFTVQyd0xiSzFqQjh4dHE3N1FXbjhFSk5SRGF1cDQ0NF80NFB1RkhrMU5BVXRWbFRfZlptS3NtTER5aXB4WUhGeGJaQWpBSWtQdm56Y2JxcmFVaFE",
+   "id": "6a154b6b9aa15cd2acc7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "印度能否接棒中国，成为下一个世界经济增长引擎？",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zWDJRdW9DZmlBYWl4Y2RyRDJ5cXo1MXBBYTFqdF9Xa3ZfZ3NXVmFLeXZvU0VhbDk3d1ZURkw0M2lLYUF5Y0FfY0lhbm9fXzA3NmpCdDZGd0JBNFoyZm9WbWtRVlJxdw",
+   "id": "c1d2e4c3beefcda97a5c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普将提高加拿大汽车关税，加总理：将损害整个北美汽车业",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34831395",
+   "id": "798f88a999798fb69a7c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj",
+   "id": "03ca046767e2503c253d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US raises tariff on Canadian autos, intensifying trade war",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4",
+   "id": "8a2e0b9f7ae4ef2de62d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw",
+   "id": "83334559d9e8e5d174e9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  }
+ ],
+ "created": "2027-01-01T18:05+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "7cb78443f5ef8743ca25",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml",
+   "id": "e98047b512899a032c27",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "德总理默茨呼吁民众以信心和耐心迎接2027年",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758289.shtml",
+   "id": "57c96668e1f6257c0a78",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "国际媒体热议习近平主席新年贺词：传递中华文化“光彩熠熠”的魅力",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758284.shtml",
+   "id": "ef5d328eef58ba199840",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "澳大利亚悉尼举行跨年烟花庆典迎接2027年",
+   "url": "http://australia.people.com.cn/n1/2027/0101/c408038-40861662.html",
+   "id": "1d2e92359fb636c10dc4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+   "id": "2a8538cb9bceafad890e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+   "id": "7b4884e821570eef1e77",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+   "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640",
+   "id": "8f415f7089fa152adc92",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Lula excludes former environment minister from new cabinet",
+   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet",
+   "id": "1192622ee51282e30f79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+   "id": "eb1468f6844939f0611f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack",
+   "id": "24e0fd41a770ce903da7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+   "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
+   "id": "d83a7e0baed3a98afa3d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+   "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un",
+   "id": "7576365122f09cad77d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+   "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine",
+   "id": "3a2d296f36a8fd53ffe9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace",
+   "id": "802b930029581d9c63c8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+   "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies",
+   "id": "e79056d4ad6b388c4665",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+   "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering",
+   "id": "26b52318bb7721b2918f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+   "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners",
+   "id": "5c072dc129143cb0d693",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普被曝尚未决定对伊朗动武",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34830062",
+   "id": "6f17c2bd56c57afb3945",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "古巴国家主席：可通过相互尊重的对话处理古美矛盾",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34829955",
+   "id": "dd137ac7f47882cae51e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "泽连斯基解除扎卢日内驻英大使等职务",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34829951",
+   "id": "a83b6bd3a1f7b771113c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34829199",
+   "id": "f36e12c80a1aaa5d9c22",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国总统特朗普签署航空安全法案",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34828921",
+   "id": "9eb82e264aa6aaef5c24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
+   "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+   "id": "dbb0e0836d74ef687783",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+   "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+   "id": "e694f73df949a4e71b31",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  }
+ ],
+ "created": "2027-01-01T18:05+08:00"
+}

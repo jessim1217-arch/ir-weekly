@@ -1,0 +1,20 @@
+{
+ "batch": "0abdab507959dbcedd9e",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "柬埔寨乡村路上的单车，为何成为世界银行点赞的“中国方案”？",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02WGpXRWhZeW5oOC15TTRWck1iWFlUWWdFbzd2ZzdxdkNYVjN1blhOcHRPZkoyLTNlRURjZnJRVWhwdTROczdqVHZBbHZtckJnSS1rSTVkeThNV1hySnZlVDdR",
+   "id": "bf70a55d291ea3bac915",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-30"
+  }
+ ],
+ "created": "2027-01-01T18:05+08:00"
+}
