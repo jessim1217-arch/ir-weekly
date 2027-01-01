@@ -1,0 +1,241 @@
+{
+  "batch": "b74f15310fcef4dbd1b6",
+  "records": [
+    {
+      "id": "e255fb795200438046c1",
+      "translation": "Interview | Seventy years of China–Africa partnership: Where does the confidence in cooperation come from?",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "45bad7a74b2e83d37e54",
+      "translation": "South African rand falls below 18, posting its biggest annual decline since 2021",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "f3d71e97f7117aee59c2",
+      "translation": "Building technological barriers in the name of security: US AI giants’ hegemonic conduct meets resistance from the open-source wave",
+      "topics": [
+        "科技治理",
+        "前沿科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "06dbdac43291a248cfbc",
+      "translation": "Mao Ning posts several messages sharing President Xi Jinping’s 2027 New Year address",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "31bf54db37a9f2745a39",
+      "translation": "(International observations) Exports rise more than 40%: Malaysia seizes AI opportunities to upgrade its industries",
+      "topics": [
+        "国际贸易",
+        "前沿科技治理",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "c8128b42151d44d77c1b",
+      "translation": "Evan Kail, the American who donated an album of Japanese wartime atrocities in China: Thank you, President Xi Jinping, for your New Year wishes",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1b46610a73a5fd5d0794",
+      "translation": "Indonesia’s economic growth accelerates, remaining above 5% for several quarters",
+      "topics": []
+    },
+    {
+      "id": "4ee294040e982b866076",
+      "translation": "South Africa reports Zika virus infection in a patient who had traveled to Vietnam",
+      "topics": []
+    },
+    {
+      "id": "0a627a3267b06e0f12cb",
+      "translation": "Netanyahu reluctant to vacate temporary official residence, new Israeli prime minister still living in hotel three weeks after taking office",
+      "topics": []
+    },
+    {
+      "id": "56dc4e7d763a8a5a7c6d",
+      "translation": "International mini-interview | Qishang Ali: China's space station opens its doors to the world; now is the time for peaceful use of space",
+      "topics": [
+        "全球治理",
+        "前沿科技治理"
+      ]
+    },
+    {
+      "id": "2c828e03d9442c7cc47c",
+      "translation": "China–Russia relations in 2026 through the eyes of Russian youth",
+      "topics": [
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "6009330b1a4e28f47cfe",
+      "translation": "Global media spotlight | Foreign media discuss China’s AI development path and competitive advantages",
+      "topics": [
+        "前沿科技治理",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "2568de85a7df5939cda3",
+      "translation": "From industrial resilience to innovation-driven growth: European media praise China’s high-quality development for opening new opportunities for EU–China cooperation",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "00c3d0d482da42d5ec8e",
+      "topics": [
+        "国际安全",
+        "冲突与和平",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "566b6b458ba25aa1edf0",
+      "translation": "The Takaichi government's persistence in strategic misjudgment and its costs",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "ff08d1c7afe73e0032bc",
+      "translation": "Poster: RCEP injects strong momentum into bilateral and multilateral economic and trade cooperation",
+      "topics": [
+        "国际贸易",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "f7338d66c70481f851f6",
+      "translation": "Chinese medical aid team visits the State University of Zanzibar",
+      "topics": [
+        "发展与援助"
+      ]
+    },
+    {
+      "id": "35f73f2428869386ba95",
+      "translation": "From old tea trees to fresh tea aromas: savoring Hainan big-leaf tea in Qiongzhong",
+      "topics": []
+    },
+    {
+      "id": "6e9e8de7a78f6d01039b",
+      "translation": "Hainan’s rice and tea: From traditional farming to local flavors and specialty industries",
+      "topics": []
+    },
+    {
+      "id": "a5cd41b3279e5315b88c",
+      "translation": "Two dreamers, one shared space aspiration | Hear from Qishang Ali and Khurram Daud",
+      "topics": [
+        "前沿科技治理",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "325072869ae5080c0699",
+      "translation": "Chinese Embassy in Japan holds New Year concert for students in Japan and inauguration of student arts troupe",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "fd15fdf6425a93bbc005",
+      "translation": "Free for a late-night snack next Thursday? Discussing Chinese people's 'fourth meal'",
+      "topics": []
+    },
+    {
+      "id": "cd88f5b9ba90f500e7c1",
+      "translation": "Foreign passenger numbers on the Jakarta–Bandung high-speed rail rise 20% year on year during year-end holidays",
+      "topics": [
+        "发展与援助",
+        "区域一体化"
+      ]
+    },
+    {
+      "id": "42ce0c3b35a306496e92",
+      "translation": "Follow Xi | Seeing Inner Mongolia: Green development and new openness along the northern frontier",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "中非合作七十周年",
+      "summary": "中国新闻网采访围绕中非携手合作七十年的历程和合作信心展开讨论。",
+      "topics": [
+        "外交政策",
+        "发展与援助"
+      ],
+      "ids": [
+        "e255fb795200438046c1"
+      ]
+    },
+    {
+      "name": "马来西亚人工智能产业升级",
+      "summary": "中国新闻网报道马来西亚出口增长超过四成，并推动人工智能相关产业升级。",
+      "topics": [
+        "国际贸易",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "31bf54db37a9f2745a39"
+      ]
+    },
+    {
+      "name": "中国空间站国际合作",
+      "summary": "受访者表示中国空间站向世界开放，并呼吁推进外层空间的和平利用。",
+      "topics": [
+        "全球治理",
+        "前沿科技治理"
+      ],
+      "ids": [
+        "56dc4e7d763a8a5a7c6d",
+        "a5cd41b3279e5315b88c"
+      ]
+    },
+    {
+      "name": "沙特与也门安全局势",
+      "summary": "中国新闻网报道沙特及也门政府军与胡塞武装之间的军事紧张局势继续发展。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "00c3d0d482da42d5ec8e"
+      ]
+    },
+    {
+      "name": "中国援桑医疗合作",
+      "summary": "人民网报道中国援桑医疗队访问桑给巴尔国立大学，涉及对外医疗援助。",
+      "topics": [
+        "发展与援助"
+      ],
+      "ids": [
+        "f7338d66c70481f851f6"
+      ]
+    },
+    {
+      "name": "雅万高铁外籍旅客增长",
+      "summary": "据人民网报道，雅万高铁年末假期外籍旅客数量同比增加百分之二十。",
+      "topics": [
+        "发展与援助",
+        "区域一体化"
+      ],
+      "ids": [
+        "cd88f5b9ba90f500e7c1"
+      ]
+    }
+  ]
+}
