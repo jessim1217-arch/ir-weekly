@@ -1,5 +1,1216 @@
 {
- "papers": [],
+ "papers": [
+  {
+   "source": "Contemporary Security Policy",
+   "url": "https://doi.org/10.1080/13523260.2026.2779746",
+   "title": "Beyond institutional survival: Formal and substantive resilience under hybrid warfare in Ukraine",
+   "author": "Margaryta Khvostova",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-30",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "European Journal of International Relations",
+   "url": "https://doi.org/10.1177/13540661261515601",
+   "title": "Spectacular imperial feminism: A visual narrative analysis of Brazil’s Women, Peace and Security agenda",
+   "author": "Columba Achilleos-Sarll, Francesca Melhuish",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-28",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Journal of Peace Research",
+   "url": "https://doi.org/10.1093/jopres/xjag103",
+   "title": "Introducing the Special Political Mission Finance and Personnel dataset",
+   "author": "David E Cunningham, Evelyn Zhu",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "金融与投资"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Journal of Peace Research",
+   "url": "https://doi.org/10.1093/jopres/xjag094",
+   "title": "Short-term security or long-term democratic stability? Evidence from Ecuador’s “criminal war”",
+   "author": "Juan Masullo, Davide Morisi",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-28",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    [
+     "实验研究"
+    ]
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Journal of Peace Research",
+   "url": "https://doi.org/10.1093/jopres/xjag104",
+   "title": "Parting gifts: on repeat interviews and “narrative shifts” in postconflict ethnography",
+   "author": "Jelena Golubović",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "source": "European Security",
+   "url": "https://doi.org/10.1080/09662839.2026.2779111",
+   "title": "Who securitises European defence? Institutional differentiation in EU security discourse, 2000–2024",
+   "author": "Mümin Ahmedoglu",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-28",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "区域一体化",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "European Security",
+   "url": "https://doi.org/10.1080/09662839.2026.2780651",
+   "title": "The dynamic sequence of wedging, binding and state’s response: Sino-American competition on 5G in Germany and Sweden (2016–2024)",
+   "author": "Ivan Zaccagnini",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "大国关系"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "European Security",
+   "url": "https://doi.org/10.1080/09662839.2026.2774119",
+   "title": "Ontological security and discourse asymmetry: how EU institutions construct the Ukraine and Gaza crises",
+   "author": "Özgecan Eskiduman",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-20",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "区域一体化"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "International Studies Quarterly",
+   "url": "https://doi.org/10.1093/isq/sqag111",
+   "title": "Credible Compensation in Military Coalitions",
+   "author": "Scott Wolford, Md Muhibbur Rahman, Nivedita Jhunjhunwala",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "issue": "4",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Australian Journal of International Affairs",
+   "url": "https://doi.org/10.1080/10357718.2026.2780192",
+   "title": "A different kind of diplomacy: the contribution of Australia’s law enforcement to foreign policy",
+   "author": "César Álvarez Velásquez",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-21",
+   "cn": false,
+   "tags": [
+    [
+     "外交政策"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Australian Journal of International Affairs",
+   "url": "https://doi.org/10.1080/10357718.2026.2778740",
+   "title": "Status as a language game: Indonesia’s ‘ Negara Besar ’ and ‘Middle power’ narratives under Joko Widodo",
+   "author": "Mohamad Rosyidin",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-25",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Australian Journal of International Affairs",
+   "url": "https://doi.org/10.1080/10357718.2026.2780200",
+   "title": "Middle power strategic narrative in the contested Indo-Pacific: Indonesia’s oscillating diplomatic posture 2004–2024",
+   "author": "Budi Riyanto",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [
+     "外交政策"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Australian Journal of International Affairs",
+   "url": "https://doi.org/10.1080/10357718.2026.2781966",
+   "title": "Is ‘peace’ the problem? Fifty years of peace research centres in Australia and New Zealand",
+   "author": "Tania Miletic, Anouk Ride",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-30",
+   "cn": false,
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Australian Journal of International Affairs",
+   "url": "https://doi.org/10.1080/10357718.2026.2781962",
+   "title": "Dependence and contested diversification: a ustralia’s heavy rare earth supply chains",
+   "author": "Vlado Vivoda",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "经济安全"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Australian Journal of International Affairs",
+   "url": "https://doi.org/10.1080/10357718.2026.2783315",
+   "title": "Regional fisheries cooperation in the South China Sea:challenges, lessons and pathways towards a Regional Fisheries Management Organisation",
+   "author": "Quan Ye",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-30",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Review of International Studies",
+   "url": "https://doi.org/10.1017/s0260210526102575",
+   "title": "Institutional surrogacy as a response to gridlock in global governance: Why the Human Rights Council has supplanted the Security Council for investigating conflicts",
+   "author": "Matias E. Margulis",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "全球治理",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Globalizations",
+   "url": "https://doi.org/10.1080/14747731.2026.2784021",
+   "title": "Land tenure security: a human rights-based approach with particular implications for agrarian settings",
+   "author": "Brightman Ganta",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Globalizations",
+   "url": "https://doi.org/10.1080/14747731.2026.2780360",
+   "title": "Beyond nobility: histoxic lies and coloniality in climate politics",
+   "author": "Daniela Soto Hernández",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "气候与环境"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Space Policy",
+   "url": "https://doi.org/10.1016/j.spacepol.2026.101810",
+   "title": "Between strategic necessity and prestigious ambition: A qualitative study of space-policy interpretations in Pakistan",
+   "author": "Waqas Ghazi, Hatairat Saovapichat, Chompunoot Duangjan",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Journal of Strategic Studies",
+   "url": "https://doi.org/10.1080/01402390.2026.2758410",
+   "title": "The ‘New World Order’ myth: G.H.W. Bush, the Gulf crisis, and the origins of liberal hegemony",
+   "author": "Stefano Recchia",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Journal of Strategic Studies",
+   "url": "https://doi.org/10.1080/01402390.2026.2770176",
+   "title": "Beyond the definitional debate: Patterns and problems in contemporary grand strategy scholarship",
+   "author": "Rob Geist Pinfold",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Journal of Intervention and Statebuilding",
+   "url": "https://doi.org/10.1080/17502977.2026.2765149",
+   "title": "The Constraints on Southern Agency in the Second Cold War",
+   "author": "Shahar Hameiri",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261515542",
+   "title": "Process design and strategic adaptation: The Catalonia–Spain negotiations",
+   "author": "Julián Arévalo, Marta Rovira",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261515541",
+   "title": "The affective nature of sustainability governance: The case of the Future Generations in Wales",
+   "author": "Morgane Dirion",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261513253",
+   "title": "The Material Firewall: International legal hierarchy and the vulnerability of Western proxies",
+   "author": "Bülent Aras",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-22",
+   "cn": false,
+   "tags": [
+    [],
+    [
+     "委托代理"
+    ],
+    [
+     "定量分析",
+     "文本分析"
+    ]
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261519697",
+   "title": "Exploring change in informal intergovernmental organisations: A community of practice approach",
+   "author": "Steve Biedermann",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261519701",
+   "title": "From Greater Britain to Global Britain: Imperial continuities in post-Brexit discourse",
+   "author": "Katie Hudson",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261517664",
+   "title": "From neoliberal to illiberal conservatism: International pressures and domestic political realignment",
+   "author": "Angelos Chryssogelos, Anna Wojciuk",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-25",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261517659",
+   "title": "Justifying a labor right to counterpublics",
+   "author": "Ugur Aytac",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-23",
+   "cn": false,
+   "tags": [
+    [],
+    [
+     "集体行动"
+    ],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "British Journal of Politics & International Relations",
+   "url": "https://doi.org/10.1177/13691481261517651",
+   "title": "You can’t always get what you want: The international politics of frustration",
+   "author": "Oliver Turner",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-25",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+   "source": "Pacific Review",
+   "url": "https://doi.org/10.1080/09512748.2026.2781635",
+   "title": "The strange absence of geoeconomics in Southeast Asia: rethinking the regional economic-security nexus",
+   "author": "Arrizal A. Jaknanihan",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-26",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Pacific Review",
+   "url": "https://doi.org/10.1080/09512748.2026.2784215",
+   "title": "The politics of strategic autonomy in Southeast Asia: intra-regional hierarchical contests amid great-power rivalry on the mainland",
+   "author": "Tommy Sheng Hao Chai",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": false,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Security Dialogue",
+   "url": "https://doi.org/10.1093/secdia/xhag030",
+   "title": "Whole-of-government approaches to security? The widening scope and narrow architecture of national security documents",
+   "author": "Andrew W Neal",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Security Dialogue",
+   "url": "https://doi.org/10.1093/secdia/xhag034",
+   "title": "“Seeing through soldier eyes”: making war watchable through military reality TV",
+   "author": "Elin Berg, Moa Peldán",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平",
+     "军事议题"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Security Dialogue",
+   "url": "https://doi.org/10.1093/secdia/xhag033",
+   "title": "Stretching the stockpile: anticipatory resilience and Nordic preparedness pamphlets",
+   "author": "Louise Ridden, Luise Bendfeldt",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-31",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Security Dialogue",
+   "url": "https://doi.org/10.1093/secdia/xhag028",
+   "title": "The performative politics of Useful Fiction: imaginaries of future war as worldmaking",
+   "author": "Daniel Møller Ølgaard, Andreas Immanuel Graae",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "International Studies Perspectives",
+   "url": "https://doi.org/10.1093/isp/ekag020",
+   "title": "India’s Science Diplomacy and the Politics of Influence in a Multipolar World",
+   "author": "Pooja Arora",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-26",
+   "cn": false,
+   "tags": [
+    [
+     "外交政策"
+    ],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Latin American Politics and Society",
+   "url": "https://doi.org/10.1017/lap.2026.10093",
+   "title": "Citizens’ Trust in the State and Demand for Labor Informality: Individual-Level Evidence from Colombia",
+   "author": "Julián Acevedo-Pardo",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "Global Studies Quarterly",
+   "url": "https://doi.org/10.1093/isagsq/ksag171",
+   "title": "Resilience in Times of Turbulence: Maintaining Contacts at the Tajikistan–Afghanistan Border under the Taliban",
+   "author": "Mélanie Sadozaï",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "4",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01"
+  },
+  {
+   "source": "Global Studies Quarterly",
+   "url": "https://doi.org/10.1093/isagsq/ksag165",
+   "title": "Unpacking Chinese Normativity in Human Protection: A Communities of Practice Perspective",
+   "author": "Qiaochu Zhang",
+   "month": "2026-12",
+   "basis": "Crossref · 2026-12-29",
+   "cn": false,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "4",
+   "estimated": false,
+   "ref": "",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "openLicense": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011002&type=journalArticle&nav=1&langType=1",
+   "title": "亚太合作鹏程万里",
+   "author": "钟联",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "f54f62458579cad124b2ef0832da3fed2640608a0a825dbb52ac3f736865a5fa"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011003&type=journalArticle&nav=1&langType=1",
+   "title": "高标准建设海南自由贸易港 打造引领中国新时代对外开放的重要门户",
+   "author": "冯飞[1,2]",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [
+     "国际贸易"
+    ],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "b6e4313119a0c17829dcd071b51d55cc589a8f8a1fb392a66ab0ebec182b25d9"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011004&type=journalArticle&nav=1&langType=1",
+   "title": "APEC发展进程与亚太共同体构建",
+   "author": "张中元",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "336a487e587c44876823c5b001ab24c555fd52d028111777f46f9091fb2d929a"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011005&type=journalArticle&nav=1&langType=1",
+   "title": "“APEC方式”的治理逻辑与中国角色",
+   "author": "许家云",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "a637bf5ff80b57aa1b68501d6c2ffe5bf6af030778d32720f82395a03a099954"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011006&type=journalArticle&nav=1&langType=1",
+   "title": "人工智能发展浪潮下东亚区域分工的重构、影响及应对",
+   "author": "刘洪钟",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "343e9bd90a73bdbbab7bf021bf83b6f529968895f7c60b778f7aa56a53035dc8"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011007&type=journalArticle&nav=1&langType=1",
+   "title": "动荡与重组：欧洲左翼政党的新变化及前景",
+   "author": "王聪聪",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "bde45ec2a114cc3ea72f49f16c0e6c85d3d8d9ebbbdae9308e3624274062398e"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011008&type=journalArticle&nav=1&langType=1",
+   "title": "奥地利共产党的发展态势及现实挑战",
+   "author": "赵婷",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "2d739b05bf3f6c1da37a07235e3b9042aa44e5141971be2ee484caea98e2aa7f"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011009&type=journalArticle&nav=1&langType=1",
+   "title": "智缘政治、人工智能竞争与美国科技—产业外交",
+   "author": "赵明昊[1,2]",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [
+     "外交政策",
+     "科技治理",
+     "前沿科技治理"
+    ],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "b9eec5b60071d9a33b2235fa490964ae0dc941be7747cbac95e91c6f84d52e36"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011010&type=journalArticle&nav=1&langType=1",
+   "title": "以四大全球倡议引领“大金砖合作”：历史逻辑、时代意义与实践路径",
+   "author": "杨美姣",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "473e0243710a8ea8af5dcdbbf4580b7c61573beeb0f34c6fa1ce02092286428c"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011012&type=journalArticle&nav=1&langType=1",
+   "title": "一场会，读懂“中国为什么能”——“从‘中国之治’到‘中共之治’：习近平党建思想交流会暨中巴治国理政研讨会”活动侧记",
+   "author": "熊文雪",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "3b00cde45996c9cd546a5a8e8559d9492ec27fd9c7789a59aec9716e74f984c8"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011013&type=journalArticle&nav=1&langType=1",
+   "title": "“当历史照进未来”——中孟“政党+”圆桌会暨“孟中治党治国研究中心”成立仪式侧记",
+   "author": "宋奥",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "1ff09ddd1a4f8ead0b2df641f8a4678c3c0f3488ce683caa8dc8e690f8719d6d"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011014&type=journalArticle&nav=1&langType=1",
+   "title": "新时代中国共产党治国理政与管党治党经验具有重要借鉴意义",
+   "author": "[巴西]沃尔特·索伦蒂诺",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "5dc975878439a2c44ae3dd41b1351fcc1ee8ac0502f2e3d0e6718ec21a851a17"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011015&type=journalArticle&nav=1&langType=1",
+   "title": "全面从严治党是推进中国式现代化的坚强保障",
+   "author": "[英国]本·查科",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "aa8bbbc8cdf400b35e4bb7347f3f7b25af7d1220ab8ed65d45db5ed8ea353e82"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011016&type=journalArticle&nav=1&langType=1",
+   "title": "从中国共产党二十届五中全会看中国式现代化的世界意义",
+   "author": "[黑山]塞阿德·沙赫曼",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "2e64cffb6c3c6c248ad0f9cb12d7049502a0a1498d6bc61ca5fb07fb8665b927"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011017&type=journalArticle&nav=1&langType=1",
+   "title": "真正的多边主义方能引领亚太合作行稳致远",
+   "author": "王晓文",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [
+     "全球治理"
+    ],
+    [
+     "多边主义"
+    ],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "1fbba2fd86cd3e2eb40a98cf1a70c42213689bcab837afeea32c7386a4058222"
+  },
+  {
+   "source": "当代世界",
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011018&type=journalArticle&nav=1&langType=1",
+   "title": "“蓝色海啸”后美国两党各有难关",
+   "author": "谢韬",
+   "month": "2026-11",
+   "basis": "文献中心 · 刊期估算",
+   "cn": true,
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "issue": "11",
+   "estimated": true,
+   "ref": "https://ncpssd.org/journal/details?gch=81099X&num=11&years=2026",
+   "hasAbstract": true,
+   "seen": "2027-01-01",
+   "abstractChecked": "2027-01-01",
+   "abstractSource": "国家哲学社会科学文献中心",
+   "abstractDigest": "e4fe7bf77729c7730f94d7520eb362d23a5cb0f50a5aa5be5be53819b8f37e96"
+  }
+ ],
  "items": [
   {
    "source": "中国新闻网",
@@ -1624,7 +2835,17 @@
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbzBFLXo0QlozQWM3MHczUzBXS3RiM3BmTk5IaXRyaG51ZTdUb1JVTmUyWklrNHdOZE5jT2lFWGZMQTg4YlhJZEF2NkRxRXhqUDdwb2NLSFZYYjRnWHFNQ3pNX2JfRDhoaktBeUZKTW9aMW95OHFYVTEydWR4aUNRZVYzZUNISUVMeXlVYzRCVi1ON2JaQ0hLNGgxaG5JeEY3S0pLOXQ0Y3l4SlU0V2pKeVJ0b2t2U3NKWVhsM2owZ2szeTFadVpCVlRfZ1hEWUN2VUt0RGdZY2psVXFWWUtMQkYtSXU2WmRJdEpsTTI4N1hudw",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc3gxQ1pqWC1QcWpESUtoeU0weHFsUmEyOERPMmNtWmdKWWRKRmRJSjlvdW5fTWJOLXVxaW1KMkdfOWtfZ2ZjcG5WcWJfZVJuOFJPaEdHaDB0Z0dVYVVRemc2Y1RwNXZLNU9HQ01weFA4MUhBdmh2RHN6eGYzbGpVcmxOWlRwMVR2a2xrcUJFSW9fbXNnVWw5VVY1NS1wbnBLQ1l5Rk85d1JrcGJlT1VaMkVuNkpmbHRDZUhmdll2d01KSEw2WC1IbnBZVmJ6T2x4aVktM3NIWC1obmhWVU9EMzdhX1VIbUpCRUVrcXl6bkcyUQ",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmtkQlRaSnYwZ2ZUVFNUYUU5M21RcWRidndfeDdJcVJZdjZacENvYUpxSGVBTzREdlY4d3BFWkZiQ1BJWDhrWVZJVUxhY0RHLVJXUWwxSTRsTGxLMGxmRDBVRGZfUEd2QTAtWWdUbUU3ZDF3ZkkwZ2h2czlBMjQyYzNOcUt0WXcxdjdjaS1EZ1g4ZmVBeW5jMzBqeVRMWHN5YlNQSVhJT0dJU2VpUkFGV2g5eWt4bEpoRFNEaHB0RFVjZjZCb2JmeU1XcExzTmlhR2c1VGR2eEhnc3Qtd0lxa0JVQWdyWjF3YkM5Xy1naTlzZw",
-    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMTlVcFo1QUJZUDBhYlFxWTBKOVE5Qm1HbEV6ZmVTNmIwRC1pa0VkT0V5OEVNNUNPNmRaeFo1dDJPd3VKdXFMQUtVRDZsUU9ySXd1blJQUnZaQlhxeEd2a01jbndPMU9mM1Q0ckhkVVpGX2gwLVV0dU9jaTZRVEZseHgzSXpXWS1oM29yX3pDTXNPTEFZRVVTRWZxLW9hV1FMRl9XSHUybzV4Zi0wTjdoVVQ0dGxqbG1KMUJPcE9FTWVHRHZSUXJVQjVnaUlmdFdLMTBXVnRWMmE1ZGhGcjBTQzdkRlp0dTJZVmRNRE9Baw"
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMTlVcFo1QUJZUDBhYlFxWTBKOVE5Qm1HbEV6ZmVTNmIwRC1pa0VkT0V5OEVNNUNPNmRaeFo1dDJPd3VKdXFMQUtVRDZsUU9ySXd1blJQUnZaQlhxeEd2a01jbndPMU9mM1Q0ckhkVVpGX2gwLVV0dU9jaTZRVEZseHgzSXpXWS1oM29yX3pDTXNPTEFZRVVTRWZxLW9hV1FMRl9XSHUybzV4Zi0wTjdoVVQ0dGxqbG1KMUJPcE9FTWVHRHZSUXJVQjVnaUlmdFdLMTBXVnRWMmE1ZGhGcjBTQzdkRlp0dTJZVmRNRE9Baw",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc0lGaVAxNUI3Mm5MdW9qSkhZTEd0ZTRzQWhvQWJoUnRXQmJ4VkUyLUg0anVkR0I1dlp0UFY5djY3ajlSMGFFa05ObHRVRzlYYUVsS3A1SThKYWk1S3liRC1wMENIdjJQMEJ2aERaZDNIdE45QWtaRnlnWWVlVFdaZ1pvV3BSTmRjZlNmX3pTMmpkOUpMWGVBTDUzZ3NYSTFxbHZXdnVNMGlWV2h4MEhlNHJqdkdGQ2VubkdmSlZMRFBUV1pJOF9IdVVWR1Y4b0Q2RUxxZlF2TVpIdUM4R1BLandnUnhHb0pxTF9WTk5YTQ",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaHpBeWtmbGd3d1pnVDFEUFNnMWc5blo2eTE0LWlobDNRZXZOWmJBb2E2cmtoNnBRQ2ZVMWpJUnUxOEtmeFIxSDlPUmlGM0pnQWtuRHdxdzJhZU51UFVNYl95ODlBVU03Q3Z2LW1oYVg2cXQ4Yi1hU1FWekRIR0xDRXozc1pJaWhyS1g2Wi1LZ2R2RzVfOHluTXdISmpkUWZoSFFHdUdrV1p5SDRUUmdGcUVXRGh0UXlnMnRfVHR5dHd5RHhiVVp4RTlDM014NGZQQ2h6VURmai01MnZ2aXM2RVpHSWI5TlpaSjlzdXlfZHZHQQ",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcnFjYU90OXNFa2w3d2huV254b1VNZXFLcXRWSkEwMVp4dFdsaG9naXJqanNFTWdJd1l4YWprbFBCWW1qMGdrbXo1TW1meDhaZXdRRWFKMWY1b251SloxR1V2UTVDWDdFbm9nbW0wdE9mV3VkQkpSb0JVYXl1VHBTMUpwNk5mM2tnYkdPTTd4Q0s3NzRHMlY2N0hyb3hXMVA1d2JZUVltR1FfNElNN2ZnYmNYX0p3S3FiOThGSGxEQnpUM2Zld0RxNlZZc0owU3djSkxrMlV6MlQ2RFBBcXhrQ082RWVVVWVpMS1zX0R0ZTNoZw",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc2pWTkZuQ1RIWmJyNXdYcmxQMTZkZjN3dUpVQ05YTm44MzhsLWw3QkhFbjZBMGpkYXJETlo4RkpSVEFfQkpKM2tFenhxVU9XUzB3YkhYN2t6Y1UzZWROOEJJNHduRWF5WlRWdFVWU1M5UkV5S3FnUVRLVFZVY0VRZkd5YXp5dllibWxHdm5iTHJHVzJVNS1vd1ZFb1loREZneVV0ZVZkcW1mX2dEWmFTaVU0bXRGWG54VGV4dHdIeEJ0ZFlHRUcycHJhZG1FYktEd2ZCMUNiZVk4a3RzUGFrTXV6Y2hHWXZZeHF0TnYta1pGUQ",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNmU0dG55ZjZGVEhmN0J3OVZXRU9kRW1EZkdMeHUyM1g2dnhGeGlvYWZKMGdfc204Q2o3MkRDSXZJRUFIdnFhQVhoc0NQVHFLc2swTGZaMEV2UFZveTYtQ0V6S2ZWdjhTRFlueFhwRWhHTGkzVndzYVlwQUxSWkJTZ1VFRlFTM3dqWW1WeTRILXBFQW1KSzd1UHRVLTJYT0FRRU1OX2ZiR1JoWXVObUZ2S2tRWUNEWEZIcnIxbFZCM0pFN1dGczdGSDhpQ3o1bHR3ZHgzRWdjdXdDdnRTczlobUR6ZktnVDNSdzBmQWQtNA",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQem0wNFVTQXRJSDByZU9NZFN3UnhwZDB3RDAwdmFKRU1GYjhmLXdOcGNSQmNodURlYWdIT2RjZkJ1Q0tyQTY5LTM4X3Y5RTdKY2Ytb2lwS1NEM3cwYmJkaVA0aTdQT1BVM045U0ExS3lBZ1duOXJhWkU4b2ZPcnlselc5UHRxTU5kM29KbDhNS3AxY0w2ZmpHSlZLX2Q4WldXZXF0TUk0WTI1U1Jvc3hvRTZzMzktTk1EdHRQbHIxQ01Mbm5VOFItQmtqNFFCT2Nxck4yay1WUkhEaFYtMTU1YmNnemY3aDZINXZHaWVzb3VPUQ",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdFFsM19WcGlhc050QnZEM3dwSkYxOTVUVXZiMENIRTQyc29xTXpMNndsc3VQWEg3WEs3RDFZbTdQc1kzb28xQXRUWVREQnJtZ3FNVHRtdW1lU3RZaTJGZnZUZzdjQ0RXdkFCWGFwRjJ5ZkZSUk9KUlBFem1Fa0V1WUtEamJ4SEZ3TEthNlJjbUFhZFBJc3dWT0lYT3FTbF9ndTRiR0JRT2ZERXdTZi15YzRJdmw5NjEzbXI3QWFHa1VDZ0hSZnE1anBXMExPWENZRy12YmswaC1LZ0NSck5icFZabTdYTlcxclNoNE11eXBCZw",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVEJIZU84Ry1pb05CanF2eGhvVFRDN21nWUw1N3NJNTgyVXI0UXNMSXVTSHV5V3pPM0hDMHV4RHVwNlpTSzlnLVJFcWIxU2k1UG1QSFA4anNRUXBTcFlsclRrYVhiQnpsR0tQOUx0NWNYY0YtMGJ6NXBsTS1ic3FaRFJvMl9kQXZJdW9vWmx4TnN2U1gyelBXalNmZWFRem5TeXZwUDc4MjRWTHhnaWNzeWdUZHN5TFhDX3hHNTlUdFpTeDQ3end5Y0RTZEJyWUJ6QlFKQzZreDV1bUUxb0RId01DVlBEYUh1Rk5qMWQ2WQ",
+    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVk5mMUtJajRsbVhtWWVkLUE4N3NIaF9VVk5SUklybUJ1eWhHNU5VXzAxZ3hqRVoxVE40ckpKSS04ejRoUTZXZWRScmpubExaSGRjSDhIZ19RQ1pRTDRfblpJTUUtdXdSZVQyNkZ2clRRN3NNWmRLc3AyYjc4VUE0dzBTemZNMS1DTmZKNDJSOFNBc25KSEtwWHZVZ2hpWFB5WUxiVVg5RVpGaS1JNlFsVzN5ZmpGZTNUOUF6WTAyM29CYmM0cDNXOHl5aU84aGcxZkpYa0xyQ2pyNEtsR2tJZ2VtaVBZT0ZVb2k4bUh3",
+    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQY2NWXzlvUEZrcXRIekFTX2Q2SjRxV0RSR19fOXFJdG5KLU4yRm5YcDA4aHI3bDR1dHlIQ0pUUHNDOHpMWWlLbWpPZDNDcUwySzIwUU93TVZLTk1nYzdHZ3J0eHFzZnlvbldMRlBHUkh1bUprN1VkTWhIVGNUQ05KNDJmYU83RW5LN1lOQXlLdnZSTllOdTYzMURzTC04R3Y1Ni1WODZhMXYxZWJ2Tkk2R2ljTXp0blNPd0hTVWxoRDRHei1COXZtbW81Tno4VzdIQ0U4Q2VDa0NQNUlYSmk4WDdlUlZ1OGlVMEJIa2tlaVJjbTNIV215QTZxamFBREt6R1BrYWVzVXA"
    ]
   },
   {
@@ -3570,6 +4791,36 @@
    "date": "2026-12-31",
    "basis": "新闻索引",
    "kind": "news",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "A Million Random Digits with 100,000 Normal Deviates - RAND",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbFB5d1BjaWp3X2tLYnJ2UVN1WXNUT3lXM2JmRlJqZEpDUzU4SFN3bmNGOGR0SXhnUk85dWdjRXVUMUszM1RKLWprMWFLZE15dWdCUUZjOU1SVTFuaU5UN04yNE1Zb2t5NFR2VW5HSnRkYmNqQ0s5WTBvVmlNLWlxdmROOFJsc29sNk16U3NwdkY0NkVCQXJZN1Z3MFktY1FkMkROdlJn",
+   "source": "RAND",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2027-01-01"
+  },
+  {
+   "title": "RUSI's Jack Watling Recognised in 2027 New Year's Honours List - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPckJaZXhZQVlKS25neVFkMzQtY3E0MUVTbGxCWXZvRFhkYnFkLTRGNWJkM0gyek5ZUjhuRnc5aVM4c19pcVA1RjdMWUZIQlllRzdfSEhncnlIbWs2VkFIYk1mRVp5ajhSb1FJV280bDg2bVhEYlV5VWJlNkI2REdYNnFxdWJzQktWS3J3WDJyS2VSMGZ1X2xHd0VvRTRQMlpxR2ZTMVFjTzU",
+   "source": "RUSI",
+   "month": "2026-12",
+   "date": "2026-12-31",
+   "basis": "新闻索引",
+   "kind": "think",
    "tags": [
     [],
     [],
@@ -11847,6 +13098,21 @@
    "seen": "2026-12-29"
   },
   {
+   "title": "Kinga Redlowska - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBPWXFIUk5qM0wwLTVOUjFBVWFPVVBpQVJvLUwzSk1BTThacHVzQ1pOMi1GR2ppM1RFZ0VJYXRZWm5HYi0wTEwwNXlUZDNQZw",
+   "source": "RUSI",
+   "month": "2026-12",
+   "date": "2026-12-22",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2027-01-01"
+  },
+  {
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemptMHBQTGRmbUQ2VUU0SE1Kb3lkbEtlTGJIUzlFRDNGVTJ5TWRXMTFYSlpKVTJtM0stb3RrUjFmV0RMRHBZaWJDSnNrV1Q5ejZyZ0l3UlVacTd1bjdmandBNU1tdUhGVlc4WW5vZjJvdFNnZ1B0bGhZeTNhdTQ2OWJ6QnlPU0JQXzAxUExkamE2bW9DWEEwalpOWVBPQ1RyTGFF",
    "title": "Two killed in vehicle explosion near Iran's capital",
@@ -12386,6 +13652,21 @@
    "seen": "2026-12-31"
   },
   {
+   "title": "In the News - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vZjZXdkF3TGpSWEJjMzRqRnN6ZXpxOVQ0NFBkNlZfeXNqTnBhenpZYUdVOFo0QkRJLXFQaVI0bVdnRmpYTTdoeWdQb1dsN0REMllWVDAwZkVaRFlDVVE",
+   "source": "RUSI",
+   "month": "2026-12",
+   "date": "2026-12-21",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2027-01-01"
+  },
+  {
    "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
    "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -12784,6 +14065,21 @@
     []
    ],
    "seen": "2026-12-31"
+  },
+  {
+   "title": "The Kurds in a changing Middle East: Policy implications for Iran - Chatham House",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjlXajZNcmRMdjZvd1JjMnBZOGo5WUhqZjEwNVFXVTllWmN4dk12MnpBMlk5Mm1pSTBxNXY1a2R1S3BieHdDYWNjNHRXSkdwOExHcGNqbWhWZGJtellqTWFWcEFWTERyNkFSVV9UWnNpUlR5MXVQbHUxZXVBZ0RsTWo4cXBWaEZJOEZ5NXFQVlFUbFhmLVVTRnJ6ZXQ",
+   "source": "Chatham House",
+   "month": "2026-12",
+   "date": "2026-12-18",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [],
+    [],
+    []
+   ],
+   "seen": "2027-01-01"
   },
   {
    "title": "Cristina Di Silvio - Royal United Services Institute (RUSI)",
@@ -13295,6 +14591,23 @@
     []
    ],
    "seen": "2026-12-21"
+  },
+  {
+   "title": "Governance Compared: Democracy and Autocracy in Southeast Asia - Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ1NVMkZuXzhPdDRYbzBKWEg1cllJR3JGbmJiYURUVHRFN1cxYmhmbDZ4ZzlvQ3dkWDl5Q1k4cGNncHRUbFNYS2p6U0thMG5NQU1SYTA5TFk4MlNrZUxwUnloWlVfNDF3VE5BVnVWeUZ6bW4zVnQwV2VyOEN4cmZqU0JGOUU",
+   "source": "Carnegie",
+   "month": "2026-12",
+   "date": "2026-12-01",
+   "basis": "新闻索引",
+   "kind": "think",
+   "tags": [
+    [
+     "冲突与和平"
+    ],
+    [],
+    []
+   ],
+   "seen": "2027-01-01"
   },
   {
    "title": "AI Policy Lab - Center for a New American Security | CNAS",
