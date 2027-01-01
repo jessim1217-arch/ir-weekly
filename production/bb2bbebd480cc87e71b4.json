@@ -1,0 +1,49 @@
+{
+  "batch": "bb2bbebd480cc87e71b4",
+  "records": [
+    {
+      "id": "c77515eaffe0f688c1d2",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63275",
+      "date": "2026-08-25",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "南北战争前美国南方的亚里士多德：自然奴隶制、民主与古代思想",
+      "summary": "作者研究十九世纪三四十年代至五十年代美国南方的拥奴思想如何援引古典政治理论，分析对亚里士多德自然等级观的接受，以及对古罗马历史理解的变化。全书借由不同历史时期的政治论述，探讨奴隶制度与共和自由观念如何并存，以及种族主义如何被用于辩护。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "6a74a6c94615e9de4472",
+      "status": "unavailable"
+    },
+    {
+      "id": "3e06911a1f1536fbc79a",
+      "status": "unavailable"
+    },
+    {
+      "id": "e00105ebeb94e640d7ce",
+      "status": "unavailable"
+    },
+    {
+      "id": "76b36f2fb445b3d87910",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/treachery-and-diplomacy/9780231566391/",
+      "date": "2026-04-21",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际关系史",
+        "国家安全"
+      ],
+      "translation": "背叛与外交：美国与非洲关系中的隐秘政治",
+      "summary": "作者分析冷战至反恐时代美国与利比里亚、埃塞俄比亚、扎伊尔及乌干达的安全伙伴关系，考察非洲领导人与美国黑人政治精英在外交谈判中的不同作用。研究强调非洲国家具有自身政策目标，能够在力量不对称的关系中追求利益，并讨论这种伙伴关系对和平和民主的影响。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "dae1906f9c12254ddf1f",
+      "status": "unavailable"
+    }
+  ]
+}
