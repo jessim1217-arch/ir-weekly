@@ -1,0 +1,230 @@
+{
+  "batch": "21cbf68d4ff661d1cbcc",
+  "records": [
+    {
+      "id": "668c87293fb23f05d21f",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "bb1791efda7aa528e8da",
+      "translation": "“历史将作出评判”：马克龙在最后一次新年致辞中为其政绩辩护",
+      "topics": []
+    },
+    {
+      "id": "2be3a31ba07d1748699b",
+      "translation": "活动组织称古巴释放美国袭击后被拘留的异见人士",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "98b4866ba3c678649b67",
+      "translation": "古巴释放美国军事打击后被拘留的反对派活动人士，但对其实施居家软禁",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "3b3c7762aaa7cdf6c4b7",
+      "translation": "马克龙在告别新年致辞中表示，历史将评判他的十年执政生涯",
+      "topics": []
+    },
+    {
+      "id": "e9b88df100dbdbdfa9a6",
+      "translation": "巴拿马前总统里卡多·马蒂内利因奥德布雷希特丑闻获刑",
+      "topics": []
+    },
+    {
+      "id": "60cca1b75b55feea2e94",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f667385b743a30297c92",
+      "translation": "无国界医生法国分会主席称以色列获得联合国儿童基金会执行局席位不可接受",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a50aefa4632c568856b3",
+      "translation": "家属称被以色列拘留的巴勒斯坦裔美国人正在绝食",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "0f5b2535cbc57671851c",
+      "translation": "Lynk & Co responds to reports it will launch its first battery-swapping model in 2027: No relevant information received yet",
+      "topics": []
+    },
+    {
+      "id": "b4cf6b3824492e6533d8",
+      "translation": "Truth π | Is all AI-generated content impossible to trace and indistinguishable to the naked eye?",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "7d717db22f58950a8992",
+      "translation": "乌克兰称2026年取得战场进展，俄罗斯推进受阻",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "638963cb94f1e6e550b3",
+      "translation": "中国撤销受调查政治局委员的全国人大职务",
+      "topics": []
+    },
+    {
+      "id": "60acc5e174a7f357e4e9",
+      "translation": "以色列拟重启印度—中东—欧洲经济走廊计划",
+      "topics": [
+        "区域一体化",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "ec66b60d71cd23f71dbd",
+      "translation": "她逃离了乌克兰一场致命的围困，随后俄罗斯将她的家交给了陌生人",
+      "topics": [
+        "移民与难民",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "5679f285285e36359373",
+      "translation": "特朗普宣布对精炼铜进口征收关税，铜矿企业股价上涨",
+      "topics": [
+        "国际贸易",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "f6e97c5ded43a862a214",
+      "translation": "教皇呼吁美古紧急对话并尊重古巴主权",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ]
+    },
+    {
+      "id": "5e24f8ec43a4e6603290",
+      "translation": "Short video | China's list of opportunities",
+      "topics": []
+    },
+    {
+      "id": "f28a86593cc91bb42236",
+      "translation": "Year-end report | The Middle East seeks a new path amid fragmentation and restructuring",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "8624aea1d8ae2b7d627b",
+      "translation": "Dong Ximiao: The digital renminbi can offer advantages where commercial payment services are inadequate",
+      "topics": [
+        "科技治理",
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "2c7b8a60d6e598352de4",
+      "translation": "Vijay Prashad | Cuba is not alone: Sovereignty is not a privilege of the powerful",
+      "topics": [
+        "国际法",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "237d468b78275aa97d01",
+      "translation": "Ma Ning appointed chairman of the Chinese Football Association referees committee, replacing Sun Baojie due to work-related reasons",
+      "topics": []
+    },
+    {
+      "id": "8e199a679dbf5664ab6c",
+      "translation": "Ford China reorganizes its senior leadership, strengthening Wu Shengbo's local management team",
+      "topics": []
+    },
+    {
+      "id": "2438879c161f82b6b871",
+      "translation": "National Health Commission: China aims for older people to retain at least 24 teeth by 2030",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "古巴释放反对派人士",
+      "summary": "据活动组织与媒体报道，古巴释放此前被拘留的反对派人士；另有报道称其仍处于居家软禁。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "2be3a31ba07d1748699b",
+        "98b4866ba3c678649b67"
+      ]
+    },
+    {
+      "name": "以色列联合国儿童基金会席位争议",
+      "summary": "无国界医生法国分会主席对以色列获得联合国儿童基金会执行局席位公开表示反对。",
+      "topics": [
+        "国际组织"
+      ],
+      "ids": [
+        "f667385b743a30297c92"
+      ]
+    },
+    {
+      "name": "以色列拘留人员绝食",
+      "summary": "一名遭以色列拘留的巴勒斯坦裔美国人的家属称，该名被拘留者正在进行绝食。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "a50aefa4632c568856b3"
+      ]
+    },
+    {
+      "name": "印度中东欧洲经济走廊",
+      "summary": "据报道，以色列计划推动印度、中东和欧洲之间的经济走廊项目重新启动。",
+      "topics": [
+        "区域一体化",
+        "国际贸易"
+      ],
+      "ids": [
+        "60acc5e174a7f357e4e9"
+      ]
+    },
+    {
+      "name": "美国精炼铜进口关税",
+      "summary": "特朗普宣布对进口精炼铜征收关税，消息发布后铜矿企业相关股价出现上涨。",
+      "topics": [
+        "国际贸易",
+        "金融与投资"
+      ],
+      "ids": [
+        "5679f285285e36359373"
+      ]
+    },
+    {
+      "name": "教皇呼吁美古对话",
+      "summary": "教皇公开呼吁美国与古巴尽快开展对话，并呼吁有关方面尊重古巴国家主权。",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ],
+      "ids": [
+        "f6e97c5ded43a862a214"
+      ]
+    }
+  ]
+}
