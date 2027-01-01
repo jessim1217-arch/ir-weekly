@@ -1,0 +1,37 @@
+{
+  "batch": "985b74069b02755d9836",
+  "records": [
+    {
+      "id": "a442aef1e2fa3d3b6af6",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "fca7119be289be08b29f",
+      "topics": [
+        "冲突与和平",
+        "人权与人道事务",
+        "国际安全"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "中东"
+      ],
+      "countries": [
+        "YE=Yemen"
+      ],
+      "kind": 0,
+      "status": "hasAbstract"
+    },
+    {
+      "id": "a076285624fa62e4afdb",
+      "status": "unavailable"
+    }
+  ]
+}
