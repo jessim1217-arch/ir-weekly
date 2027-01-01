@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2027-01-01T18:05+08:00",
+ "generatedBeijing": "2027-01-01T21:13+08:00",
  "start": "2026-12-26",
  "end": "2027-01-01",
  "firstIndexed": {
   "cn": 0,
   "en": 0,
   "think": 28,
-  "news": 1375
+  "news": 1493
  },
  "published": {
   "cn": 0,
   "en": 0,
   "think": 4,
-  "news": 1298
+  "news": 1416
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -22,7 +22,7 @@
   "news": 160
  },
  "journalCheck": "2027-01-01",
- "newsCheck": "2027-01-01 10:27",
+ "newsCheck": "2027-01-01 18:41",
  "thinkCheck": "2027-01-01",
  "zeroOrFailedJournals": [
   "World Politics",
@@ -35,9 +35,9 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 700,
- "missingTitlesAll": 700,
- "missingAcademicAnalysisAll": 4,
+ "pendingTitles": 626,
+ "missingTitlesAll": 626,
+ "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [],
@@ -47,7 +47,11 @@
     2
    ],
    [
-    "前沿科技治理",
+    "劳工与就业",
+    1
+   ],
+   [
+    "国内政治与公共政策",
     1
    ],
    [
@@ -61,36 +65,32 @@
    [
     "大国关系",
     1
-   ],
-   [
-    "外交政策",
-    1
    ]
   ],
   "news": [
    [
     "外交政策",
-    582
+    610
    ],
    [
     "国际安全",
-    457
+    484
    ],
    [
     "冲突与和平",
-    339
-   ],
-   [
-    "科技治理",
-    76
+    364
    ],
    [
     "军事议题",
-    76
+    84
+   ],
+   [
+    "科技治理",
+    80
    ],
    [
     "经济安全",
-    69
+    76
    ]
   ]
  },
@@ -103,8 +103,9 @@
    "published": "2026-12-30",
    "indexed": "2026-12-31",
    "topics": [
-    "科技治理",
-    "前沿科技治理"
+    "劳工与就业",
+    "国内政治与公共政策",
+    "科技治理"
    ],
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vdm5NVnZTRVdZQ1hkUXJOaU8zOGEybk5BN1hvZC1Hc1JNUEZmekt0bkY5MlhJbmZfR0FzdUJCYjJHNnlyQlRLWGVhRE9GU3hNb0JLbWZjRlJTR1N2bHZfZ2FyVDdNZThxU0NOazRR"
   },
@@ -178,94 +179,94 @@
   },
   {
    "group": "news",
+   "source": "Al Jazeera",
+   "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+   "alternate": "内塔尼亚胡否认知晓以色列分享有关古巴境内伊朗无人机的情报",
+   "published": "2026-12-31",
+   "indexed": "2026-12-31",
+   "topics": [
+    "国际安全",
+    "大国关系"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
+   "alternate": "五角大楼报告：中国正着眼于第六代舰载战斗机",
+   "published": "2026-12-31",
+   "indexed": "2026-12-31",
+   "topics": [
+    "国际安全",
+    "军事议题"
+   ],
+   "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
+  },
+  {
+   "group": "news",
    "source": "中国新闻网",
-   "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
-   "alternate": "Putin and Trump speak by phone for 40 minutes, discussing the Russia-Ukraine situation, Cuba and other issues",
+   "title": "专访 | 中非携手70载 合作底气从何来？",
+   "alternate": "Interview | Seventy years of China–Africa partnership: Where does the confidence in cooperation come from?",
    "published": "2026-12-31",
    "indexed": "2026-12-31",
    "topics": [
     "外交政策",
-    "大国关系",
-    "冲突与和平"
+    "发展与援助"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml"
+   "url": "https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "高市政府战略误判的执迷与代价",
+   "alternate": "The Takaichi government's persistence in strategic misjudgment and its costs",
+   "published": "2026-12-31",
+   "indexed": "2026-12-31",
+   "topics": [
+    "国际安全",
+    "外交政策"
+   ],
+   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861522.html"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "一幅揭露美式霸权的漫画引发海外网民共鸣",
+   "alternate": "A cartoon exposing American-style hegemony resonates with overseas internet users",
+   "published": "2026-12-31",
+   "indexed": "2026-12-31",
+   "topics": [
+    "大国关系"
+   ],
+   "url": "https://www.news.cn/world/20261231/f1ea3bc2fce74b5eb00a6e5763c0d319/c.html"
   },
   {
    "group": "news",
    "source": "BBC",
-   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-   "alternate": "乌克兰与俄罗斯之间第二次为期48小时的停火生效",
+   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+   "alternate": "伊朗警告已做好战斗准备，据报道特朗普正考虑美国发动大规模打击",
    "published": "2026-12-31",
    "indexed": "2026-12-31",
    "topics": [
     "国际安全",
-    "外交政策",
     "冲突与和平"
    ],
-   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
-  },
-  {
-   "group": "news",
-   "source": "The Guardian",
-   "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
-   "alternate": "“聚焦家庭是有意为之”：或将左右古巴危机走向的卡斯特罗家族成员",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-   "alternate": "巴勒斯坦裔公民遭袭后，以色列总统谴责种族主义",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "国际安全"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens"
-  },
-  {
-   "group": "news",
-   "source": "观察者网",
-   "title": "中国外交，正在走出一条前人没有走过的路",
-   "alternate": "Chinese diplomacy is forging a path no one has taken before",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "外交政策"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CV1ZQWEFzVFEyTG1wSzBFS01aUk4tQ1RHMXAySFB3MGdjeE5pOUhNMnA2Y1FPblFYMm9sQ3N3eVBscXZZd0pScWJaTEptZlQ1b01mWndoU1BuSDJWSjFkWURZTmVOUQ"
-  },
-  {
-   "group": "news",
-   "source": "澎湃新闻",
-   "title": "新华社记者初见基辅：人们对轰鸣震天的发电机、防空警报习以为常",
-   "alternate": "A Xinhua reporter's first impressions of Kyiv: People have grown accustomed to roaring generators and air raid sirens",
-   "published": "2026-12-31",
-   "indexed": "2026-12-31",
-   "topics": [
-    "冲突与和平"
-   ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34820353"
+   "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
   }
  ],
  "books": {
   "checked": "2027-01-01",
-  "total": 213,
-  "firstIndexed": 58,
+  "total": 221,
+  "firstIndexed": 66,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1729
+  "pending": 1720
  },
  "abstractQueueAtLastCheckpoint": {
-  "total": 2730,
-  "translated": 2104,
-  "updated": "2027-01-01T07:52:56Z"
+  "total": 2708,
+  "translated": 2126,
+  "updated": "2027-01-01T13:13:17Z"
  },
  "originalAbstracts": {
   "cn": 958,

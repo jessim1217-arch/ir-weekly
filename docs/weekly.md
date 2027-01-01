@@ -6,7 +6,7 @@
 | 中文期刊 | 0 | 0 |
 | 外文期刊 | 0 | 0 |
 | 智库 | 28 | 4 |
-| 新闻 | 1375 | 1298 |
+| 新闻 | 1493 | 1416 |
 
 收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。
 
@@ -20,7 +20,7 @@
 
 ## 智库
 
-按发表日统计，议题可以重叠。科技治理 2 条、前沿科技治理 1 条、经济安全 1 条、政治经济与产业 1 条、大国关系 1 条、外交政策 1 条
+按发表日统计，议题可以重叠。科技治理 2 条、劳工与就业 1 条、国内政治与公共政策 1 条、经济安全 1 条、政治经济与产业 1 条、大国关系 1 条
 
 - [当人工智能改变工作方式：就业、薪酬和联邦预算会发生什么变化？](https://news.google.com/rss/articles/CBMibkFVX3lxTE1vdm5NVnZTRVdZQ1hkUXJOaU8zOGEybk5BN1hvZC1Hc1JNUEZmekt0bkY5MlhJbmZfR0FzdUJCYjJHNnlyQlRLWGVhRE9GU3hNb0JLbWZjRlJTR1N2bHZfZ2FyVDdNZThxU0NOazRR) · RAND · 2026-12-30
 - [芯片与矿产：中美经济治国术的限度](https://news.google.com/rss/articles/CBMijAFBVV95cUxON0s2V2RLWW1vQksxT1gySkxjZzF2ZUxsbXAxbUlRSXlFOE5IRjVQN0Y2dTM4TjFrdTNlaXFLaG5QLTJ3Y0QwS2FqbHY4TDVTSWtDWHYwWTBxNFdYY01IZlpSSmpnbTFOdUdpTHozczFLU3k2dWdFZnM0dkZFVVZWOGVSd1VwSVQ4M1EtSA) · CSIS · 2026-12-29
@@ -31,22 +31,22 @@
 
 ## 新闻
 
-按发表日统计，议题可以重叠。外交政策 582 条、国际安全 457 条、冲突与和平 339 条、科技治理 76 条、军事议题 76 条、经济安全 69 条
+按发表日统计，议题可以重叠。外交政策 610 条、国际安全 484 条、冲突与和平 364 条、军事议题 84 条、科技治理 80 条、经济安全 76 条
 
-- [普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题](https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml) · 中国新闻网 · 2026-12-31
-- [乌克兰与俄罗斯之间第二次为期48小时的停火生效](https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo) · BBC · 2026-12-31
-- [“聚焦家庭是有意为之”：或将左右古巴危机走向的卡斯特罗家族成员](https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out) · The Guardian · 2026-12-31
-- [巴勒斯坦裔公民遭袭后，以色列总统谴责种族主义](https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens) · Al Jazeera · 2026-12-31
-- [中国外交，正在走出一条前人没有走过的路](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CV1ZQWEFzVFEyTG1wSzBFS01aUk4tQ1RHMXAySFB3MGdjeE5pOUhNMnA2Y1FPblFYMm9sQ3N3eVBscXZZd0pScWJaTEptZlQ1b01mWndoU1BuSDJWSjFkWURZTmVOUQ) · 观察者网 · 2026-12-31
-- [新华社记者初见基辅：人们对轰鸣震天的发电机、防空警报习以为常](https://www.thepaper.cn/newsDetail_forward_34820353) · 澎湃新闻 · 2026-12-31
+- [内塔尼亚胡否认知晓以色列分享有关古巴境内伊朗无人机的情报](https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba) · Al Jazeera · 2026-12-31
+- [五角大楼报告：中国正着眼于第六代舰载战斗机](https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report) · TWZ · 2026-12-31
+- [专访 | 中非携手70载 合作底气从何来？](https://www.chinanews.com.cn/gj/2026/12-31/10758263.shtml) · 中国新闻网 · 2026-12-31
+- [高市政府战略误判的执迷与代价](https://world.people.com.cn/n1/2026/1231/c1002-40861522.html) · 人民网 · 2026-12-31
+- [一幅揭露美式霸权的漫画引发海外网民共鸣](https://www.news.cn/world/20261231/f1ea3bc2fce74b5eb00a6e5763c0d319/c.html) · 新华网 · 2026-12-31
+- [伊朗警告已做好战斗准备，据报道特朗普正考虑美国发动大规模打击](https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko) · BBC · 2026-12-31
 
 ## 学术书籍
 
-已核实 213 本，本周入库 58 本，按出版日计算本周出版 0 本。另有 1729 条候选书目待核。
+已核实 221 本，本周入库 66 本，按出版日计算本周出版 0 本。另有 1720 条候选书目待核。
 
 ## 数据状态
 
-期刊核对日 2027-01-01，智库核对日 2027-01-01，新闻采集时间 2027-01-01 10:27。
-全库待补译题名 700 条，待分类学术和智库记录 4 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
+期刊核对日 2027-01-01，智库核对日 2027-01-01，新闻采集时间 2027-01-01 18:41。
+全库待补译题名 626 条，待分类学术和智库记录 0 条，可定位至期刊目录 10 条，仅可手动检索的外文期刊记录 0 条。
 
-原摘要归档：中文 958 篇，外文 2708 篇。外文已译 2104 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
+原摘要归档：中文 958 篇，外文 2708 篇。外文已译 2126 篇。归档数量含个人阅读版，公开展示范围受原站可用性及许可限制。
