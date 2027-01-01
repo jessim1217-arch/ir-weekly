@@ -1,0 +1,92 @@
+{
+  "batch": "dfe995a3627bead40c81",
+  "records": [
+    {
+      "id": "f6870ba83bea6bd5e4cc",
+      "translation": "克什米尔喜马拉雅山村遭雪崩袭击，至少60人被困",
+      "topics": []
+    },
+    {
+      "id": "43745c6f7bfa4e025158",
+      "translation": "俄罗斯与乌克兰开始为期两天的新年停火，准备交换更多战俘",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c63e1affb49f20611121",
+      "translation": "二维码抵制浪潮再度兴起",
+      "topics": []
+    },
+    {
+      "id": "2572e11adbaf9f7c0966",
+      "translation": "预测市场最大的押注不是体育，而是永续合约",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "622152bf6b5b97c73e00",
+      "translation": "我是一名护士，这是我希望患者了解的关于人工智能医疗记录助手的事",
+      "topics": []
+    },
+    {
+      "id": "7cbfe1cccf1c4533c928",
+      "translation": "哥本哈根如何规划清洁航运的发展道路",
+      "topics": [
+        "气候与环境",
+        "全球治理"
+      ]
+    },
+    {
+      "id": "723db1ce7271386022f2",
+      "translation": "Trump: Rubio is negotiating with Cuban representatives, and progress is 'very smooth'",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "106590c11a55c28a0158",
+      "translation": "Former IOC president Bach: Those who say sports and politics have nothing to do with each other are hypocritical!",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1c76870f729d1cd08ccb",
+      "translation": "Cai Cuihong: Will the US attempt to draw an 'AI iron curtain' force the global technology industry to choose sides?",
+      "topics": [
+        "前沿科技治理",
+        "科技治理",
+        "大国关系"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "俄乌新年停火与战俘交换",
+      "summary": "美国广播公司报道俄乌启动新年停火安排，并计划进一步交换被俘人员。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "43745c6f7bfa4e025158"
+      ]
+    },
+    {
+      "name": "美国与古巴谈判",
+      "summary": "据观察者网报道，特朗普表示鲁比奥正在与古巴代表谈判，并称进展非常顺利。",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ],
+      "ids": [
+        "723db1ce7271386022f2"
+      ]
+    }
+  ]
+}
