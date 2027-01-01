@@ -738,8 +738,8 @@
   "date": "2026-11-10",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-23"
+  "attempts": 2,
+  "retry": "2027-01-08"
  },
  "10.1515/9781503648227": {
   "doi": "10.1515/9781503648227",
@@ -755,8 +755,8 @@
   "date": "2026-10-20",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-23"
+  "attempts": 2,
+  "retry": "2027-01-08"
  },
  "10.1515/9783112231791": {
   "doi": "10.1515/9783112231791",
@@ -900,8 +900,8 @@
   "date": "2026-08-15",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-25"
+  "attempts": 2,
+  "retry": "2027-01-08"
  },
  "10.1515/9781501788437": {
   "doi": "10.1515/9781501788437",
@@ -917,8 +917,8 @@
   "date": "2026-08-15",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-25"
+  "attempts": 2,
+  "retry": "2027-01-08"
  },
  "10.1515/9781501787423": {
   "doi": "10.1515/9781501787423",
@@ -1198,23 +1198,6 @@
   "attempts": 1,
   "retry": "2026-12-27"
  },
- "10.1515/9780691257891": {
-  "doi": "10.1515/9780691257891",
-  "isbn": [
-   "9780691257891"
-  ],
-  "source": "Princeton University Press",
-  "title": "The Roman World War: From the Ides of March to Cleopatra’s Suicide",
-  "author": "Giusto Traina",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-04-07",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-28"
- },
  "10.1515/9780691284323": {
   "doi": "10.1515/9780691284323",
   "isbn": [
@@ -1233,23 +1216,6 @@
   "retry": "2026-12-30",
   "status": "excluded"
  },
- "10.1515/9783111444529": {
-  "doi": "10.1515/9783111444529",
-  "isbn": [
-   "9783111443980",
-   "9783111444529",
-   "9783111444956"
-  ],
-  "source": "De Gruyter",
-  "title": "De Gruyter Handbook of the Psychology of Terrorism",
-  "author": "Clark R. McCauley, Sophia Moskalenko, Gina Scott Ligon",
-  "subjects": [
-   "国家安全"
-  ],
-  "date": "2026-02-15",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111444529/html",
-  "seen": "2026-12-16"
- },
  "10.1515/9783112241288": {
   "doi": "10.1515/9783112241288",
   "isbn": [
@@ -1265,7 +1231,9 @@
   ],
   "date": "2026-02-12",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112241288/html",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-08"
  },
  "10.1515/9783112231340": {
   "doi": "10.1515/9783112231340",
@@ -2879,24 +2847,10 @@
   ],
   "date": "2026-09-11",
   "url": "https://www.cambridge.org/core/product/identifier/9781009658782/type/element",
-  "seen": "2026-12-16"
- },
- "10.1017/9781009740968": {
-  "doi": "10.1017/9781009740968",
-  "isbn": [
-   "9781009740968",
-   "9781009740944",
-   "9781009740937"
-  ],
-  "source": "Cambridge University Press",
-  "title": "A Kingdom of Righteousness: Neo-Confucianism and Political Theory in Traditional Korea",
-  "author": "Sungmoon Kim",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-09-09",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009740968/type/book",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-08",
+  "status": "excluded"
  },
  "10.1017/9781009731744": {
   "doi": "10.1017/9781009731744",
@@ -7561,38 +7515,6 @@
   "attempts": 1,
   "retry": "2027-01-07"
  },
- "10.1093/9780197862896.001.0001": {
-  "doi": "10.1093/9780197862896.001.0001",
-  "isbn": [
-   "9780197862896",
-   "9780197862865"
-  ],
-  "source": "Oxford University Press",
-  "title": "When the Second Vote Decides: A Comprehensive Analysis of Runoff Elections in the United States",
-  "author": "Charles S Bullock, III",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-08-26",
-  "url": "https://academic.oup.com/book/63284",
-  "seen": "2026-12-16"
- },
- "10.1093/9780197847176.001.0001": {
-  "doi": "10.1093/9780197847176.001.0001",
-  "isbn": [
-   "9780197847183",
-   "9780197847152"
-  ],
-  "source": "Oxford University Press",
-  "title": "Aristotle in the Antebellum South: Natural Slavery, Democracy, and the Ancients",
-  "author": "Daniel S Richter",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-08-25",
-  "url": "https://academic.oup.com/book/63275",
-  "seen": "2026-12-16"
- },
  "10.1093/oso/9780197861240.001.0001": {
   "doi": "10.1093/oso/9780197861240.001.0001",
   "isbn": [
@@ -11466,40 +11388,6 @@
   "url": "https://academic.oup.com/book/59235",
   "seen": "2026-12-16"
  },
- "10.7312/etem21999": {
-  "doi": "10.7312/etem21999",
-  "isbn": [
-   "9780231566216"
-  ],
-  "source": "Columbia University Press",
-  "title": "Film Diplomacy: A Media History of Turkey-US Relations",
-  "author": "Ayşehan Jülide Etem",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-05-05",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-26"
- },
- "10.7312/odin20268": {
-  "doi": "10.7312/odin20268",
-  "isbn": [
-   "9780231566391"
-  ],
-  "source": "Columbia University Press",
-  "title": "Treachery and Diplomacy: The Shadow Politics of US-Africa Relations",
-  "author": "Sobukwe Odinga",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-04-21",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-27"
- },
  "10.7312/kris22086": {
   "doi": "10.7312/kris22086",
   "isbn": [
@@ -11686,8 +11574,8 @@
   "date": "2025-12-16",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-28"
+  "attempts": 2,
+  "retry": "2027-01-08"
  },
  "10.4159/9780674300804": {
   "doi": "10.4159/9780674300804",
@@ -11704,8 +11592,8 @@
   "date": "2025-11-18",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-28"
+  "attempts": 2,
+  "retry": "2027-01-08"
  },
  "10.4159/9780674300590": {
   "doi": "10.4159/9780674300590",
@@ -11827,23 +11715,6 @@
   "seen": "2026-12-16",
   "attempts": 2,
   "retry": "2027-01-05"
- },
- "10.7551/mitpress/14877.001.0001": {
-  "doi": "10.7551/mitpress/14877.001.0001",
-  "isbn": [
-   "9780262382113"
-  ],
-  "source": "The MIT Press",
-  "title": "The Weaponization of Expertise: How Elites Fuel Populism",
-  "author": "Jacob Hale Russell, Dennis Patterson",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-03-04",
-  "url": "https://direct.mit.edu/books/book/5926/The-Weaponization-of-ExpertiseHow-Elites-Fuel",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2027-01-01"
  },
  "10.4324/9781003406242": {
   "doi": "10.4324/9781003406242",
@@ -26823,7 +26694,9 @@
   ],
   "date": "2026-11-24",
   "url": "https://www.taylorfrancis.com/books/9781003778462",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-08"
  },
  "10.4324/9781042052295": {
   "doi": "10.4324/9781042052295",
@@ -26872,7 +26745,9 @@
   ],
   "date": "2026-11-23",
   "url": "https://www.taylorfrancis.com/books/9781003781974",
-  "seen": "2026-12-16"
+  "seen": "2026-12-16",
+  "attempts": 1,
+  "retry": "2027-01-08"
  },
  "10.4324/9781042056880": {
   "doi": "10.4324/9781042056880",
