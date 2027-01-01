@@ -1,0 +1,31 @@
+{
+  "batch": "110f2381fc849ec51f3f",
+  "records": [
+    {
+      "id": "dcbf1c2af4d60ac7e6a0",
+      "topics": [
+        "劳工与就业",
+        "国内政治与公共政策",
+        "科技治理"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "04489ecdd51ecf796a03",
+      "topics": [
+        "公共卫生",
+        "国内政治与公共政策",
+        "法律与司法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
