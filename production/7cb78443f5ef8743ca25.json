@@ -1,0 +1,269 @@
+{
+  "batch": "7cb78443f5ef8743ca25",
+  "records": [
+    {
+      "id": "e98047b512899a032c27",
+      "translation": "US 30-year mortgage rate rises to 7.25%, hitting a six-week high",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "57c96668e1f6257c0a78",
+      "translation": "German Chancellor Merz urges citizens to welcome 2027 with confidence and patience",
+      "topics": []
+    },
+    {
+      "id": "ef5d328eef58ba199840",
+      "translation": "International media discuss President Xi Jinping's New Year message: conveying the radiant charm of Chinese culture",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1d2e92359fb636c10dc4",
+      "translation": "Sydney, Australia, holds New Year's Eve fireworks celebration to welcome 2027",
+      "topics": []
+    },
+    {
+      "id": "2a8538cb9bceafad890e",
+      "translation": "演员就《侠盗猎车手6》中一名角色与其相貌相似提起诉讼",
+      "topics": []
+    },
+    {
+      "id": "7b4884e821570eef1e77",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "8f415f7089fa152adc92",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1192622ee51282e30f79",
+      "translation": "卢拉将前环境部长排除在新内阁之外",
+      "topics": [
+        "气候与环境"
+      ]
+    },
+    {
+      "id": "eb1468f6844939f0611f",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "24e0fd41a770ce903da7",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d83a7e0baed3a98afa3d",
+      "translation": "非政府组织称古巴反对派领导人在被拘留57小时后获释",
+      "topics": [
+        "国际安全"
+      ]
+    },
+    {
+      "id": "7576365122f09cad77d1",
+      "translation": "联合国：2026年以色列侵犯巴勒斯坦人权利的情况“没有任何改变”",
+      "topics": [
+        "国际法",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "3a2d296f36a8fd53ffe9",
+      "translation": "特朗普政府罕见地延长乌克兰人的临时保护身份（TPS）",
+      "topics": [
+        "移民与难民",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "802b930029581d9c63c8",
+      "translation": "黎巴嫩军队面临越来越大的压力，要求其应对真主党并维护国内和平",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e79056d4ad6b388c4665",
+      "translation": "世界以烟花、音乐和传统仪式迎接2027年",
+      "topics": []
+    },
+    {
+      "id": "26b52318bb7721b2918f",
+      "translation": "巴拿马前总统马蒂内利因洗钱被判处10年监禁",
+      "topics": []
+    },
+    {
+      "id": "5c072dc129143cb0d693",
+      "translation": "俄罗斯和乌克兰互相指责对方违反停火协议，并交换700名被俘人员",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "6f17c2bd56c57afb3945",
+      "translation": "Trump reportedly has yet to decide whether to take military action against Iran",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "dd137ac7f47882cae51e",
+      "translation": "Cuban president: Differences between Cuba and the US can be addressed through dialogue based on mutual respect",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "a83b6bd3a1f7b771113c",
+      "translation": "Zelenskyy dismisses Zaluzhnyi from positions including ambassador to the UK",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "f36e12c80a1aaa5d9c22",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "9eb82e264aa6aaef5c24",
+      "translation": "US President Trump signs aviation safety bill",
+      "topics": []
+    },
+    {
+      "id": "dbb0e0836d74ef687783",
+      "translation": "特朗普考虑再次对伊朗采取军事行动，同时五角大楼调整应对古巴可能报复的应急计划",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "e694f73df949a4e71b31",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "古巴反对派人士获释",
+      "summary": "多家媒体报道古巴释放反对派人士，半岛电视台援引非政府组织的消息报道获释情况。",
+      "topics": [
+        "国际安全"
+      ],
+      "ids": [
+        "7b4884e821570eef1e77",
+        "d83a7e0baed3a98afa3d"
+      ]
+    },
+    {
+      "name": "巴基斯坦安全局势",
+      "summary": "据巴基斯坦方面和媒体报道，国内发生多起暴力冲突，相关安全局势受到关注。",
+      "topics": [
+        "国际安全",
+        "政治暴力与恐怖主义"
+      ],
+      "ids": [
+        "8f415f7089fa152adc92",
+        "eb1468f6844939f0611f"
+      ]
+    },
+    {
+      "name": "联合国评估巴勒斯坦人权利状况",
+      "summary": "联合国表示，二〇二六年以色列侵犯巴勒斯坦人权利的情况并无改变。",
+      "topics": [
+        "国际法",
+        "国际组织"
+      ],
+      "ids": [
+        "7576365122f09cad77d1"
+      ]
+    },
+    {
+      "name": "美国延续对乌克兰人的临时保护政策",
+      "summary": "据半岛电视台报道，特朗普政府延续了对乌克兰人的临时保护身份安排。",
+      "topics": [
+        "移民与难民",
+        "外交政策"
+      ],
+      "ids": [
+        "3a2d296f36a8fd53ffe9"
+      ]
+    },
+    {
+      "name": "黎巴嫩国内和平面临压力",
+      "summary": "半岛电视台报道，黎巴嫩军队面临应对真主党和维护国内和平的压力。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "802b930029581d9c63c8"
+      ]
+    },
+    {
+      "name": "俄乌交换被俘人员",
+      "summary": "据半岛电视台报道，俄罗斯和乌克兰相互指责对方违反停火协议，同时进行了被俘人员交换。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "5c072dc129143cb0d693"
+      ]
+    },
+    {
+      "name": "美国对伊朗军事政策待定",
+      "summary": "据澎湃新闻及其他媒体报道，特朗普尚未决定是否对伊朗再次采取军事行动。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "6f17c2bd56c57afb3945",
+        "dbb0e0836d74ef687783"
+      ]
+    },
+    {
+      "name": "古巴主张对话解决古美分歧",
+      "summary": "古巴国家主席表示，古巴和美国之间的矛盾可以通过建立在相互尊重基础上的对话予以解决。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "dd137ac7f47882cae51e"
+      ]
+    },
+    {
+      "name": "乌克兰调整驻英外交代表",
+      "summary": "据澎湃新闻报道，乌克兰总统泽连斯基解除扎卢日内驻英国大使等职务。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "a83b6bd3a1f7b771113c"
+      ]
+    }
+  ]
+}
