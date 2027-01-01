@@ -1,0 +1,48 @@
+{
+  "batch": "8d6c934263abbf1a2cf9",
+  "records": [
+    {
+      "id": "43b0f43462a2c67fda9a",
+      "status": "unavailable"
+    },
+    {
+      "id": "5e8e64f358c5cba61b67",
+      "status": "excluded"
+    },
+    {
+      "id": "53b39d7baa4a5d9e55c1",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63284",
+      "date": "2026-08-26",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "当第二轮投票决定胜负：美国决选制度的综合分析",
+      "summary": "本书利用多组美国选举数据和参与者访谈，比较两轮决选、排序选择投票和相对多数制。作者考察候选人第二轮逆转的概率、在任者优势、少数群体代表性和投票参与率，评估决选制度增加选举成本的批评，并讨论不同制度下胜者的选民基础。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "08b92669c8ee93896ffc",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783111444529/html",
+      "date": "2026-03-17",
+      "edition": "在线出版",
+      "subjects": [
+        "国家安全",
+        "政治学"
+      ],
+      "translation": "德古意特恐怖主义心理学手册",
+      "summary": "这部跨学科手册梳理有关政治暴力及极端化现象的心理学研究，关注个人、群体和社会环境之间的关系，以及不同国家的预防政策与社会支持实践。通过汇集研究人员的学术成果，讨论心理学证据如何帮助理解恐怖主义及其社会影响，并反思相关研究的边界。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "8c83408cb35640976e98",
+      "status": "unavailable"
+    },
+    {
+      "id": "8799be4811387811ca31",
+      "status": "unavailable"
+    }
+  ]
+}
