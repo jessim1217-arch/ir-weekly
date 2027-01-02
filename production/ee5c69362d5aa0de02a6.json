@@ -1,0 +1,241 @@
+{
+  "batch": "ee5c69362d5aa0de02a6",
+  "records": [
+    {
+      "id": "2728ec513a0f1934315b",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "7fb5d10e57935e299fb4",
+      "translation": "教宗在新年布道中警告不要崇拜权力",
+      "topics": []
+    },
+    {
+      "id": "04e7574370ab886090e0",
+      "translation": "欧盟发言人称欧盟反对台湾海峡任何单方面改变",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "1dbdc62ce7513750cfdc",
+      "translation": "尽管存在一些安全担忧，2026年中国汽车在挪威的销量仍增长",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "a5884ce20804c82d0f5a",
+      "translation": "印度玛鲁蒂铃木公司称供应商发生火灾，经销商库存仅够一天",
+      "topics": []
+    },
+    {
+      "id": "76d32d9b6723c47bb3e4",
+      "translation": "全球冲突持续之际，教宗良十四世呼吁和平",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "39e7df5590dfe55f4795",
+      "translation": "柬埔寨称逮捕一名朝鲜网络诈骗者",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "247e993159b517956854",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "33abc41f4d6b24c564b9",
+      "translation": "曾经历共产主义统治的斯洛文尼亚总理反驳马克龙及其他批评特朗普对古巴采取军事行动的欧洲人士",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "9198993c28f9380fced5",
+      "translation": "教宗在新年致辞中呼吁被权力崇拜主导的世界走向和平",
+      "topics": [
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e0e24712ee1145f9e57a",
+      "translation": "Foreign Ministry spokesperson answers questions on major mudslide disaster in Peru",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e0f11abd828e71392b4f",
+      "translation": "Foreign Ministry outlines arrangements for Republic of the Congo President Sassou's visit to China",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a62124a28797303f0a8c",
+      "translation": "China-Mongolia Friendship Association holds its fifth members' congress",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a0df8314a1a859e203de",
+      "translation": "US announces additional tariffs on imported refined copper",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "30fd5682cc71c7fb4311",
+      "translation": "'Terracotta Warriors: Cultural Heritage of China's Qin and Han Dynasties' exhibition opens in Russia",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "a22e9270d0ba4f149bc1",
+      "translation": "Year-end report: Europe and Asia seek peace amid conflict and expand cooperation amid change",
+      "topics": [
+        "冲突与和平",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5516dd842f774c1ac1a1",
+      "translation": "Russia and Ukraine exchange prisoners of war again",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "43a43b7101ecc249e84c",
+      "translation": "After airstrikes on Cuba, is the US turning its attention back to Iran?",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1a93f8c3cfdaf49c1a2e",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "16b53b2f6c0ffb3fa6a3",
+      "translation": "Has Fang Hongbo replaced Midea's veteran executives to prepare for a handover in six months?",
+      "topics": []
+    },
+    {
+      "id": "c2123ef393b4d18c3b30",
+      "translation": "Shang Jinge: As the US returns to Africa, Chinese companies focused solely on mining should beware of doing the groundwork for others",
+      "topics": [
+        "经济安全",
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "30a5d477c4de0ffcb75d",
+      "translation": "Guancha readers select 20 major news stories: marking the 2026 we spent together",
+      "topics": []
+    },
+    {
+      "id": "a4be2732754e2e40dfd9",
+      "translation": "Symposium in Shanghai on advancing the Shanghai-Nanjing industrial innovation belt launches integrated industry-finance innovation service platform to support national strategic priorities",
+      "topics": []
+    },
+    {
+      "id": "afddd2cecf0a27e8f68f",
+      "translation": "French prime minister: facing an unprecedented wave of cyberattacks",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "欧盟就台湾海峡表态",
+      "summary": "据路透社报道，欧盟发言人表示反对在台湾海峡进行任何单方面改变。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "04e7574370ab886090e0"
+      ]
+    },
+    {
+      "name": "教宗呼吁和平",
+      "summary": "据媒体报道，教宗良十四世在全球冲突持续的背景下发出新年和平呼吁。",
+      "topics": [
+        "冲突与和平"
+      ],
+      "ids": [
+        "76d32d9b6723c47bb3e4",
+        "9198993c28f9380fced5"
+      ]
+    },
+    {
+      "name": "中刚外交交往",
+      "summary": "人民网报道，中国外交部介绍刚果共和国总统萨苏访华的有关安排。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "e0f11abd828e71392b4f"
+      ]
+    },
+    {
+      "name": "美国对精炼铜加征关税",
+      "summary": "据人民网报道，美国宣布对进口精炼铜加征关税，涉及国际贸易与资源供应。",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ],
+      "ids": [
+        "a0df8314a1a859e203de"
+      ]
+    },
+    {
+      "name": "俄乌再次交换被俘人员",
+      "summary": "据人民网报道，俄罗斯与乌克兰再次交换被俘人员，双方继续开展相关人道事务安排。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "5516dd842f774c1ac1a1"
+      ]
+    },
+    {
+      "name": "法国面临网络攻击",
+      "summary": "据观察者网报道，法国总理表示，该国正面临前所未有的网络攻击浪潮。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "afddd2cecf0a27e8f68f"
+      ]
+    }
+  ]
+}
