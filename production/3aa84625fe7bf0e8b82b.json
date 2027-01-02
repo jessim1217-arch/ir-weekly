@@ -1,0 +1,56 @@
+{
+  "batch": "3aa84625fe7bf0e8b82b",
+  "records": [
+    {
+      "id": "57e7095572f72656f54f",
+      "status": "unavailable"
+    },
+    {
+      "id": "b922e5cb8b7b954b7636",
+      "status": "unavailable"
+    },
+    {
+      "id": "52bc7f5932a7d422a61c",
+      "status": "unavailable"
+    },
+    {
+      "id": "82ccf959efacd1694e08",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/attention-and-alienation/9780231557313/",
+      "date": "2025-07-22",
+      "edition": "在线出版",
+      "subjects": [
+        "国际政治经济学"
+      ],
+      "translation": "注意力与异化：信息和通信技术的国际政治经济学",
+      "summary": "作者结合定量分析和个人叙事，从国际发展政策、网络社会运动及个体使用者等层次研究数字技术中的不平等交换。全书讨论平台经济如何将注意力、情感与创意劳动商品化，分析技术精英和普通用户之间的权力分配，以及国家间发展差距与社会不平等相互强化的现象。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "ca2a07ae7d0bd0d2f160",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112242094/html",
+      "date": "2026-11-16",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史"
+      ],
+      "translation": "红色地球：冷战时期东欧旅行文学中的世界书写",
+      "summary": "文集以二十世纪五十至八十年代东欧社会主义国家的游记、旅行日记和政治报道等为材料，讨论冷战背景下跨国交流及世界观的形成。作者们关注国际团结理念、殖民时代的刻板观念和工业现代化的生态代价之间的张力，从文化角度说明冷战全球化的复杂历史。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "484992286f7604edd38c",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/affective-polarization-and-electoral-behavior-in-comparative-perspective/236F792BCE113C775788C6C54946AACE",
+      "date": "2026-12-21",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "比较视野下的情感极化与选举行为",
+      "summary": "该研究从比较和纵向角度测量西方民主国家的选民情感极化，区分本党认同与对其他政党的负面情感。作者利用选举数据考察投票参与、政党选择及以反对某党为动机的投票，并比较国内和跨国层次选举中的相关表现，探讨情感极化与民主代表性之间的联系。",
+      "basis": "出版社目录"
+    }
+  ]
+}
