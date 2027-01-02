@@ -1,0 +1,58 @@
+{
+  "batch": "6c9b6b95325555277041",
+  "records": [
+    {
+      "id": "be6a6e1f7286309094f6",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112211793/html",
+      "date": "2026-12-15",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国际政治经济学"
+      ],
+      "translation": "国际政治中的数字货币与区块链技术：全球治理的未来？",
+      "summary": "本书从国际关系、政治经济学和技术研究的交叉视角，考察数字货币及区块链进入全球事务后的制度影响。作者结合货币政策、恶性通货膨胀、经济制裁和人道主义援助等现实议题，讨论新兴技术带来的治理机遇与风险，并关注全球权力关系及人权保障如何受到影响。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "54942505e1c80167508d",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/books/democracy-speaks/1582F6C1183CC41454D58FC0D8E741FE",
+      "date": "2026-12-23",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "民主发声：学区委员会、公共话语与争取话语权的斗争",
+      "summary": "作者以美国地方学区委员会的公共会议为研究对象，分析普通公民表达意见、教育公平和民主问责之间的关系。全书引入协商文化这一理论视角，追问公共讨论中的规范如何影响地方教育改革，指出日常公共参与场所具有增强或削弱公众对政府信任的可能。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "3ba239261d1085d2bd3a",
+      "status": "unavailable"
+    },
+    {
+      "id": "ffc041a0efb9018945bb",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63723",
+      "date": "2026-12-17",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "国家安全"
+      ],
+      "translation": "国际法对使用武力的规制：原则、视角与挑战",
+      "summary": "这部论文集结合国际法学者与实务人士的讨论，重新审视《联合国宪章》下禁止使用武力原则的规范地位、自卫及集体安全等例外。全书也关注非国家行为体与网络空间给传统规则带来的挑战，探讨国际法如何应对地缘政治与技术环境变化并维系法律秩序。",
+      "basis": "出版社摘要"
+    },
+    {
+      "id": "0438fed1eefbaf4896b1",
+      "status": "unavailable"
+    },
+    {
+      "id": "609fbde4980c2e004007",
+      "status": "unavailable"
+    }
+  ]
+}
