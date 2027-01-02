@@ -1,0 +1,68 @@
+{
+  "batch": "5c58fd5fa2df96272c5c",
+  "records": [
+    {
+      "id": "1eccd395956dac37e598",
+      "status": "unavailable"
+    },
+    {
+      "id": "8a184d5a155655f658c0",
+      "status": "verified",
+      "publisherPage": "https://cup.columbia.edu/book/varieties-of-power/9780231562393/",
+      "date": "2025-07-09",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学"
+      ],
+      "translation": "权力的多样性：阿拉伯国家议会中的女性政治代表性",
+      "summary": "作者通过十年的实地研究和中东、北非地区的大规模数据，比较摩洛哥、约旦和科威特三国的女性议员。研究聚焦议会性别配额与政党制度化程度如何共同影响实际政治权力，指出女性议员人数增加并不必然转化为政策影响，政党的组织能力和支持机制是解释差异的关键因素。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "1f44c32f29b78cc44cd9",
+      "status": "verified",
+      "publisherPage": "https://www.degruyterbrill.com/document/doi/10.1515/9783112246443/html",
+      "date": "2026-12-15",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系史",
+        "国际关系"
+      ],
+      "translation": "记忆帝国：历史叙事、地缘政治与俄罗斯帝国主义的遗产",
+      "summary": "该跨学科文集以乌克兰、波兰、格鲁吉亚、波罗的海国家、芬兰及阿塞拜疆等地区为案例，探讨俄罗斯帝国遗产如何在当代历史叙事和政治实践中延续。作者们分析历史记忆、身份塑造和文化支配等机制，以解释帝国权力如何通过不同方式被重构及受到挑战。",
+      "basis": "出版社书介"
+    },
+    {
+      "id": "685c5f471a67292ba769",
+      "status": "verified",
+      "publisherPage": "https://www.cambridge.org/core/elements/multispecies-resistance-under-chemical-colonialism/EB6F4129E0DF42DFB361B170B1EAA898",
+      "date": "2026-12-22",
+      "edition": "在线出版",
+      "subjects": [
+        "政治学",
+        "国际政治经济学"
+      ],
+      "translation": "化学殖民主义下的多物种抵抗：来自南美洲的故事",
+      "summary": "本书以南美洲农业和公共卫生环境中的化学污染为切入点，通过文学、艺术和社会运动的材料考察人类与其他物种如何共同面对化学殖民主义。章节分别讨论暴露、疾病与疗愈，关联出口导向的农业经济、生态破坏与社会不平等，探索替代性的生态政治想象。",
+      "basis": "出版社目录"
+    },
+    {
+      "id": "b054b026f358e2036f90",
+      "status": "unavailable"
+    },
+    {
+      "id": "242cdd2c9dbe989926bf",
+      "status": "verified",
+      "publisherPage": "https://academic.oup.com/book/63181",
+      "date": "2026-08-20",
+      "edition": "在线出版",
+      "subjects": [
+        "国际关系",
+        "政治学"
+      ],
+      "translation": "酷刑与国际法对心理痛苦的承认",
+      "summary": "作者通过系统的国际人权判例分析及访谈，研究司法机构如何理解与评价心理痛苦。欧洲、美洲人权法院及联合国禁止酷刑委员会的案例显示相关认定存在差异。本书讨论证据评价、法律解释与既有社会观念如何影响人权保护，关注国际法对精神伤害的承认及其局限。",
+      "basis": "出版社摘要"
+    }
+  ]
+}
