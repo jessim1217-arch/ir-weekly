@@ -1,0 +1,256 @@
+{
+  "batch": "8b7c3e27dc8b61ad9be3",
+  "records": [
+    {
+      "id": "8adb109649b33fe6928c",
+      "translation": "My encounters with China on these important occasions",
+      "topics": []
+    },
+    {
+      "id": "0d11fa3693a972dfaaa4",
+      "translation": "Chinese embassy confirms all Chinese nationals in Cuba are safe",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "125aef8a8d3dc2c051bf",
+      "translation": "Cuban president: differences between Cuba and the US can be addressed through dialogue based on mutual respect",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "bd15e29fb35391414646",
+      "translation": "“我们迈出的每一步都是胜利”：瑞士滑雪胜地致命火灾一周年",
+      "topics": []
+    },
+    {
+      "id": "196a00004417860c2e94",
+      "translation": "图片报道：世界各地以精彩庆祝活动迎接新年",
+      "topics": []
+    },
+    {
+      "id": "17d80353f07e3eddc182",
+      "translation": "刚果民主共和国同反叛组织达成为期一个月的人道主义停火协议",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "2e7e761d67ca6eac8243",
+      "translation": "劳尔·卡斯特罗表示相信古巴人民能够克服一切障碍",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c9d635bc156646ce311b",
+      "translation": "瑞士总统在火灾周年表示，克朗-蒙塔纳遇难者家属有权获得公正",
+      "topics": []
+    },
+    {
+      "id": "2d74ed2bb05449158f5b",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "b8fb1235da877cb7b8d8",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "efc5072e89b5b947d346",
+      "translation": "日本能否摆脱中国在稀土领域的主导地位？",
+      "topics": [
+        "经济安全",
+        "国际贸易"
+      ]
+    },
+    {
+      "id": "36dc692504e061ed9624",
+      "translation": "跛脚鸭特朗普与民主党国会：2027年美国政治有哪些值得关注？",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "715da9fb1a856ad0889d",
+      "translation": "古巴的卡斯特罗在美国采取军事行动后首次发表讲话",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "7d1441e995b8c0ac376a",
+      "translation": "数万人在伊斯坦布尔集会支持巴勒斯坦",
+      "topics": [
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "59e810c38e17b21f56bf",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "94755509dbc0520a626f",
+      "translation": "特朗普提高加拿大汽车关税：为何这是贸易战的重大升级",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "5448dabbf835aaac8397",
+      "translation": "伊朗将与五个地区国家举行会议：为何值得关注",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "8042e082dcd0e99a7149",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "07517bf8ff8396b0201f",
+      "translation": "Trump: Sending ground troops to Cuba is not ruled out",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "b4471978b71f247ededc",
+      "translation": "Trump says he rules out no options on Cuba, including sending ground troops",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "1cc56fdac9eaf1a0fb9f",
+      "translation": "Five US states have declared states of emergency due to cyberattacks",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "d8c121d5bffd25e8ffb0",
+      "translation": "US embassy issues security alert; Trump says US is evacuating citizens from Cuba",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "c85a5d0f6653e00d0286",
+      "translation": "历史性选举胜利带来新的执政面孔，国会召开会议",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "aa65e4ea9a95b42cdeb0",
+      "translation": "致命袭击后，教宗良十四世敦促莫桑比克保护基督徒",
+      "topics": [
+        "政治暴力与恐怖主义",
+        "国际安全"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "古美危机与双边外交",
+      "summary": "古巴国家主席提出相互尊重的对话，美国表示不排除进一步行动，中国使馆确认在古巴中国公民安全。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "0d11fa3693a972dfaaa4",
+        "125aef8a8d3dc2c051bf",
+        "2e7e761d67ca6eac8243",
+        "715da9fb1a856ad0889d",
+        "07517bf8ff8396b0201f",
+        "b4471978b71f247ededc",
+        "d8c121d5bffd25e8ffb0"
+      ]
+    },
+    {
+      "name": "刚果民主共和国停火",
+      "summary": "卫报报道，刚果民主共和国与反叛组织达成为期一个月的人道主义停火协议。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "17d80353f07e3eddc182"
+      ]
+    },
+    {
+      "name": "乌克兰停火争议",
+      "summary": "媒体报道称，乌克兰方面指责俄罗斯违反停火安排，双方的停火争议持续。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "2d74ed2bb05449158f5b",
+        "8042e082dcd0e99a7149"
+      ]
+    },
+    {
+      "name": "美国加征加拿大汽车关税",
+      "summary": "半岛电视台报道特朗普提高加拿大汽车关税，并分析其对双边贸易争端的影响。",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ],
+      "ids": [
+        "94755509dbc0520a626f"
+      ]
+    },
+    {
+      "name": "伊朗地区会谈",
+      "summary": "据半岛电视台报道，伊朗将与五个地区国家举行会议，涉及该地区的外交与安全议题。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "5448dabbf835aaac8397"
+      ]
+    },
+    {
+      "name": "美国多州因网络攻击进入紧急状态",
+      "summary": "澎湃新闻报道，美国已有五个州因网络攻击宣布进入紧急状态。",
+      "topics": [
+        "国际安全",
+        "科技治理"
+      ],
+      "ids": [
+        "1cc56fdac9eaf1a0fb9f"
+      ]
+    }
+  ]
+}
