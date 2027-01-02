@@ -1,0 +1,319 @@
+{
+ "batch": "836f625778dca483a26a",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "据伊朗媒体2日报道，一名儿童在美以对伊朗的袭击中丧生，多名儿童受伤",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758815.shtml",
+   "id": "500842229b71c9d5657f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美媒：美以对伊朗军事打击将持续数天",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml",
+   "id": "61d090de92061f7367d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758813.shtml",
+   "id": "164a16e13deec018a246",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊拉克首都巴格达传出爆炸声",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758812.shtml",
+   "id": "c225088abe377fcb8a53",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军证实与美军对伊朗发起联合军事打击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758810.shtml",
+   "id": "cf44ff9820501e780c59",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普证实对伊朗发动新一轮军事打击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758809.shtml",
+   "id": "4d71843dbef1bc2ac649",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "消息称以色列试图刺杀伊朗最高领袖",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758808.shtml",
+   "id": "6c106abc6b575351625e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗武装部队已向敌方目标发射导弹",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758807.shtml",
+   "id": "43317d5ff3409baca431",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "耶路撒冷响起防空警报",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758804.shtml",
+   "id": "6c6d88063e0c49c90247",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+   "id": "8e706dd1069d137ac7fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国遭遇冬季风暴袭击 导致交通受阻40万户家庭停电",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758795.shtml",
+   "id": "9a76e4ab8de21c2bec7d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "印尼中苏拉威西省洪灾致5人遇难 约12人失踪",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758794.shtml",
+   "id": "f9e9296dc0e360147e36",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "2027伦敦元旦大巡游举行 华社方阵展亮眼风景",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758796.shtml",
+   "id": "660d26ace5d10cd54670",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美媒称美以对伊朗境内多个目标发动了袭击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758803.shtml",
+   "id": "7d16b6137bce7ace5d6b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗首都德黑兰传出爆炸声",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758802.shtml",
+   "id": "af0ab7c7962d0601d3dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758801.shtml",
+   "id": "c3f46c376daf97bdb018",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以色列特拉维夫附近传出爆炸声",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862124.html",
+   "id": "9a162935b9b1b6a5f524",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美媒：美军正在为可能再袭古巴做准备",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862123.html",
+   "id": "e530aaa7f9a57140a5fe",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "伊朗宣布暂时关闭领空",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862122.html",
+   "id": "d63bc46667c7acf53178",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以军证实与美军对伊朗发起联合军事打击",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862058.html",
+   "id": "463183e8f91175b8499e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以色列机场管理局：以领空禁止航班降落",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862057.html",
+   "id": "8f6ad47c35d7831b24f1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "伊媒：伊朗武装部队“向目标开火”以回应美以袭击",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862055.html",
+   "id": "49a9c7ba1e6858a0d1bf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美媒：美以对伊朗境内多个目标发动袭击",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862054.html",
+   "id": "4a27185f8ce7fb27e4f4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "特朗普宣布对伊朗发动新一轮军事打击",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862053.html",
+   "id": "b681e1fcd91dcf3677a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

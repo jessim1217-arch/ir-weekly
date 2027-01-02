@@ -1,0 +1,319 @@
+{
+ "batch": "7b9ee8e5e887e811a8b4",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ",
+   "id": "83e6c09cf6bb1a92adfc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc",
+   "id": "56071dbadbb18e5e8562",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE",
+   "id": "f4feba9e3b5eadc6220a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "At least 29 members of Colombian armed group killed in bombing, president says",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE",
+   "id": "064ff5da70e162c39b13",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Hungarians hold candlelit vigil for slain Roma girl",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0",
+   "id": "ee17ab37743df09796d1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww",
+   "id": "efc468b25a784127a5e7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Burnham holds Iran meeting as UK government evacuates diplomats, Bloomberg News reports",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ",
+   "id": "daa89ee12bf9e4526e44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg",
+   "id": "0ecb57da888cf28dac4b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Associated Press",
+   "title": "Here’s where things stand as US-Iran tensions rise again",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF",
+   "id": "eda5f32f2baf929f159d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+   "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+   "id": "21c307ca9b06f9afcf7f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Airstrikes on Tehran targeted Iran’s senior leadership.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/airstrikes-on-tehran-targeted-irans-senior-leadership",
+   "id": "d41510df0f9d0c28fcc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iran is under a nearly total internet blackout.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-is-under-a-nearly-total-internet-blackout",
+   "id": "88558bcf31072863ce48",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Schumer says he told Rubio the war needs to ‘end immediately.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
+   "id": "22c981b27dc1d371e8f6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Intelligence cited by Trump involved lethal plotting against U.S. officials.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/intelligence-cited-by-trump-involved-lethal-plotting-against-us-officials",
+   "id": "98a95f3aae5598b32c07",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Blasts reported across Iran, according to state media.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+   "id": "15e4fc64416191c1146e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+   "id": "5522b3b0c3b0e46f3d03",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "U.S. targets include Iran’s nuclear sites and military facilities.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-targets-include-irans-nuclear-sites-and-military-facilities",
+   "id": "b9e4823e486e84fd8e56",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Video shows the aftermath of blasts in Mashhad.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
+   "id": "85d6bb6d572b8b5dc9ef",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Congressional leaders were briefed before the attacks.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/two-top-senate-democrats-say-they-were-briefed-by-the-trump-administration",
+   "id": "964dd493151eb548dab2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump Cites Iran’s Conduct and Diplomatic Failures in Announcing the New Strikes",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-iran-strikes-diplomatic-failures.html",
+   "id": "71092f6f7f9162d64788",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iran closes airspace after attacks.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-closes-airspace-after-attacks",
+   "id": "67c83d4bf31e9079ea9c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Jeffries promises ‘binding legislation’ to end U.S. attacks on Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jeffries-promises-binding-legislation-to-end-us-attacks-on-iran",
+   "id": "255d82a01244f29d7058",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
+   "id": "3b757c2f5815def00444",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Explosions heard in Tehran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/explosions-heard-in-tehran",
+   "id": "7a786fb6246c590c3bee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

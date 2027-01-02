@@ -1,5 +1,5 @@
 {
- "generatedBeijing": "2027-01-02T08:55+08:00",
+ "generatedBeijing": "2027-01-02T17:30+08:00",
  "start": "2026-12-27",
  "end": "2027-01-02",
  "firstIndexed": {
@@ -22,8 +22,8 @@
   "news": 160
  },
  "journalCheck": "2027-01-01",
- "newsCheck": "2027-01-02 08:28",
- "thinkCheck": "2027-01-01",
+ "newsCheck": "2027-01-02 15:29",
+ "thinkCheck": "2027-01-02",
  "zeroOrFailedJournals": [
   "World Politics",
   "American Journal of International Law",
@@ -31,12 +31,12 @@
   "国际论坛"
  ],
  "zeroOrFailedFeeds": [
-  "SWP"
+  "IISS"
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 666,
- "missingTitlesAll": 666,
+ "pendingTitles": 799,
+ "missingTitlesAll": 799,
  "missingAcademicAnalysisAll": 58,
  "topics": {
   "cn": [],

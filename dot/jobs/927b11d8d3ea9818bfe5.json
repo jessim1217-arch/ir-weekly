@@ -1,0 +1,319 @@
+{
+ "batch": "927b11d8d3ea9818bfe5",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "In Israel, the sound of jets, sirens and cellphone warnings split the night.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/in-israel-the-sound-of-jets-sirens-and-cellphone-warnings-split-the-night",
+   "id": "f4f66ccdbaed7e2f0a30",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The Israeli military announced a joint U.S. operation against Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-israeli-military-announced-a-joint-us-operation-against-iran",
+   "id": "42bd9a7a0a9229410067",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+   "url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+   "id": "83e2fd7b7f9ac8cafd90",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "President Trump says US and Israel have launched joint campaign against Iran",
+   "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+   "id": "ba7b86bffbed57e068d2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+   "url": "https://abcnews.com/International/wireStory/havanas-bombed-shipyard-collapsed-roofs-crushed-appliances-scattered-139301428",
+   "id": "14b30c1848714169fe52",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Here's where things stand as US-Iran tensions rise again",
+   "url": "https://abcnews.com/International/wireStory/things-stand-us-iran-tensions-rise-139301163",
+   "id": "312e7256143cd0a57e4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美国会民主党人：对伊军事行动“鲁莽且代价高昂”",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758925.shtml",
+   "id": "1f2ccfb4afdf95634aae",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军向伊朗一座岛屿投下一枚“炸弹之母”",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758916.shtml",
+   "id": "ed07629802c7bee7dd08",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗总统称将对侵略者予以有力回击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758944.shtml",
+   "id": "2aa8fe1df4bdf667b7c7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "分析人士称特朗普视重启伊朗战事为“最后一击”",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758942.shtml",
+   "id": "22d767df507b3aa98c4a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗称将直接打击违规油轮及装载点",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758936.shtml",
+   "id": "a232471471c406dab12e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以军开始对伊朗军事设施发动新一轮打击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758917.shtml",
+   "id": "e93609a48bf877029153",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗伊斯兰革命卫队：摧毁以色列国防部建筑",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758901.shtml",
+   "id": "e5a1cef33f7b857d7d37",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758899.shtml",
+   "id": "ac09804b0a4821977079",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗最高国家安全委员会副秘书阿里·巴盖里身亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758898.shtml",
+   "id": "6f84175be51a3e98cc6c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗称打击中东多国美军基地",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758897.shtml",
+   "id": "50092efd424cff45210d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
+   "id": "7f901bc5f33642b0ad2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
+   "id": "d4a8c8c62356241e0b32",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "法国2026年新车销量增长6.55%",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758842.shtml",
+   "id": "3e3f9feae2ec3534fb15",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美以对伊朗发动新一轮军事打击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
+   "id": "d58fea65977c8335f388",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "亲属证实伊斯兰革命领袖高级顾问贾利利及家人遭袭身亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758889.shtml",
+   "id": "f0d7bbf45511b34134ac",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗媒体称伊朗福尔多核设施遭美以袭击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758884.shtml",
+   "id": "a5bd26cd68a41d6e9349",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美媒称以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758882.shtml",
+   "id": "8a8faa1552415d455a3e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗媒体称发布红色网络警报应对可能发生的网络安全事件",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758879.shtml",
+   "id": "abad6375cb3d6970d363",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

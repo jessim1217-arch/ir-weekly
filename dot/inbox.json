@@ -176,6 +176,13 @@
    "deadline": "2027-01-02T14:30+08:00"
   },
   {
+   "batch": "6efe629cca975bdd6512",
+   "category": "report",
+   "count": 4,
+   "file": "dot/jobs/6efe629cca975bdd6512.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
    "batch": "b3351b7048f187524d52",
    "category": "academic",
    "count": 6,
@@ -328,9 +335,79 @@
    "count": 6,
    "file": "dot/jobs/3aa84625fe7bf0e8b82b.json",
    "deadline": "2027-01-02T14:30+08:00"
+  },
+  {
+   "batch": "836f625778dca483a26a",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/836f625778dca483a26a.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "3d2a0d280a0266d5f405",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/3d2a0d280a0266d5f405.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "d5df139b719f904edd59",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/d5df139b719f904edd59.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "7b9ee8e5e887e811a8b4",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/7b9ee8e5e887e811a8b4.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "927b11d8d3ea9818bfe5",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/927b11d8d3ea9818bfe5.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "62acea692f3e2b89eb5d",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/62acea692f3e2b89eb5d.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "fa88299b3070cd0e70e7",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/fa88299b3070cd0e70e7.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "5a4bb8d8e5899940421d",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/5a4bb8d8e5899940421d.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "f9c08e6d22bc59e523d5",
+   "category": "news",
+   "count": 24,
+   "file": "dot/jobs/f9c08e6d22bc59e523d5.json",
+   "deadline": "2027-01-03T02:30+08:00"
+  },
+  {
+   "batch": "2eb87b9eb8d96340eb49",
+   "category": "news",
+   "count": 21,
+   "file": "dot/jobs/2eb87b9eb8d96340eb49.json",
+   "deadline": "2027-01-03T02:30+08:00"
   }
  ],
- "generated": "2027-01-02T05:26+08:00",
+ "generated": "2027-01-02T17:30+08:00",
  "lastReview": {
   "time": "2027-01-02T00:04+08:00",
   "accepted": {
@@ -348,6 +425,6 @@
  },
  "abstractBacklog": {
   "waitingForSlot": 35,
-  "archiveOnly": 545
+  "archiveOnly": 538
  }
 }

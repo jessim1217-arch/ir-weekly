@@ -1,0 +1,51 @@
+{
+ "batch": "6efe629cca975bdd6512",
+ "category": "report",
+ "records": [
+  {
+   "group": "think",
+   "source": "CSIS",
+   "title": "ppRadicalGroups_inspanish.pdf - CSIS - CSIS | Center for Strategic and International Studies",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNT2R4NEd2bnJUb1RCWE90QXFpTlNEVlNJYnA3Z1BzbFYyUlUwcXBwYlJjNDBjYy1rZkFNLXBjUl95VW1vVUhBRGRTUmFXUkdWeXpEVzhueWpja2R0cVJMMnBnUnFsbTd2dHRsOFIzbE44ejE5QUVjNUViaTd4aTNBVzhXN0E3bEhzVWJOSmpITHZGSkhsbnVlUWlneThKOFIwT0FOUDNaREV4bGc2ak9aeDhRaHM3dk5YVzlDMTZhU29EZHA0eXRWME9BUGlKMWs3SmRuMy1Dak1oR2w1b0hJbEVTamJXTVlXbDJ4V19IekhhZw",
+   "id": "7fef9463f18a55a24886",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "think",
+   "source": "Ifri",
+   "title": "Warfare - Institut français des relations internationales (Ifri)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrT25BMWZTQkdzQS1HY2d6U1BYQmVzMHJHNzYyX1M3MG9nVW4wZlFlZzZLX1NmWGRGSXNPOVpuTHlRX1VCazJiOExQUVJmUkEzeFVOLTdPRWFIZHdobkNYTmtTM1B6RHFnM1N5bmNJcWRZbWs",
+   "id": "e9db5035753b26e736a1",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Why the Russian Exclave of Kaliningrad Is at the Center of a NATO Row - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZm1JNUVUODRVVjRMSmFWSGlLZEQwRm5ibHhmTVpNSVJMQkZKQnhyajhJNkZFY1VBVkJzdWV1N2gxZ2l6WDRPbHh0TVQxeFNzUS1lSW1RNWk4d3FSUmhiZGpXY2RLWGtpb05lMm80Zm16cVdsOTBDM0w4akRCbkUtbno3dHcyemV2aFp2aGlMLTB1SWtrMy1ZQmw0MW9Udw",
+   "id": "c9af53bf039970286df7",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "group": "think",
+   "source": "RUSI",
+   "title": "Defence Acquisition and Industrial Strategy - Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUc3QXVlSk9sbHdreVVzck14OFFDdDlaNy1NUk1WajVoODlCYk1DVGRXSDZodWtWZGtSZVlqRU5hMmY2cjhxR2IxLUlXemtUaWxnSGxHbnNsakNLYlhZRzBBeHZueTFEeU93NHJLUzBUS1JiOG1qTnRjUk1XaE14U20yQlRSR1VaZDZYVEE4aXFUMkp4S2pj",
+   "id": "9efbb92676f5586d5a66",
+   "tasks": [
+    "reportTitle"
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

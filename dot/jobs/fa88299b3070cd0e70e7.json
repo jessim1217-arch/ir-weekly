@@ -1,0 +1,319 @@
+{
+ "batch": "fa88299b3070cd0e70e7",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国共产党在奋斗中保持前行的活力",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862004.html",
+   "id": "181f31085cf51ca8d25f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美国宣布对加拿大乘用车加征关税",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862106.html",
+   "id": "ef1427ac84fe54a17b5d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美国再次批准太空数据中心项目",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862108.html",
+   "id": "c94c7187a0118503bdb2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "立陶宛出任欧盟轮值主席国",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862080.html",
+   "id": "2a8454c3df9efaef52d7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "伊朗将举行地区国家外长会议",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862097.html",
+   "id": "92e0a478ea8f0b24755e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "伊朗总统说伊朗将进行毁灭性回击",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862282.html",
+   "id": "5910266dbd8900bb4a2c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "英国伦敦：欢庆新年",
+   "url": "https://www.news.cn/world/20270102/90ca450f3566475c99c7da6c4678ba62/c.html",
+   "id": "6766fb2881e24f31bebb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "习近平同乌兹别克斯坦总统米尔济约耶夫就中乌建交35周年互致贺电",
+   "url": "https://www.news.cn/world/20270102/6754ee3b90a240378ed4ebb505edcc90/c.html",
+   "id": "d77ce943dd93ca75171d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国使馆紧急提醒在以中国公民切实加强安全防范",
+   "url": "https://www.news.cn/world/20270102/d0cb411b5d8e45479a08f6332f8d4ab2/c.html",
+   "id": "7e73a541c20b0820b10d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "特朗普称打击“非常成功” 伊朗发动猛烈反击",
+   "url": "https://www.news.cn/world/20270102/2ff208554b6f44a18a985d89b26858fd/c.html",
+   "id": "41d0ebc6bb00b514a70d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "以方评估称伊朗最高领袖已身亡 伊朗连续发动反击",
+   "url": "https://www.news.cn/world/20270102/bcafcce202cf45d9a0e5f72ef920ee57/c.html",
+   "id": "136361f71b8c16e9d7a4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "中国援古85兆瓦光伏电站设备项目全部电站并网发电",
+   "url": "https://www.news.cn/world/20270102/66a937d5f72b46849bce358a3332e084/c.html",
+   "id": "2648431229e3373231d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美上调中东7国旅行建议 要求外交人员“就地避难”",
+   "url": "https://www.news.cn/world/20270102/385126aaa3b749a589f3937d33adc258/c.html",
+   "id": "7dd75c32d398ea5334f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美国对伊朗发动新一轮军事打击 伊朗多地听见爆炸声",
+   "url": "https://www.news.cn/world/20270102/cfdb1ef705a04c8b982ce60fa991699d/c.html",
+   "id": "6a7fa7e8542d9317e23c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美以再袭伊朗：有何图谋？为何现在？",
+   "url": "https://www.news.cn/world/20270102/60b6bd8243c4446f82d76d117bbd8d7d/c.html",
+   "id": "7dd9f55e0a9221d4e819",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "秘鲁宣布多地进入紧急状态 应对厄尔尼诺引发的灾害",
+   "url": "https://www.news.cn/world/20270102/52ad33a9abd3484f9c68d0b1b86f0f3c/c.html",
+   "id": "50905ab141d5da224df6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+   "id": "4cb91822fe2c8ebec964",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+   "id": "bdea41c145624a2b879e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+   "id": "3beaae900e0a416b1fc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+   "id": "4786ab9715eabac02790",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+   "id": "1979fa53ab6bae7eed02",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+   "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+   "id": "032a655baeeec51b2de6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran",
+   "id": "b56082773b08faebac2d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US and Israel attack Iran again: What we know so far",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+   "id": "e3106eb80ec97bc5f65a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

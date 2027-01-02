@@ -1,0 +1,319 @@
+{
+ "batch": "3d2a0d280a0266d5f405",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "以色列多座城市拉响防空警报",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862052.html",
+   "id": "db3c6165cb7b245ac54c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "伊朗多地传出爆炸声 德黑兰防空系统启动",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862051.html",
+   "id": "c49e6d24ee48c6328df3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "耶路撒冷响起防空警报",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862050.html",
+   "id": "61ab3440313066c94e56",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "美媒称美以对伊朗境内多个目标发动了袭击",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862048.html",
+   "id": "7c7c6f75c14410a74977",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "美媒：美以对伊朗境内多个目标发动袭击",
+   "url": "https://www.news.cn/world/20270102/f925d36c88aa4b2a92e82f648e6c9dcc/c.html",
+   "id": "e3b35ed77b864c5cb8be",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "伊朗宣布暂时关闭领空",
+   "url": "https://www.news.cn/world/20270102/33b322cec1bb47f7a8703d17709d4c1f/c.html",
+   "id": "56de2c09b1b9e10482f8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "英国外交部：撤离在伊朗工作人员 大使馆远程运行",
+   "url": "https://www.news.cn/world/20270102/6dc4d5ebb30c4813930c57080ca12a5e/c.html",
+   "id": "04e2b7def6313ccc65f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "“埃里克”风暴致法国55万户家庭停电",
+   "url": "https://www.news.cn/world/20270102/2d3ec0399ee946c694d87124534085fe/c.html",
+   "id": "f09fbb20cb27e1b41c0e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "央视网",
+   "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
+   "url": "https://news.cctv.com/2027/01/02/ARTIJoR9XRAWaig1x4TEi6Fz270102.shtml",
+   "id": "19af8e5ee10234e0f634",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+   "id": "e4cf9ba9b6d5275f1c79",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+   "id": "c12fe1e20237ed69c613",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Truck explosion in New York City injures eight people",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+   "id": "04968fe0c19ed3c3ce5b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "BBC",
+   "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+   "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+   "id": "27417bd82bb5a7c4573a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+   "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+   "id": "fe24439b7abc11b0637d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "US and Israel launch airstrikes against Iran as Trump issues new threat",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "id": "2fb7a0d032b6e70ed495",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+   "id": "f7ab0328a002ee71bfc9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The Guardian",
+   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+   "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+   "id": "7e665044d4908e9000f5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "Murder of 9-year-old Roma girl shocks Hungary",
+   "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706",
+   "id": "07996ea1d8fdf55f932d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+   "id": "bb9afb634894142532eb",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+   "id": "baff9af1d02c32cb4d5b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary",
+   "id": "8617f3524935a3fc3236",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+   "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+   "id": "c9e5982260c029b002f7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UK migrant crossings fall to lowest level in six years in 2026",
+   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026",
+   "id": "ca4c41694a21ca74e749",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends",
+   "id": "981b14756fe7dbd0dc82",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

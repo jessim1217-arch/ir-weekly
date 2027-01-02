@@ -1,0 +1,319 @@
+{
+ "batch": "d5df139b719f904edd59",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+   "id": "78e14350b00c90804506",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
+   "id": "e7323a268d8a644f3e20",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美官员称此次对伊打击目标包括核设施等军事设施",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837584",
+   "id": "ffc9ba473a22eed31120",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "迪拜传出巨大声响",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837583",
+   "id": "b625f72b8ff21be80c83",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗伊玛目霍梅尼国际机场航班全面停飞",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837582",
+   "id": "22c2e096e933484305e4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军称军事行动将加深破坏伊朗能源与国家基础设施",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837580",
+   "id": "a05879c8d9f12fdd8fb8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国国会民主党领袖称将动用一切宪法工具制约特朗普",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837577",
+   "id": "c467e9a08ea9305e98a1",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗军方称侵略者必将承担严重后果",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837478",
+   "id": "c5df6d9aee0335edb183",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美官员称数十架美军军机参与对伊朗军事行动",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837465",
+   "id": "412b3ac630eb777f8382",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "知情人士称美以对伊朗军事行动预计将持续数日",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837427",
+   "id": "9494f86c0d430de641ce",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗官员：任何针对伊朗的威胁都将招致立即且毁灭性的回应",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837416",
+   "id": "eb615090538ab0205626",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗宣布关闭该国领空",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837379",
+   "id": "2d1dbf3ab88205394c1d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以色列机场管理局：以领空禁止航班降落",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837380",
+   "id": "2a36f18bdea2e19147cc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军称以色列与美国对伊朗发动联合军事行动",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837371",
+   "id": "e1f0ea598cd3d7c3ca0c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普证实对伊朗发动新一轮军事打击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837368",
+   "id": "fc9d1848151886330bc0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "消息称以色列试图刺杀伊朗最高领袖",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837366",
+   "id": "ab586bece8892f224ed0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以色列全国转入必要活动状态，停止教育和社交等活动",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837364",
+   "id": "44cb00030acdae663fb2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗武装部队已向敌方目标发射导弹",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837358",
+   "id": "88f6a8e0aad7855953a0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "耶路撒冷响起防空警报",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837255",
+   "id": "b17b0ce2a856504bbcb2",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以色列全境拉响警报，以军要求民众提高戒备",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837284",
+   "id": "e8a4c9089d8289685054",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美媒称美以对伊朗境内多个目标发动了袭击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837200",
+   "id": "44b5ab453fb85082d198",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "消息人士称特朗普下令对伊朗发动新一轮大规模空袭",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34837198",
+   "id": "6415ed92a36b0132f51f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+   "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+   "id": "8fe261fe72de2cc31157",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Reuters",
+   "title": "Trump says US struck Iran in missile, aerial and drone attack",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E",
+   "id": "452893cafa293f32a90f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

@@ -1,0 +1,280 @@
+{
+ "batch": "2eb87b9eb8d96340eb49",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Trump says he will hold a news conference Saturday morning.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+   "id": "4b1aaa9c4a46e94d081e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+   "id": "1626a147850973d0da0f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Democrats threaten to withhold funding over war.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+   "id": "26adeb30372edc77c29f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+   "id": "ce10fb594d911b6dca8f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Jordan says it is facing a missile attack.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+   "id": "b3997cbdc9418d7d3ec9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+   "id": "b2ee806b6037ae796e24",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+   "id": "2dfd13ce2c0726e8bb62",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Renewed strikes follow a rushed entry into war.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+   "id": "9740a78d500e2058ce62",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Saudi Arabia urges de-escalation.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+   "id": "ff004a4bbcd3417faf2b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "The New York Times",
+   "title": "Iran’s security council tries to reassure its citizens.",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+   "id": "7f85484524bf0a2427de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+   "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+   "id": "cfc4bc9238ccdacd9c66",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+   "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+   "id": "92d222dc4b0e46b2a0de",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+   "url": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+   "id": "344c3569e11620a858b3",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+   "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+   "id": "844fa2aa3ae5166321ad",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "RCEP生效实施五周年成果启示",
+   "url": "https://www.news.cn/world/20270101/105bfddc75a54e78bc46c71ecdd7a1f5/c.html",
+   "id": "479d54d3687c0f19a610",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "2027年维也纳新年音乐会上演",
+   "url": "https://www.news.cn/world/20270101/01b83a909c9d4dada08b68e8edcab033/c.html",
+   "id": "6388514da2f38492883e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+   "url": "https://www.news.cn/world/20270101/ad501e8ae5e44060a8e86efa11ddf08e/c.html",
+   "id": "ba3a2f9acd2c7656260c",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "新华网",
+   "title": "商务部新闻发言人就美《2026年网联汽车安全法案》成法答记者问",
+   "url": "https://www.news.cn/world/20270101/9640f2b0e1e84c4b945b8f9a3f7f2f1d/c.html",
+   "id": "786e06b3f7b3937e26d8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "DW",
+   "title": "US raises tariffs on Canadian vehicles, auto parts",
+   "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986",
+   "id": "fc8a1528ecf6ce1392b6",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-01"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "特朗普签署中国汽车禁令之际，德媒：欧洲车企明年将向中国拜师学艺",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ELVZPQVZGU3I2VTdBaDQ2MmIteDZ2cWdwS3BsUVRQZ0RQaFpqRFRPM0EzWHRrRzlyNTk5MGw5TzU4NDlNa2hGWjZiUlY2em01Q1NWdjc1bFoyNTFUaDUxa1Vn",
+   "id": "3f70fcf2b1eba807b533",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "国家主席习近平发表二〇二七年新年贺词",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11Mm5wdWlKenZoLVQ3M0FUN3VUaGdVQURoU1VHWHZ4MHJhWEI1V0JpeURXSlFCV0tBWWdlalJHWk1HQ1liX0dxaE1pN1FiQWhuUUw0cEtMMFdIMmZndlcwLWRTWWJLdw",
+   "id": "325d850fab69e4d17b42",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2026-12-31"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

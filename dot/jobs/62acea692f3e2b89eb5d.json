@@ -1,0 +1,319 @@
+{
+ "batch": "62acea692f3e2b89eb5d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：美国和以色列对伊朗发动的军事行动“远未结束”",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml",
+   "id": "7aebe0906cda65faf6c4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普：对伊朗的打击“十分成功”，将召开新闻发布会",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml",
+   "id": "eff61a25401345503332",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "以官员称以方正在评估伊朗最高领袖是否在袭击中死亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758870.shtml",
+   "id": "f0eec1a8398ea95de23b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗媒体：伊斯兰革命领袖高级顾问赛义德·贾利利在美以袭击中死亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758867.shtml",
+   "id": "65073904190f4f4999af",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗前最高国家安全委员会秘书赛义德·贾利利在美以空袭中死亡",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758861.shtml",
+   "id": "cf66ab1d887282ce1cf5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美军称对伊朗发起“重大作战行动” 公布飞机行动画面",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758862.shtml",
+   "id": "04a4caa172a760c23cf5",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普说对伊军事打击动用了B-1轰炸机 B-2轰炸机已准备就绪",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758860.shtml",
+   "id": "7f5b8db9f6ee41815985",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗谴责美以军事袭击“公然违反国际法”",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758858.shtml",
+   "id": "2d5d2c07129b579d8b2e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "外媒：美官员称美军对伊朗使用“炸弹之母”",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758856.shtml",
+   "id": "55df686ea29a04f5dc27",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "伊朗军方称已对该地区美军基地发动无人机打击",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758854.shtml",
+   "id": "8655af73a1e4f88d7b16",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "特朗普宣称打击伊朗“十分成功” 将召开新闻发布会",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758847.shtml",
+   "id": "b711efad5d595b997048",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "中国新闻网",
+   "title": "美官员称美军对伊朗使用“炸弹之母”",
+   "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758835.shtml",
+   "id": "751bdb6c91d0662eba92",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国网巴电CPFL公司全力开展巴西强风灾害电力抢修",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862176.html",
+   "id": "b6570a4cfcca39a488ee",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "云南省援巴基斯坦助学项目竣工移交",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862171.html",
+   "id": "f19c409b89f1b46faea8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "国风新玩法！在华留学生唱戏曲贺新年",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862170.html",
+   "id": "d6b1c085e9a63fd6153f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中巴经济走廊项目优秀员工获表彰",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862159.html",
+   "id": "45196adee7c788039740",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "外专观察 | 探访海南雨林大叶茶的独特世界",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862146.html",
+   "id": "eb3f77bda2d43029ec44",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "蓬勃向上的中国，为世界带来新机遇",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862002.html",
+   "id": "7a106f16d1a358d901dc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "2027年维也纳新年音乐会上演",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862177.html",
+   "id": "253122cc76128dfcc699",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "英国伦敦：欢庆新年",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862178.html",
+   "id": "37fffba51ae70afbfa76",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "中国在多边舞台上声音更亮",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862026.html",
+   "id": "94542647ec88992bb298",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "“一个充满创造力与活力的国度”",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862003.html",
+   "id": "11e75ed0f869f56c9f5f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "当“洋朋友”热心“上海事儿”",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862025.html",
+   "id": "260629a50f81323faae7",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "人民网",
+   "title": "RCEP生效五周年激活区域经济新动能",
+   "url": "https://world.people.com.cn/n1/2027/0102/c1002-40862109.html",
+   "id": "818ce801be63b6bf8588",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}

@@ -1,0 +1,319 @@
+{
+ "batch": "5a4bb8d8e5899940421d",
+ "category": "news",
+ "records": [
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports",
+   "id": "0eec1dfe4ca94f08cb0b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power",
+   "id": "cd315b0c00176c60986d",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "Al Jazeera",
+   "title": "Uganda’s Mount Elgon families fight to keep their land",
+   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land",
+   "id": "f3686e6e5faa20c6f6e0",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "“古巴的存在”向美国人证明，另一种世界是可能的",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kZjVhMDFvNF9RRG9WSHJMOVpLalNmbFFvdTNLcVREVG1TbDFOUDY2WVk5NTBiRHQ2WW9ibG9DSUhmblNYMnRJUXZGNW1KVWFtbkZSN0lZWmdrUWNkRnBrX0VJZ21nNUs4NkE",
+   "id": "8174f2af59bb9f6a0af9",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "伊拉克、阿联酋、沙特……美以再袭伊朗，中东多国响起爆炸声",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GbGgyNGxwZTNOWVZERGpZcS1LOF9YcVh2ZFRYZHFSQUZ0dDJTVUJZbGlXT21PbkZOd1hJa1JnR19acHdHWlJKY2hXeUxHZUUxYUMyeE4tX25ObE9rbHItNnpiOEVHdHVYQUR3RThyVmFTbms",
+   "id": "ffebb4d59a678e775014",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "古巴：这是第一个，感谢中方",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaM285a3J3NDhINVg1WjlEaml0Q3l6Smw5NGhRN0h5b25rd0YxNGlaTTYxaFk5VDVEeWdnSVdNVF9OLUVCSG55dnBhaTRVUi1MM3dBank5VnpjeWFRUTdmQzQyQ3IxZ0Y0YW5McVNWVlpwVzg",
+   "id": "4c80fe75147174404b38",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "伊朗总统誓言有力回击侵略者",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEeWVXQkpVRkxrV2RtMUhCT0g2TGdoS2w3WE5POGxrMUdpblRKa0VaVmV6c2NEaTVwSmVSRUdVZElONXR0YnNqbGJZaElaN0QxN3FGdTBRM3JxZ2FBRjRJX1ZCbnVLMGJhOFJUOFpKcGdfbzQ",
+   "id": "a6e9f9d172f1e9a2495e",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "刘燕婷：美以此时再打伊朗，不是“临时起意”",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QN0o3RzgtcTU4YjBXaG14LUhYOVR6NEozeTk5ejVuS3BiME1wSWNRWFNzSnBRWWowUXpyWDhlSXZjSlVzRmc3V1RaejF2ZHA0UkxXVXAxdUtIcUJDTzBIZm45ZmMzM3VM",
+   "id": "a99bf93defee6e08dc20",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "观察者网",
+   "title": "伍慧萍：对俄脱钩，对中美“双重去风险”，这就是欧洲的战略自主？",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nWkpuOFluYkxua2VFNTJ4VnlCbzlhTk1BUmk5NjRnYU5YNUR5ek9vazBtWW5nbTNhbURZVUpqVVh5dmlKZnVQRVNpMXVmYUlLUmlFbjZlZXZkT0hJZU9kZVJQT1kyVHc",
+   "id": "1995b8160221e92e4110",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗称打击美海军第五舰队设施",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839517",
+   "id": "8744095a4540ca80c6cf",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗总统说伊朗将进行毁灭性回击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839417",
+   "id": "580a69676548f53b5c80",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊拉克民兵武装遭袭，已致10死10伤",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839385",
+   "id": "f374dae4f52855cd9c7f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美以对伊新一轮打击已致至少14死25伤",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839379",
+   "id": "387354d6f2696447137a",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "分析人士称特朗普视重启伊朗战事为“最后一击”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839370",
+   "id": "ae1219f77d4142b99cc8",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美国驻伊拉克使馆遭袭击，馆区内升起浓烟",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839312",
+   "id": "7358582892461030c163",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗称将直接打击违规油轮及装载点",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839253",
+   "id": "de24580dc761557b97d4",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗最高安全官员说伊朗将以史无前例的重拳狠狠打击敌人",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839160",
+   "id": "bb7739ba14c74f0ca33b",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以军开始对伊朗军事设施发动新一轮打击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34839157",
+   "id": "2d06cbb80419a35c69bc",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "特朗普承认未发现伊朗试图获取库存核材料的证据",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34838944",
+   "id": "08aa638cccdd7413c479",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "阿联酋临时部分关闭领空",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34838941",
+   "id": "fa81a7db51d9c8375d48",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗红新月会称该国31个省份中有27个省遭到美以袭击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34838939",
+   "id": "8cb2a5e4b595aad4e7db",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "美上调中东7国旅行建议，要求外交人员“就地避难”",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34838938",
+   "id": "1f9607c36afe3cf91924",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "以色列媒体称评估认为伊朗最高领袖遇袭身亡",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34838934",
+   "id": "c24c193e6ebd1839fa4f",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "group": "news",
+   "source": "澎湃新闻",
+   "title": "伊朗伊斯兰革命卫队称对美以目标发动第四波打击",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34838930",
+   "id": "350bcda0f255e22d8532",
+   "tasks": [
+    "translation",
+    "topics",
+    "events"
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "created": "2027-01-02T17:30+08:00"
+}
