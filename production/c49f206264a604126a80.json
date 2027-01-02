@@ -1,0 +1,97 @@
+{
+  "batch": "c49f206264a604126a80",
+  "records": [
+    {
+      "id": "5835317b108c4e039d81",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "AT=奥地利"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "db3835c00b0a60c7f77e",
+      "topics": [
+        "科技治理",
+        "外交政策",
+        "政治经济与产业"
+      ],
+      "concepts": [
+        "战略竞争",
+        "技术创新"
+      ],
+      "methods": [],
+      "regions": [
+        "北美"
+      ],
+      "countries": [
+        "US=美国"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "4eab7e383c246b1102a3",
+      "topics": [
+        "全球治理",
+        "国际组织",
+        "外交政策"
+      ],
+      "concepts": [
+        "多边主义",
+        "国际合作"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "7a020e74e6634e79314a",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 1
+    },
+    {
+      "id": "751a64a71b1d30a8c20e",
+      "topics": [],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "南亚",
+        "东亚"
+      ],
+      "countries": [
+        "BD=孟中",
+        "CN=孟中"
+      ],
+      "kind": 1
+    },
+    {
+      "id": "d7c0010ffc84e38c58d7",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "国家能力"
+      ],
+      "methods": [],
+      "regions": [
+        "东亚"
+      ],
+      "countries": [
+        "CN=中国"
+      ],
+      "kind": 0
+    }
+  ]
+}
