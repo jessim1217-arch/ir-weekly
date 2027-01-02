@@ -1,18 +1,18 @@
 {
- "generatedBeijing": "2027-01-02T17:30+08:00",
+ "generatedBeijing": "2027-01-02T19:46+08:00",
  "start": "2026-12-27",
  "end": "2027-01-02",
  "firstIndexed": {
   "cn": 16,
   "en": 40,
   "think": 23,
-  "news": 1426
+  "news": 1539
  },
  "published": {
   "cn": 0,
   "en": 27,
   "think": 4,
-  "news": 1353
+  "news": 1466
  },
  "coverageNote": "收录按首次入库日统计，可能含历史补录。旧记录没有入库日的不计入收录。发表只计明确到日的记录，期号推算、收录日代替发布日期的除外。",
  "unknownFirstSeen": {
@@ -35,35 +35,35 @@
  ],
  "manualSearchAll": 0,
  "issueLinks": 10,
- "pendingTitles": 799,
- "missingTitlesAll": 799,
- "missingAcademicAnalysisAll": 58,
+ "pendingTitles": 684,
+ "missingTitlesAll": 684,
+ "missingAcademicAnalysisAll": 0,
  "topics": {
   "cn": [],
   "en": [
    [
     "国际安全",
-    10
+    9
+   ],
+   [
+    "国际组织",
+    5
+   ],
+   [
+    "国际秩序与战略",
+    5
    ],
    [
     "冲突与和平",
-    7
+    4
    ],
    [
-    "军事议题",
-    3
+    "国际关系学科与方法",
+    4
    ],
    [
-    "金融与投资",
-    1
-   ],
-   [
-    "区域一体化",
-    1
-   ],
-   [
-    "大国关系",
-    1
+    "国内政治与公共政策",
+    4
    ]
   ],
   "think": [
@@ -95,27 +95,27 @@
   "news": [
    [
     "外交政策",
-    614
+    655
    ],
    [
     "国际安全",
-    462
+    503
    ],
    [
     "冲突与和平",
-    354
+    368
    ],
    [
     "科技治理",
-    74
-   ],
-   [
-    "国际组织",
-    72
+    80
    ],
    [
     "经济安全",
-    72
+    78
+   ],
+   [
+    "国际组织",
+    75
    ]
   ]
  },
@@ -123,12 +123,15 @@
   {
    "group": "cn",
    "source": "当代世界",
-   "title": "亚太合作鹏程万里",
-   "alternate": "A Bright Future for Asia-Pacific Cooperation",
+   "title": "高标准建设海南自由贸易港 打造引领中国新时代对外开放的重要门户",
+   "alternate": "Building the Hainan Free Trade Port to High Standards: Creating an Important Gateway for China's Opening Up in the New Era",
    "published": "",
    "indexed": "2027-01-01",
-   "topics": [],
-   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011002&type=journalArticle&nav=1&langType=1"
+   "topics": [
+    "国际贸易",
+    "政治经济与产业"
+   ],
+   "url": "https://ncpssd.org/Literature/articleinfo?id=DDSJ2026011003&type=journalArticle&nav=1&langType=1"
   },
   {
    "group": "en",
@@ -137,67 +140,77 @@
    "alternate": "延展储备：预期性韧性与北欧应急准备手册",
    "published": "2026-12-31",
    "indexed": "2027-01-01",
-   "topics": [],
+   "topics": [
+    "国际安全",
+    "国内政治与公共政策"
+   ],
    "url": "https://doi.org/10.1093/secdia/xhag033"
   },
   {
    "group": "en",
-   "source": "Contemporary Security Policy",
-   "title": "Beyond institutional survival: Formal and substantive resilience under hybrid warfare in Ukraine",
-   "alternate": "超越制度存续：乌克兰混合战争环境下的形式韧性与实质韧性",
-   "published": "2026-12-30",
-   "indexed": "2027-01-01",
-   "topics": [],
-   "url": "https://doi.org/10.1080/13523260.2026.2779746"
-  },
-  {
-   "group": "en",
-   "source": "Australian Journal of International Affairs",
-   "title": "Is ‘peace’ the problem? Fifty years of peace research centres in Australia and New Zealand",
-   "alternate": "“和平”是问题所在吗？澳大利亚与新西兰和平研究中心的五十年",
-   "published": "2026-12-30",
+   "source": "Journal of Peace Research",
+   "title": "Parting gifts: on repeat interviews and “narrative shifts” in postconflict ethnography",
+   "alternate": "临别赠礼：论冲突后民族志中的重复访谈与“叙事转变”",
+   "published": "2026-12-29",
    "indexed": "2027-01-01",
    "topics": [
+    "国际关系学科与方法",
     "冲突与和平"
    ],
-   "url": "https://doi.org/10.1080/10357718.2026.2781966"
+   "url": "https://doi.org/10.1093/jopres/xjag104"
   },
   {
    "group": "en",
-   "source": "Journal of Peace Research",
-   "title": "Introducing the Special Political Mission Finance and Personnel dataset",
-   "alternate": "特别政治任务经费与人员数据集介绍",
+   "source": "British Journal of Politics & International Relations",
+   "title": "Exploring change in informal intergovernmental organisations: A community of practice approach",
+   "alternate": "探索非正式政府间组织的变迁：实践共同体视角",
    "published": "2026-12-29",
    "indexed": "2027-01-01",
    "topics": [
-    "金融与投资"
+    "国际组织",
+    "全球治理"
    ],
-   "url": "https://doi.org/10.1093/jopres/xjag103"
+   "url": "https://doi.org/10.1177/13691481261519697"
   },
   {
    "group": "en",
-   "source": "European Security",
-   "title": "The dynamic sequence of wedging, binding and state’s response: Sino-American competition on 5G in Germany and Sweden (2016–2024)",
-   "alternate": "楔入、绑定与国家回应的动态序列：2016年至2024年德国和瑞典5G领域的中美竞争",
+   "source": "Latin American Politics and Society",
+   "title": "Citizens’ Trust in the State and Demand for Labor Informality: Individual-Level Evidence from Colombia",
+   "alternate": "公民对国家的信任与对非正规就业的需求：来自哥伦比亚的个体层面证据",
    "published": "2026-12-29",
    "indexed": "2027-01-01",
    "topics": [
-    "大国关系"
+    "劳工与就业",
+    "国内政治与公共政策"
    ],
-   "url": "https://doi.org/10.1080/09662839.2026.2780651"
+   "url": "https://doi.org/10.1017/lap.2026.10093"
   },
   {
    "group": "en",
-   "source": "International Studies Quarterly",
-   "title": "Credible Compensation in Military Coalitions",
-   "alternate": "军事联盟中的可信补偿",
+   "source": "Global Studies Quarterly",
+   "title": "Unpacking Chinese Normativity in Human Protection: A Communities of Practice Perspective",
+   "alternate": "解析人类保护领域的中国规范性：实践共同体视角",
    "published": "2026-12-29",
    "indexed": "2027-01-01",
    "topics": [
-    "国际安全",
-    "军事议题"
+    "全球治理",
+    "人权与人道事务",
+    "发展与援助"
    ],
-   "url": "https://doi.org/10.1093/isq/sqag111"
+   "url": "https://doi.org/10.1093/isagsq/ksag165"
+  },
+  {
+   "group": "en",
+   "source": "European Journal of International Relations",
+   "title": "Spectacular imperial feminism: A visual narrative analysis of Brazil’s Women, Peace and Security agenda",
+   "alternate": "景观化的帝国女性主义：巴西妇女、和平与安全议程的视觉叙事分析",
+   "published": "2026-12-28",
+   "indexed": "2027-01-01",
+   "topics": [
+    "性别政治",
+    "国际安全"
+   ],
+   "url": "https://doi.org/10.1177/13540661261515601"
   },
   {
    "group": "think",
@@ -243,16 +256,15 @@
   {
    "group": "think",
    "source": "Chatham House",
-   "title": "The UK–EU reset can secure an easy win: digital finance - Chatham House",
-   "alternate": "英国与欧盟重启关系可轻松取得一项成果：数字金融",
-   "published": "2026-12-16",
-   "indexed": "2026-12-29",
+   "title": "The Kurds in a changing Middle East: Policy implications for Iran - Chatham House",
+   "alternate": "变化中的中东库尔德人：对伊朗的政策启示",
+   "published": "2026-12-18",
+   "indexed": "2027-01-01",
    "topics": [
-    "金融与投资",
-    "区域一体化",
-    "科技治理"
+    "外交政策",
+    "民族与宗教"
    ],
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamVDd0xfaE0tdzZPWUpqakVSaW9VbUVQUEVUbjF3TFM4bmFrSnltbDFaRXo3U25Pb21EMVhMSDQ5aC1zZEluQ2JKTzhmMWloWUF5bXIweV9QMC16Tk1rd0RkeE55ZHBKc2FTdWlqaFpqVjhva29QX3ROYzdWWHVyd20yLWE2NzdMNUJ5Uw"
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbjlXajZNcmRMdjZvd1JjMnBZOGo5WUhqZjEwNVFXVTllWmN4dk12MnpBMlk5Mm1pSTBxNXY1a2R1S3BieHdDYWNjNHRXSkdwOExHcGNqbWhWZGJtellqTWFWcEFWTERyNkFSVV9UWnNpUlR5MXVQbHUxZXVBZ0RsTWo4cXBWaEZJOEZ5NXFQVlFUbFhmLVVTRnJ6ZXQ"
   },
   {
    "group": "think",
@@ -283,93 +295,92 @@
   },
   {
    "group": "news",
-   "source": "中国新闻网",
-   "title": "美国30年期贷款利率升至7.25% 创6周来最高值",
-   "alternate": "US 30-year mortgage rate rises to 7.25%, hitting a six-week high",
-   "published": "2027-01-01",
-   "indexed": "2027-01-01",
+   "source": "DW",
+   "title": "Europe's crucial elections: What to expect in 2027",
+   "alternate": "欧洲的关键选举：2027年有哪些值得期待？",
+   "published": "2027-01-02",
+   "indexed": "2027-01-02",
    "topics": [
-    "金融与投资"
+    "选举政治"
    ],
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758291.shtml"
-  },
-  {
-   "group": "news",
-   "source": "Al Jazeera",
-   "title": "Lula excludes former environment minister from new cabinet",
-   "alternate": "卢拉将前环境部长排除在新内阁之外",
-   "published": "2027-01-01",
-   "indexed": "2027-01-01",
-   "topics": [
-    "气候与环境"
-   ],
-   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet"
-  },
-  {
-   "group": "news",
-   "source": "澎湃新闻",
-   "title": "特朗普被曝尚未决定对伊朗动武",
-   "alternate": "Trump reportedly has yet to decide whether to take military action against Iran",
-   "published": "2027-01-01",
-   "indexed": "2027-01-01",
-   "topics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "url": "https://www.thepaper.cn/newsDetail_forward_34830062"
-  },
-  {
-   "group": "news",
-   "source": "TWZ",
-   "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
-   "alternate": "特朗普考虑再次对伊朗采取军事行动，同时五角大楼调整应对古巴可能报复的应急计划",
-   "published": "2027-01-01",
-   "indexed": "2027-01-01",
-   "topics": [
-    "国际安全",
-    "外交政策",
-    "军事议题"
-   ],
-   "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba"
+   "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488"
   },
   {
    "group": "news",
    "source": "Reuters",
-   "title": "Ukraine's Zelenskiy dismisses former commander Zaluzhnyi as ambassador to Britain",
-   "alternate": "乌克兰总统泽连斯基解除前军队总司令扎卢日内的驻英国大使职务",
-   "published": "2027-01-01",
-   "indexed": "2027-01-01",
+   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "alternate": "沙特阿拉伯批准2027年670亿美元借款计划，经济承压",
+   "published": "2027-01-02",
+   "indexed": "2027-01-02",
    "topics": [
-    "外交政策"
+    "金融与投资"
    ],
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTNuQmZDUzRacjNlZEdZUkF5TEFGX3pkZVZVV2x0SjNXVktmTUYtWDZqaFFlX1NUZjRfQ3NHcFprcXl2WEFIQzNGRTZXMVhibk9IZXFmZG82Wnlmc2dGYVU3UkNNdTBwTkpnWld5SFFTZVBGMmlELTd0bkxacy1lbDZQVDNieTB5bEVOVjY4a0ZyckhMeUMzYzByb0xQZEh6OW1kSER5UDBVR19KUV8waUpfTjNub2M"
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN"
   },
   {
    "group": "news",
    "source": "The New York Times",
-   "title": "Battered by U.S. Tariffs, Canada’s Auto Industry Faces a New Trade Threat",
-   "alternate": "遭受美国关税冲击后，加拿大汽车产业面临新的贸易威胁",
+   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+   "alternate": "特朗普权衡军事行动之际，伊朗将与地区大国举行会谈",
+   "published": "2027-01-02",
+   "indexed": "2027-01-02",
+   "topics": [
+    "国际安全",
+    "外交政策",
+    "冲突与和平"
+   ],
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html"
+  },
+  {
+   "group": "news",
+   "source": "Fox News",
+   "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
+   "alternate": "教宗良十四世对莫桑比克基督徒遭绑架和杀害表示深切悲痛",
+   "published": "2027-01-02",
+   "indexed": "2027-01-02",
+   "topics": [
+    "政治暴力与恐怖主义"
+   ],
+   "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique"
+  },
+  {
+   "group": "news",
+   "source": "ABC News",
+   "title": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+   "alternate": "2026年穿越英吉利海峡抵达英国的移民人数降至六年来最低水平",
+   "published": "2027-01-02",
+   "indexed": "2027-01-02",
+   "topics": [
+    "移民与难民"
+   ],
+   "url": "https://abcnews.com/International/wireStory/number-migrants-arriving-uk-after-crossing-english-channel-139298471"
+  },
+  {
+   "group": "news",
+   "source": "TWZ",
+   "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+   "alternate": "中国核弹头生产放缓，五角大楼不确定原因",
    "published": "2027-01-01",
    "indexed": "2027-01-01",
    "topics": [
-    "经济安全",
-    "国际贸易"
+    "国际安全",
+    "军事议题"
    ],
-   "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+   "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why"
   }
  ],
  "books": {
   "checked": "2027-01-01",
-  "total": 221,
-  "firstIndexed": 56,
+  "total": 231,
+  "firstIndexed": 66,
   "published": 0,
   "failedPrefixes": [],
-  "pending": 1720
+  "pending": 1710
  },
  "abstractQueueAtLastCheckpoint": {
-  "total": 2708,
-  "translated": 2126,
-  "updated": "2027-01-01T13:13:17Z"
+  "total": 2730,
+  "translated": 2149,
+  "updated": "2027-01-02T11:46:17Z"
  },
  "originalAbstracts": {
   "cn": 974,
