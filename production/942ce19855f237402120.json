@@ -1,0 +1,31 @@
+{
+  "batch": "942ce19855f237402120",
+  "records": [
+    {
+      "id": "e76696783d655cd536a4",
+      "translation": "99 launches set a new record: How did China's space sector perform in 2026?",
+      "topics": [
+        "科技治理"
+      ]
+    },
+    {
+      "id": "464196dc96592304ed41",
+      "translation": "Xi Jinping: Speech at the CPPCC New Year tea reception",
+      "topics": []
+    },
+    {
+      "id": "ee07e7255a37222cbb0d",
+      "translation": "Achieving the goal three years early? South Korea, an 'infant-exporting country' for over 70 years, hopes to reach zero this year",
+      "topics": []
+    },
+    {
+      "id": "c8aea94648870143fef1",
+      "translation": "From 13% to zero: China's batteries lose their buffer",
+      "topics": [
+        "国际贸易",
+        "经济安全"
+      ]
+    }
+  ],
+  "events": []
+}
