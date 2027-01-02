@@ -1,0 +1,246 @@
+{
+  "batch": "cf502f109b7c947a85d7",
+  "records": [
+    {
+      "id": "4f35723b7538fa2b7d4f",
+      "translation": "亚洲和人工智能吸引更多资本，主权基金减少在美投资",
+      "topics": [
+        "金融与投资",
+        "科技治理"
+      ]
+    },
+    {
+      "id": "9c7e96a3362391afda4f",
+      "translation": "据报道，尼日利亚驻联合国大使就美国对古巴采取军事行动发表言论后被召回",
+      "topics": [
+        "外交政策",
+        "国际组织"
+      ]
+    },
+    {
+      "id": "d613385b3384227c87fe",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "1316a745531997a450fb",
+      "translation": "中东局势忧虑推高油价至90美元以上，印度股市下跌",
+      "topics": [
+        "金融与投资",
+        "经济安全"
+      ]
+    },
+    {
+      "id": "0cf21c6fb06e11b19f98",
+      "translation": "悼念者聚集在瑞士阿尔卑斯山滑雪胜地，纪念致命夜总会火灾周年",
+      "topics": []
+    },
+    {
+      "id": "00c420ea298638c19463",
+      "topics": [
+        "军事议题",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c22b3ac6d30aef7c9b14",
+      "translation": "袭击使战争波及沙特阿拉伯首都，引发恐惧与决心",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "d1a5ca4d159eac53b811",
+      "translation": "尽管美国采取军事行动，许多古巴人仍怀疑本国领导层会向特朗普让步",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "83d0bbc8a8dc5ada390e",
+      "translation": "以色列定居者与极端足球球迷如何助长暴力抗议",
+      "topics": [
+        "冲突与和平",
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "08c65032a951100a2fc9",
+      "translation": "英国新禁烟令须知：谁会受到影响？",
+      "topics": []
+    },
+    {
+      "id": "a275fad67b8747a9679f",
+      "translation": "习近平重申推动台湾统一，外界对华盛顿对抗中国的决心疑问加深",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "大国关系"
+      ]
+    },
+    {
+      "id": "d1780802b625bfefa2c1",
+      "translation": "跨年两次：37架航班跨越时区，从2027年回到2026年",
+      "topics": []
+    },
+    {
+      "id": "a0b8ed6518e1dc41a47b",
+      "translation": "从太平洋到时报广场，全球各地举行庆祝活动迎来2027年",
+      "topics": []
+    },
+    {
+      "id": "6d2101ad610e3ce7067c",
+      "translation": "印度尼西亚苏拉威西岛突发洪灾，至少4人死亡、13人失踪",
+      "topics": []
+    },
+    {
+      "id": "24d5661bd2433ee2e7b2",
+      "translation": "克什米尔雪崩掩埋村庄致至少65人死亡，救援人员搜寻幸存者",
+      "topics": []
+    },
+    {
+      "id": "52bf15ab338685c2a1bb",
+      "translation": "习近平敦促统一之际，台湾地区领导人赖清德呼吁与中国大陆和平相处",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "15eca4afda93120d8f34",
+      "translation": "悼念者聚集在瑞士阿尔卑斯山滑雪胜地，纪念致命夜总会火灾周年",
+      "topics": []
+    },
+    {
+      "id": "b98f013ecf6bdc37c92d",
+      "translation": "联合国维和人员在黎巴嫩近50年的任务即将结束，以及其他中东新闻",
+      "topics": [
+        "国际组织",
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "1a5cbd6945a50f2a7aed",
+      "translation": "直到呼吸变得舒畅",
+      "topics": []
+    },
+    {
+      "id": "e887cf8304fb61528c04",
+      "translation": "Trump says he rules out no options on Cuba, including sending ground troops",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "817957741cca3982c3eb",
+      "translation": "Nepal's inbound tourist arrivals hit a record in 2026, with Chinese tourists up nearly 40 percent",
+      "topics": []
+    },
+    {
+      "id": "dad3e614b4b639e6941e",
+      "translation": "One million people welcome the New Year in New York's Times Square, with Chinese elements adding cultural flair",
+      "topics": []
+    },
+    {
+      "id": "8a59d72c41a7ae983360",
+      "translation": "White House announces additional tariffs on Canadian passenger cars",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "11207654bb4877ac74c9",
+      "translation": "Republic of the Congo President Sassou to visit China",
+      "topics": [
+        "外交政策"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "主权基金调整投资配置",
+      "summary": "据路透社报道，随着亚洲与人工智能吸引更多资本，主权财富基金减少在美国的投资。",
+      "topics": [
+        "金融与投资",
+        "科技治理"
+      ],
+      "ids": [
+        "4f35723b7538fa2b7d4f"
+      ]
+    },
+    {
+      "name": "尼日利亚召回驻联合国大使",
+      "summary": "尼日利亚召回驻联合国大使，据报道此事涉及该大使关于美国对古巴军事行动的言论。",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ],
+      "ids": [
+        "9c7e96a3362391afda4f"
+      ]
+    },
+    {
+      "name": "美国与古巴关系紧张",
+      "summary": "据报道，特朗普表示不排除进一步行动选项，古巴民众对本国领导层是否让步存在疑问。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "d1a5ca4d159eac53b811",
+        "e887cf8304fb61528c04"
+      ]
+    },
+    {
+      "name": "两岸关系政策表态",
+      "summary": "据媒体报道，习近平重申推动台湾统一，台湾地区领导人赖清德则呼吁两岸和平相处。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "a275fad67b8747a9679f",
+        "52bf15ab338685c2a1bb"
+      ]
+    },
+    {
+      "name": "联合国驻黎巴嫩维和任务面临结束",
+      "summary": "据ABC报道，联合国维和人员在黎巴嫩持续近五十年的任务即将结束。",
+      "topics": [
+        "国际组织",
+        "冲突与和平"
+      ],
+      "ids": [
+        "b98f013ecf6bdc37c92d"
+      ]
+    },
+    {
+      "name": "美国调整加拿大汽车关税",
+      "summary": "人民网报道，美国白宫宣布对加拿大乘用车加征关税，涉及两国贸易关系。",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ],
+      "ids": [
+        "8a59d72c41a7ae983360"
+      ]
+    },
+    {
+      "name": "刚果（布）总统拟访华",
+      "summary": "据人民网报道，刚果共和国总统萨苏将访问中国，涉及两国外交交往。",
+      "topics": [
+        "外交政策"
+      ],
+      "ids": [
+        "11207654bb4877ac74c9"
+      ]
+    }
+  ]
+}
