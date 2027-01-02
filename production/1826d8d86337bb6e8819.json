@@ -1,0 +1,119 @@
+{
+  "batch": "1826d8d86337bb6e8819",
+  "records": [
+    {
+      "id": "8918cc573c00aeadaf6b",
+      "topics": [
+        "科技治理",
+        "大国关系",
+        "外交政策"
+      ],
+      "concepts": [
+        "联盟政治",
+        "战略竞争"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲"
+      ],
+      "countries": [
+        "CN=Sino",
+        "US=American",
+        "DE=Germany",
+        "SE=Sweden"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "a08082eb922590bfa140",
+      "topics": [
+        "国际安全",
+        "传播与舆论",
+        "冲突与和平"
+      ],
+      "concepts": [
+        "话语与叙事"
+      ],
+      "methods": [],
+      "regions": [
+        "欧洲",
+        "中东"
+      ],
+      "countries": [
+        "UA=Ukraine"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "66cbe5b8b1e1ad38cb06",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ],
+      "concepts": [
+        "联盟政治",
+        "信任与信誉"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "cf535a0aa2edae868a96",
+      "topics": [
+        "外交政策",
+        "国际安全",
+        "法律与司法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "大洋洲"
+      ],
+      "countries": [
+        "AU=Australia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "2c3b697a46f9abf922ff",
+      "topics": [
+        "外交政策",
+        "传播与舆论"
+      ],
+      "concepts": [
+        "地位追求",
+        "话语与叙事"
+      ],
+      "methods": [],
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [
+        "ID=Indonesia"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "4c6ed3e7a784b60d9c8b",
+      "topics": [
+        "外交政策",
+        "国际秩序与战略"
+      ],
+      "concepts": [
+        "话语与叙事",
+        "地位追求"
+      ],
+      "methods": [],
+      "regions": [
+        "亚太与印太",
+        "东南亚"
+      ],
+      "countries": [
+        "ID=Indonesia"
+      ],
+      "kind": 0
+    }
+  ]
+}
