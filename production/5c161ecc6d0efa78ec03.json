@@ -1,0 +1,103 @@
+{
+  "batch": "5c161ecc6d0efa78ec03",
+  "records": [
+    {
+      "id": "dbd47fa1405de9f3f380",
+      "topics": [
+        "冲突与和平",
+        "国际关系学科与方法"
+      ],
+      "concepts": [],
+      "methods": [],
+      "regions": [
+        "大洋洲"
+      ],
+      "countries": [
+        "AU=Australia",
+        "NZ=New Zealand"
+      ],
+      "kind": 0
+    },
+    {
+      "id": "7e3c097e83ed5efcf6e5",
+      "topics": [
+        "经济安全",
+        "能源与资源",
+        "国际贸易"
+      ],
+      "concepts": [
+        "依赖与脆弱性",
+        "全球价值链"
+      ],
+      "methods": [],
+      "regions": [
+        "大洋洲"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "011384472fa17803699f",
+      "topics": [
+        "海洋治理",
+        "全球治理",
+        "国际组织"
+      ],
+      "concepts": [
+        "国际合作",
+        "国际制度"
+      ],
+      "methods": [],
+      "regions": [
+        "南海"
+      ],
+      "countries": [],
+      "kind": 3
+    },
+    {
+      "id": "414a58eea2b8c3ffe30a",
+      "topics": [
+        "全球治理",
+        "国际组织",
+        "冲突与和平"
+      ],
+      "concepts": [
+        "国际制度"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "dfd1d94d66a4132c5510",
+      "topics": [
+        "人权与人道事务",
+        "农业与粮食",
+        "法律与司法"
+      ],
+      "concepts": [
+        "正义与公平"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    },
+    {
+      "id": "b00ef45288898f88dae8",
+      "topics": [
+        "气候与环境",
+        "传播与舆论"
+      ],
+      "concepts": [
+        "后殖民与去殖民",
+        "话语与叙事"
+      ],
+      "methods": [],
+      "regions": [],
+      "countries": [],
+      "kind": 2
+    }
+  ]
+}
