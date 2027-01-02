@@ -1,0 +1,22 @@
+{
+  "batch": "0ff0dbcfa67db1721870",
+  "records": [
+    {
+      "id": "2e5c2e15f15628ae06fa",
+      "topics": [
+        "国内政治与公共政策"
+      ],
+      "concepts": [
+        "政体与民主化"
+      ],
+      "methods": [
+        "比较研究=Governance Compared"
+      ],
+      "regions": [
+        "东南亚"
+      ],
+      "countries": [],
+      "kind": 3
+    }
+  ]
+}
