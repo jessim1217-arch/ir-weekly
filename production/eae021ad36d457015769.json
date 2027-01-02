@@ -1,0 +1,260 @@
+{
+  "batch": "eae021ad36d457015769",
+  "records": [
+    {
+      "id": "5c13b5c8920232d12885",
+      "translation": "Feature: Heads of Xinhua's seven regional bureaus assess world affairs",
+      "topics": []
+    },
+    {
+      "id": "5cb77b4ee072c99313b3",
+      "translation": "特朗普在权衡军事行动的报道后表示，对伊朗没有迫在眉睫的行动计划",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "6dac83fc4d96dc0cf7bd",
+      "translation": "强风暴扰乱加州新年庆祝活动，龙卷风袭击洛杉矶",
+      "topics": []
+    },
+    {
+      "id": "ee925197ed6875355007",
+      "translation": "“同性恋家庭不重要”：受孕程序上的技术性问题如何剥夺非生育母亲的权利",
+      "topics": []
+    },
+    {
+      "id": "1cab09ac30aa81b3628f",
+      "translation": "土耳其LGBTQ+群体承受压力，预计2027年形势将进一步恶化",
+      "topics": []
+    },
+    {
+      "id": "b0631ddd3f0b21c082ad",
+      "translation": "英国开创性法律生效，旨在打造无烟一代",
+      "topics": []
+    },
+    {
+      "id": "ef9aa7c22984ceb2a774",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "c0474c50c97e22e3fee7",
+      "translation": "伊朗将接待五国外长举行地区安全会谈",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "e7fcbe0754485b1fc59b",
+      "translation": "苏丹战争蔓延至埃塞俄比亚边境，引发冲突扩大忧虑",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "02ee9eb6da4e6dc9b106",
+      "translation": "推动解除武装之际，伊拉克总理与主要什叶派联盟裂痕加深",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e0ea1c76b0168e169a35",
+      "translation": "加州最高法院阻止纽森将所有死刑判决减刑的计划",
+      "topics": []
+    },
+    {
+      "id": "4eaeab5ad5c2c8fd0b68",
+      "translation": "美国对古巴采取军事行动后，金正恩敦促古巴维护主权",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "889f0e19b6c2e261c381",
+      "translation": "特朗普启动冷战时期反共产主义法律，针对与古巴的联系",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ]
+    },
+    {
+      "id": "184e0ae724ce163c4e40",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "59c50a48c65cc2222e5a",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "f777ee52a3f563a9d633",
+      "translation": "Creating a 'smoke-free generation': UK bans cigarette sales to those born in 2009 or later from today",
+      "topics": []
+    },
+    {
+      "id": "00c12749e6675818bb0a",
+      "translation": "El Niño destroys crops; dozens of Indian farmers petition government for permission for euthanasia",
+      "topics": []
+    },
+    {
+      "id": "0aaa0e298450606564f0",
+      "translation": "Kim Jong Un sends congratulatory message to Cuban president",
+      "topics": [
+        "外交政策"
+      ]
+    },
+    {
+      "id": "630050b090f237798abb",
+      "translation": "Russia and Ukraine begin New Year ceasefire and large-scale prisoner exchange, accuse each other of violations amid brief calm",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "05858935bc4e07d1a393",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "e1b5919002917bda7fdf",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "a8af4b5f0e5342740489",
+      "translation": "中国誓言就美国禁止中国汽车的法律采取反制措施",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "3c30cf54d4cd07ab1212",
+      "translation": "特朗普发表言论后，台湾地区领导人称“台湾是台湾，中国是中国”",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "62999a8317add1def43a",
+      "translation": "人工智能热潮推动韩国出口创逾半个世纪以来最佳年度表现",
+      "topics": [
+        "国际贸易",
+        "科技治理"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "name": "伊朗地区安全外交",
+      "summary": "特朗普称对伊朗没有迫在眉睫的行动计划，伊朗拟接待五国外长举行地区安全会谈。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "5cb77b4ee072c99313b3",
+        "c0474c50c97e22e3fee7"
+      ]
+    },
+    {
+      "name": "苏丹冲突外溢忧虑",
+      "summary": "据半岛电视台报道，苏丹战争波及埃塞俄比亚边境地区，引发对冲突可能扩大的忧虑。",
+      "topics": [
+        "冲突与和平",
+        "国际安全"
+      ],
+      "ids": [
+        "e7fcbe0754485b1fc59b"
+      ]
+    },
+    {
+      "name": "伊拉克解除武装政策分歧",
+      "summary": "半岛电视台报道，伊拉克总理推动解除武装的进程中，与主要什叶派联盟的分歧加深。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "02ee9eb6da4e6dc9b106"
+      ]
+    },
+    {
+      "name": "朝鲜对古巴外交表态",
+      "summary": "金正恩向古巴国家主席致贺电，并在美国对古巴采取军事行动后敦促古巴维护主权。",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ],
+      "ids": [
+        "4eaeab5ad5c2c8fd0b68",
+        "0aaa0e298450606564f0"
+      ]
+    },
+    {
+      "name": "美国对古巴政策调整",
+      "summary": "据半岛电视台报道，特朗普启动一项冷战时期法律，针对同古巴有关的联系采取措施。",
+      "topics": [
+        "外交政策",
+        "国际法"
+      ],
+      "ids": [
+        "889f0e19b6c2e261c381"
+      ]
+    },
+    {
+      "name": "俄乌停火与换俘",
+      "summary": "俄乌双方启动新年停火并进行大规模换俘，同时互相指责对方违反停火安排。",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ],
+      "ids": [
+        "630050b090f237798abb",
+        "05858935bc4e07d1a393"
+      ]
+    },
+    {
+      "name": "中国回应美国汽车限制",
+      "summary": "路透社报道，中国表示将就美国禁止中国汽车的法律采取反制措施，具体措施尚待明确。",
+      "topics": [
+        "国际贸易",
+        "外交政策"
+      ],
+      "ids": [
+        "a8af4b5f0e5342740489"
+      ]
+    },
+    {
+      "name": "韩国出口增长",
+      "summary": "路透社报道，在人工智能产业需求带动下，韩国出口创逾半个世纪以来最佳年度表现。",
+      "topics": [
+        "国际贸易",
+        "科技治理"
+      ],
+      "ids": [
+        "62999a8317add1def43a"
+      ]
+    }
+  ]
+}
