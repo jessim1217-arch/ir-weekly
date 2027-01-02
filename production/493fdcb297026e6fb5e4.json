@@ -1,0 +1,218 @@
+{
+  "batch": "493fdcb297026e6fb5e4",
+  "records": [
+    {
+      "id": "ad16927228cb882289e5",
+      "translation": "克什米尔村民告诉BBC，他们挖掘数日寻找雪崩幸存者",
+      "topics": []
+    },
+    {
+      "id": "610097a2a6d5e0d0ad34",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "844061f1b2902568e5b8",
+      "translation": "积雪阻碍克什米尔雪崩灾区救援工作",
+      "topics": []
+    },
+    {
+      "id": "c93dd0a15f2a5463ddd2",
+      "translation": "欧洲的关键选举：2027年有哪些值得期待？",
+      "topics": [
+        "选举政治"
+      ]
+    },
+    {
+      "id": "6764283ab8ab7bea2a80",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "78da286c942df37f7372",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "6f6f63c3a23974e64c11",
+      "translation": "印控克什米尔两场雪崩致72人死亡，救援工作仍在继续",
+      "topics": []
+    },
+    {
+      "id": "2f26c91b99c73f90aaa5",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "90ebb6da2e485571152e",
+      "topics": [
+        "国际安全",
+        "军事议题"
+      ]
+    },
+    {
+      "id": "9de4760248fd28e8f96f",
+      "translation": "沙特阿拉伯批准2027年670亿美元借款计划，经济承压",
+      "topics": [
+        "金融与投资"
+      ]
+    },
+    {
+      "id": "39ccdde14672fe4ca739",
+      "translation": "风暴埃里克袭击法国，风雨雪扰乱假日出行",
+      "topics": []
+    },
+    {
+      "id": "4c377c9a8b6323c1d5e6",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "ed02406d451cf0bf7e2e",
+      "translation": "致命克什米尔雪崩发生前，村民曾警告上方存在危险",
+      "topics": []
+    },
+    {
+      "id": "44dd7f5ff6d5310de8a3",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "4af867586669e5f3d508",
+      "translation": "特朗普权衡军事行动之际，伊朗将与地区大国举行会谈",
+      "topics": [
+        "国际安全",
+        "外交政策",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "59e34c3babbace474bbb",
+      "translation": "教宗良十四世对莫桑比克基督徒遭绑架和杀害表示深切悲痛",
+      "topics": [
+        "政治暴力与恐怖主义"
+      ]
+    },
+    {
+      "id": "55e06e7807d9d11349b9",
+      "translation": "2026年穿越英吉利海峡抵达英国的移民人数降至六年来最低水平",
+      "topics": [
+        "移民与难民"
+      ]
+    },
+    {
+      "id": "24e4ef5da5e9efd5abed",
+      "translation": "烟花禁令生效后，荷兰今年在较平静的氛围中迎来新年",
+      "topics": []
+    },
+    {
+      "id": "e55840fa26016e8c2f75",
+      "topics": [
+        "国际安全",
+        "冲突与和平"
+      ]
+    },
+    {
+      "id": "0900c2dfecc664347297",
+      "translation": "风暴埃里克袭击法国，风雨雪扰乱假日出行",
+      "topics": []
+    },
+    {
+      "id": "f2cf63330b9441a69d7d",
+      "translation": "Trump: Efforts are underway to help US citizens stranded in Cuba leave",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "fa339bc72cf90e9c7392",
+      "translation": "Trump appoints Lee Zeldin as acting US representative to the United Nations",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ]
+    },
+    {
+      "id": "1e295856ce16e7e51dd4",
+      "translation": "Cuban president makes latest remarks on Cuba-US dialogue",
+      "topics": [
+        "外交政策",
+        "国际安全"
+      ]
+    },
+    {
+      "id": "f1dfe96b9247b3d4819e",
+      "translation": "Xinhua's Photos of the Year 2026: International News",
+      "topics": []
+    }
+  ],
+  "events": [
+    {
+      "name": "沙特批准借款计划",
+      "summary": "路透社报道，沙特阿拉伯批准下一年度借款计划，该国当前面临经济压力。",
+      "topics": [
+        "金融与投资"
+      ],
+      "ids": [
+        "9de4760248fd28e8f96f"
+      ]
+    },
+    {
+      "name": "英国经海峡移民数量下降",
+      "summary": "据ABC报道，2026年穿越英吉利海峡进入英国的移民数量降至六年最低水平。",
+      "topics": [
+        "移民与难民"
+      ],
+      "ids": [
+        "55e06e7807d9d11349b9"
+      ]
+    },
+    {
+      "name": "伊朗拟举行地区会谈",
+      "summary": "纽约时报报道，特朗普权衡军事行动之际，伊朗计划接待地区大国代表举行会谈。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "4af867586669e5f3d508"
+      ]
+    },
+    {
+      "name": "古美关系持续紧张",
+      "summary": "中新网报道，特朗普表示正在协助滞留古巴的美国公民离境，古巴国家主席也就双边对话发表意见。",
+      "topics": [
+        "国际安全",
+        "外交政策"
+      ],
+      "ids": [
+        "f2cf63330b9441a69d7d",
+        "1e295856ce16e7e51dd4"
+      ]
+    },
+    {
+      "name": "美国任命驻联合国代理代表",
+      "summary": "据中国新闻网报道，特朗普已任命李·泽尔丁担任美国常驻联合国代理代表。",
+      "topics": [
+        "国际组织",
+        "外交政策"
+      ],
+      "ids": [
+        "fa339bc72cf90e9c7392"
+      ]
+    }
+  ]
+}
