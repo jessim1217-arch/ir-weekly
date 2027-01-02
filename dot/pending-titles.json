@@ -3,21 +3,6 @@
  "items": [
   {
    "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "BBC",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
    "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
    "month": "2027-01",
@@ -25,43 +10,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488",
-   "title": "Europe's crucial elections: What to expect in 2027",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
-     "选举政治"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -72,11 +34,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2027-01-02"
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -88,27 +59,19 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir",
-   "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -120,12 +83,19 @@
    "kind": "news",
    "tags": [
     [
-     "金融与投资"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -137,42 +107,19 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN",
-   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5",
-   "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The New York Times",
@@ -184,27 +131,19 @@
    "kind": "news",
    "tags": [
     [
-     "国际安全"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The New York Times",
@@ -215,73 +154,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-   "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/pope-leo-expresses-deep-sorrow-kidnapping-slaughter-christians-mozambique",
-   "title": "Pope Leo expresses 'deep sorrow' at kidnapping, slaughter of Christians in Mozambique",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/number-migrants-arriving-uk-after-crossing-english-channel-139298471",
-   "title": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
-     "移民与难民"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/new-year-netherlands-started-calmer-note-year-after-139298326",
-   "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "ABC News",
@@ -293,28 +179,19 @@
    "kind": "news",
    "tags": [
     [
-     "国际贸易",
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
-   "title": "Storm Éric slams France, snarling holiday travel with wind, rain and snow",
-   "month": "2027-01",
-   "date": "2027-01-02",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "中国新闻网",
@@ -4099,30 +3976,6 @@
    "eventChecked": true
   },
   {
-   "source": "TWZ",
-   "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
-   "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-01",
-   "newsTopics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn",
    "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
@@ -4254,158 +4107,6 @@
    "eventChecked": true
   },
   {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758400.shtml",
-   "title": "特朗普：正努力帮助滞留在古巴的美国公民离开",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml",
-   "title": "特朗普任命李·泽尔丁为美国常驻联合国代理代表",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际组织"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml",
-   "title": "谈及古美对话，古巴国家主席最新发声",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20270101/5f4b97a736e24fdfb5a78097c6142bce/c.html",
-   "title": "2026年新华社年度照片·国际新闻",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "新华网",
-   "url": "https://www.news.cn/world/20270101/65dc4f396e9145289e385323077060c4/c.html",
-   "title": "特稿丨新华社七大总分社社长观天下风云",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-   "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/non-biological-mother-stripped-parental-rights-dangerous-precedent",
-   "title": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324",
-   "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force",
-   "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
    "title": "Israeli attacks in Gaza kill 14, including two children",
@@ -4414,38 +4115,6 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
-   "title": "Iran to host foreign ministers of five nations for regional security talks",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount",
-   "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
     [
      "国际安全",
      "冲突与和平"
@@ -4453,72 +4122,13 @@
     [],
     []
    ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance",
-   "title": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
+   "seen": "2027-01-01",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences",
-   "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes",
-   "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba",
-   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "观察者网",
@@ -4529,11 +4139,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2027-01-01"
+   "seen": "2027-01-01",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "澎湃新闻",
@@ -4545,74 +4164,19 @@
    "kind": "news",
    "tags": [
     [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34832897",
-   "title": "推行“无烟世代”，英国今日起禁止向2009年及以后出生者出售香烟",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34832042",
-   "title": "厄尔尼诺摧毁农作物，印度数十名农民致信政府请求批准其“安乐死”",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34831966",
-   "title": "金正恩向古巴国家主席致贺电",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34831680",
-   "title": "俄乌启动新年停火并大规模换俘，短暂平静中互指对方违约",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-01"
+   "seen": "2027-01-01",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -4624,12 +4188,23 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-01"
+   "seen": "2027-01-01",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -4640,93 +4215,20 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk",
-   "title": "China vows countermeasures over US law banning Chinese cars",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ",
-   "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSVlPWTNKT055VEF0NklOUC1XU2k1NWw5SXBpaExmazZMM3FfazJOWUZHYVpaVzNpOFlmLWpGc2VvMVJnNDhLY29fa29EWF9IYVhIbE1hWWVGeW00RVJYQVBsMjdtZ2pZdF9vRzh5UVNhWWNRVXRMSHVHczR1Rk50cG5ZazZ1VlloamEtMDRicnR2RVpOQXVkem1tSWd5QlNYQWNicmZUYzRldzhIWnlxWEdpUTRNaXozekE0TA",
-   "title": "South Korea exports post best year in more than half a century on AI boom",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
     [
-     "科技治理",
-     "前沿科技治理"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ",
-   "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "金融与投资",
-     "前沿科技治理"
-    ],
-    [],
-    []
+   "seen": "2027-01-01",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg",
-   "title": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -4737,41 +4239,18 @@
    "basis": "新闻索引",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ",
-   "title": "Indian shares slip as Middle East worries push oil above $90",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "政治暴力与恐怖主义"
+    ],
     [],
     []
    ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Associated Press",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcXNHa3pzcEswY0lEVUEwVG1fLWFEdDdRNUdZckNQU3g5aTE1cUZGT0ZoYzVZNXRmVFo0c3MzWjZmREUyS084Q2Fvd2tBbkZKczNONm9RcDFicGVBSm83aEVxcE16aGZwVGkwS3Q5Si01ZHY1emEwTDE0NjlyXzhSVkNDYlpmWmlfbGNtN29oY3ZtS093Y01UVktVbmltck9IZVJyZHdDTVF5UQ",
-   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-01",
+   "newsTopics": [
+    "政治暴力与恐怖主义"
    ],
-   "seen": "2027-01-01"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The New York Times",
@@ -4783,411 +4262,19 @@
    "kind": "news",
    "tags": [
     [
+     "冲突与和平",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
-   "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平"
-    ],
-    [],
-    []
+   "seen": "2027-01-01",
+   "newsTopics": [
+    "军事议题",
+    "冲突与和平"
    ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/americas/despite-us-strike-many-cubans-doubt-their-leaders-will-give-in-to-trump.html",
-   "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
-   "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
-   "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
-   "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
-   "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
-   "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098",
-   "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 dead and 13 missing",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-   "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
-   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-   "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281",
-   "title": "UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "MIT Technology Review",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXJROW83a2xfbHo1QzBCRmhNaDhLUzlyajAyb193RVBJNDNnbWhFWkM3aTcyNzdJQWdMdHhIQzRnSDJEVjRCMFpfZUUzWlFUZzBuSjF6OEhKajltdm9HejlscnpPTGVjaV9MUURLN2ZjQUd2ZUNNTHJUVFNwMFNQaHFvTlFRMW94cWNoblYzYjHSAZYBQVVfeXFMTkg5WEJJWHh1OFVlbVRCTUFldGp4YUtyV0VSTHY1MUxXRU9mdE5Qcm1WOGV0RTJoeDFhWnFIN2R0N181SXdpTVpkOWZ5NXVwb0RWNFpKc0ZIMTNhUHBWS1M1ZFZDeU5IMWZ6YzEtWnRiV1N4ck5Qdm1kazYzblRCdzI5MEk2SUV0a0RxZ3F4bkVMNHpqbzlR",
-   "title": "Until breathing feels good",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-01"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
-   "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758730.shtml",
-   "title": "尼泊尔2026年入境游客量创新高 中国游客增近四成",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "中国新闻网",
-   "url": "https://www.chinanews.com.cn/gj/2027/01-01/10758630.shtml",
-   "title": "纽约时报广场百万人迎新年 中国元素增添文化韵味",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861905.html",
-   "title": "美国白宫宣布对加拿大乘用车加征关税",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861717.html",
-   "title": "刚果（布）总统萨苏将访华",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861681.html",
-   "title": "我在这些重要场合邂逅中国",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861665.html",
-   "title": "中国使馆确认在古巴中国同胞均安全",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2027/0101/c1002-40861663.html",
-   "title": "古巴国家主席：可通过相互尊重的对话处理古美矛盾",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
-   "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo",
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-   "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
-   "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
-   "title": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "The Guardian",
@@ -5199,12 +4286,23 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
+   ],
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "eventChecked": true
   },
   {
    "source": "The Guardian",
@@ -5215,71 +4313,20 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "DW",
-   "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758",
-   "title": "Can Japan break China's grip on rare earths?",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
+    [
+     "国际安全",
+     "冲突与和平"
+    ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics",
-   "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack",
-   "title": "Cuba’s Castro makes first address since US attack",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine",
-   "title": "Tens of thousands rally in Istanbul in support of Palestine",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -5291,46 +4338,19 @@
    "kind": "news",
    "tags": [
     [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war",
-   "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
      "国际安全",
-     "国际贸易",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
-   "title": "Iran to host meeting with five regional countries: Why it matters",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Al Jazeera",
@@ -5341,103 +4361,24 @@
    "basis": "公开订阅",
    "kind": "news",
    "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91SC1GV0xPQkQ5MmxkbFc1dHFiaWN5ZW5jcUZqcEpqYTFQS3dhX0Vfa1Z5bWxOUG5CZmE5RDBianRESzNEeUxmcFZmT3FvTURTMy1VRFZHOXFKMGwxT3pUcGdMWXVaT2ZzUm5EclBzanBiZVk",
-   "title": "特朗普：不排除向古巴派地面部队",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34835935",
-   "title": "特朗普称在古巴问题上不排除任何选项，包括派遣地面部队",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34835827",
-   "title": "美国已有5个州因网络攻击宣布进入紧急状态",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "澎湃新闻",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34834664",
-   "title": "美使馆发安全警报，特朗普称美国正从古巴撤侨",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "全球速报",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ",
-   "title": "Historic election gains put new faces in power as Congress convenes",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
     [
-     "选举政治"
+     "国际安全",
+     "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc",
-   "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "editorTopics": [
+    "冲突与和平",
+    "国际安全"
+   ],
+   "eventChecked": true
   },
   {
    "source": "Reuters",
@@ -5449,111 +4390,19 @@
    "kind": "news",
    "tags": [
     [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2",
-   "title": "Pope warns against 'worship of power' in New Year homily",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4",
-   "title": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "区域一体化"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180",
-   "title": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00",
-   "title": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
-   "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
+     "国际安全",
      "冲突与和平"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
-   "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "科技治理",
-     "前沿科技治理"
-    ],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "冲突与和平"
    ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "Fox News",
@@ -5565,44 +4414,19 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
-   "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "ABC News",
-   "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
-   "title": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-   "month": "2027-01",
-   "date": "2027-01-01",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "新华网",
@@ -6216,24 +5040,6 @@
    "eventChecked": true
   },
   {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-   "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-31",
-   "newsTopics": [],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz",
    "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
@@ -6266,58 +5072,6 @@
   },
   {
    "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s",
-   "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "外交政策",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-31",
-   "newsTopics": [
-    "国际安全",
-    "军事议题",
-    "外交政策"
-   ],
-   "newsProvider": "Dot",
-   "editorTopics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "eventChecked": true
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats",
-   "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "政治暴力与恐怖主义"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-31",
-   "newsTopics": [
-    "政治暴力与恐怖主义"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues",
    "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
    "month": "2026-12",
@@ -6337,54 +5091,6 @@
     "国际安全",
     "冲突与和平"
    ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUS0JHdU5yMEJvQ0d6Uk5oMlMtVHd0MHdwR3pLWXIyLWFOUVMyNDJXNU03aUdDMEVwUzlhcE5ZWGlSb3h6U2dlTzAyQk9zZlNRODRpYXJKOUlNUWkxU09CREs5c0t6cy1KVEhTQVVDNlktMDg",
-   "title": "孟加拉国宣布采购歼-10CE，国防部回应",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "外交政策",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-31",
-   "newsTopics": [
-    "国际安全",
-    "军事议题",
-    "外交政策"
-   ],
-   "newsProvider": "Dot",
-   "editorTopics": [
-    "国际安全",
-    "外交政策"
-   ],
-   "eventChecked": true
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI",
-   "title": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2026-12-31",
-   "newsTopics": [],
    "newsProvider": "Dot",
    "eventChecked": true
   },
@@ -6474,32 +5180,6 @@
   },
   {
    "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-   "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "冲突与和平",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-31",
-   "newsTopics": [
-    "国际安全",
-    "冲突与和平",
-    "军事议题"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "The New York Times",
    "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
    "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
    "month": "2026-12",
@@ -6577,136 +5257,6 @@
    "seen": "2027-01-01"
   },
   {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861573.html",
-   "title": "外交部发言人就秘鲁特大泥石流灾害答记者问",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861571.html",
-   "title": "外交部介绍刚果（布）总统萨苏访华安排",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "外交政策"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861558.html",
-   "title": "中国蒙古友好协会召开第五次会员大会",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861534.html",
-   "title": "美国宣布对进口精炼铜加征关税",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "国际贸易"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861002.html",
-   "title": "“兵马俑——中国秦汉时期的文化遗产”展在俄开幕",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861420.html",
-   "title": "年终报道丨亚欧：冲突下寻和平 变局中拓合作",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "人民网",
-   "url": "https://world.people.com.cn/n1/2026/1231/c1002-40861180.html",
-   "title": "俄乌双方再次交换被俘人员",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "栏目目录",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYS3lJNGdoR3pxVGh1c2hDOHNwLWQ2NjlLY2FnZ2dMM1lHRi1td2E1dzNiS0VQZ2Z6X0xCLUhZbDBTRFktZC0tWGlmTmZhRFI4eGpHd1FZczNyZnJYZnVvSFZYRUYwRFc3YVFSd2MzN2FXUDQ",
-   "title": "空袭古巴后，美国又重新盯上伊朗？",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
    "source": "观察者网",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RWkdMWmR1V2JfbTFwWG1ucFEzSE5kZGduZUloQ0hZaWphSERVX3BDSUNMM3BwNVBHYmRCQWRMdGsxcXBMdTAxUWVyNktGVmpudzlzeVVrX3dIenZQVzhMZFpQc1RCSEEybU5jbEY4dWp1QjQ",
    "title": "CIA评估发现古巴自制无人机无法抵达美本土",
@@ -6716,149 +5266,19 @@
    "kind": "news",
    "tags": [
     [
+     "国际安全",
      "军事议题"
     ],
     [],
     []
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zaThXTzE0YXRVTDBTdUdDMGpfeTBGSlZ4N2E4UHpNQTNDU3EwOHNIY2JXYkFYdk5ReWk3QTQtcW5ERUFNX2c1Q1hucEpQUFhrd01qUWk0UDQ5UE43aWtQQnlYeTA",
-   "title": "方洪波把美的老将换了一遍，为半年后交班做准备？",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
+   "seen": "2027-01-02",
+   "newsTopics": [
+    "国际安全",
+    "军事议题"
    ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JSFZlWVEzYVREaXVMWUZ5RzJYemc3NW5KeHRiNF9pWk1TR0d3OGFyS0oybVRCS2FGOFdNRWd4b3FyTThMMzU2ZUpQeFlCY3Z0dWRUbUNZSVBVQllXck9YdmVnd3FZZnpo",
-   "title": "尚金格：美国重返非洲，只顾埋头挖矿的中企小心“为人作嫁”",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXJzZWJZSXpHek80M3ZQNUI5a2swaHVSNHQzOTExdFNHdkkxNzFycmRTaDhSb0JFQ3RkMXZXcFFTclp4bHZZQUxLUTBJQjhXTHc3NHl1UkhCUzNpMV9oczJPdEY2b2lkNGo0N3RFQ05fU09peWFRckFoTThIMUV6RV9WOA",
-   "title": "观网网友选出20大新闻：标记共同度过的2026年",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aZEJacmpkb3REUkNUNDE3THVNRHVSVW50enZNUWRqWXZCQTlFMmlQR0tKTlU1M3E5MXNZOUhaNVJaYmxyQzBwNjVjaHloZ3FOUGN1LWxmN1dUc2oyYVBLZ3VmSHdsdw",
-   "title": "推进沿沪宁产业创新带建设走深走实座谈会在沪举行发起成立一体化产融创新服务平台融入服务国家战略大局",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "区域一体化"
-    ],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xUy1NeGJsLUxDNDFXYk9wcGtpY21qbHN4S3g3akw5QWs3XzlvdHBHTU9mZ1FUVWVTSmtOZE5PQy1Yc21feDlHTFRONTdqV0Rxc0dJd1RrR0Q3Um5Vclh3SnpucmYyc014YXR2UGlERmQ2Wk0",
-   "title": "法国总理：正面临“前所未见的网络攻击浪潮”",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvNmJhX3pzRXZpejNGM0lfblZFR01hNVoxTWc0S2pKdUJQYVBWYkRpLXh1dHlpZVdaQnZpcVhYOHo2REFXTjNFUkNPNGZhemlmUk1CWHNDTkJhUXp2Z3NRVWI2NGd2QQ",
-   "title": "99次发射创历史新高，2026中国航天交出了怎样的答卷？",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBSU54NmdyY19kb3ZzZEtJVXpoSGpMSGJ3S2ZsLVRYNW45NnRHTDZmdXhDOVQ2bFNMNk5LZ05DMUxLMDg5TXVrcUpGU1c1THI3Zjl1VVNKU3pHbWpsa296R05PelRNZw",
-   "title": "习近平：在全国政协新年茶话会上的讲话",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LVjNOSWJNT3NBMWZEbk5ISzl2ajlOV1pMWV93Qnh0ZEJlQTNIcDE2dGd4RjRkUXpjU3FKdjY5LXFZczNHNjg0Vl9pamtPMGdWanFTalk0MW11ekZkbXNSTnBkV1hDMlQ1Mm4zaGNpTFYzbzQ",
-   "title": "提前三年实现？当了70多年“婴儿输出国”，韩国今年有望“清零”",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
-  },
-  {
-   "source": "观察者网",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3UWpRRW96ZTVtSE54dDFaYWRHZ3pOWUp1TzhwTkFZTVVOVFdTR1psQmFueGMtUFZJVGFMTUFKM0YxZEtWWTVtV0xzNExBekZmOVhDeUpWdmZ1U3VJMDlKV1NlbTVDWnJPcG1OVw",
-   "title": "从13%到0：中国电池失去缓冲带",
-   "month": "2026-12",
-   "date": "2026-12-31",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [],
-    [],
-    []
-   ],
-   "seen": "2027-01-02"
+   "newsProvider": "Dot",
+   "eventChecked": true
   },
   {
    "source": "观察者网",
@@ -7406,33 +5826,6 @@
    "eventChecked": true
   },
   {
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
-   "title": "'Rig and die': Nigeria's controversial social media slogan against voter fraud",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "选举政治",
-     "政治暴力与恐怖主义"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30",
-   "newsTopics": [
-    "选举政治",
-    "政治暴力与恐怖主义"
-   ],
-   "newsProvider": "Dot",
-   "editorTopics": [
-    "选举政治"
-   ],
-   "eventChecked": true
-  },
-  {
    "source": "The Guardian",
    "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
    "title": "China nearing completion of new military runway in disputed South China Sea",
@@ -7506,30 +5899,6 @@
    "seen": "2026-12-30",
    "newsTopics": [
     "国际安全"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg",
-   "title": "China holds naval, air patrols around disputed Scarborough Shoal",
-   "month": "2026-12",
-   "date": "2026-12-30",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-30",
-   "newsTopics": [
-    "国际安全",
-    "军事议题"
    ],
    "newsProvider": "Dot",
    "eventChecked": true
@@ -8309,30 +6678,6 @@
     "国际安全",
     "国际贸易"
    ],
-   "eventChecked": true
-  },
-  {
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-   "month": "2026-12",
-   "date": "2026-12-29",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-29",
-   "newsTopics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "newsProvider": "Dot",
    "eventChecked": true
   },
   {
@@ -9664,35 +8009,6 @@
    "seen": "2026-12-28",
    "newsTopics": [],
    "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-   "title": "US launches ‘precision strike’ against Cuba, Trump says",
-   "month": "2026-12",
-   "date": "2026-12-28",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "外交政策",
-     "军事议题"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-28",
-   "newsTopics": [
-    "国际安全",
-    "军事议题"
-   ],
-   "newsProvider": "Dot",
-   "editorTopics": [
-    "国际安全",
-    "外交政策"
-   ],
    "eventChecked": true
   },
   {
@@ -13395,36 +11711,6 @@
   },
   {
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlJTeHpldjVTcWh4SVlzS00xT3NzZTB5SjkyQzYyTndiRjdVaFFEY2s1RTdfQXhTZkhQeERXRW1ZUmZMcDBiRzVYRUs5RlVzS0FfSktxaEc5NGpjOVpMdF90d3N2RXN2eVEyb1ZTeGk1SkhRTm1obVcwbDJuTE83UTN2WWlfMHBZcThrUjU5eW5jQnAzc1BZR2ZGOHRVcjc1aEZWaHQtQThjNXBUYlVFX0JuQTZXcUk",
-   "title": "Nepal receives bodies of four peacekeepers killed in Israeli strike",
-   "month": "2026-12",
-   "date": "2026-12-23",
-   "basis": "新闻索引",
-   "kind": "news",
-   "tags": [
-    [
-     "国际安全",
-     "国际组织",
-     "冲突与和平"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-24",
-   "newsTopics": [
-    "国际安全",
-    "国际组织",
-    "冲突与和平"
-   ],
-   "newsProvider": "Dot",
-   "editorTopics": [
-    "国际安全",
-    "国际组织"
-   ],
-   "eventChecked": true
-  },
-  {
-   "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ",
    "title": "US military says it struck vessel in Caribbean, killing two",
    "month": "2026-12",
@@ -13789,28 +12075,6 @@
    "newsTopics": [
     "冲突与和平",
     "国际安全"
-   ],
-   "newsProvider": "Dot",
-   "eventChecked": true
-  },
-  {
-   "source": "Fox News",
-   "url": "https://www.foxnews.com/world/man-contact-islamist-network-visited-berlin-christmas-market-arrested",
-   "title": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
-   "month": "2026-12",
-   "date": "2026-12-22",
-   "basis": "公开订阅",
-   "kind": "news",
-   "tags": [
-    [
-     "政治暴力与恐怖主义"
-    ],
-    [],
-    []
-   ],
-   "seen": "2026-12-22",
-   "newsTopics": [
-    "政治暴力与恐怖主义"
    ],
    "newsProvider": "Dot",
    "eventChecked": true

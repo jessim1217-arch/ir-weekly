@@ -830,8 +830,8 @@
   "date": "2026-09-29",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-23"
+  "attempts": 2,
+  "retry": "2027-01-09"
  },
  "10.1515/9781501789052": {
   "doi": "10.1515/9781501789052",
@@ -864,8 +864,8 @@
   "date": "2026-09-15",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-24"
+  "attempts": 2,
+  "retry": "2027-01-09"
  },
  "10.1515/9783689243180": {
   "doi": "10.1515/9783689243180",
@@ -934,8 +934,8 @@
   "date": "2026-08-15",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-26"
+  "attempts": 2,
+  "retry": "2027-01-09"
  },
  "10.1515/9781503647091": {
   "doi": "10.1515/9781503647091",
@@ -1019,8 +1019,8 @@
   "date": "2026-07-15",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-27"
+  "attempts": 2,
+  "retry": "2027-01-09"
  },
  "10.1515/9781501787850": {
   "doi": "10.1515/9781501787850",
@@ -7531,22 +7531,6 @@
   "url": "https://academic.oup.com/book/63192",
   "seen": "2026-12-16"
  },
- "10.1093/oso/9780198989493.001.0001": {
-  "doi": "10.1093/oso/9780198989493.001.0001",
-  "isbn": [
-   "9780198989493",
-   "9780198989479"
-  ],
-  "source": "Oxford University Press",
-  "title": "Torture and the Recognition of Psychological Suffering in International Law",
-  "author": "Ergün Cakal",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-08-20",
-  "url": "https://academic.oup.com/book/63181",
-  "seen": "2026-12-16"
- },
  "10.1093/9780197910917.001.0001": {
   "doi": "10.1093/9780197910917.001.0001",
   "isbn": [
@@ -11406,40 +11390,6 @@
   "retry": "2026-12-30",
   "status": "excluded"
  },
- "10.7312/shal21865": {
-  "doi": "10.7312/shal21865",
-  "isbn": [
-   "9780231562393"
-  ],
-  "source": "Columbia University Press",
-  "title": "Varieties of Power: Women’s Political Representation in Arab Parliaments",
-  "author": "Marwa Shalaby",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2025-11-14",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-30"
- },
- "10.7312/bhan20820": {
-  "doi": "10.7312/bhan20820",
-  "isbn": [
-   "9780231557313"
-  ],
-  "source": "Columbia University Press",
-  "title": "Attention and Alienation: The International Political Economy of Information and Communication Technologies",
-  "author": "Aarushi Bhandari",
-  "subjects": [
-   "国际政治经济学"
-  ],
-  "date": "2025-11-14",
-  "url": "",
-  "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-31"
- },
  "10.7312/good22002": {
   "doi": "10.7312/good22002",
   "isbn": [
@@ -11472,8 +11422,8 @@
   "date": "2026-08-04",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 2,
-  "retry": "2027-01-02"
+  "attempts": 3,
+  "retry": "2027-02-02"
  },
  "10.4159/9780674305274": {
   "doi": "10.4159/9780674305274",
@@ -11609,8 +11559,8 @@
   "date": "2025-07-28",
   "url": "",
   "seen": "2026-12-16",
-  "attempts": 1,
-  "retry": "2026-12-29"
+  "attempts": 2,
+  "retry": "2027-01-09"
  },
  "10.4159/9780674300538": {
   "doi": "10.4159/9780674300538",
@@ -27231,58 +27181,6 @@
   "url": "https://www.taylorfrancis.com/books/9781042003068",
   "seen": "2026-12-16"
  },
- "10.1515/9783112242094": {
-  "doi": "10.1515/9783112242094",
-  "isbn": [
-   "9783112242087",
-   "9783112242094",
-   "9783112242100"
-  ],
-  "source": "De Gruyter",
-  "title": "The Red Globe: Writing the World in Eastern European Travel Literature of the Cold War",
-  "author": "Clemens Günther, Matthias Schwartz, Susanne Frank",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-12-30",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112242094/html",
-  "seen": "2027-01-01"
- },
- "10.1515/9783112246443": {
-  "doi": "10.1515/9783112246443",
-  "isbn": [
-   "9783112246436",
-   "9783112246443",
-   "9783112246450"
-  ],
-  "source": "De Gruyter",
-  "title": "Empire of Memory: Historical Narratives, Geopolitics, and the Legacy of Russian Imperialism",
-  "author": "Przemyslaw Łukasik, Jan Rydel, Stefan Troebst",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-12-30",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112246443/html",
-  "seen": "2027-01-01"
- },
- "10.1515/9783112211793": {
-  "doi": "10.1515/9783112211793",
-  "isbn": [
-   "9783112211977",
-   "9783112211793",
-   "9783112211823"
-  ],
-  "source": "De Gruyter",
-  "title": "Digital Currencies and Blockchain Technology in International Politics: The Future of Global Governance?",
-  "author": "Fait Muedini",
-  "subjects": [
-   "国际关系",
-   "政治学"
-  ],
-  "date": "2027-01-01",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112211793/html",
-  "seen": "2027-01-01"
- },
  "10.1017/9781009371643": {
   "doi": "10.1017/9781009371643",
   "isbn": [
@@ -27385,73 +27283,6 @@
   "url": "https://www.cambridge.org/core/product/identifier/9781009746571/type/book",
   "seen": "2027-01-01"
  },
- "10.1017/9781009695633": {
-  "doi": "10.1017/9781009695633",
-  "isbn": [
-   "9781009695633",
-   "9781009695671",
-   "9781009695664"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Affective Polarization and Electoral Behavior in Comparative Perspective",
-  "author": "Diego Garzia, Frederico Ferreira da Silva",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-12-21",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009695633/type/element",
-  "seen": "2027-01-01"
- },
- "10.1017/9781009585071": {
-  "doi": "10.1017/9781009585071",
-  "isbn": [
-   "9781009585071",
-   "9781009585057",
-   "9781009585033"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Multispecies Resistance under Chemical Colonialism: Stories from South America",
-  "author": "Azucena Castro",
-  "subjects": [
-   "国际关系史"
-  ],
-  "date": "2026-12-22",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009585071/type/element",
-  "seen": "2027-01-01"
- },
- "10.1017/9781009781831": {
-  "doi": "10.1017/9781009781831",
-  "isbn": [
-   "9781009781831",
-   "9781009781848",
-   "9781009781862"
-  ],
-  "source": "Cambridge University Press",
-  "title": "Democracy Speaks: School Boards, Public Discourse, and the Fight to Be Heard",
-  "author": "Jonathan E. Collins",
-  "subjects": [
-   "政治学"
-  ],
-  "date": "2026-12-23",
-  "url": "https://www.cambridge.org/core/product/identifier/9781009781831/type/book",
-  "seen": "2027-01-01"
- },
- "10.1093/oso/9780197813003.001.0001": {
-  "doi": "10.1093/oso/9780197813003.001.0001",
-  "isbn": [
-   "9780197813003",
-   "9780197813034"
-  ],
-  "source": "Oxford University Press",
-  "title": "Regulating the Use of Force in International Law: Principles, Perspectives, Challenges",
-  "author": "Martin Faix, Marko Svicevic",
-  "subjects": [
-   "国际关系"
-  ],
-  "date": "2026-12-17",
-  "url": "https://academic.oup.com/book/63723",
-  "seen": "2027-01-01"
- },
  "10.4324/9781003171119": {
   "doi": "10.4324/9781003171119",
   "isbn": [
@@ -27525,7 +27356,9 @@
   ],
   "date": "2026-12-22",
   "url": "https://www.taylorfrancis.com/books/9781003538219",
-  "seen": "2027-01-01"
+  "seen": "2027-01-01",
+  "attempts": 1,
+  "retry": "2027-01-09"
  },
  "10.4324/9781315202518": {
   "doi": "10.4324/9781315202518",
@@ -27540,6 +27373,8 @@
   ],
   "date": "2026-12-22",
   "url": "https://www.taylorfrancis.com/books/9781315202518",
-  "seen": "2027-01-01"
+  "seen": "2027-01-01",
+  "attempts": 1,
+  "retry": "2027-01-09"
  }
 }
